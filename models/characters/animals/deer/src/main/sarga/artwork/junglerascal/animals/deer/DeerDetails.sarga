@@ -1,0 +1,167 @@
+package artwork.junglerascal.animals.deer
+
+import artwork.junglerascal.animals.geometry.AnimalMesh
+import artwork.junglerascal.animals.geometry.Loop
+import artwork.junglerascal.animals.geometry.circle
+import artwork.junglerascal.animals.geometry.frame
+import artwork.junglerascal.animals.geometry.front
+import artwork.junglerascal.animals.geometry.lerp
+import artwork.junglerascal.animals.geometry.norm
+import artwork.junglerascal.animals.geometry.right
+import artwork.junglerascal.animals.geometry.unit
+import artwork.junglerascal.animals.geometry.up
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+import kotlin.math.PI
+import kotlin.math.cos
+import kotlin.math.sin
+
+private val noseBase = Vec3(0.0, .788, 1.278)
+internal const val noseTipY = .815
+
+internal fun muzzleLeather() = AnimalMesh().apply {
+    val profile = listOf(
+        Loop(noseBase - front * .008, right * .038, -up * .023),
+        Loop(noseBase + front * .002, right * .043, -up * .023),
+        Loop(noseBase + front * .011, right * .041, -up * .019),
+        Loop(noseBase + front * .019, right * .034, -up * .018),
+        Loop(noseBase + front * .025, right * .027, -up * .014),
+        Loop(Vec3(0.0, noseTipY, 1.275), right * .007, -up * .005),
+    )
+    val chart = island()
+    val rings = profile.mapIndexed { row, loop ->
+        ring(loop, 44) { angle, point ->
+            val mask = (1.0 - kotlin.math.abs(kotlin.math.abs(cos(angle)) - .68) * 5.3).coerceIn(0.0, 1.0)
+            if (row in 2..4 && sin(angle) > .20) point - front * (mask * .0049) else point
+        }
+    }
+    cap(rings.first(), profile.first().center, chart, .05, .0, true, 1)
+    for (row in 0 until rings.lastIndex) {
+        bridge(rings[row], rings[row + 1], chart, .05 + .9 * row / rings.lastIndex,
+            .05 + .9 * (row + 1) / rings.lastIndex, 1)
+    }
+    cap(rings.last(), profile.last().center, chart, .95, 1.0, false, 1)
+}
+
+internal fun nostrils() = AnimalMesh().apply {
+    for (side in listOf(-1, 1)) {
+        val normal = unit(Vec3(.64 * side, .747, -.185))
+        val center = noseBase + Vec3(.027 * side, .020, -.010)
+        ellipsoid(center, normal, unit(normal.cross(up)), .0112, .0031, .0045)
+    }
+}
+
+internal fun muzzleSeam() = AnimalMesh().apply {
+    for (side in listOf(-1, 1)) {
+        val points = (0..13).map { station ->
+            val t = station / 13.0
+            Vec3(side * (.028 + .039 * t), .798 - .118 * t, 1.252 + .0008 * sin(PI * t) + .019 * t)
+        }
+        loft(points.indices.map { index ->
+            val width = .0020 + .0033 * sin(PI * index / points.lastIndex)
+            frame(points, index, width, width * .77)
+        }, 12)
+    }
+}
+
+internal fun deerEarRoot(side: Int) = Vec3(.066 * side, .507, 1.409)
+
+/** Closed leaf with a recessed inner face and longer flex rings at the ear root. */
+internal fun deerEar(side: Int): AnimalMesh {
+    val base = deerEarRoot(side)
+    val tip = Vec3(.324 * side, .529, 1.502)
+    val points = (0..16).map { station ->
+        val t = station / 16.0
+        base + (tip - base) * t + Vec3(0.0, .031 * sin(PI * t), -.030 * sin(PI * t))
+    }
+    val mesh = AnimalMesh()
+    val chart = mesh.island()
+    val sides = 48
+    val slices = points.mapIndexed { index, center ->
+        val t = index / points.lastIndex.toDouble()
+        val axis = unit(points[minOf(index+1, points.lastIndex)] - points[maxOf(index-1, 0)])
+        val height = unit(axis.cross(front))
+        val width = .014 * (1.0 - t) + .067 * sin(PI * t) * (1.15 - .36 * t) + .002
+        val depth = .007 + .013 * sin(PI * t) + .010 * (1.0 - t)
+        Loop(center, height * width, axis.cross(height) * depth)
+    }
+    val rings = slices.mapIndexed { index, loop ->
+        mesh.ring(loop, sides) { theta, point ->
+            val depth = if (sin(theta) < -.05 && index in 2..14) {
+                val t = index / points.lastIndex.toDouble()
+                .027 * sin(PI * t) * sin(theta) * sin(theta)
+            } else 0.0
+            point - front * depth
+        }
+    }
+    mesh.cap(rings.first(), base, chart, .05, .0, true, 1)
+    for (row in 0 until rings.lastIndex) {
+        mesh.bridge(rings[row], rings[row + 1], chart, .05 + .9 * row / rings.lastIndex,
+            .05 + .9 * (row + 1) / rings.lastIndex, 1, slot = { column ->
+                if (row in 1..13 && sin(circle * (column + .5) / sides) < -.32) 1 else 0
+            })
+    }
+    mesh.cap(rings.last(), tip, chart, .95, 1.0, false, 1)
+    mesh.fitExtents(x = if (side > 0) .062.. .325 else -.325..-.062)
+    return mesh
+}
+
+internal data class DeerEye(val center: Vec3, val look: Vec3, val across: Vec3, val side: Int)
+
+internal fun deerEye(side: Int): DeerEye {
+    val look = unit(Vec3(.760 * side, .644, .055))
+    return DeerEye(Vec3(.077 * side, .628, 1.367) - look * .007, look, unit(look.cross(up)), side)
+}
+
+internal fun deerEyeball(eye: DeerEye) = AnimalMesh().apply {
+    ellipsoid(eye.center, eye.look, eye.across, .0275, .020, .021)
+}
+
+internal fun deerIris(eye: DeerEye) = AnimalMesh().apply {
+    ellipsoid(eye.center + eye.look * .0180, eye.look, eye.across, .019, .0054, .0167)
+    ellipsoid(eye.center + eye.look * .0230, eye.look, eye.across, .0125, .0022, .0093, 1)
+}
+
+internal fun deerLids(eye: DeerEye) = AnimalMesh().apply {
+    for (index in 0..2) {
+        val rim = (0..20).map { step ->
+            val t = PI * step / 20
+            val across = (if (index == 2) .034 else .028) * cos(t)
+            val lift = when (index) {
+                0 -> -.016 * sin(t)
+                1 -> .017 * sin(t)
+                else -> .027 * sin(t) + .008
+            }
+            eye.center + eye.across * across + up * (lift + .081 * across * eye.side) +
+                eye.look * (.008 + .009 * sin(t))
+        }
+        loft(rim.indices.map { station ->
+            val tangent = unit(rim[minOf(station + 1, rim.lastIndex)] - rim[maxOf(station - 1, 0)])
+            val outer = unit(eye.look - tangent * eye.look.dot(tangent))
+            val half = .003 + (if (index == 2) .008 else .0033) * sin(PI * station / rim.lastIndex)
+            Loop(rim[station], outer * (half * .84), tangent.cross(outer) * half)
+        }, 16, { _, _ -> if (index == 2) 1 else 0 })
+    }
+}
+
+internal fun deerTailPath(): List<Vec3> {
+    val samples = (0..20).map { station ->
+        val t = station / 20.0
+        Vec3(.001 * sin(PI * t), -.176 * t, .010 * sin(PI * t) - .034 * t)
+    }
+    val length = samples.zipWithNext().sumOf { (a, b) -> norm(b - a) }
+    return samples.map { deerTailRoot + it * (.18 / length) }
+}
+
+internal fun deerTail(path: List<Vec3>) = AnimalMesh().apply {
+    val seated = deerTailRoot + Vec3(0.0, .021, -.009)
+    val fleeceTip = path.last() - front * .0035
+    val curve = listOf(seated) + path.dropLast(1) + fleeceTip
+    val sections = curve.indices.map { index ->
+        val t = ((index - 1).toDouble() / path.lastIndex).coerceIn(0.0, 1.0)
+        val feather = .007 * sin(PI * t) * sin(PI * t)
+        val width = if (index == 0) .024 else lerp(.041, .0023, t) + feather
+        val height = if (index == 0) .018 else lerp(.026, .0012, t) + .85 * feather
+        frame(curve, index, width, height)
+    }
+    loft(sections, 36, { _, column -> if (sin(circle * (column + .5) / 36) < -.15) 1 else 0 })
+}

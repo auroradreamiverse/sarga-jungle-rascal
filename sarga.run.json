@@ -56,6 +56,13 @@
       "models/characters/animals/elephant/src/main/sarga/artwork/junglerascal/animals/elephant/ElephantFace.sarga",
       "models/characters/animals/src/main/sarga/artwork/junglerascal/animals/geometry/AnimalMesh.sarga",
       "models/characters/animals/src/main/sarga/artwork/junglerascal/animals/geometry/LimbLoft.sarga"
+    ],
+    "models/characters/animals/deer/src/main/sarga/artwork/junglerascal/animals/deer/Deer.sarga": [
+      "models/characters/animals/deer/src/main/sarga/artwork/junglerascal/animals/deer/DeerAnatomy.sarga",
+      "models/characters/animals/deer/src/main/sarga/artwork/junglerascal/animals/deer/DeerAntlers.sarga",
+      "models/characters/animals/deer/src/main/sarga/artwork/junglerascal/animals/deer/DeerDetails.sarga",
+      "models/characters/animals/src/main/sarga/artwork/junglerascal/animals/geometry/AnimalMesh.sarga",
+      "models/characters/animals/src/main/sarga/artwork/junglerascal/animals/geometry/LimbLoft.sarga"
     ]
   }
 }

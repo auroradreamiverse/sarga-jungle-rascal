@@ -1,0 +1,172 @@
+package artwork.junglerascal.animals.ostrich
+
+import aurora.dreamiverse.sarga.contracts.core.buffers.model.LargeSequence
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.authoring.meshData
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.Edge
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.Face
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.FaceShade
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.UV2
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.UVMap
+import aurora.dreamiverse.sarga.libraries.contracts.blender.NativeId
+import aurora.dreamiverse.sarga.libraries.contracts.blender.NativeName
+import aurora.dreamiverse.sarga.libraries.foundation.buffers.operation.OwnedBufferStore
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.CoordinateSpaceId
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Point3
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+import kotlin.math.PI
+import kotlin.math.ceil
+import kotlin.math.cos
+import kotlin.math.sin
+import kotlin.math.sqrt
+
+internal val space = CoordinateSpaceId("jungle-rascal-metric")
+internal val originPoint = Vec3(0.0, 0.0, 0.0)
+internal val lateral = Vec3(1.0, 0.0, 0.0)
+internal val ahead = Vec3(0.0, 1.0, 0.0)
+internal val up = Vec3(0.0, 0.0, 1.0)
+internal const val turn = 2.0 * PI
+
+internal fun length(value: Vec3) = sqrt(value.dot(value))
+internal fun unit(value: Vec3) = value * (1.0 / length(value))
+internal fun mix(a: Double, b: Double, t: Double) = a + (b - a) * t
+internal fun mix(a: Vec3, b: Vec3, t: Double) = a + (b - a) * t
+
+internal data class Section(val center: Vec3, val across: Vec3, val normal: Vec3) {
+    fun point(angle: Double) = center + across * cos(angle) + normal * sin(angle)
+}
+
+/** A closed quad loft with end fans and a padded UV island per authored shell. */
+internal class OstrichMesh {
+    private data class Polygon(val vertices: List<Int>, val uv: List<UV2>, val slot: Int, val island: Int)
+
+    private val vertices = mutableListOf<Vec3>()
+    private val polygons = mutableListOf<Polygon>()
+    private var islands = 0
+
+    fun loft(
+        sections: List<Section>,
+        sides: Int,
+        slot: (Int, Int) -> Int = { _, _ -> 0 },
+        profile: (Int, Double, Vec3) -> Vec3 = { _, _, point -> point },
+    ) {
+        require(sections.size >= 2 && sides >= 3)
+        val island = islands++
+        val start = vertices.size
+        for ((row, section) in sections.withIndex()) {
+            for (column in 0 until sides) {
+                val angle = turn * column / sides
+                vertices.add(profile(row, angle, section.point(angle)))
+            }
+        }
+
+        fun vertex(row: Int, column: Int) = start + row * sides + column % sides
+        fun stations(row: Int) = .10 + .80 * row / sections.lastIndex
+        for (row in 0 until sections.lastIndex) {
+            for (column in 0 until sides) {
+                val u = column.toDouble() / sides
+                val nextU = (column + 1.0) / sides
+                polygons.add(Polygon(
+                    listOf(vertex(row, column), vertex(row, column + 1),
+                        vertex(row + 1, column + 1), vertex(row + 1, column)),
+                    listOf(UV2(u, stations(row)), UV2(nextU, stations(row)),
+                        UV2(nextU, stations(row + 1)), UV2(u, stations(row + 1))),
+                    slot(row, column), island,
+                ))
+            }
+        }
+        for (end in listOf(0, sections.lastIndex)) {
+            val pole = vertices.size
+            vertices.add(sections[end].center)
+            for (column in 0 until sides) {
+                val indices = listOf(vertex(end, column), vertex(end, column + 1), pole)
+                val u = column.toDouble() / sides
+                val nextU = (column + 1.0) / sides
+                val uv = listOf(UV2(u, stations(end)), UV2(nextU, stations(end)),
+                    UV2((u + nextU) * .5, if (end == 0) 0.0 else 1.0))
+                polygons.add(Polygon(if (end == 0) indices.reversed() else indices,
+                    if (end == 0) uv.reversed() else uv, slot((end - 1).coerceAtLeast(0), column), island))
+            }
+        }
+    }
+
+    fun tube(points: List<Vec3>, widths: List<Double>, depths: List<Double>, preferred: Vec3, sides: Int,
+        slot: Int = 0) = loft(frames(points, widths, depths, preferred), sides, { _, _ -> slot })
+
+    fun oval(center: Vec3, width: Double, depth: Double, height: Double, axis: Vec3 = ahead, slot: Int = 0) {
+        val cross = unit(axis.cross(up))
+        val vertical = unit(axis.cross(cross))
+        val profile = (1..11).map { station ->
+            val theta = PI * station / 12
+            val radius = sin(theta)
+            Section(center - axis * (depth * cos(theta)), cross * (width * radius), vertical * (height * radius))
+        }
+        // The small end rings preserve the silhouette without zero-length surface edges.
+        loft(profile, 24, { _, _ -> slot })
+    }
+
+    fun feather(from: Vec3, tip: Vec3, facing: Vec3, width: Double, lift: Double, slot: Int = 0) {
+        val normal = unit(facing)
+        val points = (0..8).map { station ->
+            val t = station / 8.0
+            mix(from, tip, t) + normal * (lift * sin(PI * t))
+        }
+        val across = unit((tip - from).cross(normal))
+        vane(points, across, width, slot)
+    }
+
+    fun vane(points: List<Vec3>, across: Vec3, width: Double, slot: Int) {
+        val widths = listOf(.22, .58, .88, 1.0, .98, .87, .70, .42, .02).map { width * it }
+        val depths = widths.map { it * .22 + .0007 }
+        tube(points, widths, depths, across, 10, slot)
+    }
+
+    fun fitEnvelope(
+        x: ClosedFloatingPointRange<Double>? = null,
+        y: ClosedFloatingPointRange<Double>? = null,
+        z: ClosedFloatingPointRange<Double>? = null,
+    ): OstrichMesh {
+        fun axis(range: ClosedFloatingPointRange<Double>?, coordinate: (Vec3) -> Double): (Vec3) -> Double {
+            if (range == null) return coordinate
+            val lower = vertices.minOf(coordinate)
+            val span = vertices.maxOf(coordinate) - lower
+            return { point -> mix(range.start, range.endInclusive, (coordinate(point) - lower) / span) }
+        }
+        val tx = axis(x, Vec3::x)
+        val ty = axis(y, Vec3::y)
+        val tz = axis(z, Vec3::z)
+        for ((index, point) in vertices.withIndex()) vertices[index] = Vec3(tx(point), ty(point), tz(point))
+        return this
+    }
+
+    fun capture(store: OwnedBufferStore, pivot: Vec3) = meshData(store, space) {
+        val grid = ceil(sqrt(islands.toDouble())).toInt()
+        val edges = linkedSetOf<Pair<Int, Int>>()
+        val coordinates = polygons.flatMap { polygon ->
+            for (index in polygon.vertices.indices) {
+                val a = polygon.vertices[index]
+                val b = polygon.vertices[(index + 1) % polygon.vertices.size]
+                edges.add(minOf(a, b) to maxOf(a, b))
+            }
+            val col = polygon.island % grid
+            val row = polygon.island / grid
+            polygon.uv.map { uv -> UV2((col + .035 + .93 * uv.u) / grid, (row + .035 + .93 * uv.v) / grid) }
+        }
+        val ordered = edges.toList()
+        vertices(vertices.size.toLong()) { i ->
+            val point = vertices[i.toInt()] - pivot
+            Point3.meters(space, point.x, point.y, point.z)
+        }
+        edges(ordered.size.toLong()) { i -> ordered[i.toInt()].let { Edge(it.first, it.second) } }
+        faces(polygons.size.toLong(), coordinates.size.toLong()) { i ->
+            polygons[i.toInt()].let { Face(it.vertices, it.slot, FaceShade.Smooth) }
+        }
+        uvMaps(1) { UVMap(NativeId("uv0"), LargeSequence.inline(coordinates), NativeName("UV0")) }
+    }
+}
+
+internal fun frames(points: List<Vec3>, widths: List<Double>, depths: List<Double>,
+    preferred: Vec3): List<Section> = points.mapIndexed { index, point ->
+    val tangent = unit(points[(index + 1).coerceAtMost(points.lastIndex)] - points[(index - 1).coerceAtLeast(0)])
+    val across = unit(preferred - tangent * preferred.dot(tangent))
+    Section(point, across * widths[index], tangent.cross(across) * depths[index])
+}

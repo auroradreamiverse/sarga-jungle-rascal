@@ -63,6 +63,11 @@
       "models/characters/animals/deer/src/main/sarga/artwork/junglerascal/animals/deer/DeerDetails.sarga",
       "models/characters/animals/src/main/sarga/artwork/junglerascal/animals/geometry/AnimalMesh.sarga",
       "models/characters/animals/src/main/sarga/artwork/junglerascal/animals/geometry/LimbLoft.sarga"
+    ],
+    "models/characters/animals/rabbit/src/main/sarga/artwork/junglerascal/animals/rabbit/Rabbit.sarga": [
+      "models/characters/animals/rabbit/src/main/sarga/artwork/junglerascal/animals/rabbit/RabbitAnatomy.sarga",
+      "models/characters/animals/rabbit/src/main/sarga/artwork/junglerascal/animals/rabbit/RabbitFace.sarga",
+      "models/characters/animals/src/main/sarga/artwork/junglerascal/animals/geometry/AnimalMesh.sarga"
     ]
   }
 }

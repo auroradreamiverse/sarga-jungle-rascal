@@ -1,0 +1,207 @@
+package artwork.junglerascal.animals.rabbit
+
+
+import artwork.junglerascal.animals.geometry.AnimalMesh
+import artwork.junglerascal.animals.geometry.Loop
+import artwork.junglerascal.animals.geometry.circle
+import artwork.junglerascal.animals.geometry.frame
+import artwork.junglerascal.animals.geometry.front
+import artwork.junglerascal.animals.geometry.right
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+import kotlin.math.PI
+import kotlin.math.abs
+import kotlin.math.cos
+import kotlin.math.sin
+
+internal enum class RabbitPose { Seated, Tucked }
+
+internal val carryPelvis = Vec3(0.0, -.024, .024)
+internal val carryTorso = Vec3(0.0, .029, .054)
+internal val chestCenter = Vec3(0.0, .023, .112)
+internal val hipCenter = Vec3(0.0, -.022, .059)
+
+internal fun rabbitHead(pose: RabbitPose) =
+    if (pose == RabbitPose.Seated) Vec3(0.0, .047, .165) else Vec3(0.0, .057, .190)
+
+internal fun rabbitTail(pose: RabbitPose) =
+    if (pose == RabbitPose.Seated) Vec3(0.0, -.0825, .0385) else Vec3(0.0, -.0925, .057)
+
+private data class SkinRing(val y: Double, val z: Double, val breadth: Double, val depth: Double)
+
+private val uprightBody = listOf(
+    SkinRing(-.025, .014, .014, .021), SkinRing(-.029, .020, .033, .037),
+    SkinRing(-.032, .027, .046, .044), SkinRing(-.033, .036, .054, .047),
+    SkinRing(-.030, .046, .058, .047), SkinRing(hipCenter.y, hipCenter.z, .060, .046),
+    SkinRing(-.016, .072, .057, .044), SkinRing(-.009, .083, .053, .042),
+    SkinRing(.002, .094, .049, .039), SkinRing(.013, .103, .047, .037),
+    SkinRing(chestCenter.y, chestCenter.z, .045, .032), SkinRing(.026, .122, .041, .030),
+    SkinRing(.032, .133, .036, .029), SkinRing(.035, .143, .031, .026),
+    SkinRing(.039, .153, .026, .022), SkinRing(.039, .158, .016, .017),
+)
+
+private val tuckedBody = listOf(
+    SkinRing(-.024, .024, .014, .020), SkinRing(-.031, .031, .035, .038),
+    SkinRing(-.037, .039, .050, .047), SkinRing(-.037, .047, .060, .050),
+    SkinRing(-.033, .056, .064, .052), SkinRing(-.026, .069, .066, .053),
+    SkinRing(-.015, .084, .065, .053), SkinRing(-.004, .100, .060, .050),
+    SkinRing(.004, .113, .056, .044), SkinRing(.014, .125, .050, .039),
+    SkinRing(.024, .137, .045, .034), SkinRing(.029, .147, .041, .031),
+    SkinRing(.039, .157, .036, .029), SkinRing(.047, .167, .031, .026),
+    SkinRing(.049, .176, .026, .022), SkinRing(.049, .181, .016, .017),
+)
+
+/** A single torso cage carries the flank and belly landmarks in both static shapes. */
+internal fun rabbitTorso(pose: RabbitPose): AnimalMesh {
+    val profile = if (pose == RabbitPose.Seated) uprightBody else tuckedBody
+    val mesh = AnimalMesh()
+    val hide = mesh.island()
+    val sides = 60
+    val rings = profile.mapIndexed { index, row ->
+        val loop = Loop(Vec3(0.0, row.y, row.z), right * row.breadth, front * row.depth)
+        mesh.ring(loop, sides) { angle, point ->
+            val lowerChest = sin(angle)
+            val divide = (1.0 - abs(cos(angle)) * 6.0).coerceAtLeast(0.0)
+            val tuck = if (index in 5..10 && lowerChest > .65) {
+                .0024 * divide * sin(PI * (index - 4) / 7.0)
+            } else .0
+            point - front * tuck
+        }
+    }
+    fun station(index: Int) = .05 + .9 * index / rings.lastIndex
+    mesh.cap(rings.first(), Vec3(0.0, profile.first().y, profile.first().z), hide, .05, 0.0, true, 1)
+    for (row in 0 until rings.lastIndex) {
+        mesh.bridge(rings[row], rings[row + 1], hide, station(row), station(row + 1), 1,
+            slot = { column -> if (row in 3..12 && sin(circle * (column + .5) / sides) > .58) 1 else 0 })
+    }
+    mesh.cap(rings.last(), Vec3(0.0, profile.last().y, profile.last().z), hide, .95, 1.0, false, 1)
+    return mesh
+}
+
+private data class LimbSlice(val center: Vec3, val width: Double, val depth: Double)
+
+internal fun foreWrist(pose: RabbitPose, side: Int) =
+    if (pose == RabbitPose.Seated) Vec3(.026 * side, .053, .026) else Vec3(.032 * side, .069, .111)
+
+internal fun hindAnkle(pose: RabbitPose, side: Int) =
+    if (pose == RabbitPose.Seated) Vec3(.0475 * side, -.011, .026) else Vec3(.0525 * side, -.015, .050)
+
+internal fun rabbitForeleg(pose: RabbitPose, side: Int): AnimalMesh {
+    val x = side.toDouble()
+    val wrist = foreWrist(pose, side)
+    val profile = if (pose == RabbitPose.Seated) listOf(
+        LimbSlice(Vec3(.021 * x, .025, .134), .012, .012),
+        LimbSlice(Vec3(.033 * x, .039, .110), .014, .014),
+        LimbSlice(Vec3(.037 * x, .043, .092), .015, .014),
+        LimbSlice(Vec3(.034 * x, .042, .072), .012, .012),
+        LimbSlice(Vec3(.030 * x, .045, .054), .010, .0105),
+        LimbSlice(Vec3(.027 * x, .048, .038), .0094, .0096),
+        LimbSlice(wrist, .0088, .0095),
+        LimbSlice(Vec3(.026 * x, .060, .015), .008, .008),
+    ) else listOf(
+        LimbSlice(Vec3(.020 * x, .032, .160), .012, .012),
+        LimbSlice(Vec3(.034 * x, .044, .142), .014, .014),
+        LimbSlice(Vec3(.046 * x, .060, .129), .015, .014),
+        LimbSlice(Vec3(.047 * x, .062, .119), .012, .012),
+        LimbSlice(Vec3(.043 * x, .065, .113), .010, .0105),
+        LimbSlice(Vec3(.038 * x, .068, .112), .0094, .0096),
+        LimbSlice(wrist, .0088, .0095),
+        LimbSlice(Vec3(.027 * x, .072, .101), .008, .008),
+    )
+    return limb(profile)
+}
+
+internal fun rabbitHaunch(pose: RabbitPose, side: Int): AnimalMesh {
+    val x = side.toDouble()
+    val seated = pose == RabbitPose.Seated
+    val points = if (seated) listOf(
+        LimbSlice(Vec3(.030 * x, -.032, .103), .015, .023),
+        LimbSlice(Vec3(.038 * x, -.028, .092), .020, .035),
+        LimbSlice(Vec3(.041 * x, -.022, .084), .021, .036),
+        LimbSlice(Vec3(.047 * x, -.015, .070), .017, .033),
+        LimbSlice(Vec3(.050 * x, -.008, .057), .015, .029),
+        LimbSlice(Vec3(.050 * x, -.012, .043), .013, .021),
+        LimbSlice(hindAnkle(pose, side), .011, .016),
+        LimbSlice(Vec3(.046 * x, -.002, .015), .010, .012),
+    ) else listOf(
+        LimbSlice(Vec3(.034 * x, -.049, .123), .015, .025),
+        LimbSlice(Vec3(.043 * x, -.041, .111), .020, .036),
+        LimbSlice(Vec3(.048 * x, -.030, .101), .021, .037),
+        LimbSlice(Vec3(.053 * x, -.019, .089), .017, .032),
+        LimbSlice(Vec3(.057 * x, -.014, .077), .014, .027),
+        LimbSlice(Vec3(.055 * x, -.018, .063), .013, .021),
+        LimbSlice(hindAnkle(pose, side), .011, .016),
+        LimbSlice(Vec3(.052 * x, -.011, .040), .010, .012),
+    )
+    val mesh = limb(points)
+    val minimum = if (seated) .016 else .020
+    val maximum = if (seated) .060 else .0675
+    mesh.fitExtents(x = if (side > 0) minimum..maximum else -maximum..-minimum)
+    return mesh
+}
+
+private fun limb(profile: List<LimbSlice>) = AnimalMesh().apply {
+    val points = profile.map(LimbSlice::center)
+    loft(points.indices.map { index -> frame(points, index, profile[index].width, profile[index].depth) }, 36)
+}
+
+internal fun rabbitPaw(pose: RabbitPose, side: Int, fore: Boolean): AnimalMesh {
+    val seated = pose == RabbitPose.Seated
+    val width = if (fore) .0135 else .0175
+    val depth = if (fore) .0240 else .0375
+    val x = side * when {
+        fore && seated -> .025
+        fore -> .027
+        seated -> .0475
+        else -> .0525
+    }
+    val y = when {
+        fore && seated -> .065
+        fore -> .069
+        seated -> .014
+        else -> .003
+    }
+    val z = when {
+        fore && seated -> 0.0
+        fore -> .086
+        seated -> 0.0
+        else -> .033
+    }
+    val height = if (fore) .020 else .031
+    val mesh = AnimalMesh()
+    val island = mesh.island()
+    val sides = 48
+    val profile = listOf(.76 to .0, .92 to .10, 1.0 to .30, .98 to .48, .82 to .72, .59 to .90, .28 to 1.0)
+    val rings = profile.mapIndexed { index, (spread, heightFraction) ->
+        val offset = -.007 * heightFraction * heightFraction
+        val loop = Loop(Vec3(x, y + offset, z + height * heightFraction),
+            right * (width * spread), front * (depth * spread))
+        mesh.ring(loop, sides) { angle, point ->
+            val pad = sin(angle)
+            val cross = cos(angle)
+            val crease = if (index in 1..4 && pad > .28) {
+                val separation = abs(cos(4.0 * PI * cross + .5 * PI))
+                .0021 * separation * separation * pad * (1.0 - .58 * heightFraction)
+            } else 0.0
+            point - front * crease
+        }
+    }
+    mesh.cap(rings.first(), Vec3(x, y, z), island, .05, 0.0, true, 1, 1)
+    for (row in 0 until rings.lastIndex) {
+        mesh.bridge(rings[row], rings[row + 1], island, .05 + .9 * row / rings.lastIndex,
+            .05 + .9 * (row + 1) / rings.lastIndex, 1,
+            slot = { if (row == 0) 1 else 0 })
+    }
+    mesh.cap(rings.last(), Vec3(x, y-.007, z+height), island, .95, 1.0, false, 1)
+    mesh.fitExtents(x = (x - width)..(x + width), y = (y - depth)..(y + depth))
+    if (seated || !fore) return mesh
+
+    // In the supported shape only the small forepaws curl toward the chest.
+    val pitch = .49
+    mesh.reshape { point ->
+        val dy = point.y - y
+        val dz = point.z - (z + height * .5)
+        Vec3(point.x, y + dy * cos(pitch) - dz * sin(pitch),
+            z + height * .5 + dy * sin(pitch) + dz * cos(pitch))
+    }
+    return mesh
+}

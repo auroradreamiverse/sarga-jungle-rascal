@@ -1,0 +1,241 @@
+package artwork.junglerascal.animals.rabbit
+
+import artwork.junglerascal.animals.geometry.AnimalMesh
+import artwork.junglerascal.animals.geometry.Loop
+import artwork.junglerascal.animals.geometry.circle
+import artwork.junglerascal.animals.geometry.frame
+import artwork.junglerascal.animals.geometry.front
+import artwork.junglerascal.animals.geometry.norm
+import artwork.junglerascal.animals.geometry.right
+import artwork.junglerascal.animals.geometry.unit
+import artwork.junglerascal.animals.geometry.up
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+import kotlin.math.PI
+import kotlin.math.abs
+import kotlin.math.cos
+import kotlin.math.sin
+
+private data class SkullRing(val z: Double, val y: Double, val width: Double, val depth: Double)
+
+private val crown = listOf(
+    SkullRing(-.045, .008, .016, .020),
+    SkullRing(-.041, .009, .026, .029),
+    SkullRing(-.035, .009, .035, .034),
+    SkullRing(-.027, .007, .041, .038),
+    SkullRing(-.019, .004, .044, .041),
+    SkullRing(-.011, .001, .045, .042),
+    SkullRing(-.002, -.003, .044, .042),
+    SkullRing(.007, -.006, .042, .041),
+    SkullRing(.016, -.008, .040, .040),
+    SkullRing(.024, -.009, .034, .036),
+    SkullRing(.031, -.009, .029, .032),
+    SkullRing(.037, -.008, .022, .026),
+    SkullRing(.042, -.007, .015, .020),
+    SkullRing(.044, -.006, .009, .014),
+    SkullRing(.045, -.006, .006, .009),
+)
+
+/** Cheeks are sculpted into the skull rings to give the muzzle one uninterrupted surface. */
+internal fun rabbitSkull(pose: RabbitPose): AnimalMesh {
+    val origin = rabbitHead(pose)
+    val mesh = AnimalMesh()
+    val chart = mesh.island()
+    val sides = 60
+    val profile = crown.map { row ->
+        Loop(origin + Vec3(0.0, row.y, row.z), right * row.width, front * row.depth)
+    }
+    val rings = profile.mapIndexed { index, loop ->
+        mesh.ring(loop, sides) { theta, point ->
+            val frontWeight = sin(theta).coerceAtLeast(0.0)
+            val lateral = abs(cos(theta))
+            val cheek = (1.0 - abs(lateral - .54) * 2.45).coerceAtLeast(0.0)
+            val muzzle = if (index in 2..6) .0065 * cheek * frontWeight * sin(PI * (index - 1) / 6.0) else .0
+            point + front * muzzle
+        }
+    }
+    mesh.cap(rings.first(), profile.first().center, chart, .05, .0, true, 1)
+    for (row in 0 until rings.lastIndex) {
+        mesh.bridge(rings[row], rings[row + 1], chart, .05 + .9 * row / rings.lastIndex,
+            .05 + .9 * (row + 1) / rings.lastIndex, 1, slot = { column ->
+                if (row <= 3 && sin(circle * (column + .5) / sides) > .53) 1 else 0
+            })
+    }
+    mesh.cap(rings.last(), profile.last().center, chart, .95, 1.0, false, 1)
+    mesh.fitExtents(y = (origin.y - .048)..(origin.y + .044))
+    return mesh
+}
+
+internal fun rabbitNose(pose: RabbitPose) = AnimalMesh().apply {
+    val origin = rabbitHead(pose)
+    val nose = origin + Vec3(0.0, .044, -.014)
+    val profile = listOf(
+        Loop(nose - front * .0028, right * .0052, -up * .0029),
+        Loop(nose - front * .0011, right * .0070, -up * .0049),
+        Loop(nose + front * .0011, right * .0065, -up * .0044),
+        Loop(nose + front * .0027, right * .0049, -up * .0032),
+        Loop(nose + front * .0040, right * .0012, -up * .0013),
+    )
+    val rings = profile.mapIndexed { index, loop ->
+        ring(loop, 36) { angle, point ->
+            val lower = sin(angle)
+            if (lower > .0 && index in 1..3) {
+                val centre = (1.0 - abs(cos(angle)) * 1.72).coerceAtLeast(.0)
+                point + up * ((1.0 - centre) * lower * .0032)
+            } else point
+        }
+    }
+    val patch = island()
+    cap(rings.first(), profile.first().center, patch, .05, .0, true, 1)
+    for (row in 0 until rings.lastIndex) {
+        bridge(rings[row], rings[row + 1], patch, .05 + .9 * row / rings.lastIndex,
+            .05 + .9 * (row + 1) / rings.lastIndex, 1)
+    }
+    cap(rings.last(), profile.last().center, patch, .95, 1.0, false, 1)
+}
+
+internal fun rabbitMouth(pose: RabbitPose) = AnimalMesh().apply {
+    val origin = rabbitHead(pose)
+    for (side in listOf(-1, 1)) {
+        val points = (0..12).map { station ->
+            val t = station / 12.0
+            origin + Vec3(.0006 * side + side * .016 * t, .0463 - .0067 * t * t,
+                -.0182 - .0076 * sin(t * PI * .80))
+        }
+        loft(points.indices.map { index ->
+            val radius = .00043 + .00048 * sin(PI * index / points.lastIndex)
+            frame(points, index, radius, radius * .85)
+        }, 12)
+    }
+}
+
+internal fun rabbitWhiskers(pose: RabbitPose) = AnimalMesh().apply {
+    val origin = rabbitHead(pose)
+    for (side in listOf(-1, 1)) {
+        for (whisker in 0..3) {
+            val spread = (whisker - 1.5) / 2.0
+            val length = .030 + .006 * (1.0 - abs(spread))
+            val path = (0..9).map { index ->
+                val t = index / 9.0
+                val x = (.020 + length * t + .0013 * spread) * side
+                val y = .036 - .009 * t + .0021 * spread + .006 * sin(PI * t)
+                val z = -.024 + spread * (.005 + .015 * t) + .002 * sin(PI * t)
+                origin + Vec3(x, y, z)
+            }
+            loft(path.indices.map { index ->
+                val t = index.toDouble() / path.lastIndex
+                val radius = .00031 * (1.0 - t) + .000065
+                frame(path, index, radius, radius * .92)
+            }, 10)
+        }
+    }
+}
+
+internal data class RabbitEye(val center: Vec3, val look: Vec3, val across: Vec3, val side: Int)
+
+internal fun rabbitEye(pose: RabbitPose, side: Int): RabbitEye {
+    val look = unit(Vec3(.62 * side, .76, .19))
+    val center = rabbitHead(pose) + Vec3(.0306 * side, .0268, .0091) - look * .0110
+    return RabbitEye(center, look, unit(look.cross(up)), side)
+}
+
+internal fun rabbitGlobe(eye: RabbitEye) = AnimalMesh().apply {
+    ellipsoid(eye.center, eye.look, eye.across, .0090, .0068, .0090)
+}
+
+internal fun rabbitIris(eye: RabbitEye) = AnimalMesh().apply {
+    ellipsoid(eye.center + eye.look * .0060, eye.look, eye.across, .0085, .0033, .0085)
+    ellipsoid(eye.center + eye.look * .0093, eye.look, eye.across, .0056, .0015, .0060, 1)
+}
+
+internal fun rabbitLids(eye: RabbitEye) = AnimalMesh().apply {
+    for (isUpper in listOf(false, true)) {
+        val rim = (0..24).map { station ->
+            val angle = PI * station / 24
+            val x = .0100 * cos(angle)
+            val z = (if (isUpper) .0088 else -.0078) * sin(angle) + .12 * x * eye.side
+            eye.center + eye.across * x + up * z + eye.look * (.0060 + .0013 * sin(angle))
+        }
+        loft(rim.indices.map { index ->
+            val width = .0007 + (if (isUpper) .0015 else .0012) * sin(PI * index / rim.lastIndex)
+            val tangent = unit(rim[minOf(index+1,rim.lastIndex)] - rim[maxOf(index-1,0)])
+            val outer = unit(eye.look - tangent * eye.look.dot(tangent))
+            Loop(rim[index], outer * (width * .80), tangent.cross(outer) * width)
+        }, 16)
+    }
+}
+
+internal data class RabbitEar(val shell: AnimalMesh, val guide: List<Vec3>, val broadside: List<Vec3>)
+
+internal fun rabbitEar(pose: RabbitPose, side: Int): RabbitEar {
+    val seated = pose == RabbitPose.Seated
+    val base = rabbitHead(pose) + Vec3(.0195 * side, -.016, .038)
+    fun path(factor: Double): List<Vec3> = (0..24).map { index ->
+        val t = index / 24.0
+        val splay = if (seated) .024 * t + .006 * sin(PI * t) else .032 * t + .006 * sin(PI * t)
+        val sweep = if (seated) -.006 * t - .004 * sin(PI * t) else -.043 * t + .006 * sin(PI * t)
+        val rise = if (seated) .097 * t else .076 * t
+        base + Vec3(side * factor * splay, factor * sweep, rise)
+    }
+    var lower = 0.0
+    var upper = 3.0
+    repeat(26) {
+        val middle = (lower + upper) * .5
+        val length = path(middle).zipWithNext().sumOf { (a, b) -> norm(b - a) }
+        if (length < .10) lower = middle else upper = middle
+    }
+    val guide = path((lower + upper) * .5)
+    val widest = 13
+    val widthProfile = listOf(.0075,.0078,.0085,.0094,.0105,.0116,.0127,.0139,.0152,.0161,.0168,.0172,
+        .01745,.0175,.0173,.0169,.0160,.0148,.0130,.0109,.0085,.0056,.0034,.0018,.00065)
+    val sections = guide.indices.map { i ->
+        val t = i.toDouble() / guide.lastIndex
+        val thickness = .00045 + .0055 * (1.0 - t) + .0027 * sin(PI * t)
+        frame(guide, i, widthProfile[i], thickness)
+    }
+    val mesh = AnimalMesh()
+    val chart = mesh.island()
+    val sides = 56
+    val rings = sections.mapIndexed { row, loop ->
+        mesh.ring(loop, sides) { angle, point ->
+            val frontWeight = sin(angle).coerceAtLeast(0.0)
+            val cup = if (row in 2..22) .0043 * frontWeight * frontWeight * sin(PI * (row - 1) / 23.0) else .0
+            point - unit(loop.height) * cup
+        }
+    }
+    mesh.cap(rings.first(), guide.first(), chart, .05, .0, true, 1)
+    for (row in 0 until rings.lastIndex) {
+        mesh.bridge(rings[row], rings[row + 1], chart, .05 + .90 * row / rings.lastIndex,
+            .05 + .90 * (row + 1) / rings.lastIndex, 1,
+            slot = { edge -> if (row in 2..21 && sin(circle * (edge + .5) / sides) > .35) 1 else 0 })
+    }
+    mesh.cap(rings.last(), guide.last(), chart, .95, 1.0, false, 1)
+    val loop = sections[widest]
+    return RabbitEar(mesh, guide, listOf(loop.center - loop.across, loop.center + loop.across))
+}
+
+internal fun rabbitTailCage(pose: RabbitPose): AnimalMesh {
+    val tail = rabbitTail(pose)
+    val mesh = AnimalMesh()
+    val chart = mesh.island()
+    val sides = 56
+    val latitudes = 24
+    val radius = .0225
+    val loops = (1 until latitudes).map { row ->
+        val latitude = PI * row / latitudes
+        val r = radius * sin(latitude)
+        val loop = Loop(tail + Vec3(0.0, 0.0, -radius * cos(latitude)), right * r, front * r)
+        mesh.ring(loop, sides) { theta, point ->
+            val loft = 1.0 + .045 * sin(theta * 9.0 + latitude * 6.4) +
+                .022 * cos(theta * 15.0 - latitude * 3.9)
+            loop.center + (point - loop.center) * loft
+        }
+    }
+    mesh.cap(loops.first(), tail - up * radius, chart, .06, 0.0, true, 1)
+    for (row in 0 until loops.lastIndex) {
+        mesh.bridge(loops[row], loops[row + 1], chart, .06 + .86 * row / loops.lastIndex,
+            .06 + .86 * (row + 1) / loops.lastIndex, 1)
+    }
+    mesh.cap(loops.last(), tail + up * radius, chart, .92, 1.0, false, 1)
+    mesh.fitExtents(x = -radius..radius, y = (tail.y - radius)..(tail.y + radius), z = (tail.z - radius)..(tail.z + radius))
+    return mesh
+}

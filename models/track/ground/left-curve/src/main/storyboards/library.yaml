@@ -1,0 +1,27 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Track / Ground / Left Curve
+modules:
+- id: design
+  title: Design
+- id: design/track
+  title: Track
+- id: design/track/ground
+  title: Ground
+- id: design/track/ground/curves-and-staggered-paths
+  title: Curves And Staggered Paths
+boards:
+- moduleId: design/track/ground/curves-and-staggered-paths
+  id: track-ground-curves-and-staggered-paths-geometry-and-seams
+  version: 1.0.0
+  title: Curves And Staggered Paths — Geometry And Seams
+  subject:
+    namespace: jungle-rascal.track.ground
+    id: curves-and-staggered-paths
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: geometry-and-seams
+  document: track-ground-curves-and-staggered-paths-geometry-and-seams/1.0.0/storyboard.yaml
+  cover: media/asset-p007.avif

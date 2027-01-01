@@ -1,0 +1,27 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Characters / Hero / Clothing
+modules:
+- id: design
+  title: Design
+- id: design/characters
+  title: Characters
+- id: design/characters/hero
+  title: Hero
+- id: design/characters/hero/clothing
+  title: Hero Clothing
+boards:
+- moduleId: design/characters/hero/clothing
+  id: characters-hero-clothing-geometry
+  version: 1.0.0
+  title: Hero Clothing — Geometry
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: clothing
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: geometry
+  document: characters-hero-clothing-geometry/1.0.0/storyboard.yaml
+  cover: media/asset-p033.avif

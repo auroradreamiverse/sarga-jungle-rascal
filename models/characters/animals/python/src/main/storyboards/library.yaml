@@ -1,0 +1,27 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Characters / Animals / Python
+modules:
+- id: design
+  title: Design
+- id: design/characters
+  title: Characters
+- id: design/characters/animals
+  title: Animals
+- id: design/characters/animals/python
+  title: Python
+boards:
+- moduleId: design/characters/animals/python
+  id: characters-animals-python-geometry
+  version: 1.0.0
+  title: Python — Geometry
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: python
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: geometry
+  document: characters-animals-python-geometry/1.0.0/storyboard.yaml
+  cover: media/asset-p039.avif

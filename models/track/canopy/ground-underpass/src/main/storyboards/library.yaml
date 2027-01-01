@@ -1,0 +1,27 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Track / Canopy / Ground Underpass
+modules:
+- id: design
+  title: Design
+- id: design/track
+  title: Track
+- id: design/track/canopy
+  title: Canopy
+- id: design/track/canopy/ground-underpass
+  title: Ground Underpass
+boards:
+- moduleId: design/track/canopy/ground-underpass
+  id: track-canopy-ground-underpass-geometry-and-seams
+  version: 1.0.0
+  title: Ground Underpass — Geometry And Seams
+  subject:
+    namespace: jungle-rascal.track.canopy
+    id: ground-underpass
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: geometry-and-seams
+  document: track-canopy-ground-underpass-geometry-and-seams/1.0.0/storyboard.yaml
+  cover: media/asset-p026.avif

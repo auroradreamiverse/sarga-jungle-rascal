@@ -1,0 +1,27 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Characters / Hero / Body
+modules:
+- id: design
+  title: Design
+- id: design/characters
+  title: Characters
+- id: design/characters/hero
+  title: Hero
+- id: design/characters/hero/body
+  title: Hero Body
+boards:
+- moduleId: design/characters/hero/body
+  id: characters-hero-body-geometry
+  version: 1.0.0
+  title: Hero Body — Geometry
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: body
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: geometry
+  document: characters-hero-body-geometry/1.0.0/storyboard.yaml
+  cover: media/asset-p030.avif

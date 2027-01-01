@@ -1,0 +1,27 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Characters / Hero / Head And Hair
+modules:
+- id: design
+  title: Design
+- id: design/characters
+  title: Characters
+- id: design/characters/hero
+  title: Hero
+- id: design/characters/hero/head-and-hair
+  title: Hero Head And Hair
+boards:
+- moduleId: design/characters/hero/head-and-hair
+  id: characters-hero-head-and-hair-geometry
+  version: 1.0.0
+  title: Hero Head And Hair — Geometry · Part 1
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: head-and-hair
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: geometry
+  document: characters-hero-head-and-hair-geometry/1.0.0/storyboard.yaml
+  cover: media/asset-p031.avif

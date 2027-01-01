@@ -1,0 +1,29 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Track / Canopy / Connectors / Centre To Right
+modules:
+- id: design
+  title: Design
+- id: design/track
+  title: Track
+- id: design/track/canopy
+  title: Canopy
+- id: design/track/canopy/connectors
+  title: Canopy Connectors
+- id: design/track/canopy/connectors/centre-to-right
+  title: Canopy Connector Centre To Right
+boards:
+- moduleId: design/track/canopy/connectors/centre-to-right
+  id: track-canopy-connectors-centre-to-right-geometry-and-seams
+  version: 1.0.0
+  title: Canopy Connector Centre To Right — Geometry And Seams
+  subject:
+    namespace: jungle-rascal.track.canopy.connectors
+    id: centre-to-right
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: geometry-and-seams
+  document: track-canopy-connectors-centre-to-right-geometry-and-seams/1.0.0/storyboard.yaml
+  cover: media/asset-p023.avif

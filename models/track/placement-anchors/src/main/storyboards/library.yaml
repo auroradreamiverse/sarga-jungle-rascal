@@ -1,0 +1,37 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Track / Placement Anchors
+modules:
+- id: design
+  title: Design
+- id: design/track
+  title: Track
+- id: design/track/placement-anchors
+  title: Placement Anchors
+boards:
+- moduleId: design/track/placement-anchors
+  id: track-placement-anchors-authoring-and-clearance
+  version: 1.0.0
+  title: Placement Anchors — Authoring And Clearance
+  subject:
+    namespace: jungle-rascal.track
+    id: placement-anchors
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: authoring-and-clearance
+  document: track-placement-anchors-authoring-and-clearance/1.0.0/storyboard.yaml
+  cover: media/asset-p027.avif
+- moduleId: design/track/placement-anchors
+  id: track-placement-anchors-materials
+  version: 1.0.0
+  title: Placement Anchors — Placement-anchor material rules
+  subject:
+    namespace: jungle-rascal.track
+    id: placement-anchors
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials
+  document: track-placement-anchors-materials/1.0.0/storyboard.yaml
+  cover: media/material-p120.avif

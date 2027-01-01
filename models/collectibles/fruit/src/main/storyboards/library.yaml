@@ -1,0 +1,25 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Collectibles / Fruit
+modules:
+- id: design
+  title: Design
+- id: design/collectibles
+  title: Collectibles
+- id: design/collectibles/fruit
+  title: Fruit
+boards:
+- moduleId: design/collectibles/fruit
+  id: collectibles-fruit-geometry
+  version: 1.0.0
+  title: Fruit — Geometry
+  subject:
+    namespace: jungle-rascal.collectibles
+    id: fruit
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: geometry
+  document: collectibles-fruit-geometry/1.0.0/storyboard.yaml
+  cover: media/asset-p056.avif

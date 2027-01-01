@@ -1,0 +1,27 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Track / Canopy / Descent
+modules:
+- id: design
+  title: Design
+- id: design/track
+  title: Track
+- id: design/track/canopy
+  title: Canopy
+- id: design/track/canopy/descent
+  title: Descent
+boards:
+- moduleId: design/track/canopy/descent
+  id: track-canopy-descent-geometry-and-seams
+  version: 1.0.0
+  title: Descent — Geometry And Seams
+  subject:
+    namespace: jungle-rascal.track.canopy
+    id: descent
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: geometry-and-seams
+  document: track-canopy-descent-geometry-and-seams/1.0.0/storyboard.yaml
+  cover: media/asset-p025.avif

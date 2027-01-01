@@ -1,0 +1,25 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Forest / Daylight
+modules:
+- id: design
+  title: Design
+- id: design/effects
+  title: Effects
+- id: design/effects/jungle-lighting
+  title: Jungle Lighting
+boards:
+- moduleId: design/effects/jungle-lighting
+  id: effects-jungle-lighting-forest-light-and-atmosphere
+  version: 1.0.0
+  title: Jungle Lighting — Forest Light And Atmosphere
+  subject:
+    namespace: jungle-rascal.effects
+    id: jungle-lighting
+    version: 1.0.0
+  type: sarga.storyboard.visual-effects-design
+  aspect: forest-light-and-atmosphere
+  document: effects-jungle-lighting-forest-light-and-atmosphere/1.0.0/storyboard.yaml
+  cover: media/asset-p071.avif

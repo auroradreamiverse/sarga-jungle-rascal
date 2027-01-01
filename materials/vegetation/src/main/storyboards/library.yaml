@@ -1,0 +1,39 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Vegetation
+modules:
+- id: design
+  title: Design
+- id: design/environment
+  title: Environment
+- id: design/environment/understory-and-ground-cover
+  title: Understory And Ground Cover
+- id: design/environment/vines-and-foliage
+  title: Vines And Foliage
+boards:
+- moduleId: design/environment/understory-and-ground-cover
+  id: environment-understory-and-ground-cover-materials
+  version: 1.0.0
+  title: Understory And Ground Cover — Materials · Part 1
+  subject:
+    namespace: jungle-rascal.environment
+    id: understory-and-ground-cover
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials
+  document: environment-understory-and-ground-cover-materials/1.0.0/storyboard.yaml
+  cover: media/material-p070.avif
+- moduleId: design/environment/vines-and-foliage
+  id: environment-vines-and-foliage-foliage-materials
+  version: 1.0.0
+  title: Vines And Foliage — Foliage Materials
+  subject:
+    namespace: jungle-rascal.environment
+    id: vines-and-foliage
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: foliage-materials
+  document: environment-vines-and-foliage-foliage-materials/1.0.0/storyboard.yaml
+  cover: media/material-p050.avif

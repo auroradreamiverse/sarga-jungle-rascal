@@ -1,0 +1,29 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Track / Ground / Connectors / Left To Centre
+modules:
+- id: design
+  title: Design
+- id: design/track
+  title: Track
+- id: design/track/ground
+  title: Ground
+- id: design/track/ground/connectors
+  title: Connectors
+- id: design/track/ground/connectors/left-to-centre
+  title: Ground Connector Left To Centre
+boards:
+- moduleId: design/track/ground/connectors/left-to-centre
+  id: track-ground-connectors-left-to-centre-geometry-and-seams
+  version: 1.0.0
+  title: Ground Connector Left To Centre — Geometry And Seams
+  subject:
+    namespace: jungle-rascal.track.ground.connectors
+    id: left-to-centre
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: geometry-and-seams
+  document: track-ground-connectors-left-to-centre-geometry-and-seams/1.0.0/storyboard.yaml
+  cover: media/asset-p010.avif

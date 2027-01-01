@@ -1,0 +1,129 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Wood And Vines
+modules:
+- id: design
+  title: Design
+- id: design/environment
+  title: Environment
+- id: design/environment/branches-and-deadwood
+  title: Branches And Deadwood
+- id: design/environment/trees-and-roots
+  title: Trees And Roots
+- id: design/environment/vines-and-foliage
+  title: Vines And Foliage
+- id: design/track
+  title: Track
+- id: design/track/canopy
+  title: Canopy
+- id: design/track/canopy/ascent
+  title: Ascent
+- id: design/track/canopy/connectors
+  title: Canopy Connectors
+- id: design/track/canopy/connectors/centre-to-right
+  title: Canopy Connector Centre To Right
+- id: design/track/canopy/connectors/left-to-centre
+  title: Canopy Connector Left To Centre
+- id: design/track/canopy/descent
+  title: Descent
+- id: design/track/canopy/vine-network
+  title: Vine Network
+boards:
+- moduleId: design/environment/branches-and-deadwood
+  id: environment-branches-and-deadwood-materials
+  version: 1.0.0
+  title: Branches And Deadwood — Materials
+  subject:
+    namespace: jungle-rascal.environment
+    id: branches-and-deadwood
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials
+  document: environment-branches-and-deadwood-materials/1.0.0/storyboard.yaml
+  cover: media/material-p049.avif
+- moduleId: design/environment/trees-and-roots
+  id: environment-trees-and-roots-materials
+  version: 1.0.0
+  title: Trees And Roots — Materials · Part 1
+  subject:
+    namespace: jungle-rascal.environment
+    id: trees-and-roots
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials
+  document: environment-trees-and-roots-materials/1.0.0/storyboard.yaml
+  cover: media/material-p048.avif
+- moduleId: design/environment/vines-and-foliage
+  id: environment-vines-and-foliage-vine-materials
+  version: 1.0.0
+  title: Vines And Foliage — Vine Materials
+  subject:
+    namespace: jungle-rascal.environment
+    id: vines-and-foliage
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: vine-materials
+  document: environment-vines-and-foliage-vine-materials/1.0.0/storyboard.yaml
+  cover: media/material-p067.avif
+- moduleId: design/track/canopy/ascent
+  id: track-canopy-ascent-materials
+  version: 1.0.0
+  title: Ascent — Automatic canopy ascent
+  subject:
+    namespace: jungle-rascal.track.canopy
+    id: ascent
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials
+  document: track-canopy-ascent-materials/1.0.0/storyboard.yaml
+  cover: media/material-p112.avif
+- moduleId: design/track/canopy/connectors/centre-to-right
+  id: track-canopy-connectors-centre-to-right-materials
+  version: 1.0.0
+  title: Canopy Connector Centre To Right — Centre–right canopy connections
+  subject:
+    namespace: jungle-rascal.track.canopy.connectors
+    id: centre-to-right
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials
+  document: track-canopy-connectors-centre-to-right-materials/1.0.0/storyboard.yaml
+  cover: media/material-p115.avif
+- moduleId: design/track/canopy/connectors/left-to-centre
+  id: track-canopy-connectors-left-to-centre-materials
+  version: 1.0.0
+  title: Canopy Connector Left To Centre — Left–centre canopy connections
+  subject:
+    namespace: jungle-rascal.track.canopy.connectors
+    id: left-to-centre
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials
+  document: track-canopy-connectors-left-to-centre-materials/1.0.0/storyboard.yaml
+  cover: media/material-p114.avif
+- moduleId: design/track/canopy/descent
+  id: track-canopy-descent-materials
+  version: 1.0.0
+  title: Descent — Automatic canopy descent
+  subject:
+    namespace: jungle-rascal.track.canopy
+    id: descent
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials
+  document: track-canopy-descent-materials/1.0.0/storyboard.yaml
+  cover: media/material-p118.avif
+- moduleId: design/track/canopy/vine-network
+  id: track-canopy-vine-network-materials
+  version: 1.0.0
+  title: Vine Network — Materials
+  subject:
+    namespace: jungle-rascal.track.canopy
+    id: vine-network
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials
+  document: track-canopy-vine-network-materials/1.0.0/storyboard.yaml
+  cover: media/material-p113.avif

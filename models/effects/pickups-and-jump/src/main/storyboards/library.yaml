@@ -1,0 +1,37 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Effects / Pickups And Jump
+modules:
+- id: design
+  title: Design
+- id: design/effects
+  title: Effects
+- id: design/effects/pickups-and-jump
+  title: Pickups And Jump
+boards:
+- moduleId: design/effects/pickups-and-jump
+  id: effects-pickups-and-jump-geometry
+  version: 1.0.0
+  title: Pickups And Jump — Collectible effects geometry
+  subject:
+    namespace: jungle-rascal.effects
+    id: pickups-and-jump
+    version: 1.0.0
+  type: sarga.storyboard.visual-effects-design
+  aspect: geometry
+  document: effects-pickups-and-jump-geometry/1.0.0/storyboard.yaml
+  cover: media/model-p120.avif
+- moduleId: design/effects/pickups-and-jump
+  id: effects-pickups-and-jump-pickups
+  version: 1.0.0
+  title: Pickups And Jump — Fruit and herb pickup effects
+  subject:
+    namespace: jungle-rascal.effects
+    id: pickups-and-jump
+    version: 1.0.0
+  type: sarga.storyboard.visual-effects-design
+  aspect: pickups
+  document: effects-pickups-and-jump-pickups/1.0.0/storyboard.yaml
+  cover: media/asset-p072.avif

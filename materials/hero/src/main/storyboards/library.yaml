@@ -1,0 +1,83 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Hero
+modules:
+- id: design
+  title: Design
+- id: design/characters
+  title: Characters
+- id: design/characters/hero
+  title: Hero
+- id: design/characters/hero/accessories
+  title: Hero Accessories
+- id: design/characters/hero/assembly
+  title: Hero Assembly
+- id: design/characters/hero/body
+  title: Hero Body
+- id: design/characters/hero/clothing
+  title: Hero Clothing
+- id: design/characters/hero/head-and-hair
+  title: Hero Head And Hair
+boards:
+- moduleId: design/characters/hero/accessories
+  id: characters-hero-accessories-materials
+  version: 1.0.0
+  title: Hero Accessories — Materials
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: accessories
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: materials
+  document: characters-hero-accessories-materials/1.0.0/storyboard.yaml
+  cover: media/material-p025.avif
+- moduleId: design/characters/hero/assembly
+  id: characters-hero-assembly-materials
+  version: 1.0.0
+  title: Hero Assembly — Materials
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: assembly
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: materials
+  document: characters-hero-assembly-materials/1.0.0/storyboard.yaml
+  cover: media/asset-p035.avif
+- moduleId: design/characters/hero/body
+  id: characters-hero-body-materials
+  version: 1.0.0
+  title: Hero Body — Hero body skin
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: body
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: materials
+  document: characters-hero-body-materials/1.0.0/storyboard.yaml
+  cover: media/material-p018.avif
+- moduleId: design/characters/hero/clothing
+  id: characters-hero-clothing-materials
+  version: 1.0.0
+  title: Hero Clothing — Materials
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: clothing
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: materials
+  document: characters-hero-clothing-materials/1.0.0/storyboard.yaml
+  cover: media/material-p023.avif
+- moduleId: design/characters/hero/head-and-hair
+  id: characters-hero-head-and-hair-materials
+  version: 1.0.0
+  title: Hero Head And Hair — Materials
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: head-and-hair
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: materials
+  document: characters-hero-head-and-hair-materials/1.0.0/storyboard.yaml
+  cover: media/material-p019.avif

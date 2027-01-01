@@ -1,0 +1,25 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Collectibles / Host Plants
+modules:
+- id: design
+  title: Design
+- id: design/collectibles
+  title: Collectibles
+- id: design/collectibles/host-plants
+  title: Host Plants
+boards:
+- moduleId: design/collectibles/host-plants
+  id: collectibles-host-plants-geometry
+  version: 1.0.0
+  title: Host Plants — Geometry
+  subject:
+    namespace: jungle-rascal.collectibles
+    id: host-plants
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: geometry
+  document: collectibles-host-plants-geometry/1.0.0/storyboard.yaml
+  cover: media/asset-p057.avif

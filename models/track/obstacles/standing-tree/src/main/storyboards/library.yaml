@@ -1,0 +1,37 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Track / Obstacles / Standing Tree
+modules:
+- id: design
+  title: Design
+- id: design/track
+  title: Track
+- id: design/track/obstacle-sections
+  title: Obstacle Sections
+boards:
+- moduleId: design/track/obstacle-sections
+  id: track-obstacle-sections-authored-sections
+  version: 1.0.0
+  title: Obstacle Sections — Authored Sections · Part 1
+  subject:
+    namespace: jungle-rascal.track
+    id: obstacle-sections
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: authored-sections
+  document: track-obstacle-sections-authored-sections/1.0.0/storyboard.yaml
+  cover: media/asset-p014.avif
+- moduleId: design/track/obstacle-sections
+  id: track-obstacle-sections-authored-sections-02
+  version: 1.0.0
+  title: Obstacle Sections — Authored Sections · Part 2
+  subject:
+    namespace: jungle-rascal.track
+    id: obstacle-sections
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: authored-sections/part-2
+  document: track-obstacle-sections-authored-sections-02/1.0.0/storyboard.yaml
+  cover: media/model-p097.avif

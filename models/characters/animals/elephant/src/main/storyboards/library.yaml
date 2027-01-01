@@ -1,0 +1,27 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Characters / Animals / Elephant
+modules:
+- id: design
+  title: Design
+- id: design/characters
+  title: Characters
+- id: design/characters/animals
+  title: Animals
+- id: design/characters/animals/elephant
+  title: Elephant
+boards:
+- moduleId: design/characters/animals/elephant
+  id: characters-animals-elephant-geometry
+  version: 1.0.0
+  title: Elephant — Geometry
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: elephant
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: geometry
+  document: characters-animals-elephant-geometry/1.0.0/storyboard.yaml
+  cover: media/asset-p041.avif

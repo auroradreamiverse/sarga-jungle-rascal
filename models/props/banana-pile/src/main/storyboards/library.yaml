@@ -1,0 +1,25 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Props / Banana Pile
+modules:
+- id: design
+  title: Design
+- id: design/props
+  title: Props
+- id: design/props/banana-pile
+  title: Banana Pile
+boards:
+- moduleId: design/props/banana-pile
+  id: props-banana-pile-geometry
+  version: 1.0.0
+  title: Banana Pile — Geometry
+  subject:
+    namespace: jungle-rascal.props
+    id: banana-pile
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: geometry
+  document: props-banana-pile-geometry/1.0.0/storyboard.yaml
+  cover: media/asset-p065.avif

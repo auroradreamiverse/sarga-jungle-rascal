@@ -1,0 +1,27 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Characters / Hero / Accessories
+modules:
+- id: design
+  title: Design
+- id: design/characters
+  title: Characters
+- id: design/characters/hero
+  title: Hero
+- id: design/characters/hero/accessories
+  title: Hero Accessories
+boards:
+- moduleId: design/characters/hero/accessories
+  id: characters-hero-accessories-geometry
+  version: 1.0.0
+  title: Hero Accessories — Geometry
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: accessories
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: geometry
+  document: characters-hero-accessories-geometry/1.0.0/storyboard.yaml
+  cover: media/asset-p034.avif

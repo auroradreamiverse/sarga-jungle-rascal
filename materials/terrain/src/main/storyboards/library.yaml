@@ -1,0 +1,141 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Terrain
+modules:
+- id: design
+  title: Design
+- id: design/environment
+  title: Environment
+- id: design/environment/terrain-and-path-surfaces
+  title: Terrain And Path Surfaces
+- id: design/track
+  title: Track
+- id: design/track/ground
+  title: Ground
+- id: design/track/ground/connectors
+  title: Connectors
+- id: design/track/ground/connectors/centre-to-left
+  title: Ground Connector Centre To Left
+- id: design/track/ground/connectors/centre-to-right
+  title: Ground Connector Centre To Right
+- id: design/track/ground/connectors/left-to-centre
+  title: Ground Connector Left To Centre
+- id: design/track/ground/connectors/right-to-centre
+  title: Ground Connector Right To Centre
+- id: design/track/ground/curves-and-staggered-paths
+  title: Curves And Staggered Paths
+- id: design/track/ground/forward
+  title: Forward
+- id: design/track/obstacle-sections
+  title: Obstacle Sections
+boards:
+- moduleId: design/environment/terrain-and-path-surfaces
+  id: environment-terrain-and-path-surfaces-materials
+  version: 1.0.0
+  title: Terrain And Path Surfaces — Materials · Part 1
+  subject:
+    namespace: jungle-rascal.environment
+    id: terrain-and-path-surfaces
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials
+  document: environment-terrain-and-path-surfaces-materials/1.0.0/storyboard.yaml
+  cover: media/material-p010.avif
+- moduleId: design/track/ground/connectors/centre-to-left
+  id: track-ground-connectors-centre-to-left-materials-and-continuity
+  version: 1.0.0
+  title: Ground Connector Centre To Left — Centre-to-left connector
+  subject:
+    namespace: jungle-rascal.track.ground.connectors
+    id: centre-to-left
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials-and-continuity
+  document: track-ground-connectors-centre-to-left-materials-and-continuity/1.0.0/storyboard.yaml
+  cover: media/material-p102.avif
+- moduleId: design/track/ground/connectors/centre-to-right
+  id: track-ground-connectors-centre-to-right-materials-and-continuity
+  version: 1.0.0
+  title: Ground Connector Centre To Right — Centre-to-right connector
+  subject:
+    namespace: jungle-rascal.track.ground.connectors
+    id: centre-to-right
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials-and-continuity
+  document: track-ground-connectors-centre-to-right-materials-and-continuity/1.0.0/storyboard.yaml
+  cover: media/material-p103.avif
+- moduleId: design/track/ground/connectors/left-to-centre
+  id: track-ground-connectors-left-to-centre-materials-and-continuity
+  version: 1.0.0
+  title: Ground Connector Left To Centre — Left-to-centre connector
+  subject:
+    namespace: jungle-rascal.track.ground.connectors
+    id: left-to-centre
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials-and-continuity
+  document: track-ground-connectors-left-to-centre-materials-and-continuity/1.0.0/storyboard.yaml
+  cover: media/material-p101.avif
+- moduleId: design/track/ground/connectors/right-to-centre
+  id: track-ground-connectors-right-to-centre-materials-and-continuity
+  version: 1.0.0
+  title: Ground Connector Right To Centre — Right-to-centre connector
+  subject:
+    namespace: jungle-rascal.track.ground.connectors
+    id: right-to-centre
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials-and-continuity
+  document: track-ground-connectors-right-to-centre-materials-and-continuity/1.0.0/storyboard.yaml
+  cover: media/material-p104.avif
+- moduleId: design/track/ground/curves-and-staggered-paths
+  id: track-ground-curves-and-staggered-paths-materials-and-continuity
+  version: 1.0.0
+  title: Curves And Staggered Paths — Materials And Continuity
+  subject:
+    namespace: jungle-rascal.track.ground
+    id: curves-and-staggered-paths
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials-and-continuity
+  document: track-ground-curves-and-staggered-paths-materials-and-continuity/1.0.0/storyboard.yaml
+  cover: media/material-p098.avif
+- moduleId: design/track/ground/forward
+  id: track-ground-forward-materials-and-continuity
+  version: 1.0.0
+  title: Forward — Forward ground module
+  subject:
+    namespace: jungle-rascal.track.ground
+    id: forward
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials-and-continuity
+  document: track-ground-forward-materials-and-continuity/1.0.0/storyboard.yaml
+  cover: media/material-p097.avif
+- moduleId: design/track/obstacle-sections
+  id: track-obstacle-sections-materials
+  version: 1.0.0
+  title: Obstacle Sections — Materials · Part 1
+  subject:
+    namespace: jungle-rascal.track
+    id: obstacle-sections
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials
+  document: track-obstacle-sections-materials/1.0.0/storyboard.yaml
+  cover: media/material-p105.avif
+- moduleId: design/track/obstacle-sections
+  id: track-obstacle-sections-materials-02
+  version: 1.0.0
+  title: Obstacle Sections — Materials · Part 2
+  subject:
+    namespace: jungle-rascal.track
+    id: obstacle-sections
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials/part-2
+  document: track-obstacle-sections-materials-02/1.0.0/storyboard.yaml
+  cover: media/material-p111.avif

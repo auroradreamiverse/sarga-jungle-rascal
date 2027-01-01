@@ -1,0 +1,37 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Encounters / Rabbit Rescue
+modules:
+- id: design
+  title: Design
+- id: design/encounters
+  title: Encounters
+- id: design/encounters/rabbit-rescue
+  title: Rabbit Rescue
+boards:
+- moduleId: design/encounters/rabbit-rescue
+  id: encounters-rabbit-rescue-assembly
+  version: 1.0.0
+  title: Rabbit Rescue — Assembly
+  subject:
+    namespace: jungle-rascal.encounters
+    id: rabbit-rescue
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: assembly
+  document: encounters-rabbit-rescue-assembly/1.0.0/storyboard.yaml
+  cover: media/asset-p067.avif
+- moduleId: design/encounters/rabbit-rescue
+  id: encounters-rabbit-rescue-materials
+  version: 1.0.0
+  title: Rabbit Rescue — Rabbit Rescue — Cheetah
+  subject:
+    namespace: jungle-rascal.encounters
+    id: rabbit-rescue
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: materials
+  document: encounters-rabbit-rescue-materials/1.0.0/storyboard.yaml
+  cover: media/material-p123.avif

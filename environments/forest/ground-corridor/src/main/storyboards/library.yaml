@@ -1,0 +1,25 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Forest / Ground Corridor
+modules:
+- id: design
+  title: Design
+- id: design/environment
+  title: Environment
+- id: design/environment/terrain-and-path-surfaces
+  title: Terrain And Path Surfaces
+boards:
+- moduleId: design/environment/terrain-and-path-surfaces
+  id: environment-terrain-and-path-surfaces-forest-readability
+  version: 1.0.0
+  title: Terrain And Path Surfaces — The Dense Jungle
+  subject:
+    namespace: jungle-rascal.environment
+    id: terrain-and-path-surfaces
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: forest-readability
+  document: environment-terrain-and-path-surfaces-forest-readability/1.0.0/storyboard.yaml
+  cover: media/concept-p004.avif

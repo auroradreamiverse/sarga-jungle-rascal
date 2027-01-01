@@ -1,0 +1,25 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Forest / Understory And Ground Cover
+modules:
+- id: design
+  title: Design
+- id: design/environment
+  title: Environment
+- id: design/environment/understory-and-ground-cover
+  title: Understory And Ground Cover
+boards:
+- moduleId: design/environment/understory-and-ground-cover
+  id: environment-understory-and-ground-cover-geometry
+  version: 1.0.0
+  title: Understory And Ground Cover — Geometry · Part 1
+  subject:
+    namespace: jungle-rascal.environment
+    id: understory-and-ground-cover
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: geometry
+  document: environment-understory-and-ground-cover-geometry/1.0.0/storyboard.yaml
+  cover: media/asset-p051.avif

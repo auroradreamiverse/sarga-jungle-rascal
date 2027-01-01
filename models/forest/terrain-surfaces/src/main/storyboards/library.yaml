@@ -1,0 +1,25 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Forest / Terrain Surfaces
+modules:
+- id: design
+  title: Design
+- id: design/environment
+  title: Environment
+- id: design/environment/terrain-and-path-surfaces
+  title: Terrain And Path Surfaces
+boards:
+- moduleId: design/environment/terrain-and-path-surfaces
+  id: environment-terrain-and-path-surfaces-geometry
+  version: 1.0.0
+  title: Terrain And Path Surfaces — Geometry
+  subject:
+    namespace: jungle-rascal.environment
+    id: terrain-and-path-surfaces
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: geometry
+  document: environment-terrain-and-path-surfaces-geometry/1.0.0/storyboard.yaml
+  cover: media/asset-p054.avif

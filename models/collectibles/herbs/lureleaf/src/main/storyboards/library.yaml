@@ -1,0 +1,27 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Collectibles / Herbs / Lureleaf
+modules:
+- id: design
+  title: Design
+- id: design/collectibles
+  title: Collectibles
+- id: design/collectibles/herbs
+  title: Herbs
+- id: design/collectibles/herbs/lureleaf
+  title: Lureleaf
+boards:
+- moduleId: design/collectibles/herbs/lureleaf
+  id: collectibles-herbs-lureleaf-geometry
+  version: 1.0.0
+  title: Lureleaf — Geometry
+  subject:
+    namespace: jungle-rascal.collectibles.herbs
+    id: lureleaf
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: geometry
+  document: collectibles-herbs-lureleaf-geometry/1.0.0/storyboard.yaml
+  cover: media/asset-p059.avif

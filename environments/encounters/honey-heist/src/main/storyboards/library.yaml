@@ -1,0 +1,37 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Encounters / Honey Heist
+modules:
+- id: design
+  title: Design
+- id: design/encounters
+  title: Encounters
+- id: design/encounters/honey-heist
+  title: Honey Heist
+boards:
+- moduleId: design/encounters/honey-heist
+  id: encounters-honey-heist-assembly
+  version: 1.0.0
+  title: Honey Heist — Assembly
+  subject:
+    namespace: jungle-rascal.encounters
+    id: honey-heist
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: assembly
+  document: encounters-honey-heist-assembly/1.0.0/storyboard.yaml
+  cover: media/asset-p068.avif
+- moduleId: design/encounters/honey-heist
+  id: encounters-honey-heist-materials
+  version: 1.0.0
+  title: Honey Heist — Honey Heist — Bear
+  subject:
+    namespace: jungle-rascal.encounters
+    id: honey-heist
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: materials
+  document: encounters-honey-heist-materials/1.0.0/storyboard.yaml
+  cover: media/material-p124.avif

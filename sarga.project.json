@@ -4,9 +4,315 @@
     {
       "projectPath": ":",
       "directory": ""
+    },
+    {
+      "projectPath": ":design",
+      "directory": "design"
+    },
+    {
+      "projectPath": ":environments:encounters:banana-grab",
+      "directory": "environments/encounters/banana-grab"
+    },
+    {
+      "projectPath": ":environments:encounters:egg-snatch",
+      "directory": "environments/encounters/egg-snatch"
+    },
+    {
+      "projectPath": ":environments:encounters:honey-heist",
+      "directory": "environments/encounters/honey-heist"
+    },
+    {
+      "projectPath": ":environments:encounters:monkey-rescue",
+      "directory": "environments/encounters/monkey-rescue"
+    },
+    {
+      "projectPath": ":environments:encounters:rabbit-rescue",
+      "directory": "environments/encounters/rabbit-rescue"
+    },
+    {
+      "projectPath": ":environments:forest:canopy-corridor",
+      "directory": "environments/forest/canopy-corridor"
+    },
+    {
+      "projectPath": ":environments:forest:daylight",
+      "directory": "environments/forest/daylight"
+    },
+    {
+      "projectPath": ":environments:forest:ground-corridor",
+      "directory": "environments/forest/ground-corridor"
+    },
+    {
+      "projectPath": ":environments:track:canopy:collectible-section",
+      "directory": "environments/track/canopy/collectible-section"
+    },
+    {
+      "projectPath": ":environments:track:endless-assembly",
+      "directory": "environments/track/endless-assembly"
+    },
+    {
+      "projectPath": ":environments:track:ground:collectible-section",
+      "directory": "environments/track/ground/collectible-section"
+    },
+    {
+      "projectPath": ":environments:track:ground:head-on-approach",
+      "directory": "environments/track/ground/head-on-approach"
+    },
+    {
+      "projectPath": ":environments:track:ground:sideways-crossing",
+      "directory": "environments/track/ground/sideways-crossing"
+    },
+    {
+      "projectPath": ":environments:track:underpass",
+      "directory": "environments/track/underpass"
+    },
+    {
+      "projectPath": ":materials:animals",
+      "directory": "materials/animals"
+    },
+    {
+      "projectPath": ":materials:collectibles",
+      "directory": "materials/collectibles"
+    },
+    {
+      "projectPath": ":materials:effects",
+      "directory": "materials/effects"
+    },
+    {
+      "projectPath": ":materials:hero",
+      "directory": "materials/hero"
+    },
+    {
+      "projectPath": ":materials:pbr-foundation",
+      "directory": "materials/pbr-foundation"
+    },
+    {
+      "projectPath": ":materials:props",
+      "directory": "materials/props"
+    },
+    {
+      "projectPath": ":materials:terrain",
+      "directory": "materials/terrain"
+    },
+    {
+      "projectPath": ":materials:vegetation",
+      "directory": "materials/vegetation"
+    },
+    {
+      "projectPath": ":materials:wood-and-vines",
+      "directory": "materials/wood-and-vines"
+    },
+    {
+      "projectPath": ":models:characters:animals:baby-monkey",
+      "directory": "models/characters/animals/baby-monkey"
+    },
+    {
+      "projectPath": ":models:characters:animals:bear",
+      "directory": "models/characters/animals/bear"
+    },
+    {
+      "projectPath": ":models:characters:animals:cheetah",
+      "directory": "models/characters/animals/cheetah"
+    },
+    {
+      "projectPath": ":models:characters:animals:deer",
+      "directory": "models/characters/animals/deer"
+    },
+    {
+      "projectPath": ":models:characters:animals:elephant",
+      "directory": "models/characters/animals/elephant"
+    },
+    {
+      "projectPath": ":models:characters:animals:gorilla",
+      "directory": "models/characters/animals/gorilla"
+    },
+    {
+      "projectPath": ":models:characters:animals:ostrich",
+      "directory": "models/characters/animals/ostrich"
+    },
+    {
+      "projectPath": ":models:characters:animals:python",
+      "directory": "models/characters/animals/python"
+    },
+    {
+      "projectPath": ":models:characters:animals:rabbit",
+      "directory": "models/characters/animals/rabbit"
+    },
+    {
+      "projectPath": ":models:characters:hero:accessories",
+      "directory": "models/characters/hero/accessories"
+    },
+    {
+      "projectPath": ":models:characters:hero:assembly",
+      "directory": "models/characters/hero/assembly"
+    },
+    {
+      "projectPath": ":models:characters:hero:body",
+      "directory": "models/characters/hero/body"
+    },
+    {
+      "projectPath": ":models:characters:hero:clothing",
+      "directory": "models/characters/hero/clothing"
+    },
+    {
+      "projectPath": ":models:characters:hero:head-and-hair",
+      "directory": "models/characters/hero/head-and-hair"
+    },
+    {
+      "projectPath": ":models:collectibles:fruit",
+      "directory": "models/collectibles/fruit"
+    },
+    {
+      "projectPath": ":models:collectibles:herbs:glowleaf",
+      "directory": "models/collectibles/herbs/glowleaf"
+    },
+    {
+      "projectPath": ":models:collectibles:herbs:goldenleaf",
+      "directory": "models/collectibles/herbs/goldenleaf"
+    },
+    {
+      "projectPath": ":models:collectibles:herbs:leapleaf",
+      "directory": "models/collectibles/herbs/leapleaf"
+    },
+    {
+      "projectPath": ":models:collectibles:herbs:lureleaf",
+      "directory": "models/collectibles/herbs/lureleaf"
+    },
+    {
+      "projectPath": ":models:collectibles:herbs:timefern",
+      "directory": "models/collectibles/herbs/timefern"
+    },
+    {
+      "projectPath": ":models:collectibles:host-plants",
+      "directory": "models/collectibles/host-plants"
+    },
+    {
+      "projectPath": ":models:effects:ambient-motion",
+      "directory": "models/effects/ambient-motion"
+    },
+    {
+      "projectPath": ":models:effects:pickups-and-jump",
+      "directory": "models/effects/pickups-and-jump"
+    },
+    {
+      "projectPath": ":models:forest:branches-and-deadwood",
+      "directory": "models/forest/branches-and-deadwood"
+    },
+    {
+      "projectPath": ":models:forest:terrain-surfaces",
+      "directory": "models/forest/terrain-surfaces"
+    },
+    {
+      "projectPath": ":models:forest:trees-and-roots",
+      "directory": "models/forest/trees-and-roots"
+    },
+    {
+      "projectPath": ":models:forest:understory-and-ground-cover",
+      "directory": "models/forest/understory-and-ground-cover"
+    },
+    {
+      "projectPath": ":models:forest:vines-and-foliage",
+      "directory": "models/forest/vines-and-foliage"
+    },
+    {
+      "projectPath": ":models:props:banana-pile",
+      "directory": "models/props/banana-pile"
+    },
+    {
+      "projectPath": ":models:props:honey-stash",
+      "directory": "models/props/honey-stash"
+    },
+    {
+      "projectPath": ":models:props:nest-and-egg",
+      "directory": "models/props/nest-and-egg"
+    },
+    {
+      "projectPath": ":models:track:canopy:ascent",
+      "directory": "models/track/canopy/ascent"
+    },
+    {
+      "projectPath": ":models:track:canopy:connectors:centre-to-left",
+      "directory": "models/track/canopy/connectors/centre-to-left"
+    },
+    {
+      "projectPath": ":models:track:canopy:connectors:centre-to-right",
+      "directory": "models/track/canopy/connectors/centre-to-right"
+    },
+    {
+      "projectPath": ":models:track:canopy:connectors:left-to-centre",
+      "directory": "models/track/canopy/connectors/left-to-centre"
+    },
+    {
+      "projectPath": ":models:track:canopy:connectors:right-to-centre",
+      "directory": "models/track/canopy/connectors/right-to-centre"
+    },
+    {
+      "projectPath": ":models:track:canopy:descent",
+      "directory": "models/track/canopy/descent"
+    },
+    {
+      "projectPath": ":models:track:canopy:ground-underpass",
+      "directory": "models/track/canopy/ground-underpass"
+    },
+    {
+      "projectPath": ":models:track:canopy:vine-network",
+      "directory": "models/track/canopy/vine-network"
+    },
+    {
+      "projectPath": ":models:track:ground:connectors:centre-to-left",
+      "directory": "models/track/ground/connectors/centre-to-left"
+    },
+    {
+      "projectPath": ":models:track:ground:connectors:centre-to-right",
+      "directory": "models/track/ground/connectors/centre-to-right"
+    },
+    {
+      "projectPath": ":models:track:ground:connectors:left-to-centre",
+      "directory": "models/track/ground/connectors/left-to-centre"
+    },
+    {
+      "projectPath": ":models:track:ground:connectors:right-to-centre",
+      "directory": "models/track/ground/connectors/right-to-centre"
+    },
+    {
+      "projectPath": ":models:track:ground:forward",
+      "directory": "models/track/ground/forward"
+    },
+    {
+      "projectPath": ":models:track:ground:left-curve",
+      "directory": "models/track/ground/left-curve"
+    },
+    {
+      "projectPath": ":models:track:ground:right-curve",
+      "directory": "models/track/ground/right-curve"
+    },
+    {
+      "projectPath": ":models:track:ground:staggered-paths",
+      "directory": "models/track/ground/staggered-paths"
+    },
+    {
+      "projectPath": ":models:track:obstacles:fallen-trunk",
+      "directory": "models/track/obstacles/fallen-trunk"
+    },
+    {
+      "projectPath": ":models:track:obstacles:low-branch-roll",
+      "directory": "models/track/obstacles/low-branch-roll"
+    },
+    {
+      "projectPath": ":models:track:obstacles:low-branch-slide",
+      "directory": "models/track/obstacles/low-branch-slide"
+    },
+    {
+      "projectPath": ":models:track:obstacles:standing-tree",
+      "directory": "models/track/obstacles/standing-tree"
+    },
+    {
+      "projectPath": ":models:track:placement-anchors",
+      "directory": "models/track/placement-anchors"
+    },
+    {
+      "projectPath": ":models:track:terrain-shell",
+      "directory": "models/track/terrain-shell"
     }
   ],
-  "targets": [
-
-  ]
+  "targets": []
 }

@@ -1,0 +1,27 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Characters / Animals / Gorilla
+modules:
+- id: design
+  title: Design
+- id: design/characters
+  title: Characters
+- id: design/characters/animals
+  title: Animals
+- id: design/characters/animals/gorilla
+  title: Gorilla
+boards:
+- moduleId: design/characters/animals/gorilla
+  id: characters-animals-gorilla-geometry
+  version: 1.0.0
+  title: Gorilla — Geometry
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: gorilla
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: geometry
+  document: characters-animals-gorilla-geometry/1.0.0/storyboard.yaml
+  cover: media/asset-p040.avif

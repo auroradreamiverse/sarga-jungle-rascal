@@ -1,0 +1,27 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Track / Ground / Forward
+modules:
+- id: design
+  title: Design
+- id: design/track
+  title: Track
+- id: design/track/ground
+  title: Ground
+- id: design/track/ground/forward
+  title: Forward
+boards:
+- moduleId: design/track/ground/forward
+  id: track-ground-forward-geometry-and-seams
+  version: 1.0.0
+  title: Forward — Geometry And Seams
+  subject:
+    namespace: jungle-rascal.track.ground
+    id: forward
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: geometry-and-seams
+  document: track-ground-forward-geometry-and-seams/1.0.0/storyboard.yaml
+  cover: media/asset-p006.avif

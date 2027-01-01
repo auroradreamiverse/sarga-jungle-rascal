@@ -1,0 +1,183 @@
+package artwork.junglerascal.hero.body
+
+import aurora.dreamiverse.sarga.contracts.core.buffers.model.LargeSequence
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.authoring.meshData
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.AttributeDomain
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.AttributeValues
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.Edge
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.Face
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.FaceShade
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.TypedAttribute
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.UV2
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.UVMap
+import aurora.dreamiverse.sarga.libraries.contracts.blender.NativeId
+import aurora.dreamiverse.sarga.libraries.contracts.blender.NativeName
+import aurora.dreamiverse.sarga.libraries.foundation.buffers.operation.OwnedBufferStore
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.CoordinateSpaceId
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Point3
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+import kotlin.math.PI
+import kotlin.math.cos
+import kotlin.math.sin
+import kotlin.math.sqrt
+
+internal data class HeroUvIsland(val left: Double, val bottom: Double, val width: Double, val height: Double) {
+    fun point(u: Double, v: Double) = UV2(left + width * u, bottom + height * v)
+}
+
+internal class HeroTopology {
+    private data class Corner(val vertex: Int, val uv: UV2)
+    private data class Surface(val corners: List<Corner>, val slot: Int, val region: Int)
+    private data class EdgeUse(val face: Int, val increasing: Boolean)
+
+    private val vertices = mutableListOf<Vec3>()
+    private val surfaces = mutableListOf<Surface>()
+
+    fun vertex(position: Vec3): Int = vertices.size.also { vertices.add(position) }
+
+    fun position(index: Int): Vec3 = vertices[index]
+
+    fun round(center: Vec3, widthAxis: Vec3, depthAxis: Vec3, halfWidth: Double, halfDepth: Double,
+        count: Int, grounded: Boolean = false, finish: (Vec3) -> Vec3 = { it }): List<Int> = List(count) { index ->
+        val angle = 2.0 * PI * index / count
+        val point = center + widthAxis * (cos(angle) * halfWidth) + depthAxis * (sin(angle) * halfDepth)
+        vertex(finish(if (grounded) Vec3(point.x, point.y, point.z.coerceAtLeast(0.0)) else point))
+    }
+
+    /** Rotate a new periodic loop so longitudinal edges follow the adjacent surface. */
+    fun align(previous: List<Int>, next: List<Int>): List<Int> {
+        val oldCenter = center(previous)
+        val newCenter = center(next)
+        val oldDirections = previous.map { unit(vertices[it] - oldCenter) }
+        val candidates = next.indices.flatMap { shift ->
+            listOf(
+                List(next.size) { next[(shift + it) % next.size] },
+                List(next.size) { next[Math.floorMod(shift - it, next.size)] },
+            )
+        }
+        return candidates.maxBy { candidate ->
+            oldDirections.indices.sumOf { i ->
+                val j = (i * candidate.size.toDouble() / previous.size + 0.5).toInt() % candidate.size
+                oldDirections[i].dot(unit(vertices[candidate[j]] - newCenter))
+            }
+        }
+    }
+
+    fun center(loop: List<Int>): Vec3 = loop.fold(Vec3(0.0, 0.0, 0.0)) { sum, index ->
+        sum + vertices[index]
+    } * (1.0 / loop.size)
+
+    /**
+     * Bridge seams with matching quads and resolve a change in ring count at the transition.
+     * UVs are stored per corner, so shared 3D seam vertices need not duplicate.
+     */
+    fun bridge(from: List<Int>, to: List<Int>, island: HeroUvIsland, lower: Double, upper: Double,
+        region: Int, skip: (Int) -> Boolean = { false }, slot: (List<Int>) -> Int = { 0 }) {
+        var i = 0
+        var j = 0
+        fun old(index: Int) = Corner(from[index % from.size], island.point(index.toDouble() / from.size, lower))
+        fun new(index: Int) = Corner(to[index % to.size], island.point(index.toDouble() / to.size, upper))
+        while (i < from.size || j < to.size) {
+            val a = (i + 1) * to.size
+            val b = (j + 1) * from.size
+            val start = i
+            val corners = when {
+                a == b -> listOf(old(i), old(++i), new(++j), new(j - 1))
+                a < b -> listOf(old(i), old(++i), new(j))
+                else -> listOf(old(i), new(++j), new(j - 1))
+            }
+            if (!skip(start)) surfaces.add(Surface(corners, slot(corners.map(Corner::vertex)), region))
+        }
+    }
+
+    fun cap(loop: List<Int>, point: Vec3, island: HeroUvIsland, base: Double, end: Double, region: Int) {
+        val pole = vertex(point)
+        loop.indices.forEach { index ->
+            val start = index.toDouble() / loop.size
+            val finish = (index + 1.0) / loop.size
+            surfaces.add(Surface(listOf(
+                Corner(loop[index], island.point(start, base)),
+                Corner(loop[(index + 1) % loop.size], island.point(finish, base)),
+                Corner(pole, island.point((start + finish) * 0.5, end)),
+            ), 0, region))
+        }
+    }
+
+    fun window(rows: List<List<Int>>, firstRow: Int, lastRow: Int, firstColumn: Int, lastColumn: Int): List<Int> {
+        fun vertex(row: Int, col: Int) = rows[row][Math.floorMod(col, rows[row].size)]
+        return (firstColumn..lastColumn).map { vertex(firstRow, it) } +
+            (firstRow + 1..lastRow).map { vertex(it, lastColumn) } +
+            (lastColumn - 1 downTo firstColumn).map { vertex(lastRow, it) } +
+            (lastRow - 1 downTo firstRow + 1).map { vertex(it, firstColumn) }
+    }
+
+    fun capture(store: OwnedBufferStore, space: CoordinateSpaceId) = meshData(store, space) {
+        val edgeUses = linkedMapOf<Pair<Int, Int>, MutableList<EdgeUse>>()
+        surfaces.forEachIndexed { index, face ->
+            val loop = face.corners.map(Corner::vertex)
+            loop.indices.forEach { corner ->
+                val a = loop[corner]
+                val b = loop[(corner + 1) % loop.size]
+                require(a != b) { "Hero body face $index has a repeated edge endpoint." }
+                val key = minOf(a, b) to maxOf(a, b)
+                edgeUses.getOrPut(key, ::mutableListOf).add(EdgeUse(index, a < b))
+            }
+        }
+        val neighbors = List(surfaces.size) { mutableListOf<Pair<Int, Boolean>>() }
+        edgeUses.forEach { (edge, uses) ->
+            require(uses.size == 2) { "Hero body edge $edge has ${uses.size} incident faces." }
+            val (a, b) = uses
+            val flip = a.increasing == b.increasing
+            neighbors[a.face].add(b.face to flip)
+            neighbors[b.face].add(a.face to flip)
+        }
+        val orientations = arrayOfNulls<Boolean>(surfaces.size)
+        val remaining = ArrayDeque<Int>()
+        orientations[0] = false
+        remaining.addLast(0)
+        while (remaining.isNotEmpty()) {
+            val face = remaining.removeFirst()
+            for ((neighbor, flip) in neighbors[face]) {
+                val reverse = requireNotNull(orientations[face]) xor flip
+                if (orientations[neighbor] == null) {
+                    orientations[neighbor] = reverse
+                    remaining.addLast(neighbor)
+                }
+                require(orientations[neighbor] == reverse) { "Hero body face winding is inconsistent." }
+            }
+        }
+        require(orientations.none { it == null }) { "Hero body must have one connected shell." }
+        val oriented = surfaces.mapIndexed { index, face ->
+            if (orientations[index] == true) face.corners.reversed() else face.corners
+        }
+        val volume = oriented.sumOf { corners ->
+            val first = position(corners.first().vertex)
+            (1 until corners.lastIndex).sumOf { i ->
+                first.dot(position(corners[i].vertex).cross(position(corners[i + 1].vertex)))
+            }
+        }
+        require(volume != 0.0) { "Hero body must enclose a volume." }
+        val polygons = if (volume < 0.0) oriented.map { it.reversed() } else oriented
+        val used = edgeUses.keys.flatMap { listOf(it.first, it.second) }.toSortedSet().toList()
+        val remap = used.withIndex().associate { it.value to it.index }
+        val links = edgeUses.keys.map { (a, b) -> Edge(remap.getValue(a), remap.getValue(b)) }
+        val textureCoordinates = polygons.flatMap { corners -> corners.map(Corner::uv) }
+        vertices(used.size.toLong()) { index ->
+            val point = position(used[index.toInt()])
+            Point3.meters(space, point.x, point.y, point.z)
+        }
+        edges(links.size.toLong()) { links[it.toInt()] }
+        faces(polygons.size.toLong(), textureCoordinates.size.toLong()) { index ->
+            val i = index.toInt()
+            Face(polygons[i].map { remap.getValue(it.vertex) }, surfaces[i].slot, FaceShade.Smooth)
+        }
+        uvMaps(1) { UVMap(NativeId("uv0"), LargeSequence.inline(textureCoordinates), NativeName("UV0")) }
+        attributes(1) {
+            TypedAttribute(NativeName("anatomical_region"), AttributeDomain.FACE,
+                AttributeValues.Ints(LargeSequence.inline(surfaces.map(Surface::region))),
+                NativeName("anatomical_region"))
+        }
+    }
+}
+
+internal fun unit(vector: Vec3) = vector * (1.0 / sqrt(vector.dot(vector)))

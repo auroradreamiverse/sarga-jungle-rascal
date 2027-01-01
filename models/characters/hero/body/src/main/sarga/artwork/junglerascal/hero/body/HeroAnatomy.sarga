@@ -1,0 +1,359 @@
+package artwork.junglerascal.hero.body
+
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+import kotlin.math.PI
+import kotlin.math.abs
+import kotlin.math.cos
+import kotlin.math.exp
+import kotlin.math.sin
+
+/** Hero neutral anatomy in metres. The skull crown belongs to the head asset. */
+internal class HeroAnatomy {
+    companion object {
+        const val stature = 1.80
+        const val chin = 1.56
+        const val shoulderWidth = 0.56
+        private val armAngle = Math.toRadians(20.0)
+        private const val upperArm = 0.31
+        private const val forearm = 0.28
+        private const val hand = 0.19
+        private const val hipX = 0.15
+    }
+
+    private data class TorsoSection(val z: Double, val halfWidth: Double, val depth: Double, val centerY: Double,
+        val chestRelief: Double = 0.0, val abdomenRelief: Double = 0.0)
+    private data class LimbSection(val length: Double, val width: Double, val depth: Double, val shift: Double = 0.0)
+    private data class Digit(val name: String, val length: Double, val width: Double, val depth: Double,
+        val spread: Double)
+    private data class TipRow(val outline: List<Int>, val sockets: List<List<Int>>)
+
+    val surface = HeroTopology()
+    private val torsoUv = HeroUvIsland(.018, .333, .257, .644)
+    private val across = Vec3(1.0, 0.0, 0.0)
+    private val forward = Vec3(0.0, 1.0, 0.0)
+    private val up = Vec3(0.0, 0.0, 1.0)
+    val measurements = linkedMapOf("FLOOR" to Vec3(0.0, 0.0, 0.0), "CHIN" to Vec3(0.0, 0.0, chin),
+        "SKULL_CROWN" to Vec3(0.0, 0.0, stature))
+
+    init {
+        torso()
+    }
+
+    private fun torso() {
+        val sections = listOf(
+            TorsoSection(.970, .200, .250, -.011),
+            TorsoSection(1.005, .209, .247, -.010),
+            TorsoSection(1.040, .197, .229, -.005),
+            TorsoSection(1.075, .180, .212, .000, abdomenRelief = .005),
+            TorsoSection(1.100, .170, .210, .003, abdomenRelief = .005),
+            TorsoSection(1.128, .174, .210, .001, abdomenRelief = .008),
+            TorsoSection(1.152, .183, .216, -.003, abdomenRelief = .014),
+            TorsoSection(1.179, .191, .226, -.005, abdomenRelief = .007),
+            TorsoSection(1.205, .206, .234, -.007, abdomenRelief = .014),
+            TorsoSection(1.230, .218, .243, -.007, abdomenRelief = .009),
+            TorsoSection(1.255, .225, .250, -.007, abdomenRelief = .012),
+            TorsoSection(1.284, .237, .263, -.009, chestRelief = .009),
+            TorsoSection(1.320, .250, .280, -.007, chestRelief = .034),
+            TorsoSection(1.351, .250, .285, -.009, chestRelief = .040),
+            TorsoSection(1.388, .248, .276, -.017, chestRelief = .027),
+            TorsoSection(1.429, .245, .251, -.025, chestRelief = .017),
+            TorsoSection(1.471, .236, .223, -.025, chestRelief = .010),
+            TorsoSection(1.506, .218, .183, -.023),
+            TorsoSection(1.532, .156, .157, -.021),
+            TorsoSection(1.555, .079, .148, -.020),
+            TorsoSection(1.577, .066, .137, -.016),
+        )
+        val rings = sections.map { section ->
+            val count = 32
+            val depths = List(count) { index ->
+                val angle = 2 * PI * index / count
+                val side = abs(cos(angle))
+                val facing = sin(angle)
+                val relief = if (facing >= 0.0) {
+                    val sternum = .009 * bump(section.z, 1.350, .095) * bump(side, 0.0, .15)
+                    val pec = section.chestRelief * bump(side, .48, .30)
+                    val abs = section.abdomenRelief * bump(side, .27, .16)
+                    val oblique = .010 * bump(section.z, 1.169, .157) * bump(side, .69, .18)
+                    val navel = .008 * bump(section.z, 1.128, .023) * bump(side, 0.0, .15)
+                    pec + abs + oblique - sternum - navel
+                } else {
+                    .020 * bump(section.z, 1.38, .13) * bump(side, .54, .25) +
+                        .012 * bump(section.z, 1.17, .15) * bump(side, .25, .12) -
+                        .006 * bump(side, 0.0, .16)
+                }
+                facing * (section.depth * .5 + relief)
+            }
+            val minDepth = depths.min()
+            val depthSpan = depths.max() - minDepth
+            depths.mapIndexed { index, depth ->
+                val angle = 2 * PI * index / count
+                surface.vertex(Vec3(section.halfWidth * cos(angle),
+                    section.centerY + ((depth - minDepth) / depthSpan - .5) * section.depth, section.z))
+            }
+        }
+        val firstArmRow = 13
+        val lastArmRow = 17
+        rings.zipWithNext().forEachIndexed { index, (lower, upper) ->
+            fun armCut(column: Int) = index in firstArmRow until lastArmRow &&
+                (column in 13..18 || column in 29..31 || column in 0..2)
+            surface.bridge(lower, upper, torsoUv, index * .97 / rings.lastIndex,
+                (index + 1) * .97 / rings.lastIndex, 1, ::armCut)
+        }
+        surface.cap(rings.last(), Vec3(0.0, -.015, sections.last().z), torsoUv, .97, 1.0, 1)
+
+        val pelvis = rings.first()
+        val crotch = listOf(
+            surface.vertex(Vec3(0.0, .064, .902)),
+            surface.vertex(Vec3(0.0, -.004, .894)),
+            surface.vertex(Vec3(0.0, -.073, .906)),
+        )
+        val rightHip = (24..40).map { pelvis[it % 32] } + crotch
+        val leftHip = (8..24).map { pelvis[it] } + crotch.reversed()
+        val rightShoulder = surface.window(rings, firstArmRow, lastArmRow, -3, 3)
+        val leftShoulder = surface.window(rings, firstArmRow, lastArmRow, 13, 19)
+        arm(1, rightShoulder)
+        arm(-1, leftShoulder)
+        leg(1, rightHip)
+        leg(-1, leftHip)
+    }
+
+    private fun arm(side: Int, opening: List<Int>) {
+        val tag = sideTag(side)
+        val out = Vec3(side * cos(armAngle), 0.0, sin(armAngle))
+        val axis = Vec3(side * sin(armAngle), 0.0, -cos(armAngle))
+        val shoulder = Vec3(side * .215, -.023, 1.45)
+        for ((key, distance) in listOf("SHOULDER" to 0.0, "ELBOW" to upperArm, "WRIST" to upperArm + forearm)) {
+            measurements["${tag}_$key"] = shoulder + axis * distance
+        }
+        data class ShoulderSection(val t: Double, val x: Double, val y: Double, val z: Double,
+            val width: Double, val depth: Double, val angle: Double)
+        val shoulderSections = listOf(
+            ShoulderSection(.034, .271, -.020, 1.446, .046, .078, 79.0),
+            ShoulderSection(.075, .282, -.023, 1.403, .051, .081, 55.0),
+            ShoulderSection(.117, .299, -.027, 1.355, .050, .076, 36.0),
+            ShoulderSection(.157, .308, -.032, 1.306, .050, .067, 26.0),
+            ShoulderSection(.204, .310, -.028, 1.259, .046, .059, 23.0),
+            ShoulderSection(.251, .310, -.023, 1.214, .040, .052, 20.0),
+            ShoulderSection(.288, .317, -.026, 1.179, .039, .045, 20.0),
+        )
+        val armSections = listOf(
+            LimbSection(.310, .039, .043, -.004),
+            LimbSection(.332, .040, .048, -.002),
+            LimbSection(.368, .049, .053, .002),
+            LimbSection(.420, .046, .047, .007),
+            LimbSection(.478, .035, .036, .007),
+            LimbSection(.535, .027, .028, .003),
+            LimbSection(.571, .024, .023, .001),
+            LimbSection(.590, .024, .021, .000),
+        )
+        val uv = limbIsland(if (side > 0) 0 else 1)
+        var previous = opening
+        var distance = 0.0
+        for (section in shoulderSections) {
+            val angle = Math.toRadians(section.angle)
+            val outward = Vec3(side * cos(angle), 0.0, sin(angle))
+            val center = Vec3(side * section.x, section.y, section.z)
+            val loop = surface.align(previous, surface.round(center, outward, forward, section.width,
+                section.depth, opening.size, finish = { point ->
+                    val edge = shoulderWidth * .5 + (1.428 - point.z).coerceAtLeast(0.0) * 1.10
+                    Vec3(side * minOf(abs(point.x), edge), point.y, point.z)
+                }))
+            surface.bridge(previous, loop, uv, distance / .590, section.t / .590, if (side > 0) 2 else 3)
+            previous = loop
+            distance = section.t
+        }
+        for (section in armSections) {
+            val center = shoulder + axis * section.length + forward * section.shift
+            val round = surface.round(center, out, forward, section.width, section.depth, opening.size)
+            val loop = surface.align(previous, round)
+            surface.bridge(previous, loop, uv, distance / .590, section.length / .590, if (side > 0) 2 else 3)
+            previous = loop
+            distance = section.length
+        }
+        val wrist = shoulder + axis * .590
+        val palmDistances = listOf(.014, .030, .047, .062, .075)
+        val widths = listOf(-.038, -.019, .001, .020, .036)
+        val webs = palmDistances.map { length ->
+            val spread = .66 + length / .075 * .34
+            tipRow(wrist + axis * length + forward * .003, out, forward, axis,
+                widths.map { it * spread }, .017 - length * .048, if (length == .075) .005 else 0.0)
+        }
+        val palmUv = limbIsland(if (side > 0) 4 else 5)
+        val region = if (side > 0) 6 else 7
+        val palmStart = surface.align(webs.first().outline, previous)
+        surface.bridge(palmStart, webs.first().outline, palmUv, 0.0, palmDistances.first() / .075, region)
+        val thumbSide = webs.first().outline.size - 2
+        webs.zipWithNext().forEachIndexed { index, (near, far) ->
+            surface.bridge(near.outline, far.outline, palmUv, palmDistances[index] / .075,
+                palmDistances[index + 1] / .075, region,
+                skip = { index in 0..1 && it >= thumbSide })
+        }
+        val thumbHole = surface.window(webs.map(TipRow::outline), 0, 2, thumbSide, thumbSide + 2)
+        val digits = listOf(
+            Digit("INDEX", .105, .0100, .0110, -.011),
+            Digit("MIDDLE", hand - .071, .0100, .0112, -.002),
+            Digit("RING", .108, .0095, .0100, .007),
+            Digit("LITTLE", .082, .0083, .0095, .012),
+        )
+        val digitBase = if (side > 0) 0 else 5
+        digits.zip(webs.last().sockets).forEachIndexed { index, (digit, socket) ->
+            digit(socket, digit, axis, out, forward, digitBase + index, "${tag}_${digit.name}", grounded = false)
+        }
+        val thumbAxis = unit(axis * .52 - out * .94 + forward * .09)
+        val thumbAcross = unit(forward.cross(thumbAxis))
+        val thumbDorsal = unit(forward - thumbAxis * forward.dot(thumbAxis))
+        digit(thumbHole, Digit("THUMB", .073, .011, .012, -.002), thumbAxis, thumbAcross, thumbDorsal,
+            digitBase + 4, "${tag}_THUMB", grounded = false)
+    }
+
+    private fun leg(side: Int, opening: List<Int>) {
+        val tag = sideTag(side)
+        val acrossFoot = across * side.toDouble()
+        val legSections = listOf(
+            LimbSection(.925, .076, .097, -.010),
+            LimbSection(.891, .086, .105, -.010),
+            LimbSection(.843, .083, .104, -.008),
+            LimbSection(.786, .077, .093, -.003),
+            LimbSection(.720, .069, .079, .002),
+            LimbSection(.650, .059, .064, .010),
+            LimbSection(.573, .049, .052, .011),
+            LimbSection(.539, .046, .046, .013),
+            LimbSection(.520, .046, .048, .014),
+            LimbSection(.501, .045, .049, .012),
+            LimbSection(.467, .050, .055, .004),
+            LimbSection(.409, .059, .072, -.013),
+            LimbSection(.355, .060, .072, -.021),
+            LimbSection(.300, .048, .056, -.017),
+            LimbSection(.246, .036, .040, -.012),
+            LimbSection(.178, .027, .031, -.007),
+            LimbSection(.123, .026, .035, -.012),
+            LimbSection(.090, .030, .034, -.018),
+        )
+        measurements["${tag}_HIP"] = Vec3(side * hipX, 0.0, .97)
+        measurements["${tag}_KNEE"] = Vec3(side * hipX, 0.0, .52)
+        measurements["${tag}_ANKLE"] = Vec3(side * hipX, 0.0, .09)
+        val uv = limbIsland(if (side > 0) 2 else 3)
+        val region = if (side > 0) 4 else 5
+        var previous = opening
+        var height = .97
+        for (section in legSections) {
+            val centerX = side * (hipX - .027 * bump(section.length, .925, .10))
+            val center = Vec3(centerX, section.shift, section.length)
+            val loop = surface.align(previous, surface.round(center, acrossFoot, forward, section.width,
+                section.depth, opening.size))
+            surface.bridge(previous, loop, uv, (.97 - height) / .88, (.97 - section.length) / .88, region)
+            previous = loop
+            height = section.length
+        }
+
+        data class FootSection(val y: Double, val z: Double, val width: Double, val depth: Double)
+        val footSections = listOf(
+            FootSection(-.067, .031, .015, .019),
+            FootSection(-.057, .035, .029, .034),
+            FootSection(-.045, .040, .036, .040),
+            FootSection(-.027, .041, .038, .044),
+            FootSection(-.007, .040, .039, .043),
+            FootSection(.014, .037, .040, .039),
+            FootSection(.038, .034, .041, .034),
+            FootSection(.065, .030, .046, .025),
+            FootSection(.095, .023, .052, .023),
+            FootSection(.124, .021, .055, .023),
+        )
+        val footUv = limbIsland(if (side > 0) 6 else 7)
+        val footRegion = if (side > 0) 8 else 9
+        val footRings = footSections.map { section ->
+            surface.round(Vec3(side * hipX, section.y, section.z), acrossFoot, up, section.width,
+                section.depth, opening.size, grounded = true)
+        }
+        surface.cap(footRings.first(), Vec3(side * hipX, -.070, .028), footUv, .035, 0.0, footRegion)
+        val joinStart = 2
+        val joinEnd = 6
+        footRings.zipWithNext().forEachIndexed { index, (near, far) ->
+            surface.bridge(near, far, footUv, .035 + index * .085, .035 + (index + 1) * .085, footRegion,
+                skip = { index in joinStart until joinEnd && it in 2..7 })
+        }
+        val instep = surface.window(footRings, joinStart, joinEnd, 2, 8)
+        val ankleUv = HeroUvIsland(if (side > 0) .320 else .447, .298, .110, .023)
+        val seam = surface.align(previous, instep)
+        surface.bridge(previous, seam, ankleUv, 0.0, 1.0, footRegion)
+        val toeBase = tipRow(Vec3(side * hipX, .149, .016), acrossFoot, up, forward,
+            listOf(-.054, -.027, -.004, .016, .034, .052), .016, .003, grounded = true)
+        val alignedFoot = surface.align(toeBase.outline, footRings.last())
+        surface.bridge(alignedFoot, toeBase.outline, footUv, .800, 1.0, footRegion)
+        val toes = listOf(
+            Digit("BIG_TOE", .051, .0135, .0160, -.003),
+            Digit("SECOND_TOE", .050, .0107, .0145, -.001),
+            Digit("THIRD_TOE", .044, .0093, .0130, .000),
+            Digit("FOURTH_TOE", .035, .0082, .0122, .001),
+            Digit("LITTLE_TOE", .029, .0074, .0110, .002),
+        )
+        toes.zip(toeBase.sockets).forEachIndexed { index, (toe, socket) ->
+            digit(socket, toe, forward, acrossFoot, up, (if (side > 0) 10 else 15) + index,
+                "${tag}_${toe.name}", grounded = true)
+        }
+    }
+
+    /** The shared divider edges close each web junction without fusing adjacent phalanges. */
+    private fun tipRow(center: Vec3, widthAxis: Vec3, depthAxis: Vec3, axis: Vec3, widths: List<Double>,
+        halfDepth: Double, scallop: Double, grounded: Boolean = false): TipRow {
+        fun vertex(width: Double, height: Double, recess: Double): Int {
+            val point = center + widthAxis * width + depthAxis * height - axis * recess
+            return surface.vertex(if (grounded) Vec3(point.x, point.y, point.z.coerceAtLeast(0.0)) else point)
+        }
+        val top = widths.map { vertex(it, halfDepth, scallop) }
+        val bottom = widths.map { vertex(it, -halfDepth, scallop) }
+        val dividers = widths.map { vertex(it, 0.0, scallop * 1.5) }
+        val middle = widths.zipWithNext().map { (a, b) -> (a + b) * .5 }
+        val topMids = middle.map { vertex(it, halfDepth * 1.13, 0.0) }
+        val bottomMids = middle.map { vertex(it, -halfDepth * 1.10, 0.0) }
+        val sockets = middle.indices.map { i ->
+            listOf(top[i], topMids[i], top[i + 1], dividers[i + 1],
+                bottom[i + 1], bottomMids[i], bottom[i], dividers[i])
+        }
+        val outline = middle.indices.flatMap { listOf(top[it], topMids[it]) } +
+            listOf(top.last(), dividers.last(), bottom.last()) +
+            middle.indices.reversed().flatMap { listOf(bottomMids[it], bottom[it]) } + dividers.first()
+        return TipRow(outline, sockets)
+    }
+
+    private fun digit(socket: List<Int>, digit: Digit, axis: Vec3, widthAxis: Vec3, dorsal: Vec3,
+        index: Int, marker: String, grounded: Boolean) {
+        val start = surface.center(socket)
+        val base = if (grounded) Vec3(start.x, .149, digit.depth) else start
+        val region = 10 + index
+        val island = HeroUvIsland(.012 + (index % 10) * .098, .020 + (index / 10) * .146, .079, .122)
+        val divisions = listOf(
+            .13 to .91, .30 to .85, .42 to .92, .53 to .78, .65 to .74,
+            .75 to .83, .84 to .74, .91 to .64, .97 to .43,
+        )
+        var from = socket
+        var last = 0.0
+        for ((t, taper) in divisions) {
+            val center = base + axis * (t * digit.length) + widthAxis * (digit.spread * t) -
+                dorsal * (if (grounded) .0015 * t else .014 * t * t)
+            val loop = surface.align(from,
+                surface.round(center, widthAxis, dorsal, digit.width * taper, digit.depth * taper,
+                    socket.size, grounded))
+            surface.bridge(from, loop, island, last, t, region, slot = { face ->
+                val normal = face.map { (surface.position(it) - center).dot(dorsal) }.average()
+                if (t in 0.75..0.97 && normal > digit.depth * taper * .43) 1 else 0
+            })
+            from = loop
+            last = t
+        }
+        val tip = base + axis * digit.length + widthAxis * digit.spread -
+            dorsal * (if (grounded) .0015 else .014)
+        surface.cap(from, tip, island, last, 1.0, region)
+        measurements[marker] = tip
+    }
+
+    private fun limbIsland(index: Int) = HeroUvIsland(
+        .297 + (index % 4) * .174, if (index < 4) .604 else .329, .153, if (index < 4) .374 else .252,
+    )
+
+    private fun sideTag(side: Int) = if (side < 0) "L" else "R"
+    private fun bump(value: Double, center: Double, radius: Double): Double {
+        val x = (value - center) / radius
+        return exp(-x * x)
+    }
+}

@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-material-p128
   title: Foot-contact dust D01
@@ -116,10 +116,10 @@ panels:
     heading: Foot-contact dust D01
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 18ba1ab21bf35a76cdb59a8b4b3db9a4516e1818f00e8be1fd7df1d2542986e7
-    mediaSha256: 1bdb9da7f4f774a64352229a676862fafda4987224ff4b34f918ed16370acb82
+    mediaSha256: a23f0f4a1a2b832259c7da5d5a0b105c237bc78fb46ef8d89b71bfb02dcc2346
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-128
     printedReference: 'SOURCE: PDF 1, P. 71; PDF 2, P. 119'
     relatedSourcePanels:
@@ -208,10 +208,10 @@ panels:
     heading: Drifting leaves A01
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: c9ffd894a17c58dc10ca88cbadb8df23bfabf2f0823f44f83f09be2588324903
-    mediaSha256: 0f2e94828f08bde5a5eb2e2010a2469903d7edd357dc458a02a00d192162afd1
+    mediaSha256: 77cedb4802cbb71f5a3873a624951f9d5779fce3038843ee0e7012e56e2f477d
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-129
     printedReference: 'SOURCE: PDF 1, P. 71; PDF 2, P. 119'
     relatedSourcePanels:

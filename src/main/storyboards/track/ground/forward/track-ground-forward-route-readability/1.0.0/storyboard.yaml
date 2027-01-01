@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-concept-p005
   title: Three Natural Paths Through the Forest
@@ -80,7 +80,7 @@ panels:
     heading: Three Natural Paths Through the Forest
     pdfSha256: fa519b7929ebbaaab15caa4d2dbcde32bbf4ff1c4fe4e96477e42d85729ed15e
     renderedRgbSha256: dc5aeea775a51440f4a4c07b1c27dc6b9631737af8388bbb1894d13165a99125
-    mediaSha256: 58dc47321347e74f3231381ce94694c1d5f9abab995cd75a93199a65ad1e0001
+    mediaSha256: 3c8b0e5cd13a7a7cf6ef72a1a6e203fc60bb1da9c8d51774724068bc64c747ed
     avifQuality: 80
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800

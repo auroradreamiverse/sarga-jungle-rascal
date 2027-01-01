@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-material-p120
   title: Placement-anchor material rules
@@ -115,10 +115,10 @@ panels:
     heading: Placement-anchor material rules
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 9bf79d52a65b692a260fa5a6ee7b6b1dead0fb68fccb6f78dca6a3fea840bf27
-    mediaSha256: 9fb2092d041f58eecea32c8e4ec98777546b923cad65668ae22b6f4df2efced8
+    mediaSha256: a13e3d4d0fcc0fffd6632aa638ca9288730186d07363bae683771e5413956725
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-120
     printedReference: 'SOURCE: PDF 1, P. 27; PDF 2, P. 112'
     relatedSourcePanels:

@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-material-p093
   title: Honeycomb H01
@@ -114,10 +114,10 @@ panels:
     heading: Honeycomb H01
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 8aa65330e96ae13fc6e84ae199c9d16e06f5f61495cecebe4d2598e53ae8c224
-    mediaSha256: c64012b883e5a87c83d431c9c94b44a219ad447b8c1cd877b12ae97467babb27
+    mediaSha256: 1ad11010c6f04fb2eab73b72b97d1aca718903710320eb94f932dea093d706c9
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-093
     printedReference: 'SOURCE: PDF 1, P. 64; PDF 2, P. 93'
     relatedSourcePanels:
@@ -204,10 +204,10 @@ panels:
     heading: Honey stash S01
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 3b080ae7bf558d1a0e62b243793b6cdcf1447fa1fd8d70297d5d0494e666c0ee
-    mediaSha256: df30f97684fc7f8f20c5a53fd2d7d52ca780cc950e53329b7b2530a761780413
+    mediaSha256: be756582716a52774fb1bf2663e5821e3016cc18066892cf5bf02c974a7b2cf6
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-094
     printedReference: 'SOURCE: PDF 1, P. 64; PDF 2, P. 94'
     relatedSourcePanels:

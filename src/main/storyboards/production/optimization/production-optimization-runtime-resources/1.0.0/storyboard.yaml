@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p118
   title: Texture streaming and asset memory management
@@ -117,10 +117,10 @@ panels:
     heading: Texture streaming and asset memory management
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 3bc056a3a2d0beae4068ac0397bf43e47dca7fecd297c3411550b92bd3923d1d
-    mediaSha256: d64f8d2291abca96e692d04b239f69357899fdf0aa2d0d45b420eec808568608
+    mediaSha256: 26b086e64ba43606ae48792febdebcf02525ad5683e00bcdd711d000e0a5bb8c
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-118
     printedReference: P3 1–8,133–135; PA 5,10
     relatedSourcePanels:
@@ -219,10 +219,10 @@ panels:
     heading: Visibility, culling and draw-call budgets
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: ebcaa6053f3221effa877a764807e3f24894b1ead416379c35a33ce70ccaa4e8
-    mediaSha256: 58f42f70bc409ae99915e451c2eba9f6ce78d0c3d2d91e400af63bebc966d3ec
+    mediaSha256: e96395c6afa10eb8adc39e278e9e9f3081a02ec51d621d7c8604643b5ef16033
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-119
     printedReference: P1 4–5,45–55; PA 10
     relatedSourcePanels:

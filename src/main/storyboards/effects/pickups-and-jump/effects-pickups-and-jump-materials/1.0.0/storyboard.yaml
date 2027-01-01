@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-material-p130
   title: Fruit pickup burst F01
@@ -120,10 +120,10 @@ panels:
     heading: Fruit pickup burst F01
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 06f73ed965532d2d90f49ed6791c4f8f52d7d7e7f709dd1be0b4e64a6773b24b
-    mediaSha256: d29e9d06aa0823ec76d454d593df99736d9df0d6050ebecbc00d7b95b816c2e0
+    mediaSha256: c58758abd8c80a8874548ef87ad366dc743d9dadd655dd0c6c57ce8ae5ce6df6
     avifQuality: 80
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-130
     printedReference: 'SOURCE: PDF 1, P. 72; PDF 2, P. 120'
     relatedSourcePanels:
@@ -214,10 +214,10 @@ panels:
     heading: Leapleaf pickup pulse H01
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: ab109f6d51496d9cc0f7c726dad31b9eddcb2f38828c5cb43f848aeec714ba3c
-    mediaSha256: 506e48d9807cc908131479112dd1d4d589e4c92f0f124d12c5e09cd9d28c958b
+    mediaSha256: 0f4e6a3958c147ba6e8779432d263df1508fb3929fb6f1098b7b775fb29d74e9
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-131
     printedReference: 'SOURCE: PDF 1, P. 72; PDF 2, P. 120'
     relatedSourcePanels:
@@ -307,10 +307,10 @@ panels:
     heading: Enhanced-jump accent J01
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 7f2666d326689df8d28ea3f648e2e5dc3c71c0f40e11d9e6910117a69e15a3ec
-    mediaSha256: 979d0ddd0e16f315949e43baf3008b8717d4fdf43730e3976016ac6c3dff185d
+    mediaSha256: 3b50291324644fe19b12c65d0e71f31374da90172daf6553f6e1e1fc2f1a006f
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-132
     printedReference: 'SOURCE: PDF 1, P. 72; PDF 2, P. 120'
     relatedSourcePanels:

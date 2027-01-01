@@ -21,8 +21,8 @@ metadata:
   format:
     resolution:
       width: 1440
-      height: 1018
-    aspect_ratio: 1440:1018
+      height: 971
+    aspect_ratio: 1440:971
 groups:
 - id: source-architecture-p009
   title: Gameplay Runtime | Ground path graph and route switching
@@ -93,10 +93,10 @@ panels:
     heading: Gameplay Runtime | Ground path graph and route switching
     pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
     renderedRgbSha256: 827864d161f6ec7bc2a7aef2c8a060b920c6f54b0c98fcdde90e568d2c09f7dd
-    mediaSha256: 9c45fad55c1d9f2fcabe19d282e4afd42195004dc25284ddcd7af59858c8e02d
+    mediaSha256: 764c634c1b9f1b713cb4c53a5474a23864d55d18be2ca9a5fe7a126761fa980c
     avifQuality: 63
     pixelWidth: 1440
-    pixelHeight: 1018
+    pixelHeight: 971
 - id: architecture-p010
   group: source-architecture-p010
   image: media/architecture-p010.avif
@@ -147,7 +147,7 @@ panels:
     heading: Gameplay Runtime | Continuous route generation and streaming
     pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
     renderedRgbSha256: 7b2cd34586be638326264a5ab6d11591b1297eb3e3bddaedb4b356311ea6d13a
-    mediaSha256: 927a7cf9327280b9f603c207c5bb4d4806aa94d00a36ad24d1635fbfc9ba75e9
+    mediaSha256: 1498c4e55f9f87688c24ffc6b697ddf93bdebeedfd9d402f8c408342914da39a
     avifQuality: 60
     pixelWidth: 1440
-    pixelHeight: 1018
+    pixelHeight: 971

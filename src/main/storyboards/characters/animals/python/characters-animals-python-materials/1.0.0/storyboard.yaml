@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-material-p036
   title: Python body scales
@@ -114,10 +114,10 @@ panels:
     heading: Python body scales
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: e125e7d68873cd970fbc842e68a3eb9162580d12abea893fa6407da8edc873fe
-    mediaSha256: c8c27751bc7ff41e1cdfbe55f1c0600c4b88520de8a242c80bd9b6b4520387f2
+    mediaSha256: 87e18192238144c0c7333ffc17cd4378e3ebc67a5452d18985ad07b2c8299a3d
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-036
     printedReference: 'SOURCE: PDF 1, P. 39; PDF 2, P. 36'
     relatedSourcePanels:
@@ -204,10 +204,10 @@ panels:
     heading: Python head details
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: d21df4fa75f408ed351819c474bfc69ce64eeb6bfd157ecd18c87fd5a9733768
-    mediaSha256: 755b3224745d5598f0e1b01a0ff4c557e560e4568f3a1609dcb2b9570fe05beb
+    mediaSha256: 2c93167c85f432bb01cf0be5c98a1fb911b3d2fe9a680d2a4243b6bb21bf0b33
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-037
     printedReference: 'SOURCE: PDF 1, P. 39; PDF 2, P. 37'
     relatedSourcePanels:

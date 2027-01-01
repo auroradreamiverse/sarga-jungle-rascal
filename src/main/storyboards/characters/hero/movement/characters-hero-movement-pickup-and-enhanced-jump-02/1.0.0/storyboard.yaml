@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p065
   title: Enhanced jump landing and recovery
@@ -112,10 +112,10 @@ panels:
     heading: Enhanced jump landing and recovery
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 4d644bec6424b1e322d32ab51f58b9c1dd92898d88bbbe5852b3ded4ed3b54fc
-    mediaSha256: 7c7798a056cf19e20318f0cb6982b8e400bf4ce14164d8991587c95af6598158
+    mediaSha256: b23f3f759531ed436f8c62895ce36158b3eeb4f6a243df9d369db7c81aa89d12
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-065
     printedReference: Asset 58; Rig 90, 103
     relatedSourcePanels:

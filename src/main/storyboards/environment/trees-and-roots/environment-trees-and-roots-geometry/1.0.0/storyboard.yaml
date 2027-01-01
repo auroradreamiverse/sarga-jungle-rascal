@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 912
+    aspect_ratio: 1984:912
 groups:
 - id: source-asset-p045
   title: Large jungle trees
@@ -113,10 +113,10 @@ panels:
     heading: Large jungle trees
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: bb232ed14675f45a13869c3b0de155be10fdec1336b391848f068d2c6769504e
-    mediaSha256: d0adc5b16c9be658f36df5f3c484e5a48b8ad0283b00feee9ba54b67081b36b6
+    mediaSha256: d6cb799f683167e63208de96212911ea50019f6ada3525046efa36a52311fde5
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 912
     designId: JR-ENV-TRE-L
     printedReference: PROPOSED TREE STANDARD
 - id: asset-p046
@@ -183,10 +183,10 @@ panels:
     heading: Medium and small jungle trees
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 0a65908a834b041f7c1daf4b7170a3b8e02ebe0292c2942ddb3308237d118b04
-    mediaSha256: 770b08a28b0633f01162210c3be4631035378e6ff7ba15fe73bcd929bb3cd901
+    mediaSha256: 171056d3cdb4cb9f8ff0e0d9b9966e864ec237204c2a3e92b41a38edb24ee63c
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 912
     designId: JR-ENV-TRE-M
     printedReference: PROPOSED TREE STANDARD
 - id: asset-p047
@@ -266,10 +266,10 @@ panels:
     heading: Tree roots and exposed roots
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: e5c43cc9fa5de018f702308fe1abb52f4441529e02a74020cdada2828dcb4fcd
-    mediaSha256: c7a50e3c8cc0020441465ef4d23efc57b8838fe9441709745084c859ce539bd0
+    mediaSha256: ccfa0a74907c9622f66a7915fe9445dfe351b04e78d04bc9b80c5aff3f623e5e
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-ENV-ROT
     printedReference: PROPOSED ROOT STANDARD
 - id: model-p052
@@ -356,10 +356,10 @@ panels:
     heading: Buttress root flare variants
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 5433fed5a24e3790c81a2a118652e2864f3fe5ddc06d432a1e0f0146a11cc4a4
-    mediaSha256: 769291f4f9a8f5bb0a2017532d9d5cb6dac17e3144c2c8c5d2dd537a1120bd1a
+    mediaSha256: cdb711aeb31d99bac4c1514a779a3abbbad587fd4889bb63640ab45e9bdecdec
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-052
     printedReference: 'SOURCE: PDF 1, P. 47'
     relatedSourcePanels:
@@ -448,10 +448,10 @@ panels:
     heading: Compact root flare variants
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 6f1101753e65a93936a7a8d1f2834c2637b1af4c32856232e2faa0f6903174d0
-    mediaSha256: 861bcaedde587ab6486ea6248d3e666784ff4540194abdf726f2435efb2b3af5
+    mediaSha256: 3f31d7dbe94e5614d9477b97e40c3913012b0c16c771b84cd5d528e89fc0963a
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-053
     printedReference: 'SOURCE: PDF 1, P. 47'
     relatedSourcePanels:
@@ -540,10 +540,10 @@ panels:
     heading: Loose exposed root modeling
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: d822240b7e9ed219f1d62c684d1b00341f648d6e2d830fe6ad7a0487b040b57c
-    mediaSha256: 22950ba8436b27c3d76d6c2c32ff1f9d27017c07b3a8fa269609b61c68284d15
+    mediaSha256: 122b008b57d937ac6877d1101c0042041e349b04494eca704f9451c3038d8c26
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-054
     printedReference: 'SOURCE: PDF 1, P. 47'
     relatedSourcePanels:

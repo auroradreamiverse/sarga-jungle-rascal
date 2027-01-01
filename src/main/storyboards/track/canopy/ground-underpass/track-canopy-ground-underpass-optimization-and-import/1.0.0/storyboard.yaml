@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p094
   title: Continuous ground pursuit beneath canopy
@@ -119,10 +119,10 @@ panels:
     heading: Continuous ground pursuit beneath canopy
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: fc9331d7ea015851cc7909bbac170fb205416e032fd540bc395ada491d6f8d70
-    mediaSha256: 5761ea577115008cdbcb587b089b7d91079690f39e49ca2b0a46334d55f01d76
+    mediaSha256: d584d9b96d003fd5a4490c4eaafab7b6050676d4d5bf0b8eccef355bdaeac276
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-094
     printedReference: P1 26; P2 111; P5 137–139
     relatedSourcePanels:
@@ -216,10 +216,10 @@ panels:
     heading: Continuous ground pursuit beneath canopy
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 149ec7c3f36edc635e7ff1a5e980914a1c1f6acd9eb5f7a37ae6647bab4c6bd3
-    mediaSha256: 2e050d08b0ff31a2d647c85c2446e670979d55fee971555bfa8e2c2a07f278a6
+    mediaSha256: d78a113e0ed1b00c0965d47eb2b092fc3ca5b9a656625291592e1e0117a93de6
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-098
     printedReference: P1 26; P2 111; P5 137–139; P6 94
     externalLinks:

@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 912
+    aspect_ratio: 1984:912
 groups:
 - id: source-asset-p037
   title: Cheetah design
@@ -97,10 +97,10 @@ panels:
     heading: Cheetah design
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 2e2583a85f366e0c34b8d2340f8908d06d54bf184ad0b1499d04e9f85cc833f9
-    mediaSha256: 7adb349c6b7b436d815e286acf6b309a3bd89c9d9293f6d616277130218a6ad1
+    mediaSha256: 71b52953af1f4eaee314f851063c659f5d0d56739b048c9533178e6bc5ee4ad5
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 912
     designId: JR-ANI-CHE-01
     printedReference: PROPOSED ANIMAL STANDARD
 - id: model-p032
@@ -190,10 +190,10 @@ panels:
     heading: Cheetah torso, spine and limbs
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: ea19c59858199a664648458c8910eac8bfc2f9c5a5e07ad472dda773b46d6b37
-    mediaSha256: bdb7b29287293366043d90590f33ab36f062296b29a8c8a25615525b671fbe36
+    mediaSha256: 035af78da57cf7df89e764a6c8aa26f68fbcf1eef8997aaf99e19839740c4754
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-032
     printedReference: 'SOURCE: PDF 1, P. 37'
     relatedSourcePanels:
@@ -282,10 +282,10 @@ panels:
     heading: Cheetah head, paws and flexible tail
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 99e2779a21158dcf731c46ffee982b4760b1e447ebe89150251d23149f7c78ef
-    mediaSha256: 2aa97d8f8504a8310c53857987e53aa294bab9682e54bb39962a7c52d32b67f5
+    mediaSha256: ef5939f524460ca8f2fbb77cddfb13820951c609c260b172af427b98eaba4b4d
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-033
     printedReference: 'SOURCE: PDF 1, P. 37'
     relatedSourcePanels:

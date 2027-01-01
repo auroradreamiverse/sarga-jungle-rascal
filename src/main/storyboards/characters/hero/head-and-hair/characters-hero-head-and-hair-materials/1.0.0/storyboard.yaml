@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-material-p019
   title: Facial skin and lips
@@ -122,10 +122,10 @@ panels:
     heading: Facial skin and lips
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: ce98e1db3406600e8963144d3260e78e5d952f7d9b6bacec671091478d587244
-    mediaSha256: b1cb5822dee7dbefcc8243278e7f58d8df2bf9ecd170fd8ee786d0f7c1100b12
+    mediaSha256: 04c25695fe5b39b27c9a60e6d674ff2c75d6cb803b7156a9adf8e1f4f70f9a18
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-019
     printedReference: 'SOURCE: PDF 1, PP. 31, 35; PDF 2, PP. 20, 22'
     relatedSourcePanels:
@@ -214,10 +214,10 @@ panels:
     heading: Hero eyes
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 6a51e2d3b11282063fde1cf98236d86d3930df9b4197beb982d783c82637f757
-    mediaSha256: 75573b3d0d2ccd675f1d0d2ebe18ead606d20fc5c968e45f287f9df96016ce64
+    mediaSha256: 92e0c4da18455a42dc71bf7b0d2043264d0b7cbddd8c023e882cf2c7d341bc87
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-020
     printedReference: 'SOURCE: PDF 1, PP. 31, 35; PDF 2, P. 21'
     relatedSourcePanels:
@@ -305,10 +305,10 @@ panels:
     heading: Hair and eyebrows
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 7b6b54d381c050bad7b50384307ba4ec8b8ebe4af11d22ca090ec596cf352d0f
-    mediaSha256: ff278cd7160fabb20eec33a81b1a36247ac6ca7c80cb5567757376efb6889df4
+    mediaSha256: 627dcc15b604d5a43510ed9a2810a281d491f2178a8671299ddfbc138d8d45fd
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-021
     printedReference: 'SOURCE: PDF 1, PP. 32, 35; PDF 2, P. 23'
     relatedSourcePanels:
@@ -396,10 +396,10 @@ panels:
     heading: Beard and moustache
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 7abbb755b68dc9bcccc669630610424e38cffedd8e9a44d752091cd79d577177
-    mediaSha256: c4ecbbdc8aa7818ae8812dcc9568ba58adf2e5c353663b56de2daf47eedccea8
+    mediaSha256: 2f7903c5a3df52bc25cf6aa38616a9e06af2055c797efab749e0a46d426f6f51
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-022
     printedReference: 'SOURCE: PDF 1, PP. 31–32, 35; PDF 2, P. 24'
     relatedSourcePanels:

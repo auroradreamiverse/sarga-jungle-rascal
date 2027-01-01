@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-asset-p056
   title: Fruit varieties
@@ -114,10 +114,10 @@ panels:
     heading: Fruit varieties
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 5a39d9275aa3f4faa80aca7b16158dbc5d94897e2ef8cfedf80d6fda7db3992c
-    mediaSha256: c156deff2694f405aef0876ba8c77a63c5a4adce7d58dd7de354eb3e31a70f3f
+    mediaSha256: 244cefce5f44ac79e167b08b9dbd0d8c15db9a889ccb496db67f0d85f6a246e4
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-COL-FRT
     printedReference: PROPOSED FRUIT STANDARD
 - id: model-p082
@@ -205,10 +205,10 @@ panels:
     heading: Red fruit mesh
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: a1cd357a317870c3fd56817eacb09b4b11d5d168eb05235e34ce470c847c4ab9
-    mediaSha256: 2a682a7934b7afe739ad1d77fa5e52d33217ec3c2140272e57842d20d14997fe
+    mediaSha256: 7838f648e4566432a002e62800be2694dfc00c1c7a27e753b14b0f24201e4544
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-082
     printedReference: 'SOURCE: PDF 1, P. 56'
     relatedSourcePanels:
@@ -298,10 +298,10 @@ panels:
     heading: Golden fruit mesh
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: b7cf27febecf44c3b7d83859dc5e7bd74de998fc2ced39fe249f033293c14d93
-    mediaSha256: 1bd51811254fb0dc8e6d883111f93424820894138982034d384e59baafdc6031
+    mediaSha256: 91bec0dc92b7e78f4f96f6021d4d93c12efcea4cc0b31dfe390ba0c6e241592b
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-083
     printedReference: 'SOURCE: PDF 1, P. 56'
     relatedSourcePanels:

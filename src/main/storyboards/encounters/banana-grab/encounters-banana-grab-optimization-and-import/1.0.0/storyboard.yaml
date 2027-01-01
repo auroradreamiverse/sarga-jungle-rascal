@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p104
   title: Banana Grab - complete assembly
@@ -117,10 +117,10 @@ panels:
     heading: Banana Grab - complete assembly
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 1fc8b1dcad9999e3af5f7c2c8ffdf35aa4cb1506a957eddb858e83259eef2c7c
-    mediaSha256: f99d7e009ba9e611f5179c5f35160e1e0424286a8e0e5b6b1acd7c16ffee370c
+    mediaSha256: 7dfaa6d35eda3cbe7d76dc3ca42c945072d0614f1a37e33221f098f6c6540c91
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-104
     printedReference: P1 70; P2 118; P3 126; P4 101; P5 80–81,125
     relatedSourcePanels:
@@ -216,10 +216,10 @@ panels:
     heading: Banana Grab - complete Unreal assembly
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 2e12421b3bad8cbaae12b26317f0b8b27aff936de2ae1ffb7cc20264a3f81f49
-    mediaSha256: 47900f1c7e7e9027374af711e9041b6dffc8cea8866214d1eef57ece03b7815a
+    mediaSha256: 564960013106e6e490fe1394359e4b3ed4d7e0da33ca9e04631cec4db3d1fc5f
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-108
     printedReference: P1 70; P2 118; P3 126; P4 101; P5 80–81,125; P6 104
     externalLinks:

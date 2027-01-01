@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p019
   title: Leather shoulder strap optimization
@@ -118,10 +118,10 @@ panels:
     heading: Leather shoulder strap optimization
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 73e5051784bee3c666eca97a3ae54ea166593af243c8696704d5dd07cc1a5d11
-    mediaSha256: 8c32ec776f157c3c8ca3302558b074d1ee618a35ae1ddae17ca5e4d7096f7271
+    mediaSha256: d2655cc8dc7f2939c360e42a9d935a9a631a3a62659e9d98cbf3309db0d9da05
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-019
     printedReference: P1 34; P2 27; P3 25; P4 32; P5 70
     relatedSourcePanels:
@@ -215,10 +215,10 @@ panels:
     heading: Leather satchel optimization
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: fd19eac7b42708ec3be6c8ef7e5caa7208243686b259c8610e777f29f59d0f31
-    mediaSha256: 6ab81e07f0dba83d910ebff05f13be9c3fa6cad125fe953e7fa21c9ae199bad6
+    mediaSha256: b1b8a1f46fc361ffd495aafbcfcbd297235d6acd5e34c2b83cf7e16f6bef028c
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-020
     printedReference: P1 34; P2 28; P3 26; P4 33; P5 71, 123
     relatedSourcePanels:

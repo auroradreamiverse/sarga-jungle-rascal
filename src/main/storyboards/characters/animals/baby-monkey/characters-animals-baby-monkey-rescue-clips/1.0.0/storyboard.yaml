@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p119
   title: Baby monkey seated animation
@@ -124,10 +124,10 @@ panels:
     heading: Baby monkey seated animation
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: d4fd189e38cbd68e9cfed704a0a5753da1266423f3227c71518a9c633c7e233a
-    mediaSha256: e0cabf515a10416a019563a36396e42f8d7ee76debe162c71e906016e0443428
+    mediaSha256: 06d9666b31da32ba127401e0802d669d99be4cdfbf525af3b3a0a3c32a844c3c
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-119
     printedReference: Asset 44; Rig 76–81
     relatedSourcePanels:
@@ -221,10 +221,10 @@ panels:
     heading: Baby monkey rescue and lifting
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 9280b364c386d2f6127ee738a0acae0dd625ca79c7c00d5b0a9ec5feb45e46f3
-    mediaSha256: dc9e6c079a17db65531908d1e7b1f874fcc4a5aa5346fadca5c787af5306ab7f
+    mediaSha256: 3d87fc370456774ffda6ff01766db7ba1286f82be3b38753f416a339f098338e
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-120
     printedReference: Asset 44; Rig 76–81, 100
     relatedSourcePanels:
@@ -319,10 +319,10 @@ panels:
     heading: Baby monkey shoulder-perch animation
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 566e1eb0ed00ea9b27b472e786126e6d66e188753ced7030fa471b168b299366
-    mediaSha256: 338942daed005523482b437ef78113d45e016e76a8b20bdb56bb05416f7c9f1c
+    mediaSha256: e0addb5a8377535c641519bdafc46719d39e18aa707a835b12a83a06502abcbe
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-121
     printedReference: Asset 44; Rig 76–81, 100
     relatedSourcePanels:
@@ -417,10 +417,10 @@ panels:
     heading: Baby monkey tail and facial animation
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 07b71573cd5a601eff768a5126b348ab76c18a0a9b7468137a801612e32ba9d4
-    mediaSha256: 0963f241dd0af9c1c996ab17b9bd03fe66963a999e2742df17ecaf756988dc35
+    mediaSha256: 471733c58daf73825b5c8887fee0c487516e67816663767b1ba275c57173133c
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-122
     printedReference: Asset 44; Rig 76–81
     relatedSourcePanels:

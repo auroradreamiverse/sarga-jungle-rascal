@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 912
+    aspect_ratio: 1984:912
 groups:
 - id: source-asset-p039
   title: Python design
@@ -98,10 +98,10 @@ panels:
     heading: Python design
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: ac992cb3f7f57233b702953fd2a83539926cd5b445e750cffe9b5cfe9343cc52
-    mediaSha256: 5aaf8a5e9786aab9a170e16e4e1640772b05bbd4d2c1d3861ceb083be78e0b62
+    mediaSha256: fce8d165a20c201f7309e1c1c10f5b721a51b3055b743f8fc7129e3932e37b6f
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 912
     designId: JR-ANI-PYT-01
     printedReference: PROPOSED ANIMAL STANDARD
 - id: model-p036
@@ -191,10 +191,10 @@ panels:
     heading: Python continuous tapered body
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: e3dfdce824a110300f6bebd7b96da5358cf5f69e32e8187504e601f61fa70b20
-    mediaSha256: 2392866acb8b5be30582828337730330acc3fad31054ac322280b37ed81729a6
+    mediaSha256: bdbecf64aaa1570c84c313f2d5cc962c2356bdfd068f0ab9057e20c3aef05c4f
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-036
     printedReference: 'SOURCE: PDF 1, P. 39'
     relatedSourcePanels:
@@ -283,10 +283,10 @@ panels:
     heading: Python head, eyes, jaw and scute detail
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 74d51b3e2c6ccebde9fc9d8a4c366b4915f646f12a9c85611306c2616e04d5be
-    mediaSha256: 98583d769ec10429f20136d79f0c715cabc06fa4787c9f34ff9c4f374db44c23
+    mediaSha256: aaf5328b32bd803b253e62179e713e592eaa53330bca3d3297bbd816655dce11
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-037
     printedReference: 'SOURCE: PDF 1, P. 39'
     relatedSourcePanels:

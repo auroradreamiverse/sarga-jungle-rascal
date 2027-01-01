@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-rig-p090
   title: Ground movement rig integration
@@ -111,10 +111,10 @@ panels:
     heading: Ground movement rig integration
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 56d52ef929d05c252918fee0c60069a6b49eac8d84c856c4e3f3569da45f427a
-    mediaSha256: df055c7c7bbfe476c9c730df75697da7f7310a001f4fb7b07f1f4078c88039ae
+    mediaSha256: 0b9cb56cbc752e3efc27964a97aa596437b667c20c950390bcaff125261765e5
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-090
     printedReference: 'SOURCE: PDF 1, P. 6; PDF 2 / PDF 3'
     relatedSourcePanels:

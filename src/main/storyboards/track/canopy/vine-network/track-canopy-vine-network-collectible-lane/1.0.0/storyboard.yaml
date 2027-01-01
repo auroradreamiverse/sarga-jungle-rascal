@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-asset-p024
   title: Canopy fruit and herb collection section
@@ -139,10 +139,10 @@ panels:
     heading: Canopy fruit and herb collection section
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: ddf6c1febed5f87055afd1445b6e19ffcd257d973a1c97242a5fbb82a23d011e
-    mediaSha256: 4fb256dfff1a9a08840eea869a75539fa6006184248a3de3f6b6e321b2492f42
+    mediaSha256: 50aa7e8608dab3510236950c663add013644e367421eed908b74750c029893b5
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TRK-CAN-COL-01
     printedReference: PROPOSED ASSET DESIGN
 - id: model-p109
@@ -231,10 +231,10 @@ panels:
     heading: Canopy collectible module
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 917d25fda7bc18d9d13986b237fca7c114b27737e608b077d406e373d86debf4
-    mediaSha256: 3c4f5b690036bd24b571073f073ea9537d958b535bbdcda7afbf43cccea3471e
+    mediaSha256: f31ef098c57365f79f591f7eb69af8b72b7acb932ea5217ded3cfd69b04168ba
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-109
     printedReference: 'SOURCE: PDF 1, P. 24'
     relatedSourcePanels:
@@ -325,10 +325,10 @@ panels:
     heading: Canopy fruit and herb collection section
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: b4813ed871e9fc4e01158da6a835ef9967947635ffc2f9f7d9e4ccd3901f57a1
-    mediaSha256: 6c1f9e42512cbd2324be837cff4ff7eb1b5581c139a9e2744dfaf3a8d0914471
+    mediaSha256: 3ba0b0995e067d271cccd6cdc3af458c41fff5a3926bd5925716e25452e1a7eb
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-092
     printedReference: P1 24,56–58; P2 109; P3 117
     relatedSourcePanels:
@@ -423,10 +423,10 @@ panels:
     heading: Canopy fruit and herb collection section
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 7aaecd0e5b5b069b8c2e1ab273053c867cc166a133a704ae7edd68da768868ad
-    mediaSha256: 0b8fa252740b35a497dbf3a17b443589f2fe301b41ca641c45f53ec3c8521c54
+    mediaSha256: dc03ba84fc6ac418515ac3279e86b7b0abb45ea82f67a261c0d4b95835fccabc
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-096
     printedReference: P1 24,56–58; P2 109; P3 117; P6 92
     externalLinks:

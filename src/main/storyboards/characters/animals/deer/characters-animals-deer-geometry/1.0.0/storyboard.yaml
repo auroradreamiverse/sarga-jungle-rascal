@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 912
+    aspect_ratio: 1984:912
 groups:
 - id: source-asset-p042
   title: Deer design
@@ -97,10 +97,10 @@ panels:
     heading: Deer design
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 1a706a8d43ba4e72bd1fef9a4dc5500e4ba46a42d1535d3983ef1d2ee0749020
-    mediaSha256: 0aeb9df1199eae2a29ca56d2a72193767f5ea04a4b017794813dfa8a1c00150b
+    mediaSha256: 7d9c9e8b1b0a5c18ee6a6fa0e3770a065409cee4cd678b148fac2696bc31ea1f
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 912
     designId: JR-ANI-DEE-01
     printedReference: PROPOSED ANIMAL STANDARD
 - id: model-p042
@@ -192,10 +192,10 @@ panels:
     heading: Deer body and limb blockout
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: a371eacbe37e245bab48d7c851053726ddbbfe3696d596a573d4dc724d40cbcc
-    mediaSha256: 09408d8a9bbc61217ff0631bfd6855af301d1f451e9301e404a540037af5fc34
+    mediaSha256: fdda27b6a497015247ed08ad76f8bae626db0696663a0632b2844fa359a7852c
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-042
     printedReference: 'SOURCE: PDF 1, P. 42'
     relatedSourcePanels:
@@ -284,10 +284,10 @@ panels:
     heading: Deer head, antlers, hooves and tail
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 9726bd8d75893cfa15853a4deb01f79525ea636fedbe725ccb83f0a67164d97b
-    mediaSha256: 87e3886775fbcf0d68f1b11b1c57f4e59db38804b388131dcc57a0b4d686e503
+    mediaSha256: 920d62deff6be99d315aaa70419a0d6a5ab7a7504a51d0a939b5fa2f5473e222
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-043
     printedReference: 'SOURCE: PDF 1, P. 42'
     relatedSourcePanels:

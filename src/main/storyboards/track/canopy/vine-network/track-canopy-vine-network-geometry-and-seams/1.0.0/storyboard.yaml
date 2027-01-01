@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-asset-p021
   title: Standard connected canopy section
@@ -127,10 +127,10 @@ panels:
     heading: Standard connected canopy section
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 22d3d14c75548bcf90510c21910120da4b0a28735c7f3548ef1c1f957b2c7562
-    mediaSha256: cbf9ad71b01ee5a24e7eae8be9c3ebd33005479cf3abbffd1c40d1216404b3bc
+    mediaSha256: 630fbb1b7d095038e9e3766560b425df6bcd0f7c0a7d0dfb5f96829e08a5742d
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TRK-CAN-01
     printedReference: PROPOSED ASSET DESIGN
 - id: asset-p050
@@ -205,10 +205,10 @@ panels:
     heading: Connected overhead vine mesh
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 9e37b4eff9570961fa264424d20743e5de41dfe53d33b43f7ec9a361e2f2283a
-    mediaSha256: 12c9d3bdd0189edd8560d7484e3382e763c8055458c2daa2b0b7ed50d47b1059
+    mediaSha256: 7564c370f27d30b7b53df665f1cf60575210978c9146ee6930c272abf3effaf3
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 912
     designId: JR-ENV-MSH
     printedReference: PROPOSED CANOPY ASSET
 - id: model-p105
@@ -297,10 +297,10 @@ panels:
     heading: Standard canopy travel module
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 440b9bdb43ef2b5c30a46497d84aa3a26037a957961240917ca401207a818e58
-    mediaSha256: 002b472b828d9730a7e5ffde408fc4c4f2d98151264161b000c381b2a1f12ae5
+    mediaSha256: d490397ae75b0cc52bbb876d2da2e8af29a8dfa00ac4ff1f2e8d1bf963cd75ce
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-105
     printedReference: 'SOURCE: PDF 1, P. 21'
     relatedSourcePanels:
@@ -391,10 +391,10 @@ panels:
     heading: Complete connected overhead vine mesh
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 4041e426373d7cfb8a0dc98a6b1bc14973d68a83322ffaed02c0d7309cd40d37
-    mediaSha256: a9edb021f22ff5d01c484d27cddcba67dc0b7d6d48aea8088cb13f357d46f347
+    mediaSha256: 322eb8801b4ec76f9c38bd07a04139d0dec4b8807e4c362111ae183000c70ac1
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-108
     printedReference: 'SOURCE: PDF 1, P. 50'
     relatedSourcePanels:

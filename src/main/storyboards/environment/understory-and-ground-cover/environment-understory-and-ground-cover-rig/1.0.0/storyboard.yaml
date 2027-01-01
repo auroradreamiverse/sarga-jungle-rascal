@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-rig-p086
   title: Shrubs and ground vegetation
@@ -115,10 +115,10 @@ panels:
     heading: Shrubs and ground vegetation
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 6d18c4e98b836d2c9399e9949550e7bba6c8d8edfea1103e7b9b5e95394d1793
-    mediaSha256: 707b7176876a9ed4cf271a468aa5bb20e333a970f7a5b40995834c21fafbc09a
+    mediaSha256: 496f8cb45b821b203cd49d84e3a12b84227d4f616f4a4c9ffe3a19113b360c87
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-086
     printedReference: 'SOURCE: PDF 1, P. 51; PDF 2 / PDF 3'
     relatedSourcePanels:
@@ -205,10 +205,10 @@ panels:
     heading: Grass and leaf litter
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 838fadaa57979f23612b1485af02e56ed5981843c61262a5621773f4beecdcc9
-    mediaSha256: ff17b667978bdc1e02cb02d2784dc7ad76d0818557b685cab9c759166bdaf94f
+    mediaSha256: c9521ed3ffe76065e5b77350ed89d64349e700c515748cb60996952cb844ffce
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-087
     printedReference: 'SOURCE: PDF 1, P. 53; PDF 2 / PDF 3'
     relatedSourcePanels:

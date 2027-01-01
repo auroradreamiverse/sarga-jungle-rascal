@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-material-p087
   title: Lureleaf H02 — candidate
@@ -110,10 +110,10 @@ panels:
     heading: Lureleaf H02 — candidate
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: b5e395ec2554a3eb1e734439d1b58deae43821477d24aec2821d6aaa81c11902
-    mediaSha256: 25d4e9795d5d2ca84e3519b31a1d287c7e35928f23a7a3b40766de0b6272b67e
+    mediaSha256: 13e89adfcd8724f0af5dc3cdd9064f4f61c054a8b6ddfb69afde0bb4fc2d852d
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-087
     printedReference: 'SOURCE: PDF 1, P. 59; PDF 2, P. 87'
     relatedSourcePanels:

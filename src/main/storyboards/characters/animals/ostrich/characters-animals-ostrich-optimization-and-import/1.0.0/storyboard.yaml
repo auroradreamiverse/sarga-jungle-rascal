@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p024
   title: Ostrich - geometry, materials and LODs
@@ -127,10 +127,10 @@ panels:
     heading: Ostrich - geometry, materials and LODs
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 3d741d855b88e07cf3b53c760747721ae077203b2fe81fd881a3ba8b7ddaf89f
-    mediaSha256: 748063456687a8bb63a6cd8da17ea4ed8e0a13c223b07ccc833475d7a3b6e031
+    mediaSha256: 41d53057b2249264ef0f795dc4fe0118c6010a44b072ab108e0415db08e76772
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-024
     printedReference: P1 36; P2–3 30–31; P4 35–39
     relatedSourcePanels:
@@ -224,10 +224,10 @@ panels:
     heading: Ostrich - rig, animation and collision optimization
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 9b5668443da8a203b59e36f69f4ee84077a79f071afc79b4706d446e0973603c
-    mediaSha256: 512e8634b3f5c673a7bf6fc5e5afc8d38e1f5cc100c89ddbb3840a4483056c06
+    mediaSha256: 82501809e33ea555e4027dfaee66455db35abb007e90c4b7227ca7f724b00661
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-025
     printedReference: P1 36; P4 35–39; P5 82–86
     relatedSourcePanels:
@@ -327,10 +327,10 @@ panels:
     heading: Ostrich - skeletal mesh, materials and LOD import
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: cb8253f8979d0faa531d4f7ba482b2162d22f2fdce824c521cc83114fd1ff57b
-    mediaSha256: 1d2e0a8b2905cb95c7662aae55d791b166b9975974c48e32e5beb5fea3327a52
+    mediaSha256: 82ec85da528db5d88e43a7df60d0d38ac8d6ac88d908131459255472845ef362
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-028
     printedReference: P1 36; P2–3 30–31; P4 35–39; P6 24
     externalLinks:
@@ -428,10 +428,10 @@ panels:
     heading: Ostrich - skeleton, animations and collision integration
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 5d04b6fae32bb25afbbab3af7ed6bed1b2b6c7b0c5e818dcf1821b46b6651373
-    mediaSha256: 43b1e18eb135d8634b3044d0a493eed45bf2c034e4877f093c5f4ad75664afa6
+    mediaSha256: deb4eb97d22bf548540621789cc9a2c10a991c3ccb980d1b7f035ab300de8a14
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-029
     printedReference: P1 36; P4 35–39; P5 82–86; P6 25
     externalLinks:

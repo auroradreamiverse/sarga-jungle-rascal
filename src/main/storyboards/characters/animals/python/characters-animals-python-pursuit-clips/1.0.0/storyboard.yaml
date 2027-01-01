@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p097
   title: Python slithering cycle
@@ -128,10 +128,10 @@ panels:
     heading: Python slithering cycle
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 9c9f00d50e950243841a4f32965974c9e4349af77ae2d7f5cb84531d6d23ddf5
-    mediaSha256: a22b312967d5a8d512bb477718eb70f2bea2955358941c0878c48206f8a776e3
+    mediaSha256: 9935d9238557f272ae6c3f9525a5cc96334d1fb90406fcfbef3ca7febbb007c5
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-097
     printedReference: Asset 39; Rig 50–54
     relatedSourcePanels:
@@ -224,10 +224,10 @@ panels:
     heading: Python head and tail coordination
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 3ed254cfc78b838bc22690efd14aa156a7a8913f2a91191444e47653de38f3a7
-    mediaSha256: 2aba9ef03ee3458851944ccb4f46e6cedb303457df98d43fd1807b4d2763ed45
+    mediaSha256: 6d79b5bceb606bcc2d689ac0717e7b623f74ffd9ff93b961ce97944d1d074f74
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-098
     printedReference: Asset 39; Rig 50–54
     relatedSourcePanels:
@@ -322,10 +322,10 @@ panels:
     heading: Python curved-path movement
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 2b56ab506814d97b5d3312da48e913220dc1d49e0332ca2e183be8a71c6cf12a
-    mediaSha256: 643da0ed6c9ae020b0e6a9c6dacfcdacf611fc1cae9797e1e5817cb7ce0f3a17
+    mediaSha256: df4ef9e43a8415cbca4ea26e880feffed1f219314a6343c769873ad1cced171d
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-099
     printedReference: Asset 39; Rig 50–54; Asset 10–13
     relatedSourcePanels:
@@ -422,10 +422,10 @@ panels:
     heading: Python canopy-underpass pursuit
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 3c0516d6314546f92ea8bb3f3f660da8fdeff0d91203273168fb7e7655ad8a33
-    mediaSha256: c820484b18c395c0de99ec4a2814788e70184ab330d1d8affb4aa4f74977e303
+    mediaSha256: 0d5930e0b8ff276dce9aeccff4db55dd50cae7f9a16a491602b55f2e148f6b8f
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-100
     printedReference: Asset 39; Rig 50–54; Asset 26
     relatedSourcePanels:
@@ -519,10 +519,10 @@ panels:
     heading: Python capture sequence
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: da9b69cec0243fb8d4f6a92461c842a2fb26795ad9fd78eae8f9387c29c8acbd
-    mediaSha256: bb466dcb5a428364538409c51448415a800828c42444047938876105feb2d151
+    mediaSha256: 4d5571236ea7db9ac2179d2c803a6a1b7de9cf3c746588350e5f45340ea42299
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-101
     printedReference: Concept 18; Asset 39; Rig 50–54
     relatedSourcePanels:

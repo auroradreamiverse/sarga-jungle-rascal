@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 864
+    aspect_ratio: 1984:864
 groups:
 - id: source-asset-p013
   title: Right-to-centre path connector
@@ -115,10 +115,10 @@ panels:
     heading: Right-to-centre path connector
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: eb862ab660b2eb5b83815b159f9e8a405eb2ee4899b200034ae8c274d42ef129
-    mediaSha256: aad1c243133487e5b3c72895c1333b5cfe8339a298e3cf54f9236c4f5931f59c
+    mediaSha256: ee40cb97a97c2f5a664136fe0347f5937757b691a480972dd05d06583ca0b0fd
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 864
     designId: JR-TRK-GND-CON-RC-01
     printedReference: PROPOSED ASSET DESIGN
 - id: model-p014
@@ -206,10 +206,10 @@ panels:
     heading: Right-to-centre path connector
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 52ee9fefa17ed1a1f119be79daba53dbea148998155b886b28595938abcc0db0
-    mediaSha256: 2cff38eca6361040828f7fb315a08e392988d8066964d3d7abdc2b06f12868db
+    mediaSha256: 3710ca087db6b4ce522589f904173032f1422faec2a5bd5886423f5bebe98172
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-014
     printedReference: 'SOURCE: PDF 1, P. 13'
     relatedSourcePanels:

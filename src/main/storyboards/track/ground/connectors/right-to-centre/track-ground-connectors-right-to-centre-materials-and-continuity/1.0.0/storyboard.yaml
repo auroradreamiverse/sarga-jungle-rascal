@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-material-p104
   title: Right-to-centre connector
@@ -114,10 +114,10 @@ panels:
     heading: Right-to-centre connector
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 090e1164065b5dc50b8e79695553a9e54a2aa48650a8395fa05d7f7332a4854f
-    mediaSha256: 5025af3597bd5aed921eb497086bf2ad6c79239a695b97a490d06261f905830c
+    mediaSha256: d65215e5405214cdadcbd08007185a18e21335437baa61c2dd012a51193282ed
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-104
     printedReference: 'SOURCE: PDF 1, P. 13; PDF 2, P. 14'
     relatedSourcePanels:

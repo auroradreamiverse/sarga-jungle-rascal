@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-integration-p118
   title: Animal animation state machines
@@ -114,10 +114,10 @@ panels:
     heading: Animal animation state machines
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 0d5f3593d31bc03a83bbefdcb3fb19f0806504d9538dbc032e98e688669319cc
-    mediaSha256: d618fac4ca494368830577838e4383e6d9e97348bc1b3365454cfbf406293165
+    mediaSha256: fd70aa86e1ac15f5e47db2b5a118ce7aa45830f147cba781d146981963045e22
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-118
     printedReference: P4 35–81,96; P5 82–122,137; P6 114
     externalLinks:

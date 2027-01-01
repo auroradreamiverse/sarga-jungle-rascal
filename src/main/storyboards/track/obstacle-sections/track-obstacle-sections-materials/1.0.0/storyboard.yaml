@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-material-p105
   title: Standing tree obstacle module
@@ -136,10 +136,10 @@ panels:
     heading: Standing tree obstacle module
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 72d3c3d5e7354be0a7c355d04d18046d7fe83f8fd89b76c82daa8cffe2e29fb0
-    mediaSha256: 99ee0ffe73920e002431266e9f552a1d53ce249975cd76e4c6b070cf4cb0f097
+    mediaSha256: 55c3689dba39420e041526af29839e547f67f897973aedf8c48a117f658dd566
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-105
     printedReference: 'SOURCE: PDF 1, P. 14; PDF 2, P. 97'
     relatedSourcePanels:
@@ -232,10 +232,10 @@ panels:
     heading: Fallen log obstacle module
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 0b6a53da1cf92a8327c1f49558159d6b5521d3e3f15ad173a8cadd91106470b7
-    mediaSha256: d7745c7013416999d0b36e571a0c3cf58956b928c0fa22b4637d35a2de17cf9a
+    mediaSha256: 0de3ea959bef3ad09c784354b1bf4594e9bc6fe2fc63c20e52d66b90d5698bfd
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-106
     printedReference: 'SOURCE: PDF 1, P. 15; PDF 2, P. 98'
     relatedSourcePanels:
@@ -328,10 +328,10 @@ panels:
     heading: Low branch module A
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 1d2cd18e9b94de15762a11992b57cceac9d9258ff6378316118cbfca780a932a
-    mediaSha256: 4e0e781d6c1cafa0b38ce6d0d3390fb40c08d1bd823d4426cde317373b40ef60
+    mediaSha256: d59a41668b0e6e557a20dc25b688713a832bad35660ad60c77c144f0e5c3be7d
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-107
     printedReference: 'SOURCE: PDF 1, P. 16; PDF 2, P. 99'
     relatedSourcePanels:
@@ -424,10 +424,10 @@ panels:
     heading: Low branch module B
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 85d7498fcfbaa7310726fd3443eba895267d4a53a9f393a5ca35f2de1184f47a
-    mediaSha256: 678fefda952f20d1b9e74c3097b900709bfee7312dd7d5982b80da008a1e2b73
+    mediaSha256: 8a5b6266c473f5c0db01268670ab73f8be1b230100e882d678d157c245650b43
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-108
     printedReference: 'SOURCE: PDF 1, P. 16; PDF 2, P. 100'
     relatedSourcePanels:
@@ -520,10 +520,10 @@ panels:
     heading: Head-on animal approach module
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 4994fa67bd6b41f14c5593758d42ffc39242d193a538e90bd5daf3e16146b800
-    mediaSha256: e58d01a83deb520a01f58b563d283d0c4676c7332b72d14a041ad3fc9522c096
+    mediaSha256: 0661e7d1401efa00d378b8f7feaa19b74df8fea4942f46fedea1d744d678391e
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-109
     printedReference: 'SOURCE: PDF 1, P. 17; PDF 2, P. 101'
     relatedSourcePanels:
@@ -616,10 +616,10 @@ panels:
     heading: Sideways animal crossing module
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 99f2c86bfd7b4bd26c14c354caf84da1b9d5d9f20865a27cfb13808b458ba5d3
-    mediaSha256: 33a7216aaea8ceb346bac882db34f314e05c1c57adf9b83ad164c384c2ab4d42
+    mediaSha256: a33b31dfff2d5bb887d130c2f34ca08954de145fb87a09a9cb4932348cd740e0
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-110
     printedReference: 'SOURCE: PDF 1, P. 18; PDF 2, P. 102'
     relatedSourcePanels:

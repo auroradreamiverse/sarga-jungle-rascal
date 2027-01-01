@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p095
   title: Placement anchors, grip contacts and collision clearance
@@ -117,10 +117,10 @@ panels:
     heading: Placement anchors, grip contacts and collision clearance
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 4b03bda4f99741617968c15d5fa40b8795b7f353972a0082fadf2ebc092070ed
-    mediaSha256: 604f6ab8f8cf33757f4024827f55a3df26a6d39cbcc143ecea88785fc7c086f5
+    mediaSha256: 765e72972b31e6c7365c26ef0b7b00519cf1ca460cdb16306c399ec49191cb58
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-095
     printedReference: P1 27; P2 112; P4 94–96
     relatedSourcePanels:
@@ -213,10 +213,10 @@ panels:
     heading: Placement anchors, grip contacts and collision integration
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 790ac3a66daa2aae734103c9194a7270578d8a714e544fc89f8d6d86e67e6a9d
-    mediaSha256: 45fed793fb2801f928111b1b90929932ff883df9d4a65b77489c78a551fc7b14
+    mediaSha256: c2bba8040543fe7f313771c64fd3959515780d915850e3ffdc342ec898e2aff6
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-099
     printedReference: P1 27; P2 112; P4 94–96; P6 95
     externalLinks:

@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p071
   title: Forward ground section
@@ -119,10 +119,10 @@ panels:
     heading: Forward ground section
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: d7d7a6b95e81a304080ab5d6ae6daf6c6abd1cf0f6cb22aa2a2d3494f2287568
-    mediaSha256: 7b2bc3f46da234fd0391814433413643711790320afe2bf1a4d11513c6e13a10
+    mediaSha256: 53f7cc541d1d3e4580ac94697fcf263cb18e543d1690811cd60dcb5531ca25d6
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-071
     printedReference: P1 6; P2 7; P3 97
     relatedSourcePanels:
@@ -214,10 +214,10 @@ panels:
     heading: Forward ground section
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 57be3677462e2ce72afe94ff34af530475b09b14eff4d28dda78d0934f0e8c70
-    mediaSha256: 3fb09eaa356b08bd2135d3e2c569fdfcbd3ade85bbd8476c7ba64ef917039450
+    mediaSha256: 20fe7b916ba1dbc4414678c5f2ae7daa23c73b6d3b611c7256760bf66a3b06a7
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-075
     printedReference: P1 6; P2 7; P3 97; P6 71
     externalLinks:

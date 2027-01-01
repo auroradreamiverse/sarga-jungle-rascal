@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p125
   title: Banana bunch attachment animation
@@ -113,10 +113,10 @@ panels:
     heading: Banana bunch attachment animation
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: b2dd45660e6bf813b34aae33cdeab7f599f78bca66d8e5a56cb2f8d18d388204
-    mediaSha256: 90ce3a103d054a0e237d6f5d10aeb896baa515df77b04a4005797d8ad2dadbcb
+    mediaSha256: 979dcbdeb2c0b0eae8625071f00975f7d7c7a9d1133d851070ef9d8b32cf0062
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-125
     printedReference: Asset 65; Rig 101
     relatedSourcePanels:

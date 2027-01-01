@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-concept-p013
   title: The Connected Vine Mesh
@@ -84,10 +84,10 @@ panels:
     heading: The Connected Vine Mesh
     pdfSha256: fa519b7929ebbaaab15caa4d2dbcde32bbf4ff1c4fe4e96477e42d85729ed15e
     renderedRgbSha256: 981641b0f5fe3c58b30ee861db5dbe8b58f8822a6f3d3643f7bc52eadda9e452
-    mediaSha256: a1408f35b6e53ce05a5eb8a93756b911cc1b0c2dae0be46413e153d992294b25
+    mediaSha256: 490d34a44a1b718759bb96dded6cc108d10e94235f438713dba1ecbbd755aca3
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
 - id: concept-p014
   group: source-concept-p014
   image: media/concept-p014.avif
@@ -139,7 +139,7 @@ panels:
     heading: Continuous Movement on the Mesh
     pdfSha256: fa519b7929ebbaaab15caa4d2dbcde32bbf4ff1c4fe4e96477e42d85729ed15e
     renderedRgbSha256: 7cdd6efc1714caed9e61165ffcfffc30f026b1cd52d66d73793767d41c8a2b75
-    mediaSha256: 2901961df921232beb1919c102ebda0aee1d04ef1ec85bf918e376703f838c31
+    mediaSha256: 52d3da6de814c152c09a2b46df5a56334fd4cfd67c86dd62cdd1565ef1dcf3c5
     avifQuality: 80
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800

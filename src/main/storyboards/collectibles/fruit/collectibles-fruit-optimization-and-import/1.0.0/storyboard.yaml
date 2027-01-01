@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p062
   title: Red fruit R01
@@ -127,10 +127,10 @@ panels:
     heading: Red fruit R01
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 4ca101eeb8a7ed716b179a8937d70cd1a5c6ec15276f3cfe241a52a8a5d03535
-    mediaSha256: d9485a4238615a7e7092f2f36221052a21b9f76825fdb2da66e74ae4e2fb3226
+    mediaSha256: 7aa6cfc6cc00d89692f2441bc31d5b47afbdd0cf6fdfa6452bc6990904bebb83
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-062
     printedReference: P1 56–57; P2 82; P3 82
     relatedSourcePanels:
@@ -224,10 +224,10 @@ panels:
     heading: Yellow fruit Y01
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 63c685ad2db2adf6cdae496ed30326c0b32d93bef4ca2dbacfd58bce52601446
-    mediaSha256: a7b71215a0f156dc441e7ae5baff299b4e4a806be18030519214e42a39bc568c
+    mediaSha256: 9f3aa8c1afd1661f090d18d52aa3bab0ab2333f8fe1c557cf5226cfa2b252c82
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-063
     printedReference: P1 56–57; P2 83; P3 83
     relatedSourcePanels:
@@ -319,10 +319,10 @@ panels:
     heading: Red fruit R01
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: c76f9c4226d6e4e8174b4aed28fa2120aaf163c0eca0fb82de0ceef2103e9bb4
-    mediaSha256: 53c33704ee9c01a1d3b1c305011259d1cceb039d2165d90558466e8467f7783c
+    mediaSha256: befc93b7969be7c89ea5870825ccc2c99714f7c826b7389de1fafed3901d0f50
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-066
     printedReference: P1 56–57; P2 82; P3 82; P6 62
     externalLinks:
@@ -417,10 +417,10 @@ panels:
     heading: Yellow fruit Y01
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 50156b01a757487557cc24ba144650b88cf8ee40cb7f208f00df4b38d17faf41
-    mediaSha256: 9b0352a760a03d832fe8c14845bcbe8f74610239b2169ac8b3f1f3c366edeaae
+    mediaSha256: c78e6e8cbcc5a4c72a27bb624a06e2ac558f25a8d1239f8d90a75a687ef911d7
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-067
     printedReference: P1 56–57; P2 83; P3 83; P6 63
     externalLinks:

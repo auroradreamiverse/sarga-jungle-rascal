@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p044
   title: Left-hand canopy reach
@@ -132,10 +132,10 @@ panels:
     heading: Left-hand canopy reach
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 0f2a5c1ac893cfe9bb2990133db40e1377730b9c6ebee09723697fc3c86fe9ee
-    mediaSha256: 8de15d06d8858db52e5d355e0e71180d0140b4e4e834c2891403dc2a053ed3f9
+    mediaSha256: fd628cb976e95d76dd42ada21d13e2b0192678e6478546bd544da89e1accab8e
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-044
     printedReference: Asset 21; Rig 93
     relatedSourcePanels:
@@ -224,10 +224,10 @@ panels:
     heading: Right-hand canopy reach
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 20cd0b5d54196abbd9d3f1030a65629bfe00e9c17f7cbf490985cd78c303ef7c
-    mediaSha256: f9ed239b429d3d8609ea46ccb4e7973177ed93d5a2e2697c35815411e50d66c1
+    mediaSha256: 4a9ee4b9edd3ae42efa7b599b1b0f8ecb9ebd300ac2aec978b4a405c2ab29c9c
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-045
     printedReference: Asset 21; Rig 93
     relatedSourcePanels:
@@ -316,10 +316,10 @@ panels:
     heading: Hand-over-hand movement cycle
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 60a2b16d01c11daebfd95584621fcf7a8fef75bb1b373e3bb315f4dfe6905e36
-    mediaSha256: 7d9919d482ec1d8683acff047cfc43e6385ff1a7d8efe43534f6c2c952b7aef7
+    mediaSha256: 13822c35b5e0a22014b5fd70f3f533d80b6d5cead97d23d792548fa82d7b4fff
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-046
     printedReference: Asset 21; Rig 93
     relatedSourcePanels:
@@ -408,10 +408,10 @@ panels:
     heading: Canopy torso and pelvis movement
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 3942d1ee07d141b4a328dafff7bb08ce60ee1a47ee7a0947b7f3c37da682e59f
-    mediaSha256: 13457e8b88342b6ca8e4b32c1772c9e4c0e5bcd9ebb420df5947273ce828180f
+    mediaSha256: 2627d439817d26e4fbc992f5228c40067aefa47f55c1db9365da42bf1b7de371
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-047
     printedReference: Asset 21; Rig 93
     relatedSourcePanels:
@@ -500,10 +500,10 @@ panels:
     heading: Canopy leg and foot movement
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 45e3374b02ccaf8817dcacbfbfd442cbb9302fc1e01823b6256a43a81424e073
-    mediaSha256: 532858e1dc0d1f35a513f2420b5115d857b71ce3503d7dab361e3b278b119ee2
+    mediaSha256: f1a0d5944237c2c35df95d1a0ccd0b6d2d622dd026e2c3fb748aa1e7d8f44427
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-048
     printedReference: Asset 21; Rig 93
     relatedSourcePanels:
@@ -594,10 +594,10 @@ panels:
     heading: Canopy curved-route movement
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: dacb00346fd6a86ac5157295aee7e6f3ca9c3724a4fe0de1b9c14b6138639c35
-    mediaSha256: 53d9caebb88474be27f6ab1f83a5f0120f256ebdf8383224e900c3f823859c5a
+    mediaSha256: 9225c29e64aed038f7122d4531c0b12f21d482fe5abecb04940447287a64fd2e
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-049
     printedReference: Asset 21–23; Rig 93–94
     relatedSourcePanels:

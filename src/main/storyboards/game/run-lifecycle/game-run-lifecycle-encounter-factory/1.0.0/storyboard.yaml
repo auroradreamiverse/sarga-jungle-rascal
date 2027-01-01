@@ -21,8 +21,8 @@ metadata:
   format:
     resolution:
       width: 1440
-      height: 1018
-    aspect_ratio: 1440:1018
+      height: 971
+    aspect_ratio: 1440:971
 groups:
 - id: source-architecture-p008
   title: Gameplay Runtime | Encounter factory and chase binding
@@ -87,7 +87,7 @@ panels:
     heading: Gameplay Runtime | Encounter factory and chase binding
     pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
     renderedRgbSha256: ae753246955197e70db57a8447c2877aba9bc0b1c41f436d2406923d76a02f32
-    mediaSha256: 99a8e7f78de3683d09b329f5c1bfd91ae1c5f1118b41ca3f6c8c36f56e4a5965
+    mediaSha256: fe34c33ec4fd371d29ac86fe4ca5eee1ccaf59c6faa8be5f74c9696d0bff2d49
     avifQuality: 60
     pixelWidth: 1440
-    pixelHeight: 1018
+    pixelHeight: 971

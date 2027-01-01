@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p114
   title: Animal animation compression and gait preservation
@@ -113,10 +113,10 @@ panels:
     heading: Animal animation compression and gait preservation
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: a94fe4e5977d78a8f383f2d21addf4c10f89f14b1fd8796d3db8b4b2c7acf8a0
-    mediaSha256: 07f5a8ff91b0fe6c4fcfd0f52cca220411862f2a915340c382c217cca0209d08
+    mediaSha256: c9eb84f8a2a98d93d6eea9b7eeb86197eb62649639f3412e41a17aab3f248e49
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-114
     printedReference: P4 35–81,96; P5 82–122,137
     relatedSourcePanels:

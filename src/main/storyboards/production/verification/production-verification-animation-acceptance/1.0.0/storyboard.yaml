@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p139
   title: Animation clearance validation
@@ -132,10 +132,10 @@ panels:
     heading: Animation clearance validation
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: c2c4d949cec081d865c59d6c64a563504abecef2f0e4f3ea45346305e3faf6c1
-    mediaSha256: 5702e3644b41f3c9036bc752861b25b01aa1b0bd5b4e419c0274cc5b2b4cf8ea
+    mediaSha256: 5a81b55836d743c8b75c6b7e183508881b365bb93786c1f843fe0089cfcfd002
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-139
     printedReference: Asset 14–18, 20–26; Rig 90–96
     relatedSourcePanels:
@@ -242,10 +242,10 @@ panels:
     heading: Animation and attachment validation
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: ca32f30300035703865ea94dc7617e51cad8436944ff8c273a1c77dedb66dfda
-    mediaSha256: c455c335adc56c0b1683df615bdd3f3102288c3d5b11a48327e3f926ea5f703f
+    mediaSha256: 4a97776799fc1654498d359c99995e66e9854c0e90728e5af9a82ef5c530c797
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-140
     printedReference: Asset 29–44, 63–70; Rig 9, 97–107
     relatedSourcePanels:
@@ -369,10 +369,10 @@ panels:
     heading: Animation event synchronization
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: b603a1186d7b448b90465f517e10c73d13c7dfca7451e9d9202e8f53b167b2fb
-    mediaSha256: a4841c8e085e62d704822417cd1882cacd339620507f401bb9f994ac92157dec
+    mediaSha256: 9bf2e4f1fca64f05446d7eaa397046695cfcbe56f9bf7fc552533f584b34de52
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-141
     printedReference: Arch 11–14; Rig 102–104
     relatedSourcePanels:
@@ -467,10 +467,10 @@ panels:
     heading: Complete animation asset catalogue
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: f20f17e84da2422ae99ca0f278b3e5df417cae6703d0177bccc4f83e793e8d7f
-    mediaSha256: 43176da76aa7e9c86f9179237e623731c5db0f89861cd16d4d5a7231c4d9b788
+    mediaSha256: 3c896b71d845fbf6c6ebdf490bc4247e0aab2948a45751627d48167768f7efaf
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-142
     printedReference: Asset 29–72; Rig 105, 108
     relatedSourcePanels:
@@ -604,10 +604,10 @@ panels:
     heading: Final animation verification
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 1154a8188200a2a90e7cf6f510344d7700db59dfed2d86d7080a5e88c9a2fe3a
-    mediaSha256: f9a1859f5d1b47fbbf0574e4efe6158c0190947ff1befa723534b3f0044a95a3
+    mediaSha256: 3e131c4d8953bcb58cf44d87c4759e20114c654b72f1d8b9fc237845e70726e9
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-143
     printedReference: Asset 73; Rig 106–108; PDF 5 rows 1–142
     relatedSourcePanels:
@@ -699,10 +699,10 @@ panels:
     heading: Optimization handoff
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: c750665c84c2009ecb1306e0dfe47062b791c900e5058b7ab3fa6a74fc62d00d
-    mediaSha256: 1c661193ed89f857e3def8803f0f4b46cf840747ef6da047ed554a838e43368f
+    mediaSha256: 46338136bf469e4a517c2e1d08369fba6ea2887885509efa24d4d7fe9d1ee305
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-144
     printedReference: Rig 108; PDF 5 rows 1–143
     relatedSourcePanels:

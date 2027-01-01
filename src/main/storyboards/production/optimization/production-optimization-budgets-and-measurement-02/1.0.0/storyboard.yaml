@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p007
   title: Texture resolution and memory budgets
@@ -133,10 +133,10 @@ panels:
     heading: Texture resolution and memory budgets
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: a7a799255298ddb6fe33c7502cd74941ff698a9f3d057ee1b8985ea15d56c08b
-    mediaSha256: 4ab3031d5ae30ee7b1cf7520e0ae9b651680dbca7a2663072aa5cbfff75629b0
+    mediaSha256: 3fb0d2a0f4fd2c1697de1c6f9f91d3fe9999ac526d61a76cf569a249c04ad3cf
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-007
     printedReference: P3 3–5, 9, 135; Arch 18
     relatedSourcePanels:
@@ -230,10 +230,10 @@ panels:
     heading: Texture compression, mipmaps and atlases
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 5662b3b98dfb6d34221b57405a8aff93ca25b1c16baf6eeb7c572f417195ba01
-    mediaSha256: 1184cca18098d13432d49cc5c53ccf128d2fc6c0d304eea6d875d92ee60906ef
+    mediaSha256: 524b750abf0479c769bba5d4ae03e8ec451c13928fd3de22603bb73de581dca5
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-008
     printedReference: P3 3–9, 135; Arch 18
     relatedSourcePanels:
@@ -330,10 +330,10 @@ panels:
     heading: Material instances and draw-call reduction
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: f923d23f95b85d9e05576673503e06c89ace663f929de18dce51d957192a06b8
-    mediaSha256: ca3267c4684b5122096a52544b42518ad5bc6d761dca19db10d12423bc756f73
+    mediaSha256: ce4728f3ff0e3682e18341ecd08a87e8e9515188b65754957d641db1e3f1740b
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-009
     printedReference: P3 6, 8, 135; Arch 18
     relatedSourcePanels:
@@ -425,10 +425,10 @@ panels:
     heading: Collision mesh optimization standards
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 70eb851bd3427b74debf1916e6c6b52da4509c47afa46666c01eb6a410378332
-    mediaSha256: 09b046b0d4f8e43d36fc5d639146fa5ddc221420f697d4e041af3417e660a3c1
+    mediaSha256: 7947bf591e02a2dd6104b36e69bed33d266962d6fb6966cc1c74bd567ce65aaa
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-010
     printedReference: P1 2, 14–18, 27; P2 5; P5 139
     relatedSourcePanels:
@@ -524,10 +524,10 @@ panels:
     heading: Skeleton, skinning and animation optimization standards
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: fdb729cff99b2ab1a98a97289c4d78372c9d783082f0b3a76a5903b864264182
-    mediaSha256: 32b27fcea0cc085006716a2b3fb6cb80b08f708ded7f7cdcafecbe8e920fe63d
+    mediaSha256: a10fb18fd3233102639ea615d8a44f5173b012b82887c3b7281f41fc28048145
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-011
     printedReference: P4 105–108; P5 1–8, 139–144
     relatedSourcePanels:
@@ -633,10 +633,10 @@ panels:
     heading: Asset measurement and optimization acceptance criteria
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 350098cd5fc60da982d746499d0a7917d7a4c706c3ca7212f520903f786afc8e
-    mediaSha256: 8bc2d0578ff61757d137da0a81a0cc571ab7c1a6b127ffe0cc399f02962885e3
+    mediaSha256: 4d8f500f319a269c28793215a5e74f74dedcfb8de1d588a02bcde6584d83684c
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-012
     printedReference: P2 121–122; P3 133–135; P4 106–108; P5 143–144
     relatedSourcePanels:

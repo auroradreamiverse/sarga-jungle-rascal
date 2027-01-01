@@ -21,8 +21,8 @@ metadata:
   format:
     resolution:
       width: 1440
-      height: 1018
-    aspect_ratio: 1440:1018
+      height: 971
+    aspect_ratio: 1440:971
 groups:
 - id: source-architecture-p032
   title: Operations | Telemetry, logs and service health
@@ -96,10 +96,10 @@ panels:
     heading: Operations | Telemetry, logs and service health
     pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
     renderedRgbSha256: 54b404e4a58a9f59012a5514cdb0b35e9bef537dc41e2f18d4cd54aa2421524e
-    mediaSha256: 33f241c77a56424ec970f1059aa0da7c7c5978f9ce158cdd8033610c60b7f095
+    mediaSha256: 4d1091f483a6e75a9579263fee9c3641d0a64073f912e7524e54cbfdaabfe871
     avifQuality: 60
     pixelWidth: 1440
-    pixelHeight: 1018
+    pixelHeight: 971
 - id: architecture-p033
   group: source-architecture-p033
   image: media/architecture-p033.avif
@@ -156,10 +156,10 @@ panels:
     heading: Operations | Service sizing and deployment
     pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
     renderedRgbSha256: 61669712c3a13e03f08b9129bf3b47510a339696072df170422940964312f507
-    mediaSha256: 36229ba35f37064970c0f96fcc093e3bf4d7970785008f385dc47d71eec0bd54
+    mediaSha256: 360876784441cbb5a716053849ad920e9540e326976f8241f3f3c7d4a8e52cca
     avifQuality: 60
     pixelWidth: 1440
-    pixelHeight: 1018
+    pixelHeight: 971
 - id: architecture-p034
   group: source-architecture-p034
   image: media/architecture-p034.avif
@@ -218,10 +218,10 @@ panels:
     heading: Operations | Failure handling and durable recovery
     pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
     renderedRgbSha256: 0574d828c3be9c546eaf1c8ac588f7b16359815c74727c212acc14a8ecc93ca2
-    mediaSha256: 86af4607b76b2cf4e00c258c2a896042d29231d1d24c8c13cb4a1bd5763aecbf
+    mediaSha256: bd4041a5d26df64962e14217471cfc358d0ae04de532a315348bf3627dfb6466
     avifQuality: 60
     pixelWidth: 1440
-    pixelHeight: 1018
+    pixelHeight: 971
 - id: architecture-p035
   group: source-architecture-p035
   image: media/architecture-p035.avif
@@ -273,7 +273,7 @@ panels:
     heading: Operations | CI/CD release and rollback
     pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
     renderedRgbSha256: 35bf01604c3843583817cad20c4e15f94bfd73e0d5e2adccc39db376c8f0a641
-    mediaSha256: a821f4a389d344685ed30f1221e207205c853446ff8abe55e38ff15597d2f7bc
+    mediaSha256: 502ad7ff760bcff5da3caebee5541c35814f5e6a10ca68ad41ea26bbd7c815ed
     avifQuality: 60
     pixelWidth: 1440
-    pixelHeight: 1018
+    pixelHeight: 971

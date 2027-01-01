@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p099
   title: Banana bunch and banana pile
@@ -119,10 +119,10 @@ panels:
     heading: Banana bunch and banana pile
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 6765e69d42461e5fcf8e2b68321ffa71d3f9a995f3771dc20dd552db4faf0a1e
-    mediaSha256: 815dcee745b28f3cedcd048b933a70241e6ce6c7c731d1980afdec769e646ac7
+    mediaSha256: 82927677de75b8ee7e9d9b4a1780a7595d61b9c45479fb51aa7fc6f6cb0802a6
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-099
     printedReference: P1 65,70; P2 95–96; P3 95–96
     relatedSourcePanels:
@@ -217,10 +217,10 @@ panels:
     heading: Banana bunch and banana pile
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 6d6e5aade76ae39ec55c5a9547bcda62a75e3816cb7992d30556a8f502ddfcca
-    mediaSha256: 7fa7672222e45fe333acaae5fa9fdf668dba91f8ebf55c1cbef2549657f9d720
+    mediaSha256: 7715631fc4ea8a07438c1c5ee097414f1427a27815e80df7529218b7367197e8
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-103
     printedReference: P1 65,70; P2 95–96; P3 95–96; P6 99
     externalLinks:

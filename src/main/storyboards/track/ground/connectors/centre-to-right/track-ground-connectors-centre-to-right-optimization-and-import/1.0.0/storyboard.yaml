@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p077
   title: Ground centre-to-right connector
@@ -119,10 +119,10 @@ panels:
     heading: Ground centre-to-right connector
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 08a45836dfd93b3d8b0caf5b471a8c5b9951f340a618376bbcd73c3d0df982f8
-    mediaSha256: e468099c8e64462f4293a27b862c016b20c8131bd27f63e42f838f2419edea2c
+    mediaSha256: a7b76c8f400aff73e4e9278b10f65900a06cd3758b1b11f0ba17470f61935859
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-077
     printedReference: P1 12; P2 13; P3 103
     relatedSourcePanels:
@@ -214,10 +214,10 @@ panels:
     heading: Ground centre-to-right connector
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: d5611df1fedd1bc7f5de5d7d38e5a3779ff171a1dd65118274a8fa5ad583e93e
-    mediaSha256: 9e44d4566e8617b771869933006b0c5c337fe5ab8fef40a1ea284b2a9cdcb3a4
+    mediaSha256: 63c951cbcb6f3761e732b3bd84371481576ec63864b79c36eaf53dd6b2486bb2
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-081
     printedReference: P1 12; P2 13; P3 103; P6 77
     externalLinks:

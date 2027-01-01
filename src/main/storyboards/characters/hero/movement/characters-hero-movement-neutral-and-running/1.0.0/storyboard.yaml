@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p009
   title: Hero neutral pose
@@ -132,10 +132,10 @@ panels:
     heading: Hero neutral pose
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 29589e621c927e181cde5e469e12b4b03e16343cce96f95b898b2c8d228b5622
-    mediaSha256: edd7afec2d6e29d6b433b1169e7cda4f7471c61b0d125964f01025805e14c1c4
+    mediaSha256: 208cb1ccbacf78875a0d801b7e2e9460a335fa4db482af37a2ef542b11fd8736
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-009
     printedReference: Asset 29–30; Rig 2, 5, 10
     relatedSourcePanels:
@@ -227,10 +227,10 @@ panels:
     heading: Hero standing and idle
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 543812f5aec6cf326e2b0567c2e0fd694314595dc0d97fb21688b78daf98e54d
-    mediaSha256: 4bcba3544675e6e74556d884ee530f84818d28b8d816cabe3b3741a86788ea8e
+    mediaSha256: 7dbc831366d191c657c9581ff96ddc282e4587e7e79ca658c1ce490b965748e3
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-010
     printedReference: Concept 3; Asset 29; Rig 10–15, 24
     relatedSourcePanels:
@@ -326,10 +326,10 @@ panels:
     heading: Hero crouching
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 3ce86b0cc9ac14cebdc118b20d50645038d1f464a0a7859273edf82e11f29b82
-    mediaSha256: 8c37fd3070e44e2f96ce92e0916e5c32aae6caf2b1d0d78507355a6194c5d867
+    mediaSha256: 540b784ec0b7dedb81e2af043acc313519284deb9331e5823f2f45cdd89c3788
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-011
     printedReference: Concept 3; Asset 66; Rig 21–24, 97
     relatedSourcePanels:
@@ -423,10 +423,10 @@ panels:
     heading: Hero running cycle
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 3cba3816d431be70e9f8a0baec2fd95234db397fdb85fcd180571feba392428a
-    mediaSha256: 2c926e3b9e8492707f74009b68fbbf43f71a3c9e8b78467344b9f50e816faf2f
+    mediaSha256: d2ade89e4ace81bb13fc45e9737099ba601decd042016e69cebca22acf269f7d
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-012
     printedReference: Concept 2, 6; Rig 12–24, 90
     relatedSourcePanels:
@@ -529,10 +529,10 @@ panels:
     heading: Hero running arm movement
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 78c631b3f2706f05ea62e9c56d8fbd17c87f3e76445728596de0e507bbf0a19e
-    mediaSha256: aa8de9d86d183e1fb1f23bf730df267cbc02c070fcc9d5129a89206f3a84d668
+    mediaSha256: 23f590b723e002cbfd6f50e52f1a8b4da14d2815db38e0cc768cda825a28c488
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-013
     printedReference: Asset 30; Rig 14, 16–20
     relatedSourcePanels:
@@ -626,10 +626,10 @@ panels:
     heading: Hero running foot movement
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: a313b8c69df72545b17e0f0cfb34e85b661b617dff29ef3739fd561d1099d066
-    mediaSha256: cd2b1e8c57d8aa383a0e3454c3de6c19340c9a5de0df391be52e5db79823e99a
+    mediaSha256: c07ac0ef55e4f567cf1e55d874d7aee7cd00f7da4f07827573a32a94cfd9ebe3
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-014
     printedReference: Asset 30; Rig 21–24, 102
     relatedSourcePanels:

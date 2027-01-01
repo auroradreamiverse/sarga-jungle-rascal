@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p082
   title: Ostrich running cycle
@@ -128,10 +128,10 @@ panels:
     heading: Ostrich running cycle
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 28425f339544f8a49d12c0e9e17478b841b0eb150a6ef5db19918c020c3eef75
-    mediaSha256: e170ce2e78baf279583d8eb4f60fe168d4ad640f7c093bc4f9af46c207e29a6c
+    mediaSha256: 3266e807cdfb9be41a57e3f270d965dc679a30f274272c9794f737da47b91d3b
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-082
     printedReference: Asset 36; Rig 35–39
     relatedSourcePanels:
@@ -224,10 +224,10 @@ panels:
     heading: Ostrich head and neck animation
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 13e826f41b88786a1b08ed323045a038af6caca9f0d39162d81c1d9100d6ce87
-    mediaSha256: eb83c716b63027a47d424831dc0584bb9e8cb0fc2fcff9cbd7d685ca07379856
+    mediaSha256: 6affff45f4a90e68096d0219406679a65f1bc8151fdd1e2b19cdcada40b7f5a8
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-083
     printedReference: Asset 36; Rig 35–39
     relatedSourcePanels:
@@ -322,10 +322,10 @@ panels:
     heading: Ostrich turning and path changes
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 310620b35cb609ddefe92781fff85815e229a0f291d672295ae95cce06a173a1
-    mediaSha256: 8ffe5357788c0376a21d86ae30b557074ff3a78d0a7512ddcd689d709b957878
+    mediaSha256: 4c92300ecaa95722aefa232e0417a647b1a8885a422b2c1e488ef6712cb8bb9b
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-084
     printedReference: Asset 36; Rig 35–39; Asset 10–13
     relatedSourcePanels:
@@ -422,10 +422,10 @@ panels:
     heading: Ostrich canopy-underpass pursuit
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 83b7d8292d997807873d15ee10b06e13a6bf8136ee0bfc033c4d14b0890428a6
-    mediaSha256: 4f79b2e449050bcc2601f03771f1077507d18febbed132ea956c8403fc771f6d
+    mediaSha256: ef8ebbe45e3b0172b5645e7a1176e5433f4446daff247eb3d28661eede68640b
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-085
     printedReference: Asset 36; Rig 35–39; Asset 26
     relatedSourcePanels:
@@ -519,10 +519,10 @@ panels:
     heading: Ostrich capture sequence
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: fc2e0f3bb0a1a0219105040cee10a7ea1fda5b73e964611945ccea1704646c32
-    mediaSha256: e55d258bf6b0f4e8ed12897d79bacc90f342008ff7d386826cfb7da34775dfad
+    mediaSha256: c9c5410effc5f9e4929f860d944efb6a1af1c7c6fc30e3e2d4acd831932e7487
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-086
     printedReference: Concept 18; Asset 36; Rig 35–39
     relatedSourcePanels:

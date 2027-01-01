@@ -22,8 +22,8 @@ metadata:
   format:
     resolution:
       width: 1440
-      height: 1018
-    aspect_ratio: 1440:1018
+      height: 971
+    aspect_ratio: 1440:971
 groups:
 - id: source-architecture-p037
   title: Verification | Technical decisions and implementation scope
@@ -87,7 +87,7 @@ panels:
     heading: Verification | Technical decisions and implementation scope
     pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
     renderedRgbSha256: 4c87f61216d3a3afe2a80169226d3771c22e4a3cdcaa8a800cf17fda444a3d22
-    mediaSha256: 9157c558e90ae41e657a3230f0a1f88ff0af1b5160e0fc64462c98b6b3434bdf
+    mediaSha256: 5d40a1547b4c1e309b20125c291d59889bb5496d59dba86760bcc822488aaa05
     avifQuality: 60
     pixelWidth: 1440
-    pixelHeight: 1018
+    pixelHeight: 971

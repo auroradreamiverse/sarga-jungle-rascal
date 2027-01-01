@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p064
   title: Fruit-bearing host plants and attachments
@@ -119,10 +119,10 @@ panels:
     heading: Fruit-bearing host plants and attachments
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 4fc46d8d5829424988c41b63bc5d877da28bbfc6637ea0330e91a03542dd5a5c
-    mediaSha256: 75779b2b15bcfeefac05ad5274d86e266535d4eb498bae5705839162beb0c01f
+    mediaSha256: 00c3b1b4b762e5c8b40940a7c65efbcb642bb7a0cdd94c6f3e3c966ddbf1b341
     avifQuality: 80
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-064
     printedReference: P1 57; P2 84–85; P3 84–85
     relatedSourcePanels:
@@ -215,10 +215,10 @@ panels:
     heading: Fruit-bearing host plants and attachment sockets
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 323fcc8db4df06a479d58f33ade1de47c1c952b802dbd02ce7be803d08fa5fe7
-    mediaSha256: dcb278c8f92c125aecd222af402bf59f826941901da03a4d38320565d2428896
+    mediaSha256: b468566e2635a6a18b2228670d3e7c2e8931bb48cd757ef4fd2a228f96197cbc
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-068
     printedReference: P1 57; P2 84–85; P3 84–85; P6 64
     externalLinks:

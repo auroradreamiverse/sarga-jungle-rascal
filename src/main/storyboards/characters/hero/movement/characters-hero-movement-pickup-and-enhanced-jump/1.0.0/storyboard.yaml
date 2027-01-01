@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p059
   title: Ground fruit collection
@@ -132,10 +132,10 @@ panels:
     heading: Ground fruit collection
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: c8ae55217c443ef6513c9debbbe2188fe415c48cde6d53e1aa0e3f28252460e4
-    mediaSha256: 4ac58ba0d5f430f4e2842b3ba4e701e7f91b19dbfc3f874a858397034fc1cc0e
+    mediaSha256: 0e6a3dff7147f33acc6e0e87a73de88e6c3b343b1ace1772d9be453cd900fec6
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-059
     printedReference: Asset 19, 24, 56; Rig 88, 104
     relatedSourcePanels:
@@ -227,10 +227,10 @@ panels:
     heading: Canopy fruit collection
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 7a4b3e563eda6a99ea98ce4d546db90f63c8ec58bc4726d3b2e86339d2f59245
-    mediaSha256: 92b2a7ad9d9c14e5350c17c6637a8e76b8a8c53f7d9d7cda0ed078944a3f3d49
+    mediaSha256: e868d6be59a6bb6b8a5d96e5b99262d54e12a4d83e79fbe4a43e79a0b44d453f
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-060
     printedReference: Asset 19, 24, 56; Rig 88, 104
     relatedSourcePanels:
@@ -322,10 +322,10 @@ panels:
     heading: Ground Leapleaf collection
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: c4705dc23cb9a0219d4e118519342534a7922083efb81cd1eb3012dd6db21116
-    mediaSha256: b222389c477889213652487ce15d2bf1521fb900eeab7d3996eb273a42e33f60
+    mediaSha256: 3bd07ab1541cc1cc6760a53e1dc4d3189ac2249c14f8ccaf898cc71917845346
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-061
     printedReference: Asset 19, 24, 58; Rig 89, 104
     relatedSourcePanels:
@@ -417,10 +417,10 @@ panels:
     heading: Canopy Leapleaf collection
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: f05f8f7f00fba5da7bf35607cc0da16e1569d5f66d9aa69f2bb1b967e0134b21
-    mediaSha256: 9aceaf08735b77604885152de34eff8dfd1b850c7e612744442ced280efaf950
+    mediaSha256: 142c2b92a241ad6f1ee79f1de610080f58d139b7252ff16914ac35685b308529
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-062
     printedReference: Asset 19, 24, 58; Rig 89, 104
     relatedSourcePanels:
@@ -512,10 +512,10 @@ panels:
     heading: Enhanced jump preparation
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 29fe168a959e36c3038974b781d9b3a6624a4a298aa54da6685bf1d5696df60a
-    mediaSha256: fab4d1ad049d208ee9feaa6ee696d0b2c4ba1caa1bd3ed720b3b82f3012db0e9
+    mediaSha256: f8ff9d9f3c8d408903becfb8899e8ed55125030f43cafb4163036f6dd2aef37d
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-063
     printedReference: Asset 58; Rig 90, 103
     relatedSourcePanels:
@@ -605,10 +605,10 @@ panels:
     heading: Enhanced jump airborne movement
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 5bd7c6e67367bdfda4fe6792c965ecc01c3f4e7aaf81512006f9d2dd5425e549
-    mediaSha256: 1bc4d9164c60b1feb3476084ccc773d220001b436f75b8fb2c75b9617c383f46
+    mediaSha256: d18553fe073b9306f46164f73514a865301787b0ef796b80dbc4f30d0ce6b5b1
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-064
     printedReference: Asset 58; Rig 90, 103
     relatedSourcePanels:

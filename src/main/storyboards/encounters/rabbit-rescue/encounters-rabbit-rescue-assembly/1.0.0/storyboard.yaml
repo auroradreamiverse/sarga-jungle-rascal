@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 896
+    aspect_ratio: 1984:896
 groups:
 - id: source-asset-p067
   title: Rabbit rescue encounter assembly
@@ -121,10 +121,10 @@ panels:
     heading: Rabbit rescue encounter assembly
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: f1f58156171a18ecb8d64c8cc316583ec7c670bf29a5cd4af91f9e3d538b5b2c
-    mediaSha256: 5e5a91fd5abad5cefe205bc456240e2a455560fbb5fba85b8917c488dfb96643
+    mediaSha256: 943e127e787e31a82396635ba0a1ec8261b6c935396a544eff0046ba852af231
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 896
     designId: JR-ENC-02
     printedReference: PROPOSED OPENING STAGE
 - id: model-p115
@@ -214,10 +214,10 @@ panels:
     heading: Rabbit Rescue — cheetah opening
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: a664fb49a907b3dafa507230b8e997c957f01e4dc08c3fe68d0db7b91c37f941
-    mediaSha256: d20f68967cb074ee47d75842961f5b357b9b4769004a1174df69110fa081111a
+    mediaSha256: 7b5d8a2de5092aa9b46a665f80a715bf1d0d44b248da68315727ac495539b7c9
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-115
     printedReference: 'SOURCE: PDF 1, P. 67'
     relatedSourcePanels:

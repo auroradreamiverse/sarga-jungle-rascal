@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-integration-p127
   title: Asset loading, memory and resource management
@@ -114,10 +114,10 @@ panels:
     heading: Asset loading, memory and resource management
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 07d98a44336d840fe8f6001d50995278f13556da1ed907df88f34119b31598c4
-    mediaSha256: 584fc1cd18385bcb0dcc549a448269c2704562e96a176a6f9c09ca0282bb73d4
+    mediaSha256: 6904cc576250fea9e505cd623dbccdba0cc06fbcdb3c09c616241626ae7170ce
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-127
     printedReference: PA 10,18; P6 117–119,121–123
     externalLinks:

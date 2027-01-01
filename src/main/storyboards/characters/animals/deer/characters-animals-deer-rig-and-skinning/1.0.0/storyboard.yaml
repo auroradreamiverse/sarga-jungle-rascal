@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-rig-p066
   title: Complete deer skeleton
@@ -123,10 +123,10 @@ panels:
     heading: Complete deer skeleton
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 542b49b00ab4f4565e7863ba85282fff41efba0972589d8cd7d135f661351e3c
-    mediaSha256: 9890b7ce485addd45c8072d70caa199968a58eeee94737ac459f9377e6f6f560
+    mediaSha256: 8242b6d9c8fa4423e4735fa8486ed090aad4e2102570026dbf3526ecce761625
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-066
     printedReference: 'SOURCE: PDF 1, P. 42; PDF 2, PP. 42–43'
     relatedSourcePanels:
@@ -211,10 +211,10 @@ panels:
     heading: Spine, neck and pelvis rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 2d43c8f1c835d8a2b4e23fb0044dc5de6d06ef0728f97518e24b8a516be54b6c
-    mediaSha256: b698a3ecdca80730a2bdb6be865c7129eb309fc13b2150cae482b566c25674ff
+    mediaSha256: 710ad9770de2fb79bd29f5ac96af11cba0513283c75dc24783c0a7c05123444f
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-067
     printedReference: 'SOURCE: PDF 1, P. 42; PDF 2, PP. 42–43'
     relatedSourcePanels:
@@ -299,10 +299,10 @@ panels:
     heading: Leg and hoof rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: bd2f77f2065efb15bfc1e4d9fedb5d892f6ab71d88e1b28e3a9470c3c2c5c65a
-    mediaSha256: 085a378b754ec786f912c8ee7d0315cca929cefe7794e4910eaeea99681a9e55
+    mediaSha256: 5044f0f0ccad57f2e956b1102f9dc87193a8bf06a2dd2278221d1ef1513c1227
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-068
     printedReference: 'SOURCE: PDF 1, P. 42; PDF 2, PP. 42–43'
     relatedSourcePanels:
@@ -387,10 +387,10 @@ panels:
     heading: Head, ears, antlers and tail rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: f8b47beb1273f57ba7c0c23578648c07536b6db49fb95ea007d52c13c038b709
-    mediaSha256: 9fea489213238b9bb8edf8c95c47ea85f133d677f59c9234f859bfdd30a33645
+    mediaSha256: 9c00de933e5ed69a613484640c5ae68f0f333e3660add4a110b8ae9cbaca01ff
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-069
     printedReference: 'SOURCE: PDF 1, P. 42; PDF 2, PP. 42–43'
     relatedSourcePanels:
@@ -478,10 +478,10 @@ panels:
     heading: Skinning and deformation (Deer)
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 4b20936c6e8e133312f90a0eb8d6b2460461c38ad1df720ac343602741ceafae
-    mediaSha256: 7647752e5186107f003d66609c5648e349903b5027837f8b438c07706eebaa1e
+    mediaSha256: 2eae6a294522565175ceb2970c6427de5e6e0a7933bf23c122f042b46fa0a556
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-070
     printedReference: 'SOURCE: PDF 1, P. 42; PDF 2, PP. 42–43'
     relatedSourcePanels:

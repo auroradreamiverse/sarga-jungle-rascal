@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-model-p001
   title: Blender project template
@@ -127,10 +127,10 @@ panels:
     heading: Blender project template
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 7e12b21396459b41ca413b8be46c0034cbbe3d580b75c1be96326639fb674713
-    mediaSha256: 6c05348eb7271315ab1c5c78c7ba36118957d2bc3e00acf3f0d9295ce6b52874
+    mediaSha256: 0bde0455d840621d9e3c6766cb0762d3cdf5a695e584514a832c75ddcd651548
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-001
     printedReference: 'SOURCE: PDF 1, PP. 1–2, 4'
     relatedSourcePanels:
@@ -221,10 +221,10 @@ panels:
     heading: Asset organization and naming
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: c106dce9c30b7507ade31216ec247c5ffba5a7ab7ed29e3a9b29e5cbc734abf9
-    mediaSha256: 5a440af593a256a81fd147e8834f2987469aba8c3c498694109eafe04b03f3a5
+    mediaSha256: 2599c2598b46f0ecc250a57453fd98b3d665403f8c1c9a27662f737f8986bab3
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-002
     printedReference: 'SOURCE: PDF 1, PP. 3, 27, 73'
     relatedSourcePanels:
@@ -320,10 +320,10 @@ panels:
     heading: Reference setup and calibration
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: d088373a66f5bb0827c9f8d9492449a49c5610ed40e0d98c086f40ff14702758
-    mediaSha256: 4060f2e1a9132513d3fb646f20c8175d9fb6d8912d5dc288409238107e1a693a
+    mediaSha256: e4ecaaef7bae4dad1aa4ce9ee5b3a6ac6b258dcf57cae9a9bb39bf31406f4deb
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-003
     printedReference: 'SOURCE: PDF 1, PP. 1–2, 29–30'
     relatedSourcePanels:
@@ -407,10 +407,10 @@ panels:
     heading: Modeling and topology standards
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 9c70bb10659311892f6a0cdc2313d7b908b31ed71088186e7e106566005a67c7
-    mediaSha256: c819f92062b77ad88bf30fa6eab4a4a0d0620b91f402f9e9b75a8aa649eef8e5
+    mediaSha256: 8ef1b3e418d1aa58a2d7eb11b197546f7b9f6dc1682ebddf9234d81f1e1ef941
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-004
     printedReference: 'SOURCE: PDF 1, PP. 2, 4, 73'
     relatedSourcePanels:
@@ -506,10 +506,10 @@ panels:
     heading: Measurement and clearance fixtures
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: e3d2f82eaf4e9c10d80fe1f9bdfc043b1f16db98bd929cfb6985a991a62f9ee9
-    mediaSha256: 2dc44cddd5ece9023f8d281690c358143f2baaac90726463f24fe48bf3edad76
+    mediaSha256: 733e08819433dbac5b4ee570e17096d2b75d35fa432f97b9354fe59151a0c7a7
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-005
     printedReference: 'SOURCE: PDF 1, PP. 2, 4, 36, 73'
     relatedSourcePanels:

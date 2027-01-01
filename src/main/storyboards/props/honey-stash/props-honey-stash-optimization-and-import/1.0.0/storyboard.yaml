@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p098
   title: Honeycomb and honey stash
@@ -119,10 +119,10 @@ panels:
     heading: Honeycomb and honey stash
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 4217c45c969cbb15739d1cc30580e1d06f0ec1cd182d21f88d317bbf6523e79d
-    mediaSha256: 1a0b332678ad8db6590c56b3d1de28c987fc08eae89f4b4bef782971c0aea355
+    mediaSha256: aa550c50c59baa8b9ed7d2b4fed25a4ceb392e9d9c06b4975cff7cdd58c86870
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-098
     printedReference: P1 64,68; P2 93–94; P3 93–94
     relatedSourcePanels:
@@ -217,10 +217,10 @@ panels:
     heading: Honeycomb and honey stash
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: dedb04d2a29a92acfe1bae32c3f80baa8ff22255324019d6321b1f3b520634db
-    mediaSha256: 104f9f875b88c53a7cdc7b26156eb224c2e3c5a82a74dc4ae365b2f8aa4380e1
+    mediaSha256: 58ef7b56acbe36eaf8c902fbbc2fa6cffd6717667134966ab8aa9a2fedb20d60
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-102
     printedReference: P1 64,68; P2 93–94; P3 93–94; P6 98
     externalLinks:

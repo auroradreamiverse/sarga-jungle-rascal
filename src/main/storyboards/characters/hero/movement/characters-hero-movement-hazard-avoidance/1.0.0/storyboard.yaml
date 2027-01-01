@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p034
   title: Fallen trunk jump
@@ -128,10 +128,10 @@ panels:
     heading: Fallen trunk jump
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: bd147c4761115c2e9f516284df0b09360050dee1e26cea146f19519ade68ee32
-    mediaSha256: fd1a0d2a1d99ff11b6fd4de984a5dfd93dae6e2cc05298cd17c54e7c47c1597a
+    mediaSha256: 7dfd13f69a5b96f7bbd73037bdcb8c0866711c7fe7dcb067647712aea904834a
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-034
     printedReference: Asset 15; Rig 91; Concept 7
     relatedSourcePanels:
@@ -221,10 +221,10 @@ panels:
     heading: Low branch slide
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 7859ec5e2195859728996deaf9f2e29c95d003f77c44a6ad02e323141b3b77d7
-    mediaSha256: f17d634800dfeb24d638239071a9be1aa40d09580ae217736e51db01f60f5d91
+    mediaSha256: 9f7773af5900dd8722fbe7e204b514e40312cd2b6db92744d47ee7864f356f0f
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-035
     printedReference: Asset 16; Rig 91; Concept 8
     relatedSourcePanels:
@@ -314,10 +314,10 @@ panels:
     heading: Low branch roll
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: dc69b7282820dd41b7f68a4cfe0b1ec5b191d13279e2c382e5a7502f518042b9
-    mediaSha256: b52b57a716e0d9715d383f9b76c1874b38fb23709e3ced44e0bd66e9bc7056d7
+    mediaSha256: e8ba8ba67e6fbc22ce93d755164023ce854a63c8f87ff2fc1dd722805609c2db
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-036
     printedReference: Asset 16; Rig 91; Concept 8
     relatedSourcePanels:
@@ -409,10 +409,10 @@ panels:
     heading: Blocked-path avoidance
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: ccb0ed1b9fc05dfcda0b3e6cb44cda43d6af1a79af1595ee843d028f1359e0aa
-    mediaSha256: 6b2db634deb8e1025310722f25bb16ccf627e1acdd0b99e478228e0fb1c28d84
+    mediaSha256: f050882e854d38ecd7275379fb3d9339cd762770c832bb213662deb0cad505f7
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-037
     printedReference: Asset 14; Arch 9, 14; Rig 91
     relatedSourcePanels:
@@ -505,10 +505,10 @@ panels:
     heading: Moving animal avoidance
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 3cc065ec5f315d86d268e139d9fc8b169f757e5a968ff2ef35160d57b0f174d8
-    mediaSha256: 725685ba98171906c1cec3477a7711a09949691d9f35a9b59bdc02607459f54d
+    mediaSha256: 71e6526280afc6f8d8e85df3d873d27820974fe3950b380dce5be5079719fcbc
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-038
     printedReference: Concept 10; Asset 17–18; Rig 61–70
     relatedSourcePanels:

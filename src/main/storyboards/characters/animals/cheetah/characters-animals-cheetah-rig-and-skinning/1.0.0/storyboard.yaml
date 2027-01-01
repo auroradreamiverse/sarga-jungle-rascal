@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-rig-p040
   title: Complete cheetah skeleton
@@ -123,10 +123,10 @@ panels:
     heading: Complete cheetah skeleton
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 900141950d78767c213217bbb0a6613d20b1e2f744cadd307cab13737add5fc5
-    mediaSha256: 3f82904a01b12f4095fdad53d982f8100b95c2946b2ead56eecb7efd98c42cad
+    mediaSha256: cd1d3776b3a928e759cc25cf9511f5004ad4a3aa69e120779ad25b4aedc91218
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-040
     printedReference: 'SOURCE: PDF 1, P. 37; PDF 2, PP. 32–33'
     relatedSourcePanels:
@@ -211,10 +211,10 @@ panels:
     heading: Spine, chest and pelvis rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: bab502270fcd35d5e9eaf4018a101ef4dbed8ad70eafc1a198a8c0a3a96fb690
-    mediaSha256: fe2800c492885b29dd1c8c146b251067abf967dd702d08496f46ac7b306e1037
+    mediaSha256: bda2e0b6163bed6b31f5721630223e920e87e0d2aab63c4dd4eb07f639d17724
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-041
     printedReference: 'SOURCE: PDF 1, P. 37; PDF 2, PP. 32–33'
     relatedSourcePanels:
@@ -299,10 +299,10 @@ panels:
     heading: Foreleg and hind-leg rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 8e66b81477120e58ff29153acc3af19d04ca243d71e7fb9932eb91a3ec600b8b
-    mediaSha256: ce3864866d9182f20803043fa1f1eec581de5d2d5bc3e3968ffe13e2e37aa804
+    mediaSha256: ffb04c38bbf70bb21b556b2f1cb68590f9d771870969dc8549429db048f2aba0
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-042
     printedReference: 'SOURCE: PDF 1, P. 37; PDF 2, PP. 32–33'
     relatedSourcePanels:
@@ -387,10 +387,10 @@ panels:
     heading: Head, ears, jaw and tail rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: ba3d6c3fa846b38fd0836ac5362a08156765618faa77b2c464c1eb8ccb84db0f
-    mediaSha256: c2ccdfcd4410bf64974425975aaaa9c2e03584e90fb3cc3d823041734492e93c
+    mediaSha256: a28f4c85649ca4c1af70ef7c9973b0480385b24650195f4f604dcd5874cd965e
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-043
     printedReference: 'SOURCE: PDF 1, P. 37; PDF 2, PP. 32–33'
     relatedSourcePanels:
@@ -478,10 +478,10 @@ panels:
     heading: Skinning and deformation (Cheetah)
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: da4985b4baa63bfa9577b23ae5e070edb8a93dd681769a29672fa2e6697a6d4c
-    mediaSha256: 63e2b3e3ed5aab1267bdca7e6f34706fc88fe76d7a9a97e6666f80fbfb11c7e1
+    mediaSha256: cf3dba2dd56e593b4c40013687466a81b84b8d53cd7071a627eed532c2ea95bd
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-044
     printedReference: 'SOURCE: PDF 1, P. 37; PDF 2, PP. 32–33'
     relatedSourcePanels:

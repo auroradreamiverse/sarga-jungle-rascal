@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-rig-p007
   title: IK and FK architecture
@@ -119,10 +119,10 @@ panels:
     heading: IK and FK architecture
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 5d65ae6c5343c3e8d6bba9a261ef1b542f6a220ee95397616f9a73a6bb554e5b
-    mediaSha256: 2d56a68b5cc9b84469cf321bcf386eadc4d7ca0c3a14f9aaf1564d3d05fa6f76
+    mediaSha256: ed3d35ac3c27ae4d94c2d77446dc7c0ef687123987629ef1a8c8b6221e9ae943
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-007
     printedReference: 'SOURCE: PDF 1, PP. 2, 29–44; PDF 2, PP. 1–5'
     relatedSourcePanels:
@@ -229,10 +229,10 @@ panels:
     heading: Skinning and weight painting
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 4512c3993b5c424da16ecf37b87687440d2aa415f6264861e6cf4e4e9bd3a8c4
-    mediaSha256: 4874d79d11b235dc5deea2282bf609a6fcb14e3659634274dcf55b3d7a2d5861
+    mediaSha256: 24b5a5334513cb4fb032e97ee14225b1445b248a37ea056ebda58505e922de93
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-008
     printedReference: 'SOURCE: PDF 1, PP. 2, 29–44; PDF 2, PP. 1–5'
     relatedSourcePanels:
@@ -340,10 +340,10 @@ panels:
     heading: Attachment and socket standards
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 8e5b3efe642ec91444c7357739f89985f28f0c786e8ed80b073c8ad7f1bc3d31
-    mediaSha256: 35d65442d2c9c26d9e5b58b1569be8bd220d162618f6538a87b325d07feb5dc8
+    mediaSha256: a9ae06f13c410431c8b6a68965fe2fa0f5ee1145fec06ff603efe460273763c8
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-009
     printedReference: 'SOURCE: PDF 1, PP. 27, 63–70; PDF 2, PP. 91–96'
     relatedSourcePanels:

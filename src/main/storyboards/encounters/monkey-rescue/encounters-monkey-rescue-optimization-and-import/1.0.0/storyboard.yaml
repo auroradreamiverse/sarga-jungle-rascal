@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p103
   title: Monkey Rescue - complete assembly
@@ -117,10 +117,10 @@ panels:
     heading: Monkey Rescue - complete assembly
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: b6175f2064c3e2fb1ac27bab8d5cf38d80ecfee55b5ec4377b9787c9078e5de5
-    mediaSha256: 5f303eebc8a5939cc22c8331d9b2997040364ad07ae875e6284d427eea070bdc
+    mediaSha256: de22c04bf6ea77028adc7673159b8708a6a1df80a43b72e22c58b0f09c1ae3e4
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-103
     printedReference: P1 69; P2 117; P3 125; P4 100; P5 78–79,120–122
     relatedSourcePanels:
@@ -218,10 +218,10 @@ panels:
     heading: Monkey Rescue - complete Unreal assembly
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 48d58db5e375d7c8ab2b9ec767eed2c6926f8c9fefceb89973301db5a3161f84
-    mediaSha256: 8d20f17173259f63a58737a052e12a127860fc8daecc3e990de9679cd9db92d4
+    mediaSha256: 6a333891384e0d1e04eb22635b7daf82526fe98acc8de97df3ad8731e05cbe1e
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-107
     printedReference: P1 69; P2 117; P3 125; P4 100; P5 78–79,120–122; P6 103
     externalLinks:

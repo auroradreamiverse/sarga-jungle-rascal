@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-rig-p076
   title: Complete baby monkey skeleton
@@ -127,10 +127,10 @@ panels:
     heading: Complete baby monkey skeleton
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: b708294ed422337ea58a09a48aa62ecc2df4d025fe4bbb50247e351c412b24ac
-    mediaSha256: dbbfafa347ab258e9615b71069dd2eefb5339c01c8f45aecbe41bec09f6d4d68
+    mediaSha256: 96fff0f7905af7858ca129d2d903afedb04ba83d7b8679853781c830ce6ab339
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-076
     printedReference: 'SOURCE: PDF 1, P. 44; PDF 2, PP. 46–47'
     relatedSourcePanels:
@@ -215,10 +215,10 @@ panels:
     heading: Spine, arms and legs rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 86826999c8e3f55415aece163b72ac7e78d9f18a11342a89dfb90ed4473e55ea
-    mediaSha256: ef6974b2b3eb9ab66d84155822e985d1fbb177c9691055752971ba623294ed3d
+    mediaSha256: 92471fee52edd71d2f56d1aad684436df0f8cbecb6a5c3d43dab613786d53c5b
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-077
     printedReference: 'SOURCE: PDF 1, P. 44; PDF 2, PP. 46–47'
     relatedSourcePanels:
@@ -303,10 +303,10 @@ panels:
     heading: Hand, finger, foot and toe rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: e1f96845a3cceda14d4e72bb61332f808e1571a91c45fe90df3929cc81ab9a9e
-    mediaSha256: 9707ac084f1f6d327781f2b3811f38a4905eff66143ce1cb35ca41ad115196ef
+    mediaSha256: cad3ecb150c9ef3ec1f3ce602e11c0913a06367cf679361b918fe6a455d579c2
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-078
     printedReference: 'SOURCE: PDF 1, P. 44; PDF 2, PP. 46–47'
     relatedSourcePanels:
@@ -391,10 +391,10 @@ panels:
     heading: Head and facial rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 06a519914fec13ac7c62839ca45d9aa496b25c4657e64d24571ed25a2f1ef629
-    mediaSha256: 29c0f57d8c8d6e290cf033be97dca8115928b348eff851a9913f029c51c24722
+    mediaSha256: c79e312b6bf2228ca7b1df2d3c9f9fb7f5f6edfda7c31518577b22e8fe766cb4
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-079
     printedReference: 'SOURCE: PDF 1, P. 44; PDF 2, PP. 46–47'
     relatedSourcePanels:
@@ -479,10 +479,10 @@ panels:
     heading: Flexible tail rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: ed29b3cc3ce2c5405813fd3589e825848ddc424fdfa2bbbdad32e197370a8f22
-    mediaSha256: 612fecd5e1266b5677ff88c466b29ea962daf57a2cff047e6af388e21e6deac2
+    mediaSha256: 0d6eab6ecedbc0c44066c9355238b58cf249f8921baffa3d2e4703dc66121eb8
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-080
     printedReference: 'SOURCE: PDF 1, P. 44; PDF 2, PP. 46–47'
     relatedSourcePanels:
@@ -570,10 +570,10 @@ panels:
     heading: Skinning and perch validation
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 3a7f76feec3e897cf9316e98f97bca5d8bd435370b3f5bd9131cac48c9186e40
-    mediaSha256: d781da24d201210b5abf56a16ba08d971cc5c4df55abca7f98fcc801b5d380f4
+    mediaSha256: 26b4c215423bc97552d6ad66b27c97b058fb3d2754b8ad0908edaaa482e156d8
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-081
     printedReference: 'SOURCE: PDF 1, P. 44; PDF 2, PP. 46–47'
     relatedSourcePanels:

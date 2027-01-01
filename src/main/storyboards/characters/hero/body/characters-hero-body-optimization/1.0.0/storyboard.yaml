@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p014
   title: Body mesh optimization
@@ -115,10 +115,10 @@ panels:
     heading: Body mesh optimization
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 31e3ca59c064603d542ff3f5c4357f133a981805de250d498584080666bd6a88
-    mediaSha256: 0a289dc9e90b6bf4d105aee97c24afb60f3b8e76a708865e11ec4113b6c5e84b
+    mediaSha256: a482fc1ef948d4a1ea6979254f7a5d8ec155c44aae75af8ca0213077f0921ac5
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-014
     printedReference: P1 30; P2 16–19; P3 18; P4 12–24, 29
     relatedSourcePanels:

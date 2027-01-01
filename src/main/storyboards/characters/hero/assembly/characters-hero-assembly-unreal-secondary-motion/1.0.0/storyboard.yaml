@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-integration-p119
   title: Facial, clothing and secondary movement integration
@@ -114,10 +114,10 @@ panels:
     heading: Facial, clothing and secondary movement integration
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 9d2b9fbfebf8101f8a5f1159c0fb7c85956b0668ddb45e3077f84e11e5fd7f34
-    mediaSha256: 9fa48b988ff41aa0aba01b85f6f8cf4a6a306fd0ab7e95549e52bd4b9e3e09ae
+    mediaSha256: 5a8162cbc72d2d1efb4a0345d542a1e2ef95abfa3f67a14760a8c886f513ed36
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-119
     printedReference: P1 29–35; P4 25–33; P5 66–71,118,122,126–128; P6 115
     externalLinks:

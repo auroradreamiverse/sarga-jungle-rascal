@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-material-p044
   title: Rabbit body fur
@@ -114,10 +114,10 @@ panels:
     heading: Rabbit body fur
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: e67cf1361f06280914a757435a54099bb3f6638f38be0162d21128723639c756
-    mediaSha256: 7c62fcc4ab8808fc20bdbbf0e9b0f859e040dffc89b04dacaca296338ae78768
+    mediaSha256: cc73343ec0bddb2d1050d6c733f55d6a3506bcb81018b8e9b2244ed6f0051604
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-044
     printedReference: 'SOURCE: PDF 1, P. 43; PDF 2, P. 44'
     relatedSourcePanels:
@@ -204,10 +204,10 @@ panels:
     heading: Rabbit facial details
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: c8e1a8266b1ede5436d08c35b903ce66fbe7e2d0a3a61a58949d136ad368276e
-    mediaSha256: 77eb539ba98cb281a60b1d9e18a0a7d58422327688ff502b8c3622e878defcf0
+    mediaSha256: cbc0584b6ac7a3d54b8c88739ba9070206e9cde5260f2284c296f8b7f0e2e0b1
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-045
     printedReference: 'SOURCE: PDF 1, P. 43; PDF 2, P. 45'
     relatedSourcePanels:

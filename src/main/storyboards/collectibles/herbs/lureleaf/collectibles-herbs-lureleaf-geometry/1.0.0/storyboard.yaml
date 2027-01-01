@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-asset-p059
   title: Lureleaf — fruit attraction
@@ -109,10 +109,10 @@ panels:
     heading: Lureleaf — fruit attraction
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: a2cb487d87d9ba10a29ae8973662e8305f32c8529f3987bc46cdb62ab31245bd
-    mediaSha256: 33381b20d45c4dd922c29c8df57f8dfad4e1edddd42e9c23613b73da5cd185d0
+    mediaSha256: 4f1b4ee606b26be700bae53dc4e715a7065f8af082db4db284ac936489fd7792
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-COL-HRB-H02
     printedReference: CANDIDATE • EFFECT NOT APPROVED
 - id: model-p087
@@ -200,10 +200,10 @@ panels:
     heading: Lureleaf candidate herb geometry
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 14f21a4eac7546676afd4a91f4a002aac54d464329d443e79b4e90208baf7539
-    mediaSha256: 0fabcca824c988e591f192a15b25e79a6f024a64d8f37635ffdf14c516315e52
+    mediaSha256: 4a97c3007e395b75404ec431d815b5de19e7bc8b9f5c8888a0fe2028a50c76b3
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-087
     printedReference: 'SOURCE: PDF 1, P. 59'
     relatedSourcePanels:

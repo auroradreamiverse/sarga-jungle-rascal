@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-integration-p001
   title: Master Blender-to-Unreal asset pipeline
@@ -134,10 +134,10 @@ panels:
     heading: Master Blender-to-Unreal asset pipeline
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 2f8050d42e463381bf9792a53b1e82ef9a201c52711b0f38355f2478e11b9ab4
-    mediaSha256: aed1a51620d6c91bcdccb134ca9ecc5dcfbe2231cd4c70592027ce3d5240dc22
+    mediaSha256: f1a25522500b1d86941c07ae1212d02c159da73a330f95a82ae4ecd4007cc98f
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-001
     printedReference: P1 73; P2 122; P3 135; P4 108; P5 144; P6 125
     externalLinks:
@@ -235,10 +235,10 @@ panels:
     heading: Blender project and collection structure
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 94a6d70b568461f6b4ef8780263c52f95a2b4239fb2abb99a4e1ae8256b28aab
-    mediaSha256: 2b0b76fef0b6dcdac05bfaab0dd0a33e0fc077caa0e5154e28e3c321e8d5912f
+    mediaSha256: a1afe45a70ff0911e124626268d31bbb6b246b26934f2625a4d7146331558f1b
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-002
     printedReference: P2 1–4,122; P4 1–9; P6 1,124
     externalLinks:
@@ -344,10 +344,10 @@ panels:
     heading: Unreal Engine content folder structure
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 55aa84eab8db80fca655f4babc86eaf296122dceddcc8c9c5210395e5a204f4a
-    mediaSha256: d5cfdcdc7918e0367188c9b546c58a3e2e389edd206e1b022e2ae898e3c18e24
+    mediaSha256: a66ff3f2edee8817476091572927383e0b45b9b3bcdb143a8f6ecf36063e336b
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-003
     printedReference: P6 124–125; PA 5,10
     relatedSourcePanels:
@@ -437,10 +437,10 @@ panels:
     heading: Asset naming conventions and identifiers
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 6962a527889d3f1a63b0e29faac53db3f17cdcd3121ebf4810b689ce5828c93f
-    mediaSha256: a9e6eee3fee23ee48e9755838a50df6829fd00deb13e6f133a97f1dafb638a7e
+    mediaSha256: e19b408931c128a305abecb76886013862c7404bddc9a3a8d5ea653fee677bb7
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-004
     printedReference: P1 73; P2 122; P3 133; P4 105; P5 2,142; P6 124
     externalLinks:
@@ -539,10 +539,10 @@ panels:
     heading: Measurement units, scale and coordinate conversion
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 346822dd79bf40c272f710218e272a2c37db89999ca720fe03cc87f6f03f5d00
-    mediaSha256: 5f8b185e69f716019a20a9c073b8c9e4161160e0592dc0be776286d1b1a93ee2
+    mediaSha256: e0eb2bc06590dcb1ca1a4bcca5ab539aeb876a9a6c21737e335590cf6af206f4
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-005
     printedReference: P1 4–5; P2 2; P4 2; P5 4
     externalLinks:
@@ -637,10 +637,10 @@ panels:
     heading: Object origins, pivots and transformations
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 912ee282e55f53c92394c7fa6cfa636b7f3536642ebfb143dc8757aaca990519
-    mediaSha256: 35573cb2e565453880f3c81f9e3930a240083e2b38262e635faf827de313b6df
+    mediaSha256: abf6a524e40c6827bb48cbc6f22a962fdd1b7ed642885ec12882f50afe8be836
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-006
     printedReference: P1 4,27–28,63–65; P2 2–5; P6 95–96
     externalLinks:

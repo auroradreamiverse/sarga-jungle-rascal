@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-asset-p049
   title: Natural climbing vines
@@ -118,10 +118,10 @@ panels:
     heading: Natural climbing vines
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 86c8c9d5a77053d00730036a86088222e4a04f8d9b1bf7cccc515fb6559dff63
-    mediaSha256: 63ba7fb367323100b0a60ca33539727115b3109fbc0a8fd7fda2338c24219569
+    mediaSha256: 71327700993fce4cdf6b338d18e78080a59e9addc96758a28d46e79b8aaca567
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-ENV-VIN
     printedReference: PROPOSED VINE STANDARD
 - id: model-p066
@@ -211,10 +211,10 @@ panels:
     heading: Graspable climbing vine stock
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 56cafb201b078ddad42c60f73444751d99afd4307aa9d4ceb480d853cd131909
-    mediaSha256: 027380502022a75549e58c4f26744b120c767bedd20f8be291906e5f5b71c5d8
+    mediaSha256: fc2cb0100ef5909b2191b50ca51f118a817473adc76739739b4e3a0e921cf97b
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-066
     printedReference: 'SOURCE: PDF 1, P. 49'
     relatedSourcePanels:
@@ -304,10 +304,10 @@ panels:
     heading: Support tree vine wrap
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 6eb9ac2f798aafd4f6199e4f778eb3302850d540743a0d0d9d67a634a7505e67
-    mediaSha256: 985ec6b01131435b389f71276394ff475a2fcfa864f3ee7c9b8a209b77b10c01
+    mediaSha256: a38efa6773db847dad11d26959b4d35dab9e47e573354a898306847a8daa0fcb
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-067
     printedReference: 'SOURCE: PDF 1, P. 49'
     relatedSourcePanels:
@@ -396,10 +396,10 @@ panels:
     heading: Decorative vine side shoot
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: a89b68f384c1a78a9d0df3ace3120130eb316a58097d9f961905e8efb9d24d03
-    mediaSha256: b573f82d386f06ec1782536e3a85560be112da6e5be97416fa57751bf6ba23b6
+    mediaSha256: 45ef4c7790229e58ab35509462695b8622708a6cec04ecbc1cf6dc409700490e
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-068
     printedReference: 'SOURCE: PDF 1, P. 49'
     relatedSourcePanels:

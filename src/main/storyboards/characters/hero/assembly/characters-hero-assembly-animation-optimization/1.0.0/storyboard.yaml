@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p115
   title: Facial, clothing and secondary movement optimization
@@ -113,10 +113,10 @@ panels:
     heading: Facial, clothing and secondary movement optimization
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 0fe72659a0202c12afad388f369936396f7db4dc3f3dc3d08368c5eedbe3b4d2
-    mediaSha256: 5db644c64ef78baed1402459dcf65465860833fd3ba01ab36373597661a7ac08
+    mediaSha256: fc08a993fa5a82bd643ea9fc6b42d37f2851971c1646ca05fa9757c087c46194
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-115
     printedReference: P1 29–35; P4 25–33; P5 66–71,118,122,126–128
     relatedSourcePanels:

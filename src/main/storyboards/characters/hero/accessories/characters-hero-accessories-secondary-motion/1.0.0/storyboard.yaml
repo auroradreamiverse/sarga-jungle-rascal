@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p070
   title: Leather shoulder strap movement
@@ -116,10 +116,10 @@ panels:
     heading: Leather shoulder strap movement
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 1f4f640b93f48817b89f0069fb6615c0c3af47842b9893fe55ffe059618ce624
-    mediaSha256: 8e2bcc28c3b5ccfcc6c92cce6530ba4159f034496ebe9079a984a65cd3c01c42
+    mediaSha256: 225d46a2bffca7d49b3cb93d4a773ef39946df5283ae1b8afbe17c4cdbdcefde
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-070
     printedReference: Asset 34; Rig 32
     relatedSourcePanels:
@@ -208,10 +208,10 @@ panels:
     heading: Leather satchel animation
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 2b9304fa08be1f9683b91a649d57d27a057957398addf116834b55fb18c30196
-    mediaSha256: a1fc1a8e4131d4f4edda501f63cf0cf6b0097f2c65c0aa75a09938318a035006
+    mediaSha256: 46cc0acfec37afef8f8468bb67a56cb10ecec08a26436d2db010d3ef62b94b43
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-071
     printedReference: Asset 34; Rig 33
     relatedSourcePanels:

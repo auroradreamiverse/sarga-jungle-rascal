@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-rig-p097
   title: Egg Snatch — Ostrich
@@ -111,10 +111,10 @@ panels:
     heading: Egg Snatch — Ostrich
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 30e21bbdb8a6388ada892c223ea8e307a0609c9dce79cff2b3283b228bbb312e
-    mediaSha256: 61de2e2d5adb4db8bc4454d7e822a39a9d7cd3b55919d1cf9598eafb69c7f90b
+    mediaSha256: 60f603fcb69535a192d42bc3800ed52755190a2e9c0f902ad6ef3cca6384142f
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-097
     printedReference: 'SOURCE: PDF 1, P. 66; PDF 2, opening assets'
     relatedSourcePanels:

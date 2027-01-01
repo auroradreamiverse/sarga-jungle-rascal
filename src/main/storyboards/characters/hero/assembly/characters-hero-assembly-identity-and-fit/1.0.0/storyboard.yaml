@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-asset-p029
   title: Main character reference sheet
@@ -90,10 +90,10 @@ panels:
     heading: Main character reference sheet
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 5d892662daa7a49a8a7a082b0128e915e253f20918d222437b718c02f950bb8a
-    mediaSha256: 73d75cdb9987844304027273dae67433a006d360f8504ac53ad7a4ba126df4f2
+    mediaSha256: 45371113cf0efd4056e5954d31f23b09b1faa94da99ea48573ce990f63b03661
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-CHR-HERO-01
     printedReference: PROPOSED MASTER TURNAROUND
 - id: model-p029
@@ -181,10 +181,10 @@ panels:
     heading: Complete hero modeling assembly
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: f144b0c89a4e40142dd7032615fad33aae76b95b319c24e5f1acd75f55d42e50
-    mediaSha256: dad3322b7e0fb88eb10d2a5718a8f12e2df672648ba9ce2c34ea45bec4ab609b
+    mediaSha256: b480d97378c925285490d3f39528a0c1d9b59dfe735d1d67a0765e500aa0b981
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-029
     printedReference: 'SOURCE: PDF 1, PP. 2, 29–35'
     relatedSourcePanels:

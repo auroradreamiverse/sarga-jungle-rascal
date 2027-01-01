@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p042
   title: Large jungle trees
@@ -135,10 +135,10 @@ panels:
     heading: Large jungle trees
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 8cafe6599fbc9688127bb3df07510ade87a00a8f94b6be216dc94841b432bb1f
-    mediaSha256: 000d870fdb2e223a169b18f72033605e4216baf92963c9e0c774577e6ba49040
+    mediaSha256: e0f6829983cc377568b44e0cacfec2c9f64d44e7bad14bc7e9f8f0f656fb9050
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-042
     printedReference: P1 45; P2 56–58; P3 57–59
     relatedSourcePanels:
@@ -235,10 +235,10 @@ panels:
     heading: Medium and small jungle trees
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: f3ec41ba41b7d2de3fc69136787cf300ef73ec4b6d469905c7b3ca5c9fbf692f
-    mediaSha256: b000610003715232600e56892b094220bef177848364bd9c338ca7a14aaeaa52
+    mediaSha256: c058c8ff50bb7b44c56d871b9d0a5ba15fc38bc9f790ed3b558ae2114dd3006e
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-043
     printedReference: P1 46; P2 59–61; P3 60–62
     relatedSourcePanels:
@@ -335,10 +335,10 @@ panels:
     heading: Tree roots and exposed roots
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: a1eec28c3c5ceec377aeb849eb05ea1f78157041a46b35f9f01411e121092dbb
-    mediaSha256: 355e54c18ef472614b72ed2a1dd52160a1f0e682c409b546ed5c47c8bc173586
+    mediaSha256: 3a96ee8273d9df664ac3e37b826bdbbd5596205633f2c3fc89e2755321c13d9b
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-044
     printedReference: P1 47; P2 52–55; P3 54–56
     relatedSourcePanels:
@@ -436,10 +436,10 @@ panels:
     heading: Large jungle trees
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: fbab9075511911b31fbc09a5b13fa4334e7e1b863fb08b4b647525acb429db79
-    mediaSha256: 9019e6469be88535eac0a6a7bd1a6cd59e7852713bc0c25400d8a26a814cec60
+    mediaSha256: 20f759b055c0b3aef22c35b72b65a770b5b7c85b6b6f409c23fb370810a62162
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-046
     printedReference: P1 45; P2 56–58; P3 57–59; P6 42
     externalLinks:
@@ -539,10 +539,10 @@ panels:
     heading: Medium and small jungle trees
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 42be3ac627da09ea8f518f819867041d79b05037192d2438e6545bbb310d1d21
-    mediaSha256: 6cf99151603655eb232c460e4439f884f0468be57edc101aa2dafe504ac30b18
+    mediaSha256: 09bd237209d252af494060203045565fceadcdf0dc7bc21e63601731b8ac2f54
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-047
     printedReference: P1 46; P2 59–61; P3 60–62; P6 43
     externalLinks:
@@ -642,10 +642,10 @@ panels:
     heading: Tree roots and exposed roots
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: fe83338277616104890257794ef4d7324408c14f8f23635263a99a185d4788d8
-    mediaSha256: b3a4d5d08172260ef229a7142aa9c9048432f046b13eb23feb7c2067ef4a81c3
+    mediaSha256: dcb4e73adce4bfa8372cdf19d8b28874693407e878960094b8622a09ad51dd7d
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-048
     printedReference: P1 47; P2 52–55; P3 54–56; P6 44
     externalLinks:

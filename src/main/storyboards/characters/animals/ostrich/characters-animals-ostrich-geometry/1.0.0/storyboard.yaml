@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 912
+    aspect_ratio: 1984:912
 groups:
 - id: source-asset-p036
   title: Ostrich design
@@ -97,10 +97,10 @@ panels:
     heading: Ostrich design
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: f7d203f30d85499cdd6c050489e9e60335fcaae72bc3c12d0a73ccd522fbb7dd
-    mediaSha256: 9397110196e4107fb9710da3a0ef400215719964da2ca1f8be72f56a312f3a41
+    mediaSha256: 9be818f11b5939dd1e3b7009aa0d8a988e692c9012296c4e39e4020b25a6c12c
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 912
     designId: JR-ANI-OST-01
     printedReference: PROPOSED ANIMAL STANDARD
 - id: model-p030
@@ -190,10 +190,10 @@ panels:
     heading: Ostrich body, neck and legs
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: d6961a45da17d5dfa62d9d3782047e0bb5c64a30f1c50282d111ec95a7d97eb4
-    mediaSha256: 564315ced172ad0edc0f004cf3197992d8ba8e9d5f262e812dac5d7a3ccfb593
+    mediaSha256: 90998db925fbfea1a2c7792bf31c211c4fda4fbfbd3cc0621540bf7bb93dd2da
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-030
     printedReference: 'SOURCE: PDF 1, P. 36'
     relatedSourcePanels:
@@ -283,10 +283,10 @@ panels:
     heading: Ostrich head, feathers and two-toed feet
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: b9220b3601dc856a6c647719555aab23551db43e563977d4293a129caa419f53
-    mediaSha256: 3bc89b152ab8030273a91e72837a1bdb431d97864924f7451266ddce8250d83f
+    mediaSha256: 265bb59203eec2e64d511533cdad3f996606ff66eda9e23f0e9c87f4719b787a
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-031
     printedReference: 'SOURCE: PDF 1, P. 36'
     relatedSourcePanels:

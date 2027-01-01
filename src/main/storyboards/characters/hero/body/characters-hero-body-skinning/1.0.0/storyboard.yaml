@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-rig-p029
   title: Body skinning
@@ -110,10 +110,10 @@ panels:
     heading: Body skinning
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 70b3b01997eb36c80a20fa0b08df0f9dfff22a9687ac90b8975dbd4d831af9b3
-    mediaSha256: 35bfabc21b225973d67877452b7c0b46fc8ed05c938da2f197d767e972993ad1
+    mediaSha256: 2ec2709789d2237c03622c51f12ccacdb23a57cc4eaa8bc914560d4c311ce5d7
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-029
     printedReference: 'SOURCE: PDF 1, P. 30; PDF 2, PP. 16–19'
     relatedSourcePanels:

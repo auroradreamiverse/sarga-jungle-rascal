@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-material-p023
   title: Olive wrapped shorts
@@ -118,10 +118,10 @@ panels:
     heading: Olive wrapped shorts
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: e0ffc6289a6f381b8b18912f39b01f835c8c8d6199fafafa62050366e92d6462
-    mediaSha256: c14a56489f6ee5be0a33c9f5fa5bb9e560498a733ca0eb55ed5393e1ae6fc943
+    mediaSha256: 1e61dddf2dfc3a9aec818f6fc37063b2836b5ef96243d11e593ce810b654824f
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-023
     printedReference: 'SOURCE: PDF 1, PP. 33, 35; PDF 2, P. 25'
     relatedSourcePanels:
@@ -209,10 +209,10 @@ panels:
     heading: Orange sash
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: a7519056ebaaf413f14a4646845c30fb381973bc2b0a3b47f2698c0c3058de47
-    mediaSha256: 9c5e8896efa56df230eeb67e31e327cdf23cfe155d1179da00d97c41c3afc053
+    mediaSha256: 3ead24c4817b87d247089de8ea0188dba4ff50ddec7cc8e65b2218e20ccd39be
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-024
     printedReference: 'SOURCE: PDF 1, PP. 34–35; PDF 2, P. 26'
     relatedSourcePanels:
@@ -304,10 +304,10 @@ panels:
     heading: Garment UV and stitching
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 36bb906641bfea79859a1bcb72ed11a6e77e690c02e757c166c02595840114c7
-    mediaSha256: abad9dffbc78b3e6c828b04657befc812a4f03d93837648e709e95bc51c62ca5
+    mediaSha256: 0b8c46580903ddf80aacdbd5953bbe227359ca39b8925ea452e8e9cf1952db56
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-028
     printedReference: 'SOURCE: PDF 1, PP. 33–35; PDF 2, PP. 25–28'
     relatedSourcePanels:

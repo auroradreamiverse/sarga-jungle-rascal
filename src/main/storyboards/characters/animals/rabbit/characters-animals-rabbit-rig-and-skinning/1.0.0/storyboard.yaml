@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-rig-p071
   title: Complete rabbit skeleton
@@ -123,10 +123,10 @@ panels:
     heading: Complete rabbit skeleton
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 882c33abd7723c4f228772e45cb32a9d0317edc073f359f9e2eadca4ef94896c
-    mediaSha256: b1e667c9b8661d5ca1ddf46a64307bb043922457d84921738b71e80e41163dab
+    mediaSha256: 1ab8f7fef913272bcefa9c2c9ff1533ef656542983fd246c270949e4919f6d67
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-071
     printedReference: 'SOURCE: PDF 1, P. 43; PDF 2, PP. 44–45'
     relatedSourcePanels:
@@ -211,10 +211,10 @@ panels:
     heading: Spine and limb rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: a51414e38cf54b637d6631898b9adaee504121f6c5d8b5416845a1e8d2f4c85f
-    mediaSha256: 4c8855e23efd1c239fc0b6358a99db9f11199c535303e20819c05fc73319aa99
+    mediaSha256: 60e315166428ea41bba5ed3542b84d4cb22a62e2240468a952556f01baf6ecb1
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-072
     printedReference: 'SOURCE: PDF 1, P. 43; PDF 2, PP. 44–45'
     relatedSourcePanels:
@@ -299,10 +299,10 @@ panels:
     heading: Head, eyes, ears and tail rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: d43f870556359ae533c339f54120ca6d8c99619ecb9478d6e3462cb3f0b156e4
-    mediaSha256: d281a2b9626c3da8398bcfc7220325b3de57776e4250d2db4539238adefbb482
+    mediaSha256: 70523d0a16d1d8dd931d9d42f6f38ad31e0ca9df0d927a7cfb1a47bcabad7261
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-073
     printedReference: 'SOURCE: PDF 1, P. 43; PDF 2, PP. 44–45'
     relatedSourcePanels:
@@ -391,10 +391,10 @@ panels:
     heading: Rescue carry attachment
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 1c7265b035f3c323e2a2764cca418cf8efdacfe1f662b09dcde31a562fdeaab9
-    mediaSha256: 5383fac4ba94651aec828cd3a51687ad77024017218fd415f688a1abb4a681d5
+    mediaSha256: 63127166e580378e953ca2cf48a469bcec352fbb33e4753c7edbebbba1429f26
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-074
     printedReference: 'SOURCE: PDF 1, P. 43; PDF 2, PP. 44–45'
     relatedSourcePanels:
@@ -482,10 +482,10 @@ panels:
     heading: Skinning and deformation (Rabbit)
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 6d6cc944088b56c5d7b7e6c045d40bff129476304d83773f4d4f706cf792458a
-    mediaSha256: c8814f0f335ab326ba840fdf28d745a48859e05e78b4a0884ff75f9872160dd5
+    mediaSha256: 7f26ec28821fce57536d56ec949fb13769ab9bec5e675c51a49e9ddb92d05e90
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-075
     printedReference: 'SOURCE: PDF 1, P. 43; PDF 2, PP. 44–45'
     relatedSourcePanels:

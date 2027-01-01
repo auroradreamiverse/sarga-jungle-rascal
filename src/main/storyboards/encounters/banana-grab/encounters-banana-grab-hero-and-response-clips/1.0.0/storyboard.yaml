@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p080
   title: Banana Grab — hero sequence
@@ -115,10 +115,10 @@ panels:
     heading: Banana Grab — hero sequence
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 324388ddac0d80e3acb6a50a38cf9945213a6de70842d1367ae3becced14dc70
-    mediaSha256: ea60705ae22575907fad3e0952e288c0015a6cbe7a85c1335f10fffe80fb7a96
+    mediaSha256: 33d282954e4a3bc4b0c7e55b44b24e6d55cfd44c4145fc756030f344d98e49e7
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-080
     printedReference: Asset 70; Rig 101
     relatedSourcePanels:
@@ -207,10 +207,10 @@ panels:
     heading: Banana Grab — gorilla reaction
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 5f9b4c8157b1e9d2ed86acd9d2f91e0b0334ef76f064956410fdfcbe88bbe4f4
-    mediaSha256: b72b885056e9ce7ef676e7550dfd2bf7fd484ede5806004fe14d5f982b7e7165
+    mediaSha256: 3c77042b8cd66bc3f0d24f0e414adf328378ee1f8a8caebe82772caeab240216
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-081
     printedReference: Asset 70; Rig 101
     relatedSourcePanels:

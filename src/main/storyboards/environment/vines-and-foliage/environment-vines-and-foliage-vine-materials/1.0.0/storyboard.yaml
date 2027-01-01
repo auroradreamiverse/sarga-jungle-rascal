@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-material-p067
   title: Graspable vine V01
@@ -118,10 +118,10 @@ panels:
     heading: Graspable vine V01
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 5d810f7966dcab183bdf78b56f0d475c3abd953ba1c2cc70cfa18249f4d9c79a
-    mediaSha256: b475fdc140cfc766e99fc022923a30286b79c594990e1a598810056bde10bf44
+    mediaSha256: 2ced74b60560112f121080769f0ec6de0fce682a8ae2ed9e65b0d47cef65894d
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-067
     printedReference: 'SOURCE: PDF 1, P. 49; PDF 2, P. 66'
     relatedSourcePanels:
@@ -208,10 +208,10 @@ panels:
     heading: Tree vine wrap V02
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 92c72f341419480cd298999e73d06fda8bda8516b1fa4529e301f572dadbf983
-    mediaSha256: fd76e3bd0c643b00757ec31d31c2839b8a7b70bd262d2d5a72177239c5255670
+    mediaSha256: aac06619d74ff03fbdc97bdfff6810936dc191e7949f8b707d548ee3fc0360bb
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-068
     printedReference: 'SOURCE: PDF 1, P. 49; PDF 2, P. 67'
     relatedSourcePanels:
@@ -298,10 +298,10 @@ panels:
     heading: Decorative vine V03
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 63331a0e784527ac1be015fea2287b77c17a8f4fd73ae18dd42771e8be49f9a5
-    mediaSha256: 65ab86c8d35c26d5123b276c56f569455d30f90ade0c0fda498862d5fc3fbacf
+    mediaSha256: 5e50b92d064e8dd1311e7274dcc6c9a6dd3bdcb4ca4e3bf4c4af87c6decda1e9
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-069
     printedReference: 'SOURCE: PDF 1, P. 49; PDF 2, P. 68'
     relatedSourcePanels:

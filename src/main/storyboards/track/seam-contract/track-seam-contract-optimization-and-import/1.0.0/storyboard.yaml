@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p069
   title: Standard 30 × 18 m modular track geometry
@@ -127,10 +127,10 @@ panels:
     heading: Standard 30 × 18 m modular track geometry
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 5d29b398e647d44c45f319a992625c3a46427c4134b14723a6c44dad4f014c9a
-    mediaSha256: 4dcb880c89fe1f6dd3ed7a6011107352e079f86bcda0fd89deb44f71afed2e95
+    mediaSha256: b185d6914f0c78b5365087b3c74faa11d592bf5e108492ad8b38853b4f19b6b7
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-069
     printedReference: P1 4,6; P2 6,15; PA 10
     relatedSourcePanels:
@@ -224,10 +224,10 @@ panels:
     heading: Three independent natural trail surfaces
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: f66f1985483716cfda21d64b16f0f34fa05f464728e9a944552a94f77d84004a
-    mediaSha256: 455a7695e440ce2d3d9992818a5131b916ab73d0546935a4fef6069a8795c99d
+    mediaSha256: 8d7b0e7064b8b9277fa0b9c3803f73bdb25e167f89a11dcc4196435436a73d6c
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-070
     printedReference: P1 5–6; P2 6–7; P3 97
     relatedSourcePanels:
@@ -321,10 +321,10 @@ panels:
     heading: Standard 30 × 18 m modular track geometry
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 36f93c6530a3818ccd97c9bf9d5d5efd37a27de93756f1c49bfe108a8d5d3250
-    mediaSha256: 8ce8d57603950b45cdc47253a0c072c018b9c483cc8e732e7d9b18d6c2979a73
+    mediaSha256: 95dd31ee670204f4bed424b186588462fe2ea42e008b46153ce1d9999bc0a60b
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-073
     printedReference: P1 4,6; P2 6,15; PA 10; P6 69
     externalLinks:
@@ -420,10 +420,10 @@ panels:
     heading: Three independent natural trail surfaces
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 19402089af4ec5b419cda354c44b2a6ada3dd2325e788680d9dcd4d7123b7063
-    mediaSha256: ab32bc1a28551f8c535f71742aff9c220f867b3b05bf1dc5869bb79974829ada
+    mediaSha256: 26ab465e8235469ce38b1c466657bedfa471a83157b79bd00cfbf3092c8b4343
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-074
     printedReference: P1 5–6; P2 6–7; P3 97; P6 70
     externalLinks:

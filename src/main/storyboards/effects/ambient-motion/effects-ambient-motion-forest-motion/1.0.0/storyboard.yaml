@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p126
   title: Tree and canopy foliage animation
@@ -120,10 +120,10 @@ panels:
     heading: Tree and canopy foliage animation
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 4247670eade31b756e6ef5fe9df8c8c95817efc0c02054d5cebb8c464d1c595b
-    mediaSha256: 0bcba0f5840ef0d61705bc5a42fa3b8bd0e4ee830dd1bf56d4739844b071a11d
+    mediaSha256: b33ffc8e6c936772ca2104adf80434afe4f8def5c2a1e417afe05ade87f61e45
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-126
     printedReference: Asset 45–46, 49–50, 55; Rig 82–85
     relatedSourcePanels:
@@ -219,10 +219,10 @@ panels:
     heading: Shrub and fern animation
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: d2aea97faea8fb6efd309bdaa2ac972150b8ab9dbe696a7e4e6e82429a724e75
-    mediaSha256: d35102814a007f3743f53f224aa180701df63b6bee7696f3725648acc7eb3785
+    mediaSha256: 0666c594118479ea04c75cf8a72f21e245924975b2e1b90833e894da4766e2f7
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-127
     printedReference: Asset 51–52; Rig 86
     relatedSourcePanels:
@@ -312,10 +312,10 @@ panels:
     heading: Grass and drifting leaf animation
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 275a4c7a4eec3f621049ca6b49045cc9fbe43db311742424b211f07d3ef038ec
-    mediaSha256: 4375e4d81741ead0bc7f03a433c90f441fc7432c8deca90a98fe80e7b2713dbd
+    mediaSha256: 930cea3c03d13a56857bc4b5c056ee2dda0f13f60d5f859d60e2d154a6facec1
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-128
     printedReference: Asset 53, 71; Rig 87
     relatedSourcePanels:

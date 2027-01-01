@@ -21,8 +21,8 @@ metadata:
   format:
     resolution:
       width: 1440
-      height: 1018
-    aspect_ratio: 1440:1018
+      height: 971
+    aspect_ratio: 1440:971
 groups:
 - id: source-architecture-p029
   title: Data Architecture | Ownership and relational data model
@@ -96,10 +96,10 @@ panels:
     heading: Data Architecture | Ownership and relational data model
     pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
     renderedRgbSha256: f882f7680bb0b0a6800d3c78b9af35ca2fe29744e02c2e48534196730b4baa40
-    mediaSha256: 20821e7977cfac4b361fd32da5f2b135bc07251a162bcae823755f322a745703
+    mediaSha256: 5b8d0269da35e145645ca1510565930513b8ca197fcb72f0e01681f07d1467b8
     avifQuality: 60
     pixelWidth: 1440
-    pixelHeight: 1018
+    pixelHeight: 971
 - id: architecture-p030
   group: source-architecture-p030
   image: media/architecture-p030.avif
@@ -160,10 +160,10 @@ panels:
     heading: Data Architecture | Profile revisions and shared-state conflict
     pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
     renderedRgbSha256: 55d245c8097353e85e41ee0c655caa3034b94679157b0c4284487babff023fcb
-    mediaSha256: afdeaf19d9cd5e3730b76a1a629870ee32886fb85ed83aaf13cd8a22541f3b52
+    mediaSha256: 2a94087d7710f2a8daf1035c21a13fb3db5009a5789f363820f515eead290d1c
     avifQuality: 60
     pixelWidth: 1440
-    pixelHeight: 1018
+    pixelHeight: 971
 - id: architecture-p031
   group: source-architecture-p031
   image: media/architecture-p031.avif
@@ -223,7 +223,7 @@ panels:
     heading: Data Architecture | Data security, privacy and retention
     pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
     renderedRgbSha256: 29e203169df2d8ba89188adb8ca42aa0eec72645880d3787bc4d0cffa7b37b9e
-    mediaSha256: 3cc2cb3ce9279cd0a4b73da9970238da634de5873c6537423ee57932b886a8be
+    mediaSha256: c281d4278391f350aab88888c7b3c49069ea7326fcba241eb9a59e60e72d447f
     avifQuality: 60
     pixelWidth: 1440
-    pixelHeight: 1018
+    pixelHeight: 971

@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p065
   title: Leapleaf H01
@@ -119,10 +119,10 @@ panels:
     heading: Leapleaf H01
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 230fc034cf862b0faebfa58d7d279a9d502e3c8ce9ee82cc6a3c06279e194f6d
-    mediaSha256: c4feb42ff233e1ac22d2c89611007e87c14a352a3de4f936482a4f07187301cb
+    mediaSha256: 67c54cdf37a35ea619f1a6496c2d36b68a2bdedf79929a22570a1f9cf3773160
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-065
     printedReference: P1 58; P2 86; P3 86
     relatedSourcePanels:
@@ -213,10 +213,10 @@ panels:
     heading: Leapleaf H01
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: f91375d25256cd0672ea56bfe528430ac0191f6ecb4e0e2caa7e0b4d447a38eb
-    mediaSha256: e1d1841cb44f5607c1a710a1698c2c0820f97a33af8e0a55e6a1023c6763dd76
+    mediaSha256: 893f19543564958fc72db117afed4fa59ecd4ab1efc32f29ded40a983da8d37d
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-069
     printedReference: P1 58; P2 86; P3 86; P6 65
     externalLinks:

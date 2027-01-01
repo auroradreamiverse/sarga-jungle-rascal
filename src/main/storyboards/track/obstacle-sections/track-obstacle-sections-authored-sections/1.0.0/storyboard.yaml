@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 864
+    aspect_ratio: 1984:864
 groups:
 - id: source-asset-p014
   title: Standing tree obstacle section
@@ -126,10 +126,10 @@ panels:
     heading: Standing tree obstacle section
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 167caef8d05fe8a020d41c6db903c28c827850f93ef1059a3928329adb61f3b7
-    mediaSha256: 7b0725b453c5a14f39147d5e5f6ff0c091fb50b30859678501043cd15dafa42a
+    mediaSha256: f8151c3d5b00834e72ec7cf7e050a465e3ba1c32fcc95f9835dc3693ff37bcd1
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 864
     designId: JR-TRK-GND-OBS-TR-01
     printedReference: PROPOSED ASSET DESIGN
 - id: asset-p015
@@ -214,10 +214,10 @@ panels:
     heading: Fallen trunk obstacle section
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 7475997f6c43ece7cdef3432289b7ac9e7a2a35264d517921fd2726f3e72f3f8
-    mediaSha256: 8917dc0746c7321d1bf37917a4c3903ba4295197bc8e11d324654af9fd570cef
+    mediaSha256: 1eef7afd582cc3b613b5de21af88e25d234d841e889090f4591f4487daed181c
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 864
     designId: JR-TRK-GND-OBS-LOG-01
     printedReference: PROPOSED ASSET DESIGN
 - id: asset-p016
@@ -300,10 +300,10 @@ panels:
     heading: Low branch obstacle section
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 130f0b53b796766b02b099f5bd260108bbe15bf597bbf7916c4c62ecbfe68177
-    mediaSha256: a99d81d8801acc83a39482397d6e6532e943731a85b222f0242ad0f5fe8b2ca1
+    mediaSha256: a269252d5534ea5b08041972e28b959d917b21af9b58a9f33586b16b8a65e404
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 864
     designId: JR-TRK-GND-OBS-BR-01
     printedReference: PROPOSED ASSET DESIGN
 - id: asset-p017
@@ -387,10 +387,10 @@ panels:
     heading: Animal head-on approach section
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: a7a8dfb5de66aee4809e45433362e4a811cdf351cdcc03bb3e36a475f76ba543
-    mediaSha256: abeb7c86bc82c1abed8cfea8a167920ef34f81219c24c6cf311b249f29ce8954
+    mediaSha256: 7c1840d6652e613aae8990bda952f18e241e08b82d0a40dffa04a2911cab9f27
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 864
     designId: JR-TRK-GND-ANI-HO-01
     printedReference: PROPOSED ASSET DESIGN
 - id: asset-p018
@@ -483,10 +483,10 @@ panels:
     heading: Animal sideways crossing section
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 7bfe59493128e3f4f711cfa15017be572677a0e44e770710afa8efc6be76075a
-    mediaSha256: 15ac0abaeb801a720e41bed8112a77d13fededba15311fe0b797e548db8ad0cd
+    mediaSha256: 35ae3393818af8054d9946a87fdb833e5a5b22a36503457dd506b1ee6e072f46
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TRK-GND-ANI-X-01
     printedReference: PROPOSED ASSET DESIGN
 - id: asset-p019
@@ -580,9 +580,9 @@ panels:
     heading: Ground fruit and herb collection section
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: b2c81d6f0f0d7e1fbe5c62f8f34c5b0475fe8602d0be36a19388b1e807446abc
-    mediaSha256: 92b8050d726f57965fbd18e9f0d714283b43f54870303d42fbe807613cd588a6
+    mediaSha256: 103e732f915d01c6cb47197e0037b7744abb3a64d8c39c4a1a75ade6176642a8
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TRK-GND-COL-01
     printedReference: PROPOSED ASSET DESIGN

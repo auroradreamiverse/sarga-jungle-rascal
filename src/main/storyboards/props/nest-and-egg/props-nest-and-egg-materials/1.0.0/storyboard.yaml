@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-material-p091
   title: Ostrich egg E01
@@ -114,10 +114,10 @@ panels:
     heading: Ostrich egg E01
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: c2113a2e91352de9ffcba9b105c3aa76761526f753592554169d7ed02e7f5785
-    mediaSha256: faee54208edbee59169f3bede3772655ddda23e201bef87a4018a1fba0a659b7
+    mediaSha256: 1cb3c9cd5a30f95a17d653e840454298586686355cf618338bfa62b6050d32c7
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-091
     printedReference: 'SOURCE: PDF 1, P. 63; PDF 2, P. 91'
     relatedSourcePanels:
@@ -204,10 +204,10 @@ panels:
     heading: Ostrich nest N01
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: e98223face34e82fde0fafcbd3099997be3d3191b188ed82fa732d55c710ec9c
-    mediaSha256: 8915090648f3c7d95f219660a84c4feeb099e1a3c7a45da99024bba31b97302e
+    mediaSha256: 59a2f335fa55aa2b5eee9ac0347583b9b747b233d7df95eb66d8989693587871
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-092
     printedReference: 'SOURCE: PDF 1, P. 63; PDF 2, P. 92'
     relatedSourcePanels:

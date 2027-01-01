@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p028
   title: Bear - geometry, materials and LODs
@@ -127,10 +127,10 @@ panels:
     heading: Bear - geometry, materials and LODs
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 129345c69baf4b0dce643ffbd2b86f97b1251b6565632284dd3f001df03d528a
-    mediaSha256: 8f8769e8bed8cce5c445a738ec34d49274ee3ffe4caed4dcf40ce4795ac67430
+    mediaSha256: 193f9eb46fa34820d3a109d27be7a280f807729a629bae3f5133e5b02161b78e
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-028
     printedReference: P1 38; P2–3 34–35; P4 45–49
     relatedSourcePanels:
@@ -224,10 +224,10 @@ panels:
     heading: Bear - rig, animation and collision optimization
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 8c202b66c4851f6d3da2111a4cd655a6bdc741a1534c4ac68e1939a365620c0d
-    mediaSha256: c05acb8e3caf6a6a3c40fe7a57020daa3add4a70d5b7cc3905dede1726c483f4
+    mediaSha256: d8002a5e9269d816ad731953cf217e9a4b54a7e46263527b86c50b8f051ab0f9
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-029
     printedReference: P1 38; P4 45–49; P5 92–96
     relatedSourcePanels:
@@ -327,10 +327,10 @@ panels:
     heading: Bear - skeletal mesh, materials and LOD import
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 283293619806338e1fbd2a49d157a0775294d8b8970950989983067c136a09fc
-    mediaSha256: 66b58d5398a8aaf108759946643a19d05b1e0e335da46da27ebc6c0fac744cc6
+    mediaSha256: e687aed18ba0398fa20529be54f29561604404922e05c5a682471375344b28c5
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-032
     printedReference: P1 38; P2–3 34–35; P4 45–49; P6 28
     externalLinks:
@@ -428,10 +428,10 @@ panels:
     heading: Bear - skeleton, animations and collision integration
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: f65f4fc1b1a4aa8371aa7c003c44de5c841f8ff1d744be552dc72a5c4f94eb62
-    mediaSha256: eb9af2260e9b376a2f707d59b9d7771795cda87a368c025f728984e2ab7d9665
+    mediaSha256: 7ca33076e9d6ba6cc54c8235c76e9ffca37c7b41565f68a06711d1fb3a555af2
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-033
     printedReference: P1 38; P4 45–49; P5 92–96; P6 29
     externalLinks:

@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p050
   title: Canopy left-to-centre transition
@@ -130,10 +130,10 @@ panels:
     heading: Canopy left-to-centre transition
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 892a3781923d11d68be13f19fe157c00d4ebdd6f89f148b8d40b3e298e80d695
-    mediaSha256: ac890e4501adb622ececc904960505d0666b142b2dc6acc53819156b665fe95e
+    mediaSha256: d6c78312efae6cc392874425ffb996405a507bdaeeff505aba78c9512634f54c
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-050
     printedReference: Asset 22; Rig 94
     relatedSourcePanels:
@@ -224,10 +224,10 @@ panels:
     heading: Canopy centre-to-left transition
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: dd362d0379354f3aa25c48f54bfbe96bbcdb0b13b8d35fdb89935fccc7c21f09
-    mediaSha256: c3bddb5c97335ebdcba635f527a6c6f7cbba8f62bfb20a4bf0c02591f659520b
+    mediaSha256: b3c3782d535a346fa0e63747c61641431a53404823bc7d364af9adb878d0c2f0
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-051
     printedReference: Asset 22; Rig 94
     relatedSourcePanels:
@@ -318,10 +318,10 @@ panels:
     heading: Canopy centre-to-right transition
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: be34fedf26922eafe56bc8926d4c949b9f32584b4317ee1981f45cdb5c067917
-    mediaSha256: d9cd579381157e2b018d23a25f872c63849b4e90d2d038300efe75770d842d0c
+    mediaSha256: 72cb990595e1045dcfe4ed1343031d355ba6ef5b5839a73b2c1728c31525e2a7
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-052
     printedReference: Asset 23; Rig 94
     relatedSourcePanels:
@@ -412,10 +412,10 @@ panels:
     heading: Canopy right-to-centre transition
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: cbb9d52fcdd8c5bdfaae6ae20e8bd3eff118d148e21d1c275c2cd9304a4fbef7
-    mediaSha256: fa20481cb5346e35301fd8ef58a3c8f772da16a7730d5f7c45694629642109dd
+    mediaSha256: 01ddce646a130b62cac7ac683bb2c1705fb4fdeabc9567d3bc776f8c2f301718
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-053
     printedReference: Asset 23; Rig 94
     relatedSourcePanels:
@@ -504,10 +504,10 @@ panels:
     heading: Canopy module seam transition
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 4b47041d037969223ee5c780459f8b9ac3c8d191399a746026a359794c0a81f2
-    mediaSha256: 1299072ef627107371ffc3b17ee30e6188a30a3ae53fe1d95e459c07a585cd66
+    mediaSha256: ddfbbb441e3a637bbb2e5a28e6efbc3e5d34cd2c03767e2749193dc81950b8be
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-054
     printedReference: Asset 21, 28; Rig 93–94
     relatedSourcePanels:

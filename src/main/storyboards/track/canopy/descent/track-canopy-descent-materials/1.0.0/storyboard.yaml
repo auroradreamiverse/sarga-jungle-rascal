@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-material-p118
   title: Automatic canopy descent
@@ -115,10 +115,10 @@ panels:
     heading: Automatic canopy descent
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 77817098fde14b52da0e16f3a2e391f4a78d99e10daced156e572dad75fcf4bc
-    mediaSha256: 5d0b05228e9a865d6f396531941f21579c857cd239418e4d4038a111e172b5f2
+    mediaSha256: 3382f4b54084fcb6eedbf8cad39480832bca98b5c73a04cf9a61a633ebd90066
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-118
     printedReference: 'SOURCE: PDF 1, P. 25; PDF 2, P. 110'
     relatedSourcePanels:

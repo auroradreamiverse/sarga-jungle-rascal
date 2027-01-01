@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p076
   title: Honey Heist — hero sequence
@@ -116,10 +116,10 @@ panels:
     heading: Honey Heist — hero sequence
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 1fd4fc62d98bcf1ebb8ebd401259c6d770b9102650268136d17e506a492ed55e
-    mediaSha256: bbaa012cf5f79591e11eec39900c265f0ab2022721c9d6c5139b38c2a261e826
+    mediaSha256: de862483d75177e5d08095bb0eb7e17589e39d8df2e532a20ace42645224b362
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-076
     printedReference: Asset 68; Rig 99
     relatedSourcePanels:
@@ -208,10 +208,10 @@ panels:
     heading: Honey Heist — bear reaction
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 581c4f763430cd8be60737992cdef3232c0c2b192245a1365dcf7abed53e19ce
-    mediaSha256: e95425cf760f05c05273161b99f5899d9a152b0be4f6a89d75adf771362063ca
+    mediaSha256: eb8580c36db0c5b0bdb410be3adba9ca95be4a962c36cf092ae7c2fe1c9698d7
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-077
     printedReference: Asset 68; Rig 99
     relatedSourcePanels:

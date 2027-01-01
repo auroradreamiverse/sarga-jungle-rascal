@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-asset-p043
   title: Rabbit design
@@ -114,10 +114,10 @@ panels:
     heading: Rabbit design
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 8c3753486e3e8c8c81471a6befbfcc43a6f82cbf5f62ffbbe1ab475fa30c8848
-    mediaSha256: 3fc53d7de7ee1908a1f7392f15b4158ed5df84762652150cd40d231da10d1d72
+    mediaSha256: 78a46f48739d3d4f25b89c8548f1048792dc4024e2c095fccb649733ce31e98d
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-ANI-RAB-01
     printedReference: PROPOSED ANIMAL STANDARD
 - id: model-p044
@@ -205,10 +205,10 @@ panels:
     heading: Rabbit seated body and limb blockout
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 82e35dcf96d0273f115bb0c2505cf6609607f2e73eda65c1d6b655597badf170
-    mediaSha256: b4951de946073c2319d47483988c020a02b7ab8c5c15278f171a126587b26204
+    mediaSha256: a84b00c6d800489f0a2ea9611d80421ed1340226cb50230f21051e96415cf5c8
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-044
     printedReference: 'SOURCE: PDF 1, P. 43'
     relatedSourcePanels:
@@ -297,10 +297,10 @@ panels:
     heading: Rabbit head, ears, eyes and fluffy tail
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 606174b76d82282cde565679f3f2700652deb9527f9ca882f83c1ece94998d3b
-    mediaSha256: 29f9b9b912e723377c8a309e72006258f3010f329550ea7355954a91246f7cd2
+    mediaSha256: ce4f5ce98d6392c2fc9a8300a5c2bf4ba11f6a9978ad051a3c9aa652c82da120
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-045
     printedReference: 'SOURCE: PDF 1, P. 43'
     relatedSourcePanels:

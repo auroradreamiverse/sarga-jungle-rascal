@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-asset-p061
   title: Glowleaf — hazard highlighting
@@ -109,10 +109,10 @@ panels:
     heading: Glowleaf — hazard highlighting
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 58a61a90c2454ec4b07aadc493d2b6c53e34a0cecc3397fb3928cd10f2f11bd8
-    mediaSha256: 1314fa9b4d0f48d18c5b4b0734fbd913ee3ac6f8a133f411bba92fa842e9e6cd
+    mediaSha256: 9a2e21ffc864dcbae2d65179f9d85974b982e2bfa18ef5359283f61f5faf48d8
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-COL-HRB-H04
     printedReference: CANDIDATE • EFFECT NOT APPROVED
 - id: model-p089
@@ -200,10 +200,10 @@ panels:
     heading: Glowleaf candidate herb geometry
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 46049f261213c6151c4ae7c6f00f5b0b33c62dfdeb4032caef066beed0e0648e
-    mediaSha256: 5644acd6bde4569ba9dc68915fcea007e873ca61d14dbdaa0f7559ef3ca515ef
+    mediaSha256: 56274891131a7927f99e0ed23c78d1eaf0e1e76562a0ee89471b851ffe4860fc
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-089
     printedReference: 'SOURCE: PDF 1, P. 61'
     relatedSourcePanels:

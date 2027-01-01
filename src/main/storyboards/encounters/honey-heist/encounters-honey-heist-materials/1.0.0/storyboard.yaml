@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-material-p124
   title: Honey Heist — Bear
@@ -117,10 +117,10 @@ panels:
     heading: Honey Heist — Bear
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 548be9b841bc3d94f04e6a7a57793a1dd56a5ede5b4d85cb9c25984657368b90
-    mediaSha256: e396772a81474a82f009c49c72f08c201f181a8a5d4c3d4d757d29bf266af036
+    mediaSha256: 956e490a14609a37b15c7d1fd2a378f32c1dfc555cf3f9ce541a5f02b2119abc
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-124
     printedReference: 'SOURCE: PDF 1, P. 68; PDF 2, P. 116'
     relatedSourcePanels:

@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-integration-p123
   title: Player movement, route and animation synchronization
@@ -114,10 +114,10 @@ panels:
     heading: Player movement, route and animation synchronization
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: bb796dec9d812303bf7582ed8efec0f6ac8ada816d158477e09acfbca62951a3
-    mediaSha256: 0e169fccddc82e0e9bcb30133d44dfebbbf34411f37df8da1b0ff7fc559e0ce5
+    mediaSha256: c74ff8f29a1240cdec42d1c2a9eaedd1f5988a8fb965be2ffba6fcffc1b20948
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-123
     printedReference: PA 9,11–13; P1 5–26; P5 136; P6 112–113
     externalLinks:

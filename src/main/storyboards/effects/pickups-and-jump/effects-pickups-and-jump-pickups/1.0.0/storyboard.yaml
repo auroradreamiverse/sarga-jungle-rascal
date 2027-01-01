@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-asset-p072
   title: Fruit and herb pickup effects
@@ -106,9 +106,9 @@ panels:
     heading: Fruit and herb pickup effects
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 61146d49f62a9dcdacdbdff55080d8ed02ce1c5309f87324b3f527bdd3d057ef
-    mediaSha256: 2d58c1cabe5450121cc701b27fdac5a22688beaa73c33141a653a28d0eda901e
+    mediaSha256: e930bfd599620f60545a2a7a4072014141b9208645cd22649d6dab50e03016f6
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-FX-COL
     printedReference: PROPOSED VISUAL STANDARD

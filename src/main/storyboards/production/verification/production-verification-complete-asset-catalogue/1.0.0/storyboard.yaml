@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-asset-p073
   title: Complete asset catalogue and design consistency
@@ -116,9 +116,9 @@ panels:
     heading: Complete asset catalogue and design consistency
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 8da5237927aefcf1fe8aad380101b4bedc68ad79be87b7704af17dc57508b7e7
-    mediaSha256: 52b7e898e8d00eee34fe2519baedbe672709ee7f78a42994501d8ec7157a527d
+    mediaSha256: 4c470387f4d9c5824dc04d9c45a181df66adc43be91175c915f3fdfec1ac8caa
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-QA-001
     printedReference: DOCUMENTATION COMPLETE

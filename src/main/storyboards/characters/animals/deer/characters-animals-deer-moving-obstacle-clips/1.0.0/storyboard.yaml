@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p111
   title: Deer walking cycle
@@ -124,10 +124,10 @@ panels:
     heading: Deer walking cycle
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 7b6df54842a049bc7d9de7d80dcd8017741babb0dacae285f784ed3cc4489321
-    mediaSha256: 32d4ed1fffb49e7b2e8e840a88d1d9100c533793b94b8b57fd0741ca16273c47
+    mediaSha256: 886603c637f86668ec6baff6f5e296635928b1a9245c71b2573ad8339e8a3e59
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-111
     printedReference: Asset 42; Rig 66–70
     relatedSourcePanels:
@@ -222,10 +222,10 @@ panels:
     heading: Deer head-on movement
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 522a7a6f2f8df85fd96342ec4ab98a832dabb0bccb1137c65fa1d22440f24853
-    mediaSha256: e80113c11af014741018fd04d05724901bd1f094c1b9bb1c2168a64f3f977e63
+    mediaSha256: 92cf3fb375eafeaefb4db566b7dbec9ac4f3aafbf230366ba4100124a5d6b94b
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-112
     printedReference: Asset 42; Rig 66–70; Asset 17
     relatedSourcePanels:
@@ -321,10 +321,10 @@ panels:
     heading: Deer sideways crossing
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 11d29ea660408313404510424c427c7490534677bccff761fd2c38a56d310008
-    mediaSha256: 1477c16014de142aad81c7d585d503664f97027bedf9a56c6643a852fd883790
+    mediaSha256: c50be69c4780f197614a25941529ef7da3d550aef3950acce7611efcf1da9eab
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-113
     printedReference: Asset 42; Rig 66–70; Asset 18
     relatedSourcePanels:
@@ -418,10 +418,10 @@ panels:
     heading: Deer head, ears and tail movement
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 46d2243e02085a98a7dfcee60521925ba1557e6dfbe82b9f8d288c49c7f4c5f2
-    mediaSha256: ef59acb7df694c3f220d98547328087c4e6a0748cd3b0f4fa37108d2d773fbf5
+    mediaSha256: d84d5d7ef8c25b80fb53f968f535dee411df64862bcb47f1da710a51cbea5c38
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-114
     printedReference: Asset 42; Rig 66–70
     relatedSourcePanels:

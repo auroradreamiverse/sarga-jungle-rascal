@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-material-p050
   title: Broadleaf surface C04
@@ -122,10 +122,10 @@ panels:
     heading: Broadleaf surface C04
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: ad62fa1acff2e47c1b0504e55ca21409fb5f6226607a654004baf724d9e79fb0
-    mediaSha256: 0ebe9a487a14621f274abbb9e70c50f94ace9df3e02fcd9cbc0b7b802908ee2e
+    mediaSha256: f10df9fbd68060314aed21f84faf48655deaed668fdd7056dcaccc9fc8725497
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-050
     printedReference: 'SOURCE: PDF 1, P. 55; PDF 2, P. 48'
     relatedSourcePanels:
@@ -212,10 +212,10 @@ panels:
     heading: Sapling foliage C03
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 67ed049ab14b7290e2008040b07cd4d6f6ddf111824bb4cc316efb9f82e61433
-    mediaSha256: 29aa577511b1b152cd4b0c318e72861ba27224fadd819c35b55af3788a7da393
+    mediaSha256: d94c07d12631e30461aa526f83a053a73ee11e5ceed26879b851984e1421278b
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-051
     printedReference: 'SOURCE: PDF 1, P. 55; PDF 2, P. 49'
     relatedSourcePanels:
@@ -302,10 +302,10 @@ panels:
     heading: Intermediate foliage C02
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: bafea8e2f73f2f63eabc9d504584f8bc870a30d3fce98ecb06e5fbfb962b5503
-    mediaSha256: bdf655254562adc075ce38e9cedf5c85c9b6828e2754daf72ccfc56bcfe7ef77
+    mediaSha256: 0e65119d355c7766c0b5f2078f69adea96d61c97f597545955f589274cb56bab
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-052
     printedReference: 'SOURCE: PDF 1, P. 55; PDF 2, P. 50'
     relatedSourcePanels:
@@ -392,10 +392,10 @@ panels:
     heading: Crown foliage C01
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 81403da7ec355861993d14fb48a14d4943f8cd646a37b313dcfedf8e5b3d13e0
-    mediaSha256: c78f444999984697974c193df8d2d3abf19b0da8c19e6934fbbc0a043b26fbc5
+    mediaSha256: bec2cfbfd61b788b8569d5bbea9f02f68ed608f0932eedba205e57b14d5e88c2
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-053
     printedReference: 'SOURCE: PDF 1, P. 55; PDF 2, P. 51'
     relatedSourcePanels:

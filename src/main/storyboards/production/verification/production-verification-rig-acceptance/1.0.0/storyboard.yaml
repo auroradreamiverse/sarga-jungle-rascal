@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-rig-p105
   title: Skeleton and bone catalogue
@@ -123,10 +123,10 @@ panels:
     heading: Skeleton and bone catalogue
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 3d1b0ca4eb55e9841e76de7aab4e1e21bd40a2fff6c35b74b7b6947aec1ba1f5
-    mediaSha256: cb86fdc7ad3e5a3f8bf794c36815bbaf13577805679a21075f128422ef0f7f24
+    mediaSha256: d83bfdcf85030c83730b3fa2253ad234bdc5e1b323a698617acedbe8f504c8a8
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-105
     printedReference: 'SOURCE: PDF 4, PP. 1–81'
     relatedSourcePanels:
@@ -292,10 +292,10 @@ panels:
     heading: Constraints and skin-weight verification
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 34d8a0898c5ff2ec89e8168eb851f7ed9e49fafe3e14a8851ef3ddf69c4ec7a0
-    mediaSha256: 64d642b1be6bc4d25955f1d752227c237d4daf5585ef518dafb12accf8d67fc7
+    mediaSha256: a0bf63ef3be543d623bae56c3c36a9d3d9bc3dded4e1969b35ec01a6f9144251
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-106
     printedReference: 'SOURCE: PDF 4, PP. 1–81'
     relatedSourcePanels:
@@ -462,10 +462,10 @@ panels:
     heading: Integrated rig compatibility
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 198a17c12ede7b56df05a218654f93d6fcff84f4f2a6f38cddcacd02e1176b3f
-    mediaSha256: f524ef9c50c0d5f538026206c3429b47e35b63c723aa5c7b83e2024cf20ff79a
+    mediaSha256: 15bb932f53bd4fac4f1d92919b95e0e5146a7e7cd357cfae2a8ee54e62d7baee
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-107
     printedReference: 'SOURCE: PDF 1, PP. 20–28, 63–72; PDF 4'
     relatedSourcePanels:
@@ -570,10 +570,10 @@ panels:
     heading: Complete tracker and animation handoff
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 29c601733dad7885679b324d0e80ee3c7122a360c3042aac3dacc20da4fc0847
-    mediaSha256: 8f2e8daf91cb176a2ddc366018e736e8d070e1a07da75ca573c0e5325b1a12f6
+    mediaSha256: 64d68e59985a847c689aac87d8fdee16381f9291f5b70ae830939e5870ede86a
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-108
     printedReference: 'SOURCE: PDF 4, PP. 1–108'
     relatedSourcePanels:

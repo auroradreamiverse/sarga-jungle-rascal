@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-concept-p010
   title: Animals Entering the Route
@@ -78,7 +78,7 @@ panels:
     heading: Animals Entering the Route
     pdfSha256: fa519b7929ebbaaab15caa4d2dbcde32bbf4ff1c4fe4e96477e42d85729ed15e
     renderedRgbSha256: 25aa22c5bed7c82bebbc01ac9602df95e7c8f07952398792e331ce4ff41d7463
-    mediaSha256: 05b69519cfbcdbae44d7bef635afb39b391a0095290f0ca04c866a264d9d0af3
+    mediaSha256: c541c3b91432490e50f027505108e2b14e3f421f86f42eae230c1283428febea
     avifQuality: 80
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800

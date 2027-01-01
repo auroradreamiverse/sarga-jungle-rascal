@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-rig-p045
   title: Complete bear skeleton
@@ -123,10 +123,10 @@ panels:
     heading: Complete bear skeleton
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: fd0b4d865e03f119bd7484784ce74fab9b7b6ceb8744e3b834cd1bd891373021
-    mediaSha256: af11bc026d2da1441e5d44c6512e6c5fa5338fba32f92567d106a717ada60910
+    mediaSha256: 41540decece4fb46e76881bc018c4e0c56b6c1542163afb542ef92367a594f4f
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-045
     printedReference: 'SOURCE: PDF 1, P. 38; PDF 2, PP. 34–35'
     relatedSourcePanels:
@@ -211,10 +211,10 @@ panels:
     heading: Spine, shoulders and pelvis rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 0d29fd176f840f749685fba2659683c6d76199e002f4dbd2dbe2bcc54508b239
-    mediaSha256: e0359c06b97eae21f0c6e265fec65c265da1b8842bb57a6144cbf49462fca7ea
+    mediaSha256: b61794fee8a8237c6b09d4a08cde092f8774d0f21fdda28a31e16963014041eb
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-046
     printedReference: 'SOURCE: PDF 1, P. 38; PDF 2, PP. 34–35'
     relatedSourcePanels:
@@ -299,10 +299,10 @@ panels:
     heading: Legs, paws and digits rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: d7ce7cf930cdc4554a52e8eae4b28e3df31139f93ec7cbbb7cfdd28be4317ea1
-    mediaSha256: acf08231dc6529a578babed16d045e0a4c2ca15cc7c3a513b60f98f14c3ac649
+    mediaSha256: 13ddcb1018a4ad948d2c53a8463f33358fb14593ca51990b7a1e04415946951b
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-047
     printedReference: 'SOURCE: PDF 1, P. 38; PDF 2, PP. 34–35'
     relatedSourcePanels:
@@ -387,10 +387,10 @@ panels:
     heading: Head, ears, jaw and tail rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 91b08f119abace9fac789f5dd13042ebea9488d31faebd12f9dc3263da55c257
-    mediaSha256: 7de04f09f84b73dcce9ab75adf5886a9603ae4379a9aad26d063171dcde29cf2
+    mediaSha256: bb347e6e8e74e84678eec907ea1bda1774b8a24e446de556630c45c915b49adc
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-048
     printedReference: 'SOURCE: PDF 1, P. 38; PDF 2, PP. 34–35'
     relatedSourcePanels:
@@ -478,10 +478,10 @@ panels:
     heading: Skinning and deformation (Bear)
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 5f986f88b15a4f5e888202c1391c5f975797a2e0f49c7c4acdbeaa76d158c06b
-    mediaSha256: bc72721c5356a561620e2f45f2b86fca737102778fe5d345ded4ee55b3a36dd1
+    mediaSha256: 2128a5e48c0a83ec884a523b4b07566675048bd077d0ed0970b75e23a21297f6
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-049
     printedReference: 'SOURCE: PDF 1, P. 38; PDF 2, PP. 34–35'
     relatedSourcePanels:

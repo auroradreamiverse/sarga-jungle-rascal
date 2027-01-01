@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-material-p098
   title: Left-curving ground module
@@ -122,10 +122,10 @@ panels:
     heading: Left-curving ground module
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: a0690f030d9e7116346a9f031c54e84c8f8d840ee7c7995e72629285128c0e38
-    mediaSha256: 19e8a75184e0f1bd5d2a9288cb6870ddd02e08048a03229c70fcbbb27210920e
+    mediaSha256: c0beae7eec3f9f1387c036d37ec16233ea9cb4106a6579673517e0d52efaf410
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-098
     printedReference: 'SOURCE: PDF 1, P. 7; PDF 2, P. 8'
     relatedSourcePanels:
@@ -216,10 +216,10 @@ panels:
     heading: Right-curving ground module
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 747fc9d90949bc31a65a034f380242dbcca15e2ed2248f66de09aa4b95a85a5b
-    mediaSha256: 522cbb81343912e811afaacbf300655be47e393eca08c67a7f359bc577f71aa4
+    mediaSha256: 21ad5249b0ead40ec011f5535be5ce0f05ec5d9e1db31cfa8650795831d9e9a7
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-099
     printedReference: 'SOURCE: PDF 1, P. 8; PDF 2, P. 9'
     relatedSourcePanels:
@@ -310,10 +310,10 @@ panels:
     heading: Staggered ground paths
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 92bcc781b0fa04a74b72a5aaf821d2426c59f326fa61361986b65c3d873f7402
-    mediaSha256: 1219c61de471ec24fb00de8b079b1615eb9204abe0deca64ff11c88aea83ab40
+    mediaSha256: c4b13230067722c383d7de08c51e19bf51f2ba67064c41c8a4d0e098c49b90fc
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-100
     printedReference: 'SOURCE: PDF 1, P. 9; PDF 2, P. 10'
     relatedSourcePanels:

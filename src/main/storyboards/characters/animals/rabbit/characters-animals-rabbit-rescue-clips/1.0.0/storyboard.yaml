@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p115
   title: Rabbit seated animation
@@ -124,10 +124,10 @@ panels:
     heading: Rabbit seated animation
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: dd85bbfa9a20d0a0697bec27004e035f29c4924b5ce1964ea85babbe82555a91
-    mediaSha256: 00bec9ca1422562c6c79533d9d2e5a14757ce3e7a5632fed3cebf0d376b8f642
+    mediaSha256: 6bfe1b29de8dd66927e6b7f6ebb9d34e4fbaa705380d19db8123cdf16508939b
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-115
     printedReference: Asset 43; Rig 71–75
     relatedSourcePanels:
@@ -219,10 +219,10 @@ panels:
     heading: Rabbit rescue and lifting
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 00310707e7811740f5e82f5454ca82995223ab6aaac53252929ff2b1868d8b2e
-    mediaSha256: cbed9b21b09aac062c5df646a209325932b17c867ff2ddc0f352a0eca895051a
+    mediaSha256: 1692f11c11c1cfa10f39049efe8c913e0b1c94d7f2e71ff5920fcc8b1c249727
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-116
     printedReference: Asset 43; Rig 71–75, 98
     relatedSourcePanels:
@@ -316,10 +316,10 @@ panels:
     heading: Rabbit forearm carry pose
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: f07ecd28a0beadef8156494a7f450b4c625b786570966c65bad72f64e84ee5c5
-    mediaSha256: b8cefd4abb9642432863298b1ac4d1ffe205b277bfe18a0151331d07efeb7829
+    mediaSha256: bdc92c08fd7a1066ee7f207d6ce92ee10c2370fd56cde7169ce35425d1949462
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-117
     printedReference: Asset 43; Rig 71–75, 98
     relatedSourcePanels:
@@ -413,10 +413,10 @@ panels:
     heading: Rabbit facial and ear animation
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 24c23ba3168f10ec5ea93d0315218d23eee56babf2b67fa6e5806987f0220a11
-    mediaSha256: 81530f65045587382088c1d6435fa960fb158a24696076bb5aae5231f4c38403
+    mediaSha256: 16bf1162c8f67aee075170af4d586aa5db1a4853a18ae730f30923b1c380b66a
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-118
     printedReference: Asset 43; Rig 71–75
     relatedSourcePanels:

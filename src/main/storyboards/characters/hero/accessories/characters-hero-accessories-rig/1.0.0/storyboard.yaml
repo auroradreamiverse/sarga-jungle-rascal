@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-rig-p032
   title: Leather shoulder strap
@@ -111,10 +111,10 @@ panels:
     heading: Leather shoulder strap
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 9930b66dfc94c633429175ec39d25af1f480f96d421eb6edeab97cd15916a576
-    mediaSha256: bc3dfe2c06afbdf0e2900796007083577ce3bb99aecffe9c449fa8f3a85bc58c
+    mediaSha256: f119c76594dbef4fc6f65f668c9f915d8bba507ad0f02e1d9219efb80b161fa0
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-032
     printedReference: 'SOURCE: PDF 1, P. 34; PDF 2, PP. 26–28'
     relatedSourcePanels:
@@ -200,10 +200,10 @@ panels:
     heading: Leather satchel rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: fc4731b727bd6145d92d8f331ae732ecd37eb50a1f7504bdcbe17218b49ebdaa
-    mediaSha256: 6206120d2fc5ad093bc88d2b666248439b5691e42ae69c78cfaee40bdf345965
+    mediaSha256: 43fd93b612e9c2d30b8fed982062c727a097c619e8408c56a26ec40922b4d403
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-033
     printedReference: 'SOURCE: PDF 1, P. 34; PDF 2, PP. 26–28'
     relatedSourcePanels:

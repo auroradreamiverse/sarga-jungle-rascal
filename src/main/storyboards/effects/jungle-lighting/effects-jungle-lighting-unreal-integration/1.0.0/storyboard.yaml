@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-integration-p109
   title: Environmental daylight, shadows and lighting
@@ -114,10 +114,10 @@ panels:
     heading: Environmental daylight, shadows and lighting
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 4a20f4b3c7b73beb65cbae99c93b0f258a1721c2cfae6455aef2f30e8c300f16
-    mediaSha256: 6d29c271b888476e603952553c015bd0b46e36108d1006fb2afaa75d10ca8370
+    mediaSha256: 8c03169b54864b190040d6c98969ebe2d0dd2afa9ccc77d275ec903671f56425
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-109
     printedReference: P1 71; P2 119; P3 127; P6 105
     relatedSourcePanels:

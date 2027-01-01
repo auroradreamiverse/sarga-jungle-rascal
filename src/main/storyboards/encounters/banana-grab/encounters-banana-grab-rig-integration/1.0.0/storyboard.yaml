@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-rig-p101
   title: Banana Grab — Gorilla
@@ -111,10 +111,10 @@ panels:
     heading: Banana Grab — Gorilla
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 78bb9aa9c54e510058f4e4452f092c510dc903cdc04a282031b7e36e39db242d
-    mediaSha256: 17dd22b6b035d74c0e0201e7264bf74f58d6463e88fb44ba22668a887a64fbb4
+    mediaSha256: aa171dbc4bf3353acb9c4e06be7a069d1b5c5f226b98b7def9247fc76855dad4
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-101
     printedReference: 'SOURCE: PDF 1, P. 70; PDF 2, opening assets'
     relatedSourcePanels:

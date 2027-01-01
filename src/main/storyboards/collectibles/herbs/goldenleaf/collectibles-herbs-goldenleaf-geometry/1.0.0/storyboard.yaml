@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-asset-p062
   title: Goldenleaf — double fruit collection
@@ -109,10 +109,10 @@ panels:
     heading: Goldenleaf — double fruit collection
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 6d79f5a3c20030679211939b3a2abc717ac1f1c770cede17d72fcf3a7e71e90d
-    mediaSha256: 1fdf0ed3c685e923b8513b8701dce1adbf3d6fa0c7097efd4824b05961568c0f
+    mediaSha256: bf5221551de0cacbf8dd62568dd858c2544cbd2b5c56747f6a6668e3c1abcb53
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-COL-HRB-H05
     printedReference: CANDIDATE • EFFECT NOT APPROVED
 - id: model-p090
@@ -200,10 +200,10 @@ panels:
     heading: Goldenleaf candidate herb geometry
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 08c96713705abd42d03bf9d0b338b78d513a6b078059740df09347bd8e5b5ba0
-    mediaSha256: 264ef05a4b36587fc0877aad125fad37f00a84de761a1be707a240e179cfc4c0
+    mediaSha256: 0d11d827c6f773b936b7d88b8ae4f30c1e76a7b0f10c63aac0a4a35fbc7def42
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-090
     printedReference: 'SOURCE: PDF 1, P. 62'
     relatedSourcePanels:

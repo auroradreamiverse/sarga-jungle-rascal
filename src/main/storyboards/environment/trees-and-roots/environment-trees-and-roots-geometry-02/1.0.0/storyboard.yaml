@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-model-p055
   title: Flush embedded root surface patch
@@ -134,10 +134,10 @@ panels:
     heading: Flush embedded root surface patch
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 42db9a14aaeaf717ebf230e00d5dd13651684d6033bcf5875d6e25c50cadd544
-    mediaSha256: 4f154b84215246496dd8a0dfb9cc805ec856697ebd50bc6555e51402635c4ec1
+    mediaSha256: d940c7e0f29c7c1bd8df548f8fc4e73b197cc65dffc7c8e3e745d0c541b39dc7
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-055
     printedReference: 'SOURCE: PDF 1, P. 47'
     relatedSourcePanels:
@@ -227,10 +227,10 @@ panels:
     heading: Giant jungle tree
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 2e3769b63cc9074767e3e2b5b074ff9c07b90de25025be261b91333d47de9ae4
-    mediaSha256: 0c154ef2b72fffea10a98181917c587aa28a5be137080a2d7bd0de4ff346af24
+    mediaSha256: bbf598f190ef99af538c58bb467d01b54ef692a1b4c4a4e6499a102b0ab6bcb5
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-056
     printedReference: 'SOURCE: PDF 1, P. 45'
     relatedSourcePanels:
@@ -320,10 +320,10 @@ panels:
     heading: Broadleaf jungle tree
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 51404e08dd481e8b8b3a6ed77731d1c196169a126e55fe3d1fdff41d71321dda
-    mediaSha256: 7364e018ca890086512721fc3ece4acb4689ade27a5cde5d643299d3aecfc277
+    mediaSha256: c01b17ba96ef8eeadb8d1c10cd730e4ee9b139acaf9f35c579d64b95e784dec9
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-057
     printedReference: 'SOURCE: PDF 1, P. 45'
     relatedSourcePanels:
@@ -415,10 +415,10 @@ panels:
     heading: Standing obstacle tree
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 96dab5ce517c2e8161b9cd19e50ea65c546175ea009a874d05fd3e3971bb79e4
-    mediaSha256: 8bf98eca7402dc2fba84eb7b9151c14634fe9d2a3bb4efffcf36d81f7bf7a332
+    mediaSha256: 77c3c1f44a6012120e67c62fca36e0bb457f0bbdd4d0ecbcc32acf69133889f7
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-058
     printedReference: 'SOURCE: PDF 1, P. 45'
     relatedSourcePanels:
@@ -510,10 +510,10 @@ panels:
     heading: Canopy support tree
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 5bb91aed6ef76eb24f2126da75203623149a6f73b6d9469f0a7793638cd9a172
-    mediaSha256: f5c1b3f1d7a983dd498e97bd03bdc2728f0f564165faa9eaab36b2ead54970c8
+    mediaSha256: 91c4b2e578d61c48680503f239f1791d5966972525cd32a5cfa61151d1313871
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-059
     printedReference: 'SOURCE: PDF 1, P. 46'
     relatedSourcePanels:
@@ -603,10 +603,10 @@ panels:
     heading: Understory jungle tree
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 39e25b9097c13b417bda9a9c5306c0b41b345ade1cea320fe2a93dd12f3c3681
-    mediaSha256: 19909916fe869adb7d26a3004e81453333f0176a8c8032fda6fa9b95a751f863
+    mediaSha256: 5d1a808d258b9dba0015309f96cf13781864e4300d5a5b36505af075bb984435
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-060
     printedReference: 'SOURCE: PDF 1, P. 46'
     relatedSourcePanels:

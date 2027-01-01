@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 912
+    aspect_ratio: 1984:912
 groups:
 - id: source-asset-p034
   title: Belt, satchel and accessories
@@ -97,10 +97,10 @@ panels:
     heading: Belt, satchel and accessories
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: a499560141213984a20e2a72c25b979641a8d2eeddb3929b24afe3b552c160b6
-    mediaSha256: 8c434d468a35fc922d72f0e48bcc72009671fa0c8cacab43436b7f07c37187c6
+    mediaSha256: 049456303bfd1f014f7d4c0d9222aae6c61a753d310c327b2b4a07201db45076
     avifQuality: 80
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 912
     designId: JR-CHR-HERO-ACC-01
     printedReference: PROPOSED ACCESSORY STANDARD
 - id: model-p027
@@ -181,10 +181,10 @@ panels:
     heading: Hero tan leather shoulder strap
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: fcc78a6172e5de43ff964937abf17f8d6235d04b98bf351e5910753ebbd76ec7
-    mediaSha256: 5c6e3651683620e18741b56767938698c7d1875879f5364feba08cb888b547c7
+    mediaSha256: 82b9736649d291490a1e41ed44b0fbb3c10bcaa6ed281cd235af2f1bad13feeb
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-027
     printedReference: 'SOURCE: PDF 1, PP. 29, 34'
     relatedSourcePanels:
@@ -275,10 +275,10 @@ panels:
     heading: Hero right-hip leather satchel
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 2301780f7113c2933385d9a9046e0c38a989f56229e1a297a650edbf556cc8a5
-    mediaSha256: 9cc064d2109751c766f0ff78b9d797cfdd2640f99ce9e2f5674e5999413d8e9e
+    mediaSha256: 94293d4a243b8ee3c670b4235671915c7410e765fbf8ef49bd43ea3f993569d1
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-028
     printedReference: 'SOURCE: PDF 1, PP. 29, 34'
     relatedSourcePanels:

@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-integration-p013
   title: LOD export and import configuration
@@ -126,10 +126,10 @@ panels:
     heading: LOD export and import configuration
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: eae5e74818b8f48cc1d8d344f3044ccc26c3918811334d9e13bf8a5d39455e69
-    mediaSha256: 2de7cc7099ac8ac293a192bfba71402895cd94df07e55762e32ddecfdd3412d8
+    mediaSha256: d8e928a1603554f32b8747faf6452c3345c3aa40bc9560b8ce9abbb72e79c9af
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-013
     printedReference: P6 4–8,13–61,119; P2 121
     externalLinks:
@@ -276,10 +276,10 @@ panels:
     heading: Collision mesh export and import configuration
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: e99e24042d8694cff893354c5486981547a9bfc9a332be73d8fbea6574a4915f
-    mediaSha256: bac2d538cbed6d9c3b189aaace30203130477f29ddf01c7eb4a29aed44351c59
+    mediaSha256: 198b11be4e254a7ce3f8cc8932577cfea7785790f24ad9edac8093e3b6771699
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-014
     printedReference: P1 2,14–18,27; P6 10,23,95,120
     externalLinks:
@@ -381,10 +381,10 @@ panels:
     heading: Asset dependencies, versioning and reimport
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 4d0d5136c6c9c3210df38cfbd5c477a01d2053b1257cdd58f9d3197768b803dc
-    mediaSha256: 8e69e5e1da141ed8839a09fe6178e7df49ba3f3fe3f1802c29b3fb7882871cfa
+    mediaSha256: 9334ffb171b3ac4226dd7ca3cbae798a3896fdc114dfb45d7cf45154bd89eede
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-015
     printedReference: P2 122; P3 135; P6 124–125
     externalLinks:
@@ -478,10 +478,10 @@ panels:
     heading: Automated export and validation workflow
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 532594a232e884b04ed3d8707236fb54954f799e71ef4c1fd50a191e51e04f03
-    mediaSha256: e5e3a29df5fb9d5da246138e639a2788b43faeea881568997c249af83bd679fd
+    mediaSha256: 66a843b4aeea44f5b2844ce76b535d17c0cda52f9eafcf5ef43d173995d00242
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-016
     printedReference: P2 121; P5 143; P6 120–125
     relatedSourcePanels:

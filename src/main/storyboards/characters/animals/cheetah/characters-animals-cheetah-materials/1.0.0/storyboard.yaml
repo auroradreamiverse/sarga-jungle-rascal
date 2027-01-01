@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-material-p032
   title: Cheetah coat
@@ -114,10 +114,10 @@ panels:
     heading: Cheetah coat
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: db7cbb2c32a7fea23bb2f1f3d906f3972cbaafefdcd1fe838de18ab19d62de69
-    mediaSha256: 0f73c26e56ba1eac0be1e0ff2f1120adcc189282b2b2aa93a512cc04a8b44a72
+    mediaSha256: 7e82dad0f1cb8833b4589bc6053284fbfa50ecd412a7e300b0c1e456e9014b13
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-032
     printedReference: 'SOURCE: PDF 1, P. 37; PDF 2, P. 32'
     relatedSourcePanels:
@@ -204,10 +204,10 @@ panels:
     heading: Cheetah facial and paw details
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 8db6acfc018dab6d94c40b8c1163a45fbd665b922118506da4aac6bf5244931f
-    mediaSha256: 938de0ec2b5e52bf4ac7b80cf2fa140385244dfa318e3e69bffd687fd754170b
+    mediaSha256: 9dc79691e7a0df8ee8cff90925647a8ee6e2ec661409617ca1934f36600c24d8
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-033
     printedReference: 'SOURCE: PDF 1, P. 37; PDF 2, P. 33'
     relatedSourcePanels:

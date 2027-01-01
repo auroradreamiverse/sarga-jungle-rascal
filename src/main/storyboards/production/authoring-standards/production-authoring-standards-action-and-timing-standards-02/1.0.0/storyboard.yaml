@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p007
   title: IK and FK animation standards
@@ -117,10 +117,10 @@ panels:
     heading: IK and FK animation standards
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 3a4670e1609bfd2cb35a2f01cf670e60168f90453b9e49c1e46dd60ed9a8594c
-    mediaSha256: 3882430897f9dd320b496eed96a0062e07880c1d93f0e31dce1ed475c11c77ec
+    mediaSha256: 7212792e805a4555c6673276af990820b89090a27e05c9e2cfed9fd8615a822e
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-007
     printedReference: Concept 1–3; Arch 3, 11; Rig 1–9
     relatedSourcePanels:
@@ -222,10 +222,10 @@ panels:
     heading: Animation event markers
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 43e4b6448267cc09f049797aefaf4c7b3081ed294737f317cd13edbeef56e6c8
-    mediaSha256: 04b2e4e9652615e54370a1e8e835059e82b3b47493022a386032000501c1b42f
+    mediaSha256: 2baa1745f1b4475a68d245d2fc35517b99b84e7f85e15528a31a287d05d8e0e2
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-008
     printedReference: Concept 1–3; Arch 3, 11; Rig 1–9
     relatedSourcePanels:

@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 896
+    aspect_ratio: 1984:896
 groups:
 - id: source-asset-p030
   title: Body anatomy and proportions
@@ -113,10 +113,10 @@ panels:
     heading: Body anatomy and proportions
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: dc51dcd183c4b2db2f3c10baf5e7b854a9b72442de281f330e9b70ad48bb5724
-    mediaSha256: d32078aa6f3edf5f6cc936f144ce1516bd2cc252901ef5cb307c4a442df5c452
+    mediaSha256: c460bddeecaed8e1229f33e8f514562551d5cd544e4a13a30e17a80390d88939
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 896
     designId: JR-CHR-HERO-BODY-01
     printedReference: PROPOSED METRIC BLOCKOUT
 - id: model-p016
@@ -207,10 +207,10 @@ panels:
     heading: Hero body • metric blockout
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: f2a19ebfd47f0a5016aaa2512ac13387ac306d215c85b991cc3c6591fce691e6
-    mediaSha256: 59859ec7eeae11d54cd183f28579626c65942085ccc1c588b6e2900a80c985fd
+    mediaSha256: e023fd297ee9f613782bbabe8a963ffef77ca422f2f8bd7169bc246227756643
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-016
     printedReference: 'SOURCE: PDF 1, PP. 29–30'
     relatedSourcePanels:
@@ -302,10 +302,10 @@ panels:
     heading: Hero torso and pelvis • sculpt topology
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 304b96820cd7c1bed7784cae744c841797fd8f3fd706529c2022435178779680
-    mediaSha256: 9f8893ebff018aa9f16de27fd0e8585dc692d9cf50ed154c8cb9d72ff966986e
+    mediaSha256: a6ebb652726f8a38a504ed93f4f6109f50c9e184caed0861e1d2a30482eb1e55
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-017
     printedReference: 'SOURCE: PDF 1, P. 30'
     relatedSourcePanels:
@@ -400,10 +400,10 @@ panels:
     heading: Hero arms and five-digit hands
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 5eff15ddd21dcab163ea00c35c8ec2570f9629d8ab2b3b69e9b0dd9dc238c128
-    mediaSha256: 52865d2124bdab6fdc9492d006bcce1eef534f885b09776e6b33e203705f252b
+    mediaSha256: 609c99f9947960e0d9f4fc312e29a5a761bda46599a370c7b0ae6201d425eae3
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-018
     printedReference: 'SOURCE: PDF 1, PP. 2, 30'
     relatedSourcePanels:
@@ -500,10 +500,10 @@ panels:
     heading: Hero legs and bare feet
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 5752e4bd914b4bbce3562f13c99d47cd6f54c27ae60abfd5f7c8de352c523c02
-    mediaSha256: c87c7c52bd261fea9d185ac7558a7cec3b20d1ccef13ef7c25654cbf85655ee5
+    mediaSha256: f6fe39c125f80281cd4143c494c63b43c8efcfc955be7b79b56f21233207f99e
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-019
     printedReference: 'SOURCE: PDF 1, PP. 2, 30'
     relatedSourcePanels:

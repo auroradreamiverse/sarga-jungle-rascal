@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-material-p133
   title: Complete material catalogue
@@ -121,10 +121,10 @@ panels:
     heading: Complete material catalogue
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 103a911a6936367958d042f6deadc976057d90606301d0b94a3bab51ad904bcb
-    mediaSha256: 76f2d9ad3004b524be593fb0ecb2869d31f701146c7ef3d83beee16ea6ffeaca
+    mediaSha256: 0b32e322477d3813f27a6894a85d33bd87d0572a0eb04ed928b1dc163b8c6b24
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-TEX-133
     printedReference: 'SOURCE: PDF 1, P. 73; PDF 2, PP. 121–122'
     relatedSourcePanels:
@@ -211,10 +211,10 @@ panels:
     heading: Visual consistency and seam validation
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: b7489ba2eebf3e3455508386c88737ac458a66c780cd1cd0b6381e9ae9c83654
-    mediaSha256: 68b70237524c684ad28ee2d2f900a1089993608886b8861334d4216669fd3e86
+    mediaSha256: 868f186b1f878b653c8e44ed1085d2c0aa51925cd58c54643dc0ccd39fe18979
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 976
     designId: JR-TEX-134
     printedReference: 'SOURCE: PDF 1, P. 73; PDF 2, PP. 121–122'
     relatedSourcePanels:
@@ -304,10 +304,10 @@ panels:
     heading: Final tracker and production handoff
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 4bb67fa4e59fde8322d96fa8de0b27c9d31ec3d4e595898b6249f94e6aa1f445
-    mediaSha256: e6c40e4af78e5f67cf03c97259c63e452acc3d4366c3aefacc523d5b357fbac0
+    mediaSha256: 4752de9563e38bb776defad67f37da4e99368a1701fe7b35d57d3c3280baf8cd
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 944
     designId: JR-TEX-135
     printedReference: 'SOURCE: PDF 1, P. 73; PDF 2, PP. 121–122'
     relatedSourcePanels:

@@ -21,8 +21,8 @@ metadata:
   format:
     resolution:
       width: 1440
-      height: 1018
-    aspect_ratio: 1440:1018
+      height: 971
+    aspect_ratio: 1440:971
 groups:
 - id: source-architecture-p019
   title: Build & Content | Asset production and runtime assembly
@@ -91,10 +91,10 @@ panels:
     heading: Build & Content | Asset production and runtime assembly
     pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
     renderedRgbSha256: 9f4f7947f07c3e57dfcf10370e942ea03d9d8bb6e706ca324948acd11c8a93a7
-    mediaSha256: 085da9df6f4023fc5c8f78c7a3e1fce4be6f7e55905859d882199730d7ff24f3
+    mediaSha256: d6835866ee4010bb529ed3eafb248f6e933daa64d0650f5bb6908a9c8bf2e375
     avifQuality: 60
     pixelWidth: 1440
-    pixelHeight: 1018
+    pixelHeight: 971
 - id: architecture-p020
   group: source-architecture-p020
   image: media/architecture-p020.avif
@@ -153,10 +153,10 @@ panels:
     heading: Build & Content | Release tuple and manifest
     pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
     renderedRgbSha256: 478e1973a65885c74d3d217df0320d59582688e03fe7e10d5d581970959a9688
-    mediaSha256: 570f2ad9acba36d7ad5201c7ed4b126b9eabdfea07042244e95c31b295a232ee
+    mediaSha256: 8067155d8e0981f801c93607e808a8f6b5216c89c847094548606790f026c3db
     avifQuality: 60
     pixelWidth: 1440
-    pixelHeight: 1018
+    pixelHeight: 971
 - id: architecture-p021
   group: source-architecture-p021
   image: media/architecture-p021.avif
@@ -215,10 +215,10 @@ panels:
     heading: Build & Content | Content distribution and safe activation
     pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
     renderedRgbSha256: f9acb67d3405b7e92325ccddc4fd85626285610556ea1652a3607aba930c1361
-    mediaSha256: 54ad3388d12e79887094cbe5781ca4e1a17195ac60bc641c2048f755df4429fa
+    mediaSha256: bf30cde8aec8e9074178a4e414e62033cfb98a649a8532153c9e325c6f074f07
     avifQuality: 60
     pixelWidth: 1440
-    pixelHeight: 1018
+    pixelHeight: 971
 - id: architecture-p022
   group: source-architecture-p022
   image: media/architecture-p022.avif
@@ -277,7 +277,7 @@ panels:
     heading: Build & Content | Configuration and content evolution
     pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
     renderedRgbSha256: 114353e8da00099abc051cea8404380eff3e0934e7617d45830bd1ad2c393461
-    mediaSha256: 641c44e54e6bdce65fa921fde0c77bdb0849097274f229dce7fa56060b3cd374
+    mediaSha256: aa23c7117843e039a15a9bf20d0f36d0f3baecb95551c399de937469ba45e4b2
     avifQuality: 60
     pixelWidth: 1440
-    pixelHeight: 1018
+    pixelHeight: 971

@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-integration-p057
   title: Bush and shrub variants S01–S04
@@ -135,10 +135,10 @@ panels:
     heading: Bush and shrub variants S01–S04
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: b4f551466b9e22cdc48bffade0ba09950b6f2e5d203bf65567be0850dfa1ae87
-    mediaSha256: 52f36fbfe690f89ec4743164b43596974c4ce4292aa59e93da3292e2869e12d0
+    mediaSha256: 8e789fba8bdfaa92932407c75236ee08a44e98373c8cb97ff411499ed1711454
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-057
     printedReference: P1 51; P2 69–72; P3 70–73; P6 53
     externalLinks:
@@ -240,10 +240,10 @@ panels:
     heading: Feather and sword ferns G01–G02
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 70c32a90ac5f1bd352747d44aa98d1f32ac34f0bb2c35bd906615a5850dbffe6
-    mediaSha256: 6766844f23216770ab76df2d1af68634bdd4625f297649ba0b4876c9e50e5394
+    mediaSha256: db628bc44c762b708dfeddb7aa502fcfbf6e8529eb73cea6153903f981e95cf2
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-058
     printedReference: P1 52; P2 73–74; P3 74–75; P6 54
     externalLinks:
@@ -341,10 +341,10 @@ panels:
     heading: Broadleaf plants and groundcover G03–G04
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 526d97f41206a83bf04e5f1a682165f422abbadb57b53c7fc064473957421937
-    mediaSha256: 56477d3d53497fb543da996b2f09628cceb3154597adc4c485155bf2a2c7d5dd
+    mediaSha256: 9d1cee5108ecef164087cb5daca3373debce3bdc83052955cb7f79393bd9c21b
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-059
     printedReference: P1 52; P2 75–76; P3 76–77; P6 55
     externalLinks:
@@ -441,10 +441,10 @@ panels:
     heading: Grass clumps D01
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: d0a4f37250defbf414cc5c267a6c76d66b40888b388043a6a35a9866f54550a1
-    mediaSha256: 53e866a7f4e57202a1444cd1e44ec287d170a1510c074e7b2deb0d0d2c68b170
+    mediaSha256: 6fe70692053acc2800bd80f2d1aa64d34af94d54bc127ea82b7e6674dfd187b3
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-060
     printedReference: P1 53; P2 77; P3 78; P6 56
     externalLinks:
@@ -539,10 +539,10 @@ panels:
     heading: Moss cushions D02
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: a8e7099843c052eb76a1fc2ceafe2b478f677fb7fc4e0d37783d6f842a465372
-    mediaSha256: 3d2851e909e037cc0ebc171d46e8ce332b2d69fe27d02faa45b42310616abead
+    mediaSha256: 22006b4812a891bce80450a0a56ef9db0a575e524f8bd2b964985088e52beff1
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-061
     printedReference: P1 53; P2 78; P3 79; P6 57
     externalLinks:
@@ -637,10 +637,10 @@ panels:
     heading: Dry leaf litter D03
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 57576ad96f204a2fd8265bd49172344295db400b7fe4b2a87f2de9f312171327
-    mediaSha256: 4c297a45d74e72e2145adaeb3620fa57c7e781497412d15fa5d5061162a8c80d
+    mediaSha256: cc2d839fc0d03d671b464d69415bc37b70d738fa8e104fca4fff5b5dd762027d
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-062
     printedReference: P1 53; P2 79; P3 80; P6 58
     externalLinks:

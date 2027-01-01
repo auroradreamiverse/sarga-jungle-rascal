@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-asset-p065
   title: Banana bunch and food pile
@@ -113,10 +113,10 @@ panels:
     heading: Banana bunch and food pile
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 7decd1ced95b5da4628b5cb85d43f34eef260a00a0642fad21bdd8d4598eee9c
-    mediaSha256: 6339a0c732f75ef1cb6356f8d70a41edfc132785130befe63b7f47ba0f8a5f74
+    mediaSha256: e087815238fde02e2a0c17c00d6e2fbbd6204d01032a113b76192e5c46465e13
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-ENC-PRP-BAN
     printedReference: PROPOSED OPENING PROP STANDARD
 - id: model-p095
@@ -206,10 +206,10 @@ panels:
     heading: Banana bunch mesh
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: e9709680d1cfa5120e51131a6595e0d44af9eaadfb227ca7c0000fe171ca26db
-    mediaSha256: 3d42ca944cc4b3ed6a2ce315a3d982599689b966620a128de24a658a07ffb2e5
+    mediaSha256: 2cdf5061ad2328a3b209b1859a0a8a928d076705d4c55b243c82d39778925a95
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-095
     printedReference: 'SOURCE: PDF 1, P. 65'
     relatedSourcePanels:
@@ -299,10 +299,10 @@ panels:
     heading: Banana food pile mesh
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 9a535a1ce12448eb9f8c500794fe6acb43aa3d3e0ec3cede5b4b8ca1ca091137
-    mediaSha256: 729ac1ecf00125ed30cf1957d9c397eb3fe906278805493e5cb3e000d9f7bb1d
+    mediaSha256: 63afd285bb4cf98046cb3bf266c64ed0257f000e5212c41e7cff5f7007342a0d
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-096
     printedReference: 'SOURCE: PDF 1, P. 65'
     relatedSourcePanels:

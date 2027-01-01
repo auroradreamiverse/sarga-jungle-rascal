@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-rig-p055
   title: Complete gorilla skeleton
@@ -127,10 +127,10 @@ panels:
     heading: Complete gorilla skeleton
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: b2fe6ed7510a00004b174d36dfec8d659f754eae9318da197377d76c130ffdf6
-    mediaSha256: 0297e2aeb92af8b5fa2cba362ee8b8cae89955fcd43906af1a66143260d1408d
+    mediaSha256: 823a08a45d5a9c21cb3ca46e7fa11e7ca16deae2e0f3ca1809e5e981df2a8769
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-055
     printedReference: 'SOURCE: PDF 1, P. 40; PDF 2, PP. 38–39'
     relatedSourcePanels:
@@ -215,10 +215,10 @@ panels:
     heading: Spine, chest and pelvis rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 64dcbe67a683951e0f1847bf9e366e49335a26ea6b067094651303796ed417c2
-    mediaSha256: 3d0abf9808f67000d451ee7f60524db0ce7d89c6532eece197ad69a51354316a
+    mediaSha256: 5763c6f87db5f3ad7049be9a5ec071d99b99320f0ad9d92c340e17efe46d2765
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-056
     printedReference: 'SOURCE: PDF 1, P. 40; PDF 2, PP. 38–39'
     relatedSourcePanels:
@@ -303,10 +303,10 @@ panels:
     heading: Shoulder and arm rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 57abadbaf648b700e75343a2f94bac65246d2d6da1da10725fbaa3749f29f26b
-    mediaSha256: cd6a11dade5777a1f67a4ffc9de70630bef3174620fe5a9dd83e25e49c826096
+    mediaSha256: 7c7a4693682222f2a16a17b3a1fd7964c87d081d812d94e28f41a5c77e69387b
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-057
     printedReference: 'SOURCE: PDF 1, P. 40; PDF 2, PP. 38–39'
     relatedSourcePanels:
@@ -391,10 +391,10 @@ panels:
     heading: Wrist, hand and finger rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: c498113369d566a3796244e1fc7ea5c313930f79df19f22322886ad143cc210c
-    mediaSha256: 21792c51a1778b73335555c441e2e2d7ca0f096419372010118329640e75059a
+    mediaSha256: 69e4b69482786d2375857b8d7e7e61d10172bee6ae1742aeee918dfed29712ab
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-058
     printedReference: 'SOURCE: PDF 1, P. 40; PDF 2, PP. 38–39'
     relatedSourcePanels:
@@ -479,10 +479,10 @@ panels:
     heading: Legs, feet and facial rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 4d20092feed4990e444fc59f5304836fa095f6dcb6b094f2efe34d0cd132f9c6
-    mediaSha256: 3d234ef7b6e75b6a29e4d628b35acb1183ae25a050298bb194fa4d100c787299
+    mediaSha256: 5a29d8efc639253af1f8436ef54d6a720a50c7aeabe872c0d618fad1b459f525
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-059
     printedReference: 'SOURCE: PDF 1, P. 40; PDF 2, PP. 38–39'
     relatedSourcePanels:
@@ -570,10 +570,10 @@ panels:
     heading: Skinning and deformation (Gorilla)
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 0b82b976a9ea5f06b650ed998680dfc512d700b46ab27b452ce4a630cd525a8f
-    mediaSha256: cbb6c03df691d71e168af249ff26b1be2ec3fed30d16c73aa199644e60717093
+    mediaSha256: fbf65573955392815a61e95b736f99d6201d72e42b768feaeb45508d162384d6
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-060
     printedReference: 'SOURCE: PDF 1, P. 40; PDF 2, PP. 38–39'
     relatedSourcePanels:

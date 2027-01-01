@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-rig-p082
   title: Static environment asset requirements
@@ -111,10 +111,10 @@ panels:
     heading: Static environment asset requirements
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: e71a3be42789edd153a6c8e744ac86405ae1d31dabd6189c3be27bcb4c91c966
-    mediaSha256: 5f2cc4ad5d948f7d99972f33b3feed6e49fa6af8b7220f6fa454c1b7b7aaeb2b
+    mediaSha256: 0cbcee24310deef90e2ce994979a6462f8f43578b49e9efd522d383eb04db772
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-082
     printedReference: 'SOURCE: PDF 1, P. 45; PDF 2 / PDF 3'
     relatedSourcePanels:

@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-asset-p027
   title: Obstacle, animal and collectible placement points
@@ -127,10 +127,10 @@ panels:
     heading: Obstacle, animal and collectible placement points
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 0c6460efb2de708a8b80d17c7473d8e2b2800e30659e300fa7e94f4e58ae323f
-    mediaSha256: 6c3a63bed0b78a252e9acb7f022ab0a836d844537b87fd1335e50bab0e51e819
+    mediaSha256: 771d6d8f5b6c71a5ec1e824d4abd3504a6119cf45f0e7db2609950adc1a6f839
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TRK-ANCHOR-01
     printedReference: PROPOSED PLACEMENT STANDARD
 - id: model-p112
@@ -219,10 +219,10 @@ panels:
     heading: Typed placement anchors
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: fbc85106f4cc6e88560c014ccb6590211776a16406639bf872b40ca1e7547439
-    mediaSha256: 3e0221e7e84f3388032ff15b69ab7c4287019621c5934f6d08e985ebcae70dd9
+    mediaSha256: 6a9055103b43af24f0e96bc3172f0184e06f574facf76c5dc4512e0617dd0b3e
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-112
     printedReference: 'SOURCE: PDF 1, P. 27'
     relatedSourcePanels:

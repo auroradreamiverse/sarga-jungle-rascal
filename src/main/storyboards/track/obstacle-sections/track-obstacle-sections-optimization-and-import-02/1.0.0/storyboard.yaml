@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p085
   title: Ground fruit and herb collection section
@@ -135,10 +135,10 @@ panels:
     heading: Ground fruit and herb collection section
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 85e7cae62bf300b41ab6a5d0f89dcb129b03ac417f61cee32beb40e3ab5b04ec
-    mediaSha256: 20428c5d4810e9077baefe6ac7d2bd62c64bf2e9662ab6806acd6b495f090677
+    mediaSha256: cf85871538657724890b2b4e472b1d02d32be301ff98feb24a79960fbebd4924
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-085
     printedReference: P1 19,56–58; P2 103; P3 111
     relatedSourcePanels:
@@ -233,10 +233,10 @@ panels:
     heading: Standing tree obstacle section
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: d85c79107ff0e0c1d059d7512eb6296f69b2991bb27a1dec79166d92e09a3636
-    mediaSha256: b5af0853a4c0690bfc059398eeb877c7098db31556dbdb85261c17c0c9889f01
+    mediaSha256: ca61c6a107fd695bafa3c576ab3542ae7c076b7e7aacaeee9d4aba4ac531305d
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-083
     printedReference: P1 14,45; P2 56–58,97; P3 105; P6 79
     externalLinks:
@@ -335,10 +335,10 @@ panels:
     heading: Fallen trunk obstacle section
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 183587c8283e5172fcfacf3a66986df2e0f866698fea2870127a7dec99c0bb5f
-    mediaSha256: 234dfd2c80a47dbb54376f35a5861ba81cf020354ecbfd6a2040d84c8bda5d44
+    mediaSha256: 8c743bf782852a8331a77e5d26f28640185db4c2f29b8207c86c8997f3c0d337
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-084
     printedReference: P1 15,48; P2 62,98; P3 106; P6 80
     externalLinks:
@@ -435,10 +435,10 @@ panels:
     heading: Low branch slide section - Variant A
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: ba0f4b8b3f50868db2e7846c13fa581f040875c49e4e127de340be9d7b77424e
-    mediaSha256: f690a1cb0d180c4c5b8fe080e3eff21ce1ffeab2e578f8632d97cce658495c54
+    mediaSha256: 2734f5f5a4c094078c2dcee641be2411183d3187cf6edb32a955044d98e7474b
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-085
     printedReference: P1 16,48; P2 63,99; P3 107; P6 81
     externalLinks:
@@ -535,10 +535,10 @@ panels:
     heading: Low branch roll section - Variant B
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 6700b803be1d9c94434f19fdb38f5fcb259e4fab54327d053da6a8c41f14436c
-    mediaSha256: 06f0e2e1b877b755d59602048d9c491528718498f2216623f5da4c0cc28f4373
+    mediaSha256: d812af4e9e01dc3dcd2c758cc2238416731d506cc4a642b319905c99e7aa25c2
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-086
     printedReference: P1 16,48; P2 64,100; P3 108; P6 82
     externalLinks:
@@ -635,10 +635,10 @@ panels:
     heading: Animal head-on approach section
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 208245db570269f4c1392a9aa71e3c06666b2de3b7390b799d382be0c95fc7d0
-    mediaSha256: ae1d0aaa8d56cc37c1dcb3f9994011a90a233fd47b6ba40f5faecdcd4aebddc0
+    mediaSha256: 36ed10831afad53dbf1accd6853dad5256ad47ac989326775029cd2afcb09cba
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-087
     printedReference: P1 17,41–42; P2 101; P5 107–114; P6 83
     externalLinks:

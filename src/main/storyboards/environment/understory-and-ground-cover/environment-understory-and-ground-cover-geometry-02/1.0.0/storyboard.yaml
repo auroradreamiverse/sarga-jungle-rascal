@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-model-p072
   title: Muted bronze accent shrub
@@ -133,10 +133,10 @@ panels:
     heading: Muted bronze accent shrub
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 52ee7a7cc45d6b4504353bf276f63c24e59c874d7481691761139a35527d1f73
-    mediaSha256: 59e596dd31ee678e8169854a399e201b50613bf7fbb12947f22661b84120a595
+    mediaSha256: 510a4baae13e1398f41c0990d98719a0a34f08b93369c98378644e5cd0fdcb47
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-072
     printedReference: 'SOURCE: PDF 1, P. 51'
     relatedSourcePanels:
@@ -226,10 +226,10 @@ panels:
     heading: Low feather fern
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: c645c2ad8add1237e12cfcc3ba39c0e3ed30b876c5a2b9a51dba85e9af17586d
-    mediaSha256: 172eb3301bf17e26eafb20672023f3495cd5bc79ff9a8b90295cd341bf2b1a26
+    mediaSha256: 1c9e346512b7da8884a30e18575e9b36ba71fb59a73e73701767f87001763ef8
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-073
     printedReference: 'SOURCE: PDF 1, P. 52'
     relatedSourcePanels:
@@ -319,10 +319,10 @@ panels:
     heading: Upright sword fern
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 562953b9a2459f8e49e0153326ded23748009981ed357d67ed7377caafe24b6f
-    mediaSha256: 19a48f139fd0836a783d0d9ed93067f95585b6ebbf9c471b794730d9457ec62c
+    mediaSha256: ad061d74122d4eadc31aa4ffa4a4b5ba4790ca1f0eacc55a6b3014eb9059afe2
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-074
     printedReference: 'SOURCE: PDF 1, P. 52'
     relatedSourcePanels:
@@ -411,10 +411,10 @@ panels:
     heading: Small broadleaf ground plant
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 0309d2755714b6e48446ce5af4c53ec31bae5e963ca73bf6469168264c125cb2
-    mediaSha256: 50eb0d2a31431cb0489e3d0c9fff7384da31db71f99a8617883c41f4ce875179
+    mediaSha256: 08fd33411a1445ce0861876e723046b9f651b1b905bdebe698380d024d31e1c5
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-075
     printedReference: 'SOURCE: PDF 1, P. 52'
     relatedSourcePanels:
@@ -503,10 +503,10 @@ panels:
     heading: Creeping groundcover plant
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: e5991e677f46dbe0ba264490b0b388c51766fd0390f39dba22f5e4b10df3afe9
-    mediaSha256: 0f2d33a296269bc006934105da2077e4129e38fd73f4d39b63ccb8449b853476
+    mediaSha256: 01b246173b60baf02a2d2b9ffe609611136d634a4b62ba3601b0b16d4e2e5e8f
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-076
     printedReference: 'SOURCE: PDF 1, P. 52'
     relatedSourcePanels:
@@ -595,10 +595,10 @@ panels:
     heading: Grass clump geometry
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: aacdfdd255c7f2ba9cef269db5740265c28409f1b9d0f495d4c50438b0afc36b
-    mediaSha256: c39193e237703f732cd52dfb95ec9c7068b95d5cdacbc887de122ac3d209d2e0
+    mediaSha256: 4d4f8c0bb31d9e46954a5be686c03d754f012498445051a60f5db4519d2eca8d
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-077
     printedReference: 'SOURCE: PDF 1, P. 53'
     relatedSourcePanels:

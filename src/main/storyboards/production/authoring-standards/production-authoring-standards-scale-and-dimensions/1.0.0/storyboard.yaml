@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-asset-p002
   title: Master scale, dimensions & proportions
@@ -115,9 +115,9 @@ panels:
     heading: Master scale, dimensions & proportions
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 25e18bbc46e9052f5c094738ed6806a75f43ca7e39e709a67552d6ee2c169e53
-    mediaSha256: dd75501e439d9d433b995bed91f44b7e25a4740ff04ec86ae1a7c25f82d05fc1
+    mediaSha256: 638290286c210b50e765118e0fe5fa6a441b209e2596b858f73a3ad270cf0eb2
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-STD-002
     printedReference: PROPOSED METRIC STANDARD

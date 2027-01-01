@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-asset-p020
   title: Automatic canopy ascent section
@@ -118,10 +118,10 @@ panels:
     heading: Automatic canopy ascent section
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: e061d2b549e8f25b3377c8802160ab9de5d9e5321483e874955560bbe5aba970
-    mediaSha256: 272fa46b119126de06c26ee41bd57d129467481a14730b56c2c846ed683d6532
+    mediaSha256: 37ea34a974c434428f33259a741613c45d4bc867d93ff6fc612fa655ebfa6f96
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TRK-ASC-01
     printedReference: PROPOSED ASSET DESIGN
 - id: model-p104
@@ -209,10 +209,10 @@ panels:
     heading: Automatic canopy ascent module
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 85ccabf68aa422e5230b7794d224d4820ea37914f850c3e15df0b424da19e90e
-    mediaSha256: 10840f25ce6a77429e0cfc757a513744ce699d0d897cb6229960e5ccdcd86494
+    mediaSha256: a626a2b07e144b0d6746009cbca24e2a62435ba4d13983c3354ce25daf2fccf7
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-104
     printedReference: 'SOURCE: PDF 1, P. 20'
     relatedSourcePanels:

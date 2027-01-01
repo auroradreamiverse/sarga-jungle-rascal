@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p092
   title: Bear running cycle
@@ -128,10 +128,10 @@ panels:
     heading: Bear running cycle
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 4243b0a0e0ff6aa44cf0eea18a68f972f22c12f20b82564043e64552677161fc
-    mediaSha256: 71da7089bab3401d02ac709d77d0a6bfe3f4f2262f023bc55cc42f7b6f103109
+    mediaSha256: c8b07d2889971b6d35177704df1b20592e478e5af1840bec2148586dacd33555
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-092
     printedReference: Asset 38; Rig 45–49
     relatedSourcePanels:
@@ -224,10 +224,10 @@ panels:
     heading: Bear torso and paw movement
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 9632a6e51e3c4f5f90e847e681d0fc66b27912725964af5fbff9e754eb133741
-    mediaSha256: 8c5ac66cb3da3eb3b7fe7db10447b238a0177d1428ccc4bd205c5615659ca4d6
+    mediaSha256: b2f8a58c26722f831aa5e27b901f8651abd663e2c992d9a520d8d9827ae92158
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-093
     printedReference: Asset 38; Rig 45–49
     relatedSourcePanels:
@@ -322,10 +322,10 @@ panels:
     heading: Bear turning and path changes
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 65aa66dd24a617fac0fba6131b39ca0d193e78af9b602fc8ff679ab2bc4b08cc
-    mediaSha256: e0cc220093a3dc4426b4b21718b85e4c2d617a7b485ca3dcc0a100ee2b626bb9
+    mediaSha256: 6f370ab9f319ccd6131bf1002da8e44acee1fa3c17b9b2d2a5de0a5bf21d46da
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-094
     printedReference: Asset 38; Rig 45–49; Asset 10–13
     relatedSourcePanels:
@@ -422,10 +422,10 @@ panels:
     heading: Bear canopy-underpass pursuit
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: a8ecd5d4784e0283ae4a404ab105cb6da905cc1184606f259e0b84af9d095a21
-    mediaSha256: bfc176c37bd5eda18c4918342cf0b2b1e6e44767feb8a1bb23e00f5cfc19b177
+    mediaSha256: 8a2d1033c312a3619184a572107f35d887a99c5b5a769df75ab13de5602bad15
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-095
     printedReference: Asset 38; Rig 45–49; Asset 26
     relatedSourcePanels:
@@ -519,10 +519,10 @@ panels:
     heading: Bear capture sequence
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: f574a03a0054161e59f4aebcf1f9988c894bc5a01d60146a7c79815547537a59
-    mediaSha256: 8e630653ce6ce9d8958c30440623b75e211f846cfd34a51304668728fb23f999
+    mediaSha256: bba8c73637ab1db1b2c3f5e6e6b6af78d77cb19db7c5e91aad49855735d7c28b
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-096
     printedReference: Concept 18; Asset 38; Rig 45–49
     relatedSourcePanels:

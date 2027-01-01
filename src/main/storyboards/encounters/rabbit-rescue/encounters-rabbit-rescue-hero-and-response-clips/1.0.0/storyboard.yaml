@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p074
   title: Rabbit Rescue — hero sequence
@@ -116,10 +116,10 @@ panels:
     heading: Rabbit Rescue — hero sequence
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 3af146dbcc2aec17eeb582ae0e6528d5b3e587d0cf4bce8daa246b48a8906f42
-    mediaSha256: 52d11679438e0c1793b593daedaaf0e85f275c054a630d131213faf41285ef01
+    mediaSha256: 2b6d7f193bcd8b63fc21f86fd2e346767cce58fc8b8428170be41257f94a93c4
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-074
     printedReference: Asset 67; Rig 98
     relatedSourcePanels:
@@ -208,10 +208,10 @@ panels:
     heading: Rabbit Rescue — cheetah reaction
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: e7fb69a92c57d5e7cba23d7073a11ad6ad2f1764db81f6a827442085f9428551
-    mediaSha256: 2129b9f50ffa9763ca28c0be1dea484e0a38f0411dffa0294e05af44c4fbce38
+    mediaSha256: b0b7d725cbdd2c3c86b21214281edb1f9147239775a4927d176f2c3407dc475f
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-075
     printedReference: Asset 67; Rig 98
     relatedSourcePanels:

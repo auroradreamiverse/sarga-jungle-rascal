@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-rig-p061
   title: Complete elephant skeleton
@@ -123,10 +123,10 @@ panels:
     heading: Complete elephant skeleton
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 74a6d75ff9279cf7d505d71cfa56b3064b4a3628260df670061b847f19f813d7
-    mediaSha256: f4f43a2ab4ab92c4d724a45826c3d589203c5e767945512af68f8f263f1171bb
+    mediaSha256: b018033b62aff9b19d64562a3c4ea371d7b06fb5f64bafb8e6a0188e1351430b
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-061
     printedReference: 'SOURCE: PDF 1, P. 41; PDF 2, PP. 40–41'
     relatedSourcePanels:
@@ -211,10 +211,10 @@ panels:
     heading: Body and leg rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 4fe2a909175eecbb51d6f3bb63a752307976a90221c09a3e6c8646f9e8bba70c
-    mediaSha256: 4cdfdabde0174958b3b825c6ec4f1cf4e576f65f6bf9dfebb6d68eef0ae8ff7d
+    mediaSha256: 7a3167cb04d67a6800dc1fcfc053ad4e7e3e776a553a2513910e3d20e207d841
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-062
     printedReference: 'SOURCE: PDF 1, P. 41; PDF 2, PP. 40–41'
     relatedSourcePanels:
@@ -299,10 +299,10 @@ panels:
     heading: Flexible trunk rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: e3326f914f0609966aaafc3ecfa0befc5e0611851cd546b8e0e6f61fb101af2b
-    mediaSha256: 0f67bfbff7942ddbc7cdaa19669bd85b59dd0751b6e7bec482dffd412bd6a19f
+    mediaSha256: ddd2bbfa5bc52d8d2f0e8c7d12969f3d4cac84400db07b5b8c261c4cc47d366a
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-063
     printedReference: 'SOURCE: PDF 1, P. 41; PDF 2, PP. 40–41'
     relatedSourcePanels:
@@ -387,10 +387,10 @@ panels:
     heading: Head, ears, tusks and tail rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 7c56f9cf1c0f4a0d4f87e63eb6f45ab6dd5a8ce074045e846572cb9c7bd56a11
-    mediaSha256: 50c4356b83c0f5aa54a872c8c79434b76ae009ce65ec07ec82467b2237575d79
+    mediaSha256: 1fbf86effd7eb2e9069034ae65dea491994860bf9513cd757d4ff3cb5a42c915
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-064
     printedReference: 'SOURCE: PDF 1, P. 41; PDF 2, PP. 40–41'
     relatedSourcePanels:
@@ -478,10 +478,10 @@ panels:
     heading: Skinning and deformation (Elephant)
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 50a7ddfbc299fd673162c833d619649a156783669323533f69a1f7153391e4e6
-    mediaSha256: d740ec0248db263bfc8cc521afb7addba8835891debbd844519ec1564b8c866c
+    mediaSha256: 52bf976594d5df8e824795dbfe5409c2231bb324ebda60b1713c7d5dfa70f350
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-065
     printedReference: 'SOURCE: PDF 1, P. 41; PDF 2, PP. 40–41'
     relatedSourcePanels:

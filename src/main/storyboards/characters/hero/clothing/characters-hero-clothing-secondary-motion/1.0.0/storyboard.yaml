@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p068
   title: Olive shorts deformation
@@ -116,10 +116,10 @@ panels:
     heading: Olive shorts deformation
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: cd5f171b294c928cc775223b47ed488e6082f6e113a61720396c22884278ed18
-    mediaSha256: 1d181dd6f254dbf0943cd67ce1daa663626185468f2b6b3fb98bfaae0f8cfe04
+    mediaSha256: e0330cfe13d76b2a5bd8ead6c9e4d627a96d3f8d1b29a76bef6349329db3ab86
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-068
     printedReference: Asset 33; Rig 30
     relatedSourcePanels:
@@ -208,10 +208,10 @@ panels:
     heading: Orange sash animation
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 52651f1e791ad9359a816853284fa12c0b68caaae222b85597c590dd0db731cb
-    mediaSha256: 59dcefa1a54885ddfbe59fdb39d052e4f742918fdc610e532fe7438d9a0f0d0e
+    mediaSha256: 2d95f696c442a30e3d91e5385c48e5af00bc09415b4e706e2acee5d7af942c48
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-069
     printedReference: Asset 33–34; Rig 31
     relatedSourcePanels:

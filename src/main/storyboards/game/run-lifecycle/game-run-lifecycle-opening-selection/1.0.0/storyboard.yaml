@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-concept-p003
   title: Five Random Game Beginnings
@@ -101,7 +101,7 @@ panels:
     heading: Five Random Game Beginnings
     pdfSha256: fa519b7929ebbaaab15caa4d2dbcde32bbf4ff1c4fe4e96477e42d85729ed15e
     renderedRgbSha256: 5a60d14d5421427fac964a3b1468dcaad81a0ce587ab345f7f9db99fe4eff9ba
-    mediaSha256: bf00932ffbf72a313fbabab107d78ec6de60a24564d613438dc6e12810ebdbf0
+    mediaSha256: d60158846f58bdc2789bff01150ddf151772aaa94c615b0e2cc38fa8b0eb7649
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800

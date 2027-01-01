@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p039
   title: Canopy ascent approach
@@ -128,10 +128,10 @@ panels:
     heading: Canopy ascent approach
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 1b1421bc8617ce90ef3441cfdc79c0b10ff05a739d352776d1f38ffe7757457d
-    mediaSha256: e2b147f05c4ab94f1b5fb506c753a4cfbeb2c86c853aec9e843d262d30fe220a
+    mediaSha256: a6a64662792807ac8514a8998676c17b03e465ac12ea0b3458059bb84254ce3f
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-039
     printedReference: Asset 20–21; Rig 92–93
     relatedSourcePanels:
@@ -222,10 +222,10 @@ panels:
     heading: Initial vine grip
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: bfb7901dfb52fcc24da7e47f24cbbaf4bf492c98633637e21f818d51256be432
-    mediaSha256: 30f589b9e6c87ad950a7e783a920b815f9146ef2669fa1e28ee4f8607036154f
+    mediaSha256: 8b36a02bcc948a87d204834e99aacb52ae7d583535179681c0ba1d1c0eecb166
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-040
     printedReference: Asset 20–21; Rig 92–93
     relatedSourcePanels:
@@ -316,10 +316,10 @@ panels:
     heading: Automatic climbing cycle
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: d9ffdfaad04ea59eadd79b932bac0d33054f0f4049c6a573a1a1d9cb44abc9d5
-    mediaSha256: 3ba7704a56b5b205e83ac311a22f5738503e0087d45b894aa942e1a8dcc75114
+    mediaSha256: 93f8ada532bd962fd503c1781d944dfc0c5eae95436dd7dce679dd82ce14517b
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-041
     printedReference: Asset 20–21; Rig 92–93
     relatedSourcePanels:
@@ -410,10 +410,10 @@ panels:
     heading: Climb-to-hang transition
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: b36fbe25795f503995e1239fffdb2ec2f66a0ae18d5972d407c3c333ee80e33f
-    mediaSha256: ddf8d2e3f81ff9585c650541b2f8f08185a0d651ca6a031805587ad2e64b9b9a
+    mediaSha256: 6813430b3a8ea73ebb69d2dd0b5b5d0c5f7ec388b6052f7578e86a865b3df468
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-042
     printedReference: Asset 20–21; Rig 92–93
     relatedSourcePanels:
@@ -504,10 +504,10 @@ panels:
     heading: Hanging reference pose
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: a16d257d7861412fe9a558cfbd2c59a1956ce0e6a4b93a05b027098fefec32f4
-    mediaSha256: f9a2fb7766e197717e63d53879595b590df61563f41d343755f24af00149a71f
+    mediaSha256: 0f60df186051f8e5bc2463c00f38e5b9e4728b634c62e440408ca4292891b838
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-043
     printedReference: Asset 21; Rig 93
     relatedSourcePanels:

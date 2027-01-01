@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p030
   title: Python - geometry, materials and LODs
@@ -127,10 +127,10 @@ panels:
     heading: Python - geometry, materials and LODs
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: abed9e75d3cdbbe08f1be79da9c05692c2ba985b565d8f542adba9dea5c2a6e5
-    mediaSha256: 091caa9a3bbefe9a8e58bfdd101fe29e49f48e7fee61f631105a0dd51d635b9a
+    mediaSha256: b6b58c829672f2ae235451801e1bfc084c073ef800041a2a54d20b2df9974e23
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-030
     printedReference: P1 39; P2–3 36–37; P4 50–54
     relatedSourcePanels:
@@ -223,10 +223,10 @@ panels:
     heading: Python - segmented rig, slithering and collision optimization
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 170d016ecc6ba399f1af68c6de59deb9bd7b0b4b55520bfc54a51388b2765989
-    mediaSha256: dd5e5960d03355322839f267a24f22baa1a621ad45be05fbee503ca1260ac2fb
+    mediaSha256: a07146c718479a876c36add20fbf47b677b4240635d05890096b68eeef993473
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-031
     printedReference: P1 39; P4 50–54; P5 97–101
     relatedSourcePanels:
@@ -326,10 +326,10 @@ panels:
     heading: Python - skeletal mesh, materials and LOD import
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 7c3df94971b00410dc8a8f55bb3a98622d91f8a0b86936f27e5ec8a311a6e037
-    mediaSha256: 39bf062a8722359b052fe7df8b4ad11d410b87ebc6fd1763f2abd11633a8e400
+    mediaSha256: 63351d13b1527960d6bb1bdc162db7d98d1b4576ee03a909f002879d94023d6f
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-034
     printedReference: P1 39; P2–3 36–37; P4 50–54; P6 30
     externalLinks:
@@ -426,10 +426,10 @@ panels:
     heading: Python - segmented skeleton and slithering system integration
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 1f29a5b5d68c7085e62c4782af27a96969e60509ed0d0f4a9bc3783c106f24bf
-    mediaSha256: 498410f8e4b3b357ef3af03a1b11247c0f61237834a574a503c14b8336ea2601
+    mediaSha256: 28ebbbbc7a7fe23479094306ce0bbecad70fe651a124a212632608a0d9468cca
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-035
     printedReference: P1 39; P4 50–54; P5 97–101; P6 31
     externalLinks:

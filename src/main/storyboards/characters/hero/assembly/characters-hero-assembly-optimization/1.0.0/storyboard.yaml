@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p013
   title: Complete hero geometry budget
@@ -123,10 +123,10 @@ panels:
     heading: Complete hero geometry budget
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: ea9db54026525acd249cda93f4d197f8abebb2d2a6215fe14b2af9b46442f974
-    mediaSha256: 39590a20b2365e657c065cd39b1170fee78a2a083d1bda937636350e6a22da0d
+    mediaSha256: 26eb88b53e37976ddf86ee3c948b79975669ca7e0f01ec0685d6abacfec17829
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-013
     printedReference: P1 29–35; P2 16–29; P4 10–34; P5 9–71
     relatedSourcePanels:
@@ -325,10 +325,10 @@ panels:
     heading: Complete hero LODs, skeleton and skin weights
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 3535d874e0226155af30ff027d6efaff5227c6c906173c683350cf8efded89f4
-    mediaSha256: b0e293f1b95687a27edf0a6267c8fe561c0b2f4b066c2527506791f615c8945d
+    mediaSha256: eaaf966234c74ec584bb8825fff0221079c05ed5ff7b2b6c458f24de5bd2c95e
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-021
     printedReference: P2 29; P4 10–34; P5 7, 139–140
     relatedSourcePanels:
@@ -445,10 +445,10 @@ panels:
     heading: Hero texture and material optimization
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 3828be855f3950c4c53a9e2b4e627b2a070df1a3b97913ac6509606b8d7553ed
-    mediaSha256: 311dc143633d15102282b40c2f2df499666314c2b1d43da4a0fb902ba576d1bf
+    mediaSha256: 54276e38089a398a08c9b4f1949949bc94f84b1ac0972f828a1626a1a48ac918
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-022
     printedReference: P3 18–29; P1 35
     relatedSourcePanels:

@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-asset-p028
   title: Modular compatibility and endless assembly
@@ -114,10 +114,10 @@ panels:
     heading: Modular compatibility and endless assembly
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: b1659b00ca24c3440699ef56dd6cd25f1544866ee458280d3dbc1a52ac22de7a
-    mediaSha256: af00a77e4df07ba98242afd0bd59573f03c645b3b8a844daf3c8e652c5b30da6
+    mediaSha256: c94f547446e6ba9a8d90af2707fdc2d05063312cc149829cc7dec5fbfa745ceb
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TRK-ASM-01
     printedReference: PROPOSED ASSEMBLY STANDARD
 - id: model-p113
@@ -206,10 +206,10 @@ panels:
     heading: Endless modular track assembly
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: f9954039f37b88bc6738e805b3d85a0d7e72851e48572038c944a6ff85db3e98
-    mediaSha256: e8a8bb2f94ffa367ff8b1cf4dc11a530d30ce05b7973d95ebd23fbe0b3c82139
+    mediaSha256: 106f4dbea1881b4c07bdff2cb8ea2337b047daa0568ecf256ca3132f33c5609d
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-113
     printedReference: 'SOURCE: PDF 1, P. 28'
     relatedSourcePanels:

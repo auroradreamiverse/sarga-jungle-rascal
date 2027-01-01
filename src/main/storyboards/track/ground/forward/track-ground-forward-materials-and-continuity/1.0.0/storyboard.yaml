@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-material-p097
   title: Forward ground module
@@ -114,10 +114,10 @@ panels:
     heading: Forward ground module
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: dca979089e8c7c55643e6fcc98996a9d99945bc388617aef583468e9125cd529
-    mediaSha256: e8f0778feb66d3260f498c0527a77620a74c11c6a181c046c7a38d7a9a6c2abc
+    mediaSha256: 24d651eea43f14f36ca3dcf390b06b1d6c0be2c1ecc6be335452231484fca55d
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-097
     printedReference: 'SOURCE: PDF 1, P. 6; PDF 2, P. 7'
     relatedSourcePanels:

@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p015
   title: Hero running body movement
@@ -112,10 +112,10 @@ panels:
     heading: Hero running body movement
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 7f4fbc35a3ab9663d1a323efad06054da6f72d4571e3f3a299c5af4ac5cdb2c3
-    mediaSha256: fc6d45deff8048484a5f747ef2522414c71ab8b3282c9056c86417c41d4374cf
+    mediaSha256: f8812281441ffa17542501ce87ce5a103b71549878eacafbde3a27e2e0f8ac94
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-015
     printedReference: Asset 30; Rig 12–15, 29
     relatedSourcePanels:

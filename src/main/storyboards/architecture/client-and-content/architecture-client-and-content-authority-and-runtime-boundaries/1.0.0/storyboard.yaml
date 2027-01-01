@@ -21,8 +21,8 @@ metadata:
   format:
     resolution:
       width: 1440
-      height: 1018
-    aspect_ratio: 1440:1018
+      height: 971
+    aspect_ratio: 1440:971
 groups:
 - id: source-architecture-p001
   title: System Overview | Overall system architecture
@@ -100,10 +100,10 @@ panels:
     heading: System Overview | Overall system architecture
     pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
     renderedRgbSha256: 31761e2fc547f429508839bf68d8d61554e5b25438ff385341482ab2ab82d3da
-    mediaSha256: 05ac474b37b756036202a013f2f5a58647dcc96fe77c988b5c49e55da4d91cb2
+    mediaSha256: dd686f1e6f7536490a4113a2b1796b11661f98cc290a5aa72f9b1c0a1a3ff1d2
     avifQuality: 60
     pixelWidth: 1440
-    pixelHeight: 1018
+    pixelHeight: 971
 - id: architecture-p002
   group: source-architecture-p002
   image: media/architecture-p002.avif
@@ -160,10 +160,10 @@ panels:
     heading: System Overview | Execution model and trust boundary
     pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
     renderedRgbSha256: 3e2d25c620ad6e8c0489123c1e3334e57c45bf0586a1c4eb1e5e6b12ae0cde7e
-    mediaSha256: 3424d9515d38920ab1609c4a62d935d68755b503f07d2ad13b19fa4c03331edc
+    mediaSha256: 2ebc2bd0d17b12b042298235eb8654091627b37d7e1aa7b6f084b32e49e9d4c3
     avifQuality: 60
     pixelWidth: 1440
-    pixelHeight: 1018
+    pixelHeight: 971
 - id: architecture-p003
   group: source-architecture-p003
   image: media/architecture-p003.avif
@@ -222,10 +222,10 @@ panels:
     heading: System Overview | Runtime module boundaries
     pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
     renderedRgbSha256: d89f8b92a4a638c9d5fe8b50af49836e14a6ef76bf6f6c3810fcbb6f74018021
-    mediaSha256: a47fbfac359ceaec69160ef6f11667f343ce39dec441df371c259099ff29b9ce
+    mediaSha256: a225ead2868b2e1e3aeb52e5aa5b5e9dfe835ab9e04f85922da932374e7689c1
     avifQuality: 60
     pixelWidth: 1440
-    pixelHeight: 1018
+    pixelHeight: 971
 - id: architecture-p004
   group: source-architecture-p004
   image: media/architecture-p004.avif
@@ -276,7 +276,7 @@ panels:
     heading: System Overview | Versioned run context
     pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
     renderedRgbSha256: affa1bbd0ec456db1a68774174b1b1abd83269e139b618f607b3b84b4620ea7f
-    mediaSha256: 4bd3d36144018c0a97262c3c4305f8b827a9a59304e6837255a5a93a4d83c87a
+    mediaSha256: dd36ecc8edaaca9bd3b9f353c74351aeb9377c44fc3efb77f854c276c8bd6d18
     avifQuality: 60
     pixelWidth: 1440
-    pixelHeight: 1018
+    pixelHeight: 971

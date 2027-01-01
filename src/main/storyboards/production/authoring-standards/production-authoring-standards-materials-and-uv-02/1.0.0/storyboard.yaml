@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-material-p007
   title: Texture baking
@@ -121,10 +121,10 @@ panels:
     heading: Texture baking
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 1267c016b4c3e35ae17a1ad7ddd58c141860adf51af577c380a27b0c9b5a6484
-    mediaSha256: 57480ae8f13a2b93034b819cdd22d99923ad098de38978fd8d5deb6805153485
+    mediaSha256: 26c5e62c28f7a6a645a6e7706d6a3d1f932fc372d810d93f8c7aaef902cd5aef
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-007
     printedReference: 'SOURCE: PDF 1, PP. 35, 47, 53; PDF 2, PP. 4, 121'
     relatedSourcePanels:
@@ -218,10 +218,10 @@ panels:
     heading: Material reuse and variation
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 651cb7d56aed70fb617183f7da0bf7fa86b2568bd4412172d5a2eefee6dc40b5
-    mediaSha256: 5af1dd323d8fe96876b7c01f9ffc6725de9a5455fa11c00711a909b8274c4dde
+    mediaSha256: 46e46d1414f21ddaa70553b58f983e9a5965eaa66784be75ef40973ffb465802
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-008
     printedReference: 'SOURCE: PDF 1, PP. 45–57; PDF 2, PP. 48–85'
     relatedSourcePanels:
@@ -356,10 +356,10 @@ panels:
     heading: Material testing environment
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: b49689827279a31a6e3899bd9c61b0dd146ad86aecbe29dda991c3286eef6b29
-    mediaSha256: 84ce5886f200cecd29ad8cc99d177d2a81fcb02f1dabfa1615ea39349f8aaff4
+    mediaSha256: 82f78a79779df4bec3298b0ff946ad4b1f7ec5732ca909b6c1d7026fe77e62c2
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-009
     printedReference: 'SOURCE: PDF 1, PP. 35, 71; PDF 2, PP. 119, 121'
     relatedSourcePanels:

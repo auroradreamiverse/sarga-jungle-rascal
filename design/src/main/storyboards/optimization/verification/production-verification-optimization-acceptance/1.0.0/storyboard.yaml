@@ -270,8 +270,12 @@ panels:
   image: media/optimization-p122.avif
   caption: Device performance, memory and thermal testing
   notes:
-    action: Game Asset Optimization · page 122
+    action: Approved launch scope · Android, iPhone and iPad
     caption: |2
+      Qualify Android, iPhone and iPad separately on supported devices using the final build settings. Record the device, OS, build, resolution, frame time, memory and thermal results for each. Minimum devices and final limits remain open.
+
+      Original source panel · Game Asset Optimization · page 122
+
                                3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
 
 

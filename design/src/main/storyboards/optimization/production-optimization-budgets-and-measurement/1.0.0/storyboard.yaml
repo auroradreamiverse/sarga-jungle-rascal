@@ -173,8 +173,12 @@ panels:
   image: media/optimization-p002.avif
   caption: Target hardware and performance requirements
   notes:
-    action: Game Asset Optimization · page 2
+    action: Approved launch scope · Android, iPhone and iPad
     caption: |2
+      Profile representative Android, iPhone and iPad devices in the game phase before freezing minimum OS versions, resolution, frame time, memory and thermal budgets. The Blender pass uses existing asset acceptance criteria.
+
+      Original source panel · Game Asset Optimization · page 2
+
                                3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
 
 

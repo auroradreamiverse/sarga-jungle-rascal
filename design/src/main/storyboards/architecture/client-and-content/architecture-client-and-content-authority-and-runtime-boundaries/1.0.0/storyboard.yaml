@@ -169,8 +169,12 @@ panels:
   image: media/architecture-p003.avif
   caption: System Overview | Runtime module boundaries
   notes:
-    action: System Architecture · page 3
+    action: Approved launch scope · Android, iPhone and iPad
     caption: |2
+      Android, iPhone and iPad are the approved launch targets. The runtime module boundaries apply across all three targets.
+
+      Original source panel · System Architecture · page 3
+
        JUNGLE
        RASCAL
                            Jungle Rascal

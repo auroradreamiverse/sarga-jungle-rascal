@@ -57,8 +57,12 @@ panels:
   image: media/architecture-p037.avif
   caption: Verification | Technical decisions and implementation scope
   notes:
-    action: System Architecture · page 37
+    action: Approved launch scope · Android, iPhone and iPad
     caption: |2
+      Android, iPhone and iPad are the approved launch targets. Minimum devices, OS versions and distribution decisions are tracked separately.
+
+      Original source panel · System Architecture · page 37
+
        JUNGLE
        RASCAL
                           Jungle Rascal

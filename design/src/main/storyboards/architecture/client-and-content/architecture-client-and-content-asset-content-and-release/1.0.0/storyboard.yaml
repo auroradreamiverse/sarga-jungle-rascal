@@ -68,8 +68,12 @@ panels:
   image: media/architecture-p019.avif
   caption: Build & Content | Asset production and runtime assembly
   notes:
-    action: System Architecture · page 19
+    action: Approved launch scope · Android, iPhone and iPad
     caption: |2
+      Use shared Blender asset sources for Android, iPhone and iPad. Cooking, packaging and qualification for each target take place in the game and release phases.
+
+      Original source panel · System Architecture · page 19
+
        JUNGLE
        RASCAL
                           Jungle Rascal

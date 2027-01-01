@@ -35,8 +35,12 @@ panels:
   image: media/optimization-p125.avif
   caption: Final verification and Blender-to-Unreal integration handoff
   notes:
-    action: Game Asset Optimization · page 125
+    action: Approved launch scope · Android, iPhone and iPad
     caption: |2
+      Hand off the same verified Blender asset sources for Android, iPhone and iPad. Device budgets, engine import checks and game qualification belong to the game phase.
+
+      Original source panel · Game Asset Optimization · page 125
+
                                3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
 
 

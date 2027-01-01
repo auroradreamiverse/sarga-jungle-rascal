@@ -1,0 +1,189 @@
+package artwork.junglerascal.animals.gorilla
+
+import artwork.junglerascal.animals.geometry.AnimalMesh
+import artwork.junglerascal.animals.geometry.Loop
+import artwork.junglerascal.animals.geometry.circle
+import artwork.junglerascal.animals.geometry.frame
+import artwork.junglerascal.animals.geometry.front
+import artwork.junglerascal.animals.geometry.right
+import artwork.junglerascal.animals.geometry.unit
+import artwork.junglerascal.animals.geometry.up
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+import kotlin.math.PI
+import kotlin.math.cos
+import kotlin.math.sin
+
+private data class SkullRing(val z: Double, val centerY: Double, val radiusX: Double, val radiusY: Double)
+
+private val crown = listOf(
+    SkullRing(.000,.040,.048,.069),
+    SkullRing(.013,.055,.077,.089),
+    SkullRing(.034,.051,.101,.107),
+    SkullRing(.055,.047,.112,.123),
+    SkullRing(.072,.041,.117,.127),
+    SkullRing(.093,.029,.121,.133),
+    SkullRing(.118,.019,.130,.132),
+    SkullRing(.142,.010,.140,.130),
+    SkullRing(.164,.004,.137,.129),
+    SkullRing(.187,.001,.131,.127),
+    SkullRing(.207,-.002,.122,.125),
+    SkullRing(.227,-.011,.111,.115),
+    SkullRing(.250,-.020,.093,.104),
+    SkullRing(.273,-.025,.066,.081),
+    SkullRing(.289,-.029,.042,.058),
+    SkullRing(.298,-.032,.021,.032),
+    SkullRing(.300,-.034,.006,.010),
+)
+
+internal fun skull(pose: Pose) = AnimalMesh().apply {
+    val pivot = headPivot(pose)
+    val profile = crown.map {
+        Loop(pivot + Vec3(0.0, it.centerY, it.z), right * it.radiusX, front * it.radiusY)
+    }
+    loft(profile, 56, { row, column ->
+        val angle = circle * (column + .5) / 56
+        if (row <= 10 && sin(angle) > if (row < 7) .15 else .38) 1 else 0
+    })
+}
+
+internal fun lowerJaw(pose: Pose) = AnimalMesh().apply {
+    val pivot = headPivot(pose)
+    val profile = listOf(
+        Loop(pivot + Vec3(0.0,.049,.015), right * .059, front * .061),
+        Loop(pivot + Vec3(0.0,.057,.024), right * .078, front * .074),
+        Loop(pivot + Vec3(0.0,.067,.042), right * .086, front * .083),
+        Loop(pivot + Vec3(0.0,.072,.054), right * .089, front * .085),
+        Loop(pivot + Vec3(0.0,.073,.065), right * .085, front * .082),
+    )
+    loft(profile, 48, { row, column -> if (row >= 2 && sin(circle * (column + .5) / 48) > .85) 1 else 0 })
+}
+
+internal fun flatNose(pose: Pose) = AnimalMesh().apply {
+    val pivot = headPivot(pose)
+    val profile = listOf(
+        Loop(pivot + Vec3(0.0,.126,.133), right * .033, -up * .023),
+        Loop(pivot + Vec3(0.0,.143,.126), right * .043, -up * .026),
+        Loop(pivot + Vec3(0.0,.157,.120), right * .053, -up * .021),
+        Loop(pivot + Vec3(0.0,.168,.113), right * .049, -up * .015),
+        Loop(pivot + Vec3(0.0,.173,.109), right * .025, -up * .009),
+    )
+    val island = island()
+    val rings = profile.mapIndexed { row, loop ->
+        ring(loop, 48) { theta, point ->
+            val mask = ((.24 - kotlin.math.abs(kotlin.math.abs(cos(theta)) - .64)) / .24).coerceIn(0.0,1.0)
+            if (row in 2..3 && sin(theta) > .15) point - front * (.008 * mask) else point
+        }
+    }
+    cap(rings.first(), profile.first().center, island, .05, 0.0, true, 0)
+    for (row in 0 until rings.lastIndex) {
+        bridge(rings[row], rings[row + 1], island, .05 + .9 * row / rings.lastIndex,
+            .05 + .9 * (row + 1) / rings.lastIndex, 0)
+    }
+    cap(rings.last(), profile.last().center, island, .95, 1.0, false, 0)
+}
+
+internal fun nostrils(pose: Pose) = AnimalMesh().apply {
+    val pivot = headPivot(pose)
+    for (side in listOf(-1, 1)) {
+        ellipsoid(pivot + Vec3(side * .031,.167,.106), front, right, .0115,.0048,.0068)
+    }
+}
+
+internal fun lipSeam(pose: Pose) = AnimalMesh().apply {
+    val pivot = headPivot(pose)
+    val points = (0..20).map { station ->
+        val x = .077 * (station / 10.0 - 1.0)
+        val z = .064 + .0045 * cos(PI * (station / 10.0 - 1.0))
+        Vec3(x, .179 - .035 * (x / .077) * (x / .077), z) + pivot
+    }
+    loft(points.indices.map { index ->
+        val tangent = unit(points[minOf(index+1, points.lastIndex)] - points[maxOf(index-1, 0)])
+        val vertical = unit(up - tangent * up.dot(tangent))
+        Loop(points[index], vertical * .0030, tangent.cross(vertical) * .0035)
+    }, 12)
+}
+
+internal data class GorillaEye(val center: Vec3, val look: Vec3, val across: Vec3, val side: Int)
+
+internal fun viewEye(pose: Pose, side: Int): GorillaEye {
+    val outward = unit(Vec3(.22 * side,.97,.014))
+    val center = headPivot(pose) + Vec3(.061 * side,.119,.162)
+    return GorillaEye(center, outward, unit(outward.cross(up)), side)
+}
+
+internal fun globe(eye: GorillaEye) = AnimalMesh().apply {
+    ellipsoid(eye.center, eye.look, eye.across, .022,.014,.014)
+}
+
+internal fun iris(eye: GorillaEye) = AnimalMesh().apply {
+    ellipsoid(eye.center + eye.look * .0127, eye.look, eye.across, .0115,.0035,.0115,0)
+    ellipsoid(eye.center + eye.look * .0164, eye.look, eye.across, .0063,.0013,.0075,1)
+}
+
+internal fun lids(eye: GorillaEye) = AnimalMesh().apply {
+    for (upper in listOf(true,false)) {
+        val points = (0..18).map { station ->
+            val angle = PI * station / 18
+            val across = .023 * cos(angle)
+            val h = (if (upper) .009 else -.012)*sin(angle) + across * .15 * eye.side
+            eye.center + eye.across * across + up * h + eye.look * (.006 + .004 * sin(angle))
+        }
+        loft(points.indices.map { i ->
+            val tangent = unit(points[minOf(i+1, points.lastIndex)] - points[maxOf(i-1,0)])
+            val horizontal = unit(eye.look - tangent * eye.look.dot(tangent))
+            val radius = .0026 + .0021 * sin(PI * i / points.lastIndex)
+            Loop(points[i], horizontal * radius, tangent.cross(horizontal) * radius)
+        }, 12)
+    }
+}
+
+internal fun brow(eye: GorillaEye) = AnimalMesh().apply {
+    val points = (0..14).map { station ->
+        val t = station / 14.0
+        eye.center + eye.across * (eye.side * (t - .5) * .067) +
+            up * (.012 + .010 * t + .010 * sin(PI * t)) + eye.look * (.001 - .007 * t)
+    }
+    loft(points.indices.map { i ->
+        val t = i.toDouble() / points.lastIndex
+        val radius = .008 + .009 * sin(PI * t)
+        val tangent = unit(points[minOf(i+1, points.lastIndex)] - points[maxOf(i-1,0)])
+        val along = unit(eye.look - tangent * eye.look.dot(tangent))
+        Loop(points[i], along * (radius * .76), tangent.cross(along) * radius)
+    }, 16)
+}
+
+internal fun ear(pose: Pose, side: Int) = AnimalMesh().apply {
+    val pivot = headPivot(pose)
+    val center = pivot + Vec3(.118 * side,-.020,.132)
+    val outward = unit(Vec3(.94 * side,.34,.0))
+    val cross = unit(outward.cross(up))
+    val loops = listOf(
+        Loop(center - outward * .021,cross * .021,-up * .024),
+        Loop(center - outward * .008,cross * .029,-up * .035),
+        Loop(center + outward * .005,cross * .026,-up * .034),
+        Loop(center + outward * .014,cross * .022,-up * .028),
+        Loop(center + outward * .010,cross * .016,-up * .021),
+        Loop(center + outward * .002,cross * .009,-up * .011),
+    )
+    loft(loops,36,{row,_ -> if (row >= 4) 1 else 0})
+}
+
+internal fun shoulderFur(pose: Pose) = AnimalMesh().apply {
+    for (side in listOf(-1,1)) {
+        for (row in 0..2) {
+            for (index in 0..6) {
+                val t = index / 6.0
+                val x0 = side * (.218 + .027 * index)
+                val from = Vec3(x0,-.196 + .096 * row,1.361 - .088 * t)
+                val to = Vec3(x0 + side * (.032 + .016*t), -.215 + .092*row,1.335 - .103*t)
+                val original = (0..5).map { ring ->
+                    val s = ring / 5.0
+                    from + (to - from) * s + up * (.015 * sin(PI * s))
+                }
+                val points = original.map { torsoFrame(pose,it) }
+                val width = listOf(.007,.013,.018,.014,.009,.0015)
+                loft(points.indices.map { i -> frame(points,i,width[i],width[i]*.32) }, 10)
+            }
+        }
+    }
+}

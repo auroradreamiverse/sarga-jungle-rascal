@@ -1,0 +1,27 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Collectibles / Herbs / Timefern
+modules:
+- id: design
+  title: Design
+- id: design/collectibles
+  title: Collectibles
+- id: design/collectibles/herbs
+  title: Herbs
+- id: design/collectibles/herbs/timefern
+  title: Timefern
+boards:
+- moduleId: design/collectibles/herbs/timefern
+  id: collectibles-herbs-timefern-geometry
+  version: 1.0.0
+  title: Timefern — Geometry
+  subject:
+    namespace: jungle-rascal.collectibles.herbs
+    id: timefern
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: geometry
+  document: collectibles-herbs-timefern-geometry/1.0.0/storyboard.yaml
+  cover: media/asset-p060.avif

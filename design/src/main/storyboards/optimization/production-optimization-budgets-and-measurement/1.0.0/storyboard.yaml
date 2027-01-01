@@ -1,0 +1,655 @@
+---
+schemaVersion: 3
+metadata:
+  id: production-optimization-budgets-and-measurement
+  title: Optimization — Budgets And Measurement · Part 1
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.production
+    id: optimization
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: budgets-and-measurement
+  description: Jungle Rascal design reference for Optimization — Budgets And Measurement · Part 1.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Optimization — Budgets And Measurement · Part 1.
+  tags:
+  - jungle-rascal
+  - budgets-and-measurement
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
+groups:
+- id: decision-mobile-asset-budget-scope
+  title: Mobile asset budgets
+  parent: null
+  description: Approved Jungle Rascal launch scope
+- id: source-optimization-p001
+  title: Master asset optimization architecture
+  parent: null
+  description: Game Asset Optimization · page 1
+- id: source-optimization-p002
+  title: Target hardware and performance requirements
+  parent: null
+  description: Game Asset Optimization · page 2
+- id: source-optimization-p003
+  title: Frame-time, CPU and GPU budgets
+  parent: null
+  description: Game Asset Optimization · page 3
+- id: source-optimization-p004
+  title: Triangle and vertex budget standards
+  parent: null
+  description: Game Asset Optimization · page 4
+- id: source-optimization-p005
+  title: Mesh topology and geometry reduction
+  parent: null
+  description: Game Asset Optimization · page 5
+- id: source-optimization-p006
+  title: LOD generation and switching standards
+  parent: null
+  description: Game Asset Optimization · page 6
+panels:
+- id: mobile-asset-budget-scope
+  group: decision-mobile-asset-budget-scope
+  image: media/mobile-asset-budget-scope.avif
+  caption: Mobile asset budgets · Android, iPhone and iPad
+  notes:
+    action: Approved product decision · supersedes the earlier platform proposal
+    caption: |
+      Android, iPhone and iPad are the approved launch targets.
+
+      Android — Device tier open
+      iPhone — Device tier open
+      iPad — Device tier open
+
+      Blender asset pass — Use one editable source per asset. Keep the existing geometry, material, texture and scene acceptance checks.
+      Device qualification — Set device and OS floors, resolution, frame time, memory and thermal budgets using representative hardware in the game pass.
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+- id: optimization-p001
+  group: source-optimization-p001
+  image: media/optimization-p001.avif
+  caption: Master asset optimization architecture
+  notes:
+    action: Game Asset Optimization · page 1
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      STANDARDS | JR-OPT-001                                                  P1 73; P2 122; P3 135; P4 108; P5 144; Arch 19
+
+
+
+                       Master asset optimization architecture
+
+      Optimize the original Jungle Rascal asset families only after recording the source mesh, material,
+      rig, animation and contact requirements. Keep the high-detail authoring master separate from
+      runtime derivatives.
+
+                Existing design reference                                  Budget / measurement plan
+
+                                                                     SOURCE LOCK
+                                                                     Original IDs, measurements, poses
+
+
+                                                                     DERIVE
+                                                                     LOD, texture, proxy, clips
+
+
+                                                                     VERIFY
+                                                                     Device and source regression
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Input                         73 + 122 + 135 + 108 + 144 pages of source specification; game concept
+                                      20, architecture 37.
+
+        Asset registry                Asset ID, source revision, evaluated triangles, split vertices, slots, unique
+                                      texture bytes, rig and collision IDs.
+
+        Runtime variants              One master; shared non-destructive LODs, material resources and
+                                      conservative collision proxies.
+
+        Gate                          No gameplay change. Device target, final budgets, fitted assets and runtime
+                                      measurements remain open.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Lock                                  02 Derive                           03 Compare
+        Record exact source IDs, axes,           Create measured runtime copies.     Check silhouette, deformation,
+        envelopes and input versions.            Retain editable geometry and        contacts, seam and profiling
+                                                 original textures.                  evidence.
+
+
+
+
+       Acceptance gate                                            Design boundary
+       Every declared asset can trace source →                    Proposed production budgets; actual meshes,
+       derivative → test; no undisclosed design drift.            device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-001 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                001 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 1
+    heading: Master asset optimization architecture
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 7d5985b7837136cd468cd9069aef7f14a2de9097d96f9e6d78b77afbca2654bf
+    mediaSha256: 0b9401767daebdd17829687951d311bfd4a548da39d4ce1ebd07ef84e7851020
+    avifQuality: 60
+    pixelWidth: 1984
+    pixelHeight: 816
+    designId: JR-OPT-001
+    printedReference: P1 73; P2 122; P3 135; P4 108; P5 144; Arch 19
+    relatedSourcePanels:
+    - animation-p144
+    - architecture-p019
+    - asset-p073
+    - material-p135
+    - model-p122
+    - rig-p108
+- id: optimization-p002
+  group: source-optimization-p002
+  image: media/optimization-p002.avif
+  caption: Target hardware and performance requirements
+  notes:
+    action: Approved launch scope · Android, iPhone and iPad
+    caption: |2
+      Profile representative Android, iPhone and iPad devices in the game phase before freezing minimum OS versions, resolution, frame time, memory and thermal budgets. The Blender pass uses existing asset acceptance criteria.
+
+      Original source panel · Game Asset Optimization · page 2
+
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      STANDARDS | JR-OPT-002                                                                        Arch 18–19, 37; P5 144
+
+
+
+            Target hardware and performance requirements
+
+      Use the architecture’s proposed mobile-oriented starting profile without asserting that Android, a
+      device model or final platform has been selected. Define a repeatable minimum-device workload
+      before budgets are frozen.
+
+                 Existing design reference                                   Budget / measurement plan
+
+                                                                       PROFILE
+                                                                       CPU, GPU, RAM, display, OS
+
+
+                                                                       SCENARIOS
+                                                                       Opening, ground, canopy, retry
+
+
+                                                                       EVIDENCE
+                                                                       Frame times, memory, thermal
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Target                        Initial 30 fps proposal from architecture p.18 (33.33 ms/frame). Minimum
+                                      hardware and final platform not approved.
+
+        Test identity                 Record exact model, OS, build, renderer, resolution, quality tier and ambient
+                                      temperature; same seed/input.
+
+        Workload                      Five openings, all pursuers, ELE/DEE hazards, dense ground and canopy,
+                                      both loading overlap and capture/retry.
+
+        Decision                      30 fps baseline; 60 fps (16.67 ms) only optional stretch after measured
+                                      acceptance, not a game requirement.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Select                                02 Baseline                         03 Profile
+        Agree actual minimum device              Run reference scenes at fixed       Capture sustained and peak
+        and renderer; record hardware            resolution and quality settings.    frame/memory, temperature and
+        and memory.                                                                  stall logs.
+
+
+
+
+       Acceptance gate                                              Design boundary
+       No device-specific claim without a traceable test;           Proposed production budgets; actual meshes,
+       source behavior identical across tiers.                      device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-002 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                              002 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 2
+    heading: Target hardware and performance requirements
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 2d6f990c9d52a33c5a3c8888d5cde04c0ae116d8c2634239f3aff84adf7d24c4
+    mediaSha256: e64344b1cb864cfc42d79b0740bde0786341e45a9e1e5470194f237f1c87bb38
+    avifQuality: 63
+    pixelWidth: 1984
+    pixelHeight: 816
+    designId: JR-OPT-002
+    printedReference: Arch 18–19, 37; P5 144
+    relatedSourcePanels:
+    - animation-p144
+    - architecture-p018
+    - architecture-p019
+    - architecture-p037
+- id: optimization-p003
+  group: source-optimization-p003
+  image: media/optimization-p003.avif
+  caption: Frame-time, CPU and GPU budgets
+  notes:
+    action: Game Asset Optimization · page 3
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      STANDARDS | JR-OPT-003                                                                          Arch 18, 36; P5 144
+
+
+
+                            Frame-time, CPU and GPU budgets
+
+      Frame-time targets are laboratory proposals, not measured FPS. CPU and GPU often overlap;
+      assess the critical path and presentation pacing rather than adding total CPU and GPU time
+      blindly.
+
+                Existing design reference                                  Budget / measurement plan
+
+                                                                     33.33 ms
+                                                                     30 fps frame interval
+
+
+                                                                     25 ms
+                                                                     Draft CPU / GPU ceiling each
+
+
+                                                                     8.33 ms
+                                                                     Nominal headroom per path
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Frame                         33.33 ms baseline; proposed p95 CPU and GPU ≤25 ms each; p99 presented
+                                      frame ≤33.33 ms as a working gate.
+
+        CPU plan                      8 ms simulation/collision, 7 ms animation, 5 ms submission, 5 ms
+                                      other/streaming (critical-path draft, not measured).
+
+        GPU plan                      12 ms geometry/materials, 8 ms lighting/shadows, 5 ms transparencies/post
+                                      (draft accounting).
+
+        Stall policy                  No synchronous asset loading on per-tick critical path. Budget by profiler
+                                      passes; avoid double counting overlap.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Trace                                 02 Isolate                         03 Tune
+        Capture main/render threads,             Compare foliage, skinning,         Reduce visual-only work first.
+        GPU passes, waits and present            shadows, FX and loading with       Recheck p95/p99 and thermal
+        intervals.                               fixed gameplay.                    stability.
+
+
+
+
+       Acceptance gate                                            Design boundary
+       Budget table is internally additive per proposed           Proposed production budgets; actual meshes,
+       path; verify actual critical path and sustained            device profile and runtime validation pending.
+       pacing.
+
+
+
+        JR-OPT-003 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                             003 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 3
+    heading: Frame-time, CPU and GPU budgets
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 69e2c7990ccd9f80475dfef2f51c05f343b9f3ec99aa6fb93f80f1b3f4d46c32
+    mediaSha256: 4f9587454f6ad03b8060e41437e0139bd660ba3c36feda79bde280711549823f
+    avifQuality: 63
+    pixelWidth: 1984
+    pixelHeight: 816
+    designId: JR-OPT-003
+    printedReference: Arch 18, 36; P5 144
+    relatedSourcePanels:
+    - animation-p144
+    - architecture-p018
+    - architecture-p036
+- id: optimization-p004
+  group: source-optimization-p004
+  image: media/optimization-p004.avif
+  caption: Triangle and vertex budget standards
+  notes:
+    action: Game Asset Optimization · page 4
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      STANDARDS | JR-OPT-004                                                                                 P2 4, 122; P5 144
+
+
+
+                         Triangle and vertex budget standards
+
+      Count evaluated triangulated render geometry after modifiers. Distinguish unique asset triangles
+      from submitted triangles and from vertices split by normals, UVs, weights and materials.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                              Proposed triangle ceilings
+                                                                     LOD0                                           10,000
+
+
+                                                                     LOD1                                               5,000
+
+
+                                                                     LOD2                                               2,500
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                            illustrative LOD ratios, not a global cap
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Unit                          Triangle count per render asset and active instance; LOD0 nearest, LOD1
+                                      mid, LOD2 far. Model-specific ceilings later.
+
+        Mesh data                     Record evaluated triangles, vertices, split vertices, sections, attribute stride,
+                                      index width and skin weights.
+
+        Scene draft                   250k visible render triangles and 350 draw submissions initial diagnostic
+                                      targets; revise only using profile. Count repeats and shadow passes separately.
+
+        Scope                         Static masters and collision proxies separate from render count. Hero 31k
+                                      LOD0 part ceiling sum on p.13.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Evaluate                              02 Audit                             03 Aggregate
+        Duplicate and evaluate modifiers         Account for split vertices and       Sum visible instances by tier and
+        at each runtime LOD; triangulate         every material section. Record       verify CPU/GPU captures at peak
+        copy for counting.                       actual counts.                       overlap.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       No guessed actual counts; asset ceilings and                Proposed production budgets; actual meshes,
+       scene submissions are recorded separately.                  device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-004 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                   004 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 4
+    heading: Triangle and vertex budget standards
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 2c894106518d550ef404eac5177403c61323d4230f306e16d00ff0dcf6f63831
+    mediaSha256: 2cc139b86ce41b4ad0ede6edb322de9405af1793f8802caeda8cf7aa06c4e020
+    avifQuality: 60
+    pixelWidth: 1984
+    pixelHeight: 816
+    designId: JR-OPT-004
+    printedReference: P2 4, 122; P5 144
+    relatedSourcePanels:
+    - animation-p144
+    - model-p004
+    - model-p122
+- id: optimization-p005
+  group: source-optimization-p005
+  image: media/optimization-p005.avif
+  caption: Mesh topology and geometry reduction
+  notes:
+    action: Game Asset Optimization · page 5
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      STANDARDS | JR-OPT-005                                                                        P2 4–5; P4 106; P5 139
+
+
+
+                       Mesh topology and geometry reduction
+
+      Simplify noncritical surfaces, not dimensions, silhouette, UV seam, articulation or collision.
+      Preserve an editable high-detail source and assemble only validated low-detail variants.
+
+
+                 Existing design reference                                 Budget / measurement plan
+
+                                                                     SOURCE
+                                                                     Measured master and bind pose
+
+
+                                                                     REDUCE
+                                                                     Static dissolve / retopology
+
+
+                                                                     COMPARE
+                                                                     Bounds, joints, normals, UV
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Static                        Dissolve coplanar interiors, hidden caps only if never visible; preserve seam
+                                      rows, anchors, sharp silhouette and material boundaries.
+
+        Deforming                     Retopologize joint bends, fingers, faces, tail and grip; never blindly decimate
+                                      weighted mesh.
+
+        Error                         Proposed near silhouette displacement ≤1% of local bounding dimension and
+                                      ≤1 screen px at switch; critical contact anchors exactly unchanged.
+
+        Workflow                      Keep immutable master; derive LODs separately, rebake maps using
+                                      matched normals/tangents; compare evaluated meshes.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Inspect                               02 Reduce                           03 Fit
+        Mark seam, outline, contact and          Use constrained cleanup and         Compare dimensions and
+        joint loops as exclusions.               manual retopology; validate UV      sampled posed surfaces against
+                                                 and normals.                        master.
+
+
+
+
+       Acceptance gate                                            Design boundary
+       No manifold or shading regressions; preserves              Proposed production budgets; actual meshes,
+       original silhouette and contact fixture targets.           device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-005 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                              005 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 5
+    heading: Mesh topology and geometry reduction
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 98bbed716c2714ae5f0e1184f3d87142f689133f1fa335bb7ea0d4a4c7444416
+    mediaSha256: 0e3ca172aacff345c3f0fd87336445507b21627999cee38593c94809077e1793
+    avifQuality: 60
+    pixelWidth: 1984
+    pixelHeight: 816
+    designId: JR-OPT-005
+    printedReference: P2 4–5; P4 106; P5 139
+    relatedSourcePanels:
+    - animation-p139
+    - model-p004
+    - model-p005
+    - rig-p106
+- id: optimization-p006
+  group: source-optimization-p006
+  image: media/optimization-p006.avif
+  caption: LOD generation and switching standards
+  notes:
+    action: Game Asset Optimization · page 6
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      STANDARDS | JR-OPT-006                                                                  P2 122; Arch 18; P5 139–144
+
+
+
+                     LOD generation and switching standards
+
+      Use geometry LODs driven by projected size and visibility; changing render LOD must never
+      change route connectivity, support surface, pickup query, actual collision or selected animal.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                            Proposed relative LOD targets
+                                                                     LOD0                                           100
+
+
+                                                                     LOD1                                            50
+
+
+                                                                     LOD2                                            25
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                    % of LOD0 proposal
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        LOD ratios                    Starting targets LOD0/1/2 = 100/50/25% subject to silhouette and topology.
+                                      Asset-specific caps take precedence.
+
+        Switch proposal               Test projected height 220/100 px and ~10% hysteresis as experimental
+                                      values; never force low tier for near hero or obstacle.
+
+        Proxy                         Physics and route references are independent and stable at all visual LODs.
+                                      Preserve identical origin, UV scale and socket transforms.
+
+        Visual review                 Compare silhouette, mip transition and shading at actual camera; keep
+                                      higher tier when hero face, paw, vine or hazard loses readability.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Duplicate                             02 Compare                         03 Verify
+        Create LOD derivatives of same           Test same camera, pose and         Select thresholds using device
+        source asset ID.                         lighting at candidate projected    trace and visible pop; test both
+                                                 sizes.                             directions.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       No gameplay state reset, visible hazard loss or             Proposed production budgets; actual meshes,
+       changes to contact geometry through switch.                 device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-006 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                              006 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 6
+    heading: LOD generation and switching standards
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 5a50833ce77900fe605dd31e3e50ace914a58b1cfdf58a991e2619b6f34947f9
+    mediaSha256: 9735d09dfd8ae8277f30d7489d5608113d2abc820528a437b3e9bc5541e24048
+    avifQuality: 60
+    pixelWidth: 1984
+    pixelHeight: 816
+    designId: JR-OPT-006
+    printedReference: P2 122; Arch 18; P5 139–144
+    relatedSourcePanels:
+    - animation-p139
+    - animation-p140
+    - animation-p141
+    - animation-p142
+    - animation-p143
+    - animation-p144
+    - architecture-p018
+    - model-p122

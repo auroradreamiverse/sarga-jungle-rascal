@@ -1,0 +1,68 @@
+package artwork.junglerascal.reference
+
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderPlanOutput
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiArguments
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptRef
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptValue
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiModule
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiName
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiTarget
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiValue
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptOrigin
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptPlan
+import aurora.dreamiverse.sarga.contracts.core.ArtifactKind
+import aurora.dreamiverse.sarga.contracts.core.PlanRecordingRequest
+import aurora.dreamiverse.sarga.contracts.core.resources.model.PortableRelativePath
+import aurora.dreamiverse.sarga.libraries.blender.assembly.operation.AssemblyPlacementMatrices
+import aurora.dreamiverse.sarga.libraries.foundation.quantities.model.Length
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Affine3
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.CoordinateSpaceId
+
+/** Records the metric fixtures in the same Blender coordinate policy as the production assets. */
+internal class ReferenceBlender(source: String, description: String) {
+    val plan = BlenderScriptPlan.Builder()
+    val origin = BlenderScriptOrigin("Jungle Rascal", description, source)
+    val space = CoordinateSpaceId("jungle-rascal-metric")
+
+    fun sceneProperty(vararg path: String) = BlenderScriptApiTarget.Qualified(
+        BlenderScriptApiModule.Bpy, (listOf("context", "scene") + path).map(::BlenderScriptApiName),
+    )
+
+    fun setMetricScene(label: String) {
+        plan.sceneScale(origin, 1.0)
+        plan.writeApi(origin, sceneProperty("name"), BlenderScriptApiValue.Text(label))
+        plan.writeApi(origin, sceneProperty("unit_settings", "length_unit"), BlenderScriptApiValue.Text("METERS"))
+    }
+
+    fun offset(x: Double, y: Double, z: Double) = AssemblyPlacementMatrices.native(
+        Affine3.rowMajor(space, space, listOf(
+            1.0, 0.0, 0.0, x,
+            0.0, 1.0, 0.0, y,
+            0.0, 0.0, 1.0, z,
+            0.0, 0.0, 0.0, 1.0,
+        )),
+        Length::inMeters,
+    )
+
+    /** Register a display-only slot for geometry measurement before production shaders exist. */
+    fun displaySlot(target: BlenderScriptRef<BlenderScriptValue.Object>, name: String, rgba: List<Double>) {
+        val material = plan.callApi(origin, BlenderScriptApiTarget.Qualified(BlenderScriptApiModule.Bpy,
+            listOf("data", "materials", "new").map(::BlenderScriptApiName)),
+            BlenderScriptApiArguments(positional = listOf(BlenderScriptApiValue.Text(name))),
+        )
+        plan.writeApi(origin, BlenderScriptApiTarget.Member(material, BlenderScriptApiName("diffuse_color")),
+            BlenderScriptApiValue.Sequence(BlenderScriptApiValue.Sequence.Kind.Tuple, rgba.map {
+                BlenderScriptApiValue.Decimal(it)
+            }),
+        )
+        val data = plan.readApi(origin, BlenderScriptApiTarget.Member(target, BlenderScriptApiName("data")))
+        val slots = plan.readApi(origin, BlenderScriptApiTarget.Member(data, BlenderScriptApiName("materials")))
+        plan.callApi(origin, BlenderScriptApiTarget.Member(slots, BlenderScriptApiName("append")),
+            BlenderScriptApiArguments(positional = listOf(BlenderScriptApiValue.Ref(material))),
+        )
+    }
+
+    fun blend(request: PlanRecordingRequest, label: String) = plan.build().asPlanEntry(
+        listOf(BlenderPlanOutput("blend", ArtifactKind.TOOL_OUTPUT, PortableRelativePath("references/$label.blend"))),
+    ).record(request.copy(inputs = emptyMap()))
+}

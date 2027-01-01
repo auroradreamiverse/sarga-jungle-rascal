@@ -1,0 +1,25 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Props / Nest And Egg
+modules:
+- id: design
+  title: Design
+- id: design/props
+  title: Props
+- id: design/props/nest-and-egg
+  title: Nest And Egg
+boards:
+- moduleId: design/props/nest-and-egg
+  id: props-nest-and-egg-geometry
+  version: 1.0.0
+  title: Nest And Egg — Geometry
+  subject:
+    namespace: jungle-rascal.props
+    id: nest-and-egg
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: geometry
+  document: props-nest-and-egg-geometry/1.0.0/storyboard.yaml
+  cover: media/asset-p063.avif

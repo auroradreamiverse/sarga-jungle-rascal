@@ -1,0 +1,25 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Track / Ground / Collectible Section
+modules:
+- id: design
+  title: Design
+- id: design/track
+  title: Track
+- id: design/track/obstacle-sections
+  title: Obstacle Sections
+boards:
+- moduleId: design/track/obstacle-sections
+  id: track-obstacle-sections-authored-sections-03
+  version: 1.0.0
+  title: Obstacle Sections — Authored Sections · Part 3
+  subject:
+    namespace: jungle-rascal.track
+    id: obstacle-sections
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: authored-sections/part-3
+  document: track-obstacle-sections-authored-sections-03/1.0.0/storyboard.yaml
+  cover: media/model-p103.avif

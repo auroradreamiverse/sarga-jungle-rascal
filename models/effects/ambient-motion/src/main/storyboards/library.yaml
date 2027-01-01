@@ -1,0 +1,25 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Effects / Ambient Motion
+modules:
+- id: design
+  title: Design
+- id: design/effects
+  title: Effects
+- id: design/effects/ambient-motion
+  title: Ambient Motion
+boards:
+- moduleId: design/effects/ambient-motion
+  id: effects-ambient-motion-geometry
+  version: 1.0.0
+  title: Ambient Motion — Environmental effects geometry
+  subject:
+    namespace: jungle-rascal.effects
+    id: ambient-motion
+    version: 1.0.0
+  type: sarga.storyboard.visual-effects-design
+  aspect: geometry
+  document: effects-ambient-motion-geometry/1.0.0/storyboard.yaml
+  cover: media/model-p119.avif

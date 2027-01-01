@@ -1,0 +1,158 @@
+package artwork.junglerascal.hero.body
+
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderPlanOutput
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiArguments
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiModule
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiName
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiTarget
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiValue
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptOrigin
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptPlan
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptRef
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptValue
+import aurora.dreamiverse.sarga.contracts.core.ArtifactKind
+import aurora.dreamiverse.sarga.contracts.core.PlanEntry
+import aurora.dreamiverse.sarga.contracts.core.PlanRecordingRequest
+import aurora.dreamiverse.sarga.contracts.core.resources.model.PortableRelativePath
+import aurora.dreamiverse.sarga.libraries.blender.assembly.operation.AssemblyPlacementMatrices
+import aurora.dreamiverse.sarga.libraries.components.blender.model.NativeCoordinatePolicy
+import aurora.dreamiverse.sarga.libraries.components.blender.model.NativeMetadataValue
+import aurora.dreamiverse.sarga.libraries.contracts.blender.NativeName
+import aurora.dreamiverse.sarga.libraries.foundation.buffers.operation.OwnedBufferStore
+import aurora.dreamiverse.sarga.libraries.foundation.plan.SourcePlan
+import aurora.dreamiverse.sarga.libraries.foundation.quantities.model.Length
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Affine3
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.CoordinateSpaceId
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.operation.FoundationColorTransfers
+
+private const val asset = "JR-CHR-HERO-BODY-01"
+private val space = CoordinateSpaceId("jungle-rascal-metric")
+
+/** Editable neutral body from the measured hero anatomy sheets. */
+@SourcePlan(id = "jungle-hero-body", outputs = ["blend"])
+class HeroBody : PlanEntry {
+    override fun record(request: PlanRecordingRequest) = OwnedBufferStore(
+        request.payloadDirectory.resolve("hero-body"), "jungle-hero-body",
+    ).use { storage ->
+        val plan = BlenderScriptPlan.Builder()
+        recordInto(plan, storage)
+        plan.build().asPlanEntry(
+            listOf(BlenderPlanOutput("blend", ArtifactKind.TOOL_OUTPUT, PortableRelativePath("models/$asset.blend"))),
+        ).record(request)
+    }
+
+    internal fun recordInto(
+        plan: BlenderScriptPlan.Builder,
+        storage: OwnedBufferStore,
+        owner: BlenderScriptRef<BlenderScriptValue.Collection>? = null,
+        parent: BlenderScriptRef<BlenderScriptValue.Object>? = null,
+    ): BlenderScriptRef<*> = BodyPublication(plan, storage).record(owner, parent)
+}
+
+private class BodyPublication(
+    private val plan: BlenderScriptPlan.Builder,
+    private val storage: OwnedBufferStore,
+) {
+    private val origin = BlenderScriptOrigin(asset, "Publish the neutral hero body", "HeroBody.sarga")
+
+    fun record(
+        owner: BlenderScriptRef<BlenderScriptValue.Collection>?,
+        parent: BlenderScriptRef<BlenderScriptValue.Object>?,
+    ): BlenderScriptRef<*> {
+        val anatomy = HeroAnatomy()
+        if (owner == null) {
+            plan.sceneScale(origin, 1.0)
+            val scene = plan.readApi(origin, bpy("context", "scene"))
+            write(scene, "name", BlenderScriptApiValue.Text("Jungle Rascal • Hero Body"))
+            write(read(scene, "unit_settings"), "length_unit", BlenderScriptApiValue.Text("METERS"))
+        }
+        val collection = plan.collection(origin, asset, owner)
+        val geometry = plan.collection(origin, "${asset}__GEO", collection)
+        val anchors = plan.collection(origin, "${asset}__ANCHORS", collection)
+        val guides = if (owner == null) plan.collection(origin, "${asset}__GUIDES") else null
+        val root = plan.empty(origin, NativeName("${asset}__ROOT"), collection)
+        if (parent != null) write(root, "parent", BlenderScriptApiValue.Ref(parent))
+        plan.property(origin, collection, "asset_id", asset)
+        plan.property(origin, collection, "asset_role", "body")
+        plan.property(origin, root, "asset_id", asset)
+        plan.property(origin, root, "anatomical_stature_m", NativeMetadataValue.Floating(HeroAnatomy.stature))
+        plan.property(origin, root, "shoulder_width_m", NativeMetadataValue.Floating(HeroAnatomy.shoulderWidth))
+
+        val mesh = plan.mesh(origin, NativeName("${asset}__SKIN_MESH"), anatomy.surface.capture(storage, space),
+            NativeCoordinatePolicy.Metres, requireNativeValid = true)
+        val parts = read(mesh, "materials")
+        val skin = material("skin", "JR-CHR-HERO-MAT-01", 0xBB754B, .48)
+        val nails = material("nails", "JR-CHR-HERO-MAT-NAILS", 0xBE927B, .42)
+        call(member(parts, "append"), BlenderScriptApiValue.Ref(skin))
+        call(member(parts, "append"), BlenderScriptApiValue.Ref(nails))
+        val body = plan.objectFromMesh(origin, "${asset}__SKIN", mesh, geometry)
+        plan.localTransform(origin, body, root, offset(Vec3(0.0, 0.0, 0.0)))
+        val subdivision = call(member(read(body, "modifiers"), "new"),
+            BlenderScriptApiValue.Text("Anatomy smoothing"), BlenderScriptApiValue.Text("SUBSURF"))
+        write(subdivision, "levels", BlenderScriptApiValue.Integer(1))
+        write(subdivision, "render_levels", BlenderScriptApiValue.Integer(1))
+        plan.property(origin, body, "asset_id", asset)
+        plan.property(origin, body, "region_ids",
+            "1 torso, 2 right arm, 3 left arm, 4 right leg, 5 left leg, 6 right palm, 7 left palm, " +
+                "8 right foot, 9 left foot, 10–14 right digits, 15–19 left digits, 20–24 right toes, 25–29 left toes")
+
+        for ((key, point) in anatomy.measurements) {
+            val attachment = key in setOf("FLOOR", "CHIN", "SKULL_CROWN", "L_SHOULDER", "R_SHOULDER",
+                "L_HIP", "R_HIP", "L_WRIST", "R_WRIST", "L_ANKLE", "R_ANKLE")
+            val destination = if (attachment) anchors else guides ?: continue
+            val marker = plan.empty(origin, NativeName("A_HERO_$key"), destination)
+            if (attachment) plan.localTransform(origin, marker, root, offset(point))
+            else plan.transform(origin, marker, offset(point))
+            write(marker, "empty_display_size", BlenderScriptApiValue.Decimal(.028))
+            if (!attachment) call(member(marker, "hide_set"), BlenderScriptApiValue.Bool(true))
+            plan.property(origin, marker, "asset_id", asset)
+            plan.property(origin, marker, "anchor_id", key)
+        }
+        guides?.let { write(it, "hide_render", BlenderScriptApiValue.Bool(true)) }
+        return skin
+    }
+
+    private fun material(name: String, id: String, srgb: Int, roughness: Double): BlenderScriptRef<*> {
+        val material = call(bpy("data", "materials", "new"), BlenderScriptApiValue.Text(name))
+        val color = listOf(16, 8, 0).map { shift ->
+            FoundationColorTransfers.srgbToLinear(((srgb shr shift) and 255) / 255.0)
+        } + 1.0
+        val rgba = BlenderScriptApiValue.Sequence(BlenderScriptApiValue.Sequence.Kind.Tuple,
+            color.map(BlenderScriptApiValue::Decimal))
+        write(material, "diffuse_color", rgba)
+        write(material, "use_nodes", BlenderScriptApiValue.Bool(true))
+        plan.property(origin, material, "material_id", id)
+        plan.property(origin, material, "surface_role", name)
+        val shader = item(read(read(material, "node_tree"), "nodes"), "Principled BSDF")
+        val sockets = read(shader, "inputs")
+        write(item(sockets, "Base Color"), "default_value", rgba)
+        write(item(sockets, "Roughness"), "default_value", BlenderScriptApiValue.Decimal(roughness))
+        write(item(sockets, "Metallic"), "default_value", BlenderScriptApiValue.Decimal(0.0))
+        return material
+    }
+
+    private fun bpy(vararg path: String) =
+        BlenderScriptApiTarget.Qualified(BlenderScriptApiModule.Bpy, path.map(::BlenderScriptApiName))
+
+    private fun member(owner: BlenderScriptRef<*>, name: String) =
+        BlenderScriptApiTarget.Member(owner, BlenderScriptApiName(name))
+
+    private fun read(owner: BlenderScriptRef<*>, name: String) = plan.readApi(origin, member(owner, name))
+
+    private fun write(owner: BlenderScriptRef<*>, name: String, value: BlenderScriptApiValue) =
+        plan.writeApi(origin, member(owner, name), value)
+
+    private fun item(owner: BlenderScriptRef<*>, key: String) =
+        plan.readApi(origin, BlenderScriptApiTarget.Item(owner, BlenderScriptApiValue.Text(key)))
+
+    private fun call(target: BlenderScriptApiTarget, vararg arguments: BlenderScriptApiValue) =
+        plan.callApi(origin, target, BlenderScriptApiArguments(positional = arguments.toList()))
+
+    private fun offset(point: Vec3) = AssemblyPlacementMatrices.native(Affine3.rowMajor(space, space, listOf(
+        1.0, 0.0, 0.0, point.x,
+        0.0, 1.0, 0.0, point.y,
+        0.0, 0.0, 1.0, point.z,
+        0.0, 0.0, 0.0, 1.0,
+    )), Length::inMeters)
+}

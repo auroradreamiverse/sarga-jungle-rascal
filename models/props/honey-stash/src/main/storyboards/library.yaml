@@ -1,0 +1,25 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Props / Honey Stash
+modules:
+- id: design
+  title: Design
+- id: design/props
+  title: Props
+- id: design/props/honey-stash
+  title: Honey Stash
+boards:
+- moduleId: design/props/honey-stash
+  id: props-honey-stash-geometry
+  version: 1.0.0
+  title: Honey Stash — Geometry
+  subject:
+    namespace: jungle-rascal.props
+    id: honey-stash
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: geometry
+  document: props-honey-stash-geometry/1.0.0/storyboard.yaml
+  cover: media/asset-p064.avif

@@ -1,0 +1,139 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Animals
+modules:
+- id: design
+  title: Design
+- id: design/characters
+  title: Characters
+- id: design/characters/animals
+  title: Animals
+- id: design/characters/animals/baby-monkey
+  title: Baby Monkey
+- id: design/characters/animals/bear
+  title: Bear
+- id: design/characters/animals/cheetah
+  title: Cheetah
+- id: design/characters/animals/deer
+  title: Deer
+- id: design/characters/animals/elephant
+  title: Elephant
+- id: design/characters/animals/gorilla
+  title: Gorilla
+- id: design/characters/animals/ostrich
+  title: Ostrich
+- id: design/characters/animals/python
+  title: Python
+- id: design/characters/animals/rabbit
+  title: Rabbit
+boards:
+- moduleId: design/characters/animals/baby-monkey
+  id: characters-animals-baby-monkey-materials
+  version: 1.0.0
+  title: Baby Monkey — Materials
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: baby-monkey
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: materials
+  document: characters-animals-baby-monkey-materials/1.0.0/storyboard.yaml
+  cover: media/material-p046.avif
+- moduleId: design/characters/animals/bear
+  id: characters-animals-bear-materials
+  version: 1.0.0
+  title: Bear — Materials
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: bear
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: materials
+  document: characters-animals-bear-materials/1.0.0/storyboard.yaml
+  cover: media/material-p034.avif
+- moduleId: design/characters/animals/cheetah
+  id: characters-animals-cheetah-materials
+  version: 1.0.0
+  title: Cheetah — Materials
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: cheetah
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: materials
+  document: characters-animals-cheetah-materials/1.0.0/storyboard.yaml
+  cover: media/material-p032.avif
+- moduleId: design/characters/animals/deer
+  id: characters-animals-deer-materials
+  version: 1.0.0
+  title: Deer — Materials
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: deer
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: materials
+  document: characters-animals-deer-materials/1.0.0/storyboard.yaml
+  cover: media/material-p042.avif
+- moduleId: design/characters/animals/elephant
+  id: characters-animals-elephant-materials
+  version: 1.0.0
+  title: Elephant — Materials
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: elephant
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: materials
+  document: characters-animals-elephant-materials/1.0.0/storyboard.yaml
+  cover: media/material-p040.avif
+- moduleId: design/characters/animals/gorilla
+  id: characters-animals-gorilla-materials
+  version: 1.0.0
+  title: Gorilla — Materials
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: gorilla
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: materials
+  document: characters-animals-gorilla-materials/1.0.0/storyboard.yaml
+  cover: media/material-p038.avif
+- moduleId: design/characters/animals/ostrich
+  id: characters-animals-ostrich-materials
+  version: 1.0.0
+  title: Ostrich — Materials
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: ostrich
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: materials
+  document: characters-animals-ostrich-materials/1.0.0/storyboard.yaml
+  cover: media/material-p030.avif
+- moduleId: design/characters/animals/python
+  id: characters-animals-python-materials
+  version: 1.0.0
+  title: Python — Materials
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: python
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: materials
+  document: characters-animals-python-materials/1.0.0/storyboard.yaml
+  cover: media/material-p036.avif
+- moduleId: design/characters/animals/rabbit
+  id: characters-animals-rabbit-materials
+  version: 1.0.0
+  title: Rabbit — Materials
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: rabbit
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: materials
+  document: characters-animals-rabbit-materials/1.0.0/storyboard.yaml
+  cover: media/material-p044.avif

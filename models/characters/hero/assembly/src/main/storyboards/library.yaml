@@ -1,0 +1,27 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Characters / Hero / Assembly
+modules:
+- id: design
+  title: Design
+- id: design/characters
+  title: Characters
+- id: design/characters/hero
+  title: Hero
+- id: design/characters/hero/assembly
+  title: Hero Assembly
+boards:
+- moduleId: design/characters/hero/assembly
+  id: characters-hero-assembly-identity-and-fit
+  version: 1.0.0
+  title: Hero Assembly — Identity And Fit
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: assembly
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: identity-and-fit
+  document: characters-hero-assembly-identity-and-fit/1.0.0/storyboard.yaml
+  cover: media/asset-p029.avif

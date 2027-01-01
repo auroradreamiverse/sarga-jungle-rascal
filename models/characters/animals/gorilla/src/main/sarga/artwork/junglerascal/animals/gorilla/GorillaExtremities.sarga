@@ -1,0 +1,130 @@
+package artwork.junglerascal.animals.gorilla
+
+import artwork.junglerascal.animals.geometry.AnimalMesh
+import artwork.junglerascal.animals.geometry.Loop
+import artwork.junglerascal.animals.geometry.circle
+import artwork.junglerascal.animals.geometry.frame
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+import kotlin.math.abs
+import kotlin.math.sin
+
+private data class JointProfile(val center: Vec3, val width: Double, val thickness: Double)
+
+private val fingers = listOf(-.026, .000, .028, .054)
+private val toes = listOf(-.056, -.021, .014, .043, .066)
+
+private fun pair(side: Int, x: Double, y: Double, z: Double) = Vec3(x * side, y, z)
+
+/** Five digit regions with separate bend rings and built-in pad and nail zones. */
+internal fun hand(side: Int, pose: Pose): AnimalMesh {
+    val upright = pose == Pose.Upright
+    val wrist = armJoints(side, pose).end
+    val palm = if (upright) listOf(
+        JointProfile(Vec3(.000, .000, -.004), .040, .033),
+        JointProfile(Vec3(.001, .007, -.033), .051, .041),
+        JointProfile(Vec3(.006, .014, -.069), .056, .041),
+        JointProfile(Vec3(.013, .021, -.102), .058, .037),
+        JointProfile(Vec3(.019, .027, -.131), .055, .029),
+        JointProfile(Vec3(.022, .032, -.150), .045, .023),
+    ) else listOf(
+        JointProfile(Vec3(.000, -.012, -.012), .039, .035),
+        JointProfile(Vec3(.001, .007, -.045), .050, .043),
+        JointProfile(Vec3(.005, .029, -.080), .056, .047),
+        JointProfile(Vec3(.011, .053, -.111), .057, .044),
+        JointProfile(Vec3(.019, .074, -.140), .053, .036),
+        JointProfile(Vec3(.020, .089, -.154), .045, .029),
+    )
+
+    val mesh = AnimalMesh()
+    mesh.extremityLoft(palm, wrist, side, 32, 1, nail = false)
+    for ((index, x) in fingers.withIndex()) {
+        val span = abs(index - 1.4) / 2.0
+        val neutralLength = .246 - .024 * span
+        val thickness = .94 - .11 * span
+        val path = if (upright) listOf(
+            Vec3(x, .033, -.115),
+            Vec3(x + .002, .037, -.146),
+            Vec3(x + .003, .044, -.171),
+            Vec3(x + .004, .057, -.193),
+            Vec3(x + .004, .072, -neutralLength + .013),
+            Vec3(x + .003, .081, -neutralLength),
+        ) else listOf(
+            Vec3(x, .074, -.127),
+            Vec3(x + .002, .099, -.150),
+            Vec3(x + .004, .119, -.171),
+            Vec3(x + .005, .122, -.194 - .005 * (1.0 - span)),
+            Vec3(x + .005, .107, -.199 - .005 * (1.0 - span)),
+            Vec3(x + .004, .087, -.188),
+        )
+        val radii = listOf(.017, .017, .015, .0165, .0125, .0065)
+        mesh.extremityLoft(path.mapIndexed { i, point ->
+            JointProfile(point, thickness * radii[i], thickness * radii[i] * .92)
+        }, wrist, side, 24, index + 3, nail = true)
+    }
+
+    val thumb = if (upright) listOf(
+        Vec3(-.037, .017, -.060), Vec3(-.054, .031, -.080), Vec3(-.068, .045, -.112),
+        Vec3(-.067, .055, -.138), Vec3(-.061, .073, -.156), Vec3(-.055, .083, -.166),
+    ) else listOf(
+        Vec3(-.035, .031, -.082), Vec3(-.052, .050, -.116), Vec3(-.062, .083, -.143),
+        Vec3(-.063, .105, -.161), Vec3(-.054, .116, -.159), Vec3(-.043, .121, -.151),
+    )
+    val thumbWidth = listOf(.019, .021, .019, .016, .012, .007)
+    mesh.extremityLoft(thumb.mapIndexed { i, point -> JointProfile(point, thumbWidth[i], thumbWidth[i] * .94) },
+        wrist, side, 24, 2, nail = true)
+    if (upright) {
+        mesh.fitExtents(x = (wrist.x - .075)..(wrist.x + .075), z = (wrist.z - .250)..wrist.z)
+    } else {
+        mesh.fitExtents(x = (wrist.x - .069)..(wrist.x + .069), y = (wrist.y - .046).. .871, z = 0.0..wrist.z)
+    }
+    return mesh
+}
+
+internal fun foot(side: Int, pose: Pose): AnimalMesh {
+    val ankle = legJoints(side, pose).end
+    val heel = ankle + Vec3(0.0, if (pose == Pose.Upright) -.073 else -.134, -.065)
+    val profile = listOf(
+        JointProfile(Vec3(.000, -.014, .012), .034, .020),
+        JointProfile(Vec3(.003, .015, .015), .056, .033),
+        JointProfile(Vec3(.006, .046, .022), .063, .041),
+        JointProfile(Vec3(.010, .077, .019), .068, .043),
+        JointProfile(Vec3(.012, .109, .015), .067, .041),
+        JointProfile(Vec3(.015, .142, .010), .067, .037),
+        JointProfile(Vec3(.018, .165, .005), .057, .031),
+        JointProfile(Vec3(.022, .180, -.001), .048, .025),
+    )
+    val mesh = AnimalMesh()
+    mesh.extremityLoft(profile, heel, side, 36, 1, nail = false)
+    for ((index, x) in toes.withIndex()) {
+        val thumb = index == 0
+        val offset = if (thumb) -.023 else .000
+        val end = if (thumb) .211 else .274 - .013 * abs(index - 2)
+        val middle = if (thumb) x - .012 else x
+        val span = if (thumb) .022 else .018 - .002 * abs(index - 2)
+        val sections = listOf(
+            JointProfile(Vec3(x * .75, .152 + offset, .004), span * 1.03, .028),
+            JointProfile(Vec3(x * .90, .178 + offset, .002), span, .027),
+            JointProfile(Vec3(middle, (end + .180 + offset) * .5, -.004), span * .97, .024),
+            JointProfile(Vec3(middle, end - .012, -.010), span * .79, .019),
+            JointProfile(Vec3(middle, end, -.012), span * .46, .010),
+        )
+        mesh.extremityLoft(sections, heel, side, 24, index + 2, nail = true)
+    }
+    val back = if (pose == Pose.Upright) heel.y - .014 else -.779
+    mesh.fitExtents(x = (ankle.x - .080)..(ankle.x + .080), y = back..(back + .300), z = 0.0.. .110)
+    return mesh
+}
+
+private fun AnimalMesh.extremityLoft(
+    sections: List<JointProfile>, origin: Vec3, side: Int, sides: Int, region: Int, nail: Boolean,
+) {
+    val points = sections.map { row -> origin + pair(side, row.center.x, row.center.y, row.center.z) }
+    loft(sections.indices.map { index ->
+        val row = sections[index]
+        frame(points, index, row.width, row.thickness)
+    }, sides, { row, column ->
+        val padSide = sin(circle * (column + .5) / sides)
+        if (nail && row >= sections.lastIndex - 2 && padSide < -.56) 2
+        else if (padSide > .40) 1 else 0
+    }, region = region)
+}

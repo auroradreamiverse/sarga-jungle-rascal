@@ -1,0 +1,27 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Characters / Animals / Cheetah
+modules:
+- id: design
+  title: Design
+- id: design/characters
+  title: Characters
+- id: design/characters/animals
+  title: Animals
+- id: design/characters/animals/cheetah
+  title: Cheetah
+boards:
+- moduleId: design/characters/animals/cheetah
+  id: characters-animals-cheetah-geometry
+  version: 1.0.0
+  title: Cheetah — Geometry
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: cheetah
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: geometry
+  document: characters-animals-cheetah-geometry/1.0.0/storyboard.yaml
+  cover: media/asset-p037.avif

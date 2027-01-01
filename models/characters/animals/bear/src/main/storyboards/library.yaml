@@ -1,0 +1,27 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Characters / Animals / Bear
+modules:
+- id: design
+  title: Design
+- id: design/characters
+  title: Characters
+- id: design/characters/animals
+  title: Animals
+- id: design/characters/animals/bear
+  title: Bear
+boards:
+- moduleId: design/characters/animals/bear
+  id: characters-animals-bear-geometry
+  version: 1.0.0
+  title: Bear — Geometry
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: bear
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: geometry
+  document: characters-animals-bear-geometry/1.0.0/storyboard.yaml
+  cover: media/asset-p038.avif

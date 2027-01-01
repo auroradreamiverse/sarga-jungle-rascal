@@ -1,0 +1,62 @@
+package artwork.junglerascal.hero.accessories
+
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+
+internal const val strapWidth = .040
+internal const val strapThickness = .004
+internal val shoulderGuide = Vec3(-.190, .050, 1.480)
+
+internal class ShoulderStrap {
+    private data class Fitting(val point: Vec3, val normal: Vec3)
+    private fun fit(x: Double, y: Double, z: Double, nx: Double, ny: Double, nz: Double) =
+        Fitting(Vec3(x, y, z), unit(Vec3(nx, ny, nz)))
+
+    // The points follow the measured neutral front, shoulder and rear fit in one continuous strip.
+    private val route = listOf(
+        Fitting(frontFitting, unit(Vec3(.30, 1.0, .05))),
+        fit(.256,.086,1.074, .50,.85,.10),
+        fit(.219,.071,1.089, .70,.71,.08),
+        fit(.184,.063,1.110, .74,.67,-.08),
+        fit(.154,.069,1.136, .66,.74,-.08),
+        fit(.129,.087,1.164, .45,.88,-.18),
+        fit(.102,.102,1.198, .32,.91,-.16),
+        fit(.081,.114,1.226, .18,.95,-.17),
+        fit(.026,.127,1.286, -.11,.98,-.05),
+        fit(-.035,.128,1.345, .20,.97,.11),
+        fit(-.094,.120,1.405, -.17,.89,.41),
+        fit(-.148,.082,1.455, -.34,.83,.43),
+        Fitting(shoulderGuide, unit(Vec3(-.20,.91,.36))),
+        fit(-.195,.033,1.509, -.25,.55,.80),
+        fit(-.194,.016,1.520, -.33,.30,.90),
+        fit(-.192,-.011,1.526, -.34,.09,.94),
+        fit(-.190,-.037,1.526, -.34,-.16,.94),
+        fit(-.188,-.066,1.520, -.30,-.42,.85),
+        fit(-.187,-.092,1.502, -.29,-.77,.57),
+        fit(-.179,-.109,1.478, -.28,-.85,.44),
+        fit(-.139,-.143,1.445, -.29,-.89,.30),
+        fit(-.093,-.161,1.401, -.13,-.98,.11),
+        fit(-.032,-.157,1.343, .08,-.98,-.12),
+        fit(.027,-.147,1.282, -.08,-.96,-.24),
+        fit(.081,-.130,1.224, .19,-.95,-.23),
+        fit(.131,-.095,1.166, .47,-.82,-.29),
+        fit(.157,-.076,1.139, .66,-.74,-.22),
+        fit(.183,-.066,1.111, .74,-.65,-.14),
+        fit(.216,-.070,1.090, .70,-.71,-.07),
+        fit(.253,-.084,1.074, .47,-.87,.05),
+        Fitting(rearFitting, unit(Vec3(.30, -1.0, .06))),
+    )
+
+    fun mesh(): LeatherMesh = LeatherMesh().apply {
+        val stations = route.zipWithNext().flatMapIndexed { index, (start, end) ->
+            val prev = route[(index - 1).coerceAtLeast(0)]
+            val after = route[(index + 2).coerceAtMost(route.lastIndex)]
+            List(6) { step ->
+                val t = step / 6.0
+                Fitting(catmull(prev.point, start.point, end.point, after.point, t),
+                    unit(start.normal * (1.0 - t) + end.normal * t))
+            }
+        } + route.last()
+        tape(stations.map(Fitting::point), stations.map(Fitting::normal), strapWidth, strapThickness,
+            trace = true, edging = true)
+    }
+}

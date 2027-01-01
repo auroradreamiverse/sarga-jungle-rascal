@@ -1,0 +1,119 @@
+package artwork.junglerascal.animals.python
+
+import artwork.junglerascal.animals.geometry.AnimalMesh
+import artwork.junglerascal.animals.geometry.Loop
+import artwork.junglerascal.animals.geometry.circle
+import artwork.junglerascal.animals.geometry.front
+import artwork.junglerascal.animals.geometry.right
+import artwork.junglerascal.animals.geometry.unit
+import artwork.junglerascal.animals.geometry.up
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+import kotlin.math.PI
+import kotlin.math.cos
+import kotlin.math.sin
+
+private val muzzleOffset = up * headLift
+internal val jawHinge = Vec3(0.0, -.171, .038) + muzzleOffset
+internal val tongueRoot = Vec3(0.0, -.121, .035) + muzzleOffset
+
+private data class JawSection(val y: Double, val z: Double, val width: Double, val depth: Double)
+
+internal fun jaw() = AnimalMesh().apply {
+    val profile = listOf(
+        JawSection(-.185, .031, .039, .015),
+        JawSection(-.157, .025, .068, .020),
+        JawSection(-.127, .021, .083, .021),
+        JawSection(-.103, .023, .079, .020),
+        JawSection(-.077, .024, .073, .019),
+        JawSection(-.052, .026, .064, .018),
+        JawSection(-.031, .029, .054, .015),
+        JawSection(-.014, .035, .043, .011),
+        JawSection(-.007, .040, .031, .008),
+        JawSection(-.003, .039, .026, .006),
+    )
+    loft(profile.map { Loop(Vec3(0.0, it.y, it.z + .002) + muzzleOffset, right * it.width, -up * it.depth) }, 48,
+        { columnRow, column ->
+            if (columnRow > 0 && sin(circle * (column + .5) / 48) < -.53) 1 else 0
+        })
+}
+
+internal fun oralLining() = AnimalMesh().apply {
+    ellipsoid(Vec3(0.0, -.101, .038) + muzzleOffset, front, right, .054, .076, .006)
+}
+
+/** The two tongue tips share the stem's last cross-section, with one interior branching edge. */
+internal fun forkedTongue() = AnimalMesh().apply {
+    val strip = island()
+    val stem = listOf(
+        Loop(tongueRoot - muzzleOffset, right * .011, -up * .0028),
+        Loop(Vec3(0.0, -.101, .043), right * .013, -up * .0032),
+        Loop(Vec3(0.0, -.077, .044), right * .0095, -up * .0025),
+        Loop(Vec3(0.0, -.056, .044), right * .0070, -up * .0021),
+        Loop(Vec3(0.0, -.043, .044), right * .0070, -up * .0018),
+    ).map { it.copy(center = it.center + muzzleOffset) }
+    val rings = stem.map { ring(it, 24) }
+    cap(rings.first(), stem.first().center, strip, .06, 0.0, true, 0)
+    for (row in 0 until rings.lastIndex) {
+        bridge(rings[row], rings[row + 1], strip, .06 + .21 * row, .06 + .21 * (row + 1), 0)
+    }
+    val junction = rings.last()
+    for (side in listOf(-1, 1)) {
+        val branch = island()
+        val left = side < 0
+        val phase = if (left) PI / 2.0 else 3.0 * PI / 2.0
+        var previous = if (left) junction.subList(6, 19) else junction.subList(18, 24) + junction.subList(0, 7)
+        val tips = listOf(
+            Loop(Vec3(.0057 * side, -.033, .045), right * .0034, -up * .0016),
+            Loop(Vec3(.0099 * side, -.021, .045), right * .0024, -up * .0013),
+            Loop(Vec3(.0130 * side, -.011, .044), right * .0011, -up * .0009),
+            Loop(Vec3(.0148 * side, -.006, .043), right * .00035, -up * .0004),
+        ).map { it.copy(center = it.center + muzzleOffset) }
+        for ((index, section) in tips.withIndex()) {
+            val current = ring(section, previous.size, phase)
+            bridge(previous, current, branch, .06 + .21 * index, .06 + .21 * (index + 1), 0)
+            previous = current
+        }
+        cap(previous, tips.last().center, branch, .90, 1.0, false, 0)
+    }
+}
+
+internal data class PythonEye(val center: Vec3, val look: Vec3, val across: Vec3)
+
+internal fun viewEye(side: Int): PythonEye {
+    val outlook = unit(Vec3(.92 * side, .39, .13))
+    return PythonEye(Vec3(side * .073, -.087, .079) + muzzleOffset, outlook, unit(outlook.cross(up)))
+}
+
+internal fun globe(eye: PythonEye) = AnimalMesh().apply {
+    ellipsoid(eye.center, eye.look, eye.across, .014, .0095, .012)
+}
+
+internal fun iris(eye: PythonEye) = AnimalMesh().apply {
+    ellipsoid(eye.center + eye.look * .0086, eye.look, eye.across, .0100, .0030, .0102, 0)
+    ellipsoid(eye.center + eye.look * .0115, eye.look, eye.across, .0028, .0011, .0076, 1)
+}
+
+internal fun eyeRim(eye: PythonEye) = AnimalMesh().apply {
+    for (upper in listOf(true, false)) {
+        val path = (0..20).map { station ->
+            val theta = PI * station / 20
+            val h = .0147 * cos(theta)
+            val z = (if (upper) .0112 else -.0106) * sin(theta)
+            eye.center + eye.across * h + up * z + eye.look * (.0048 + .0018 * sin(theta))
+        }
+        loft(path.indices.map { index ->
+            val radius = .00135 + .0007 * sin(PI * index / path.lastIndex)
+            val tangent = unit(path[minOf(index+1, path.lastIndex)] - path[maxOf(index-1, 0)])
+            val horizontal = unit(eye.look - tangent * eye.look.dot(tangent))
+            Loop(path[index], horizontal * radius, tangent.cross(horizontal) * radius)
+        }, 12)
+    }
+}
+
+internal fun nostrils() = AnimalMesh().apply {
+    for (side in listOf(-1, 1)) {
+        val direction = unit(Vec3(.64 * side, .62, .46))
+        val cross = unit(direction.cross(up))
+        ellipsoid(Vec3(side * .040, -.012, .066) + muzzleOffset, direction, cross, .0045, .0015, .0027)
+    }
+}

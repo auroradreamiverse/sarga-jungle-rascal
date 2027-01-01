@@ -1,0 +1,53 @@
+package artwork.junglerascal.hero.assembly
+
+import artwork.junglerascal.hero.accessories.HeroAccessories
+import artwork.junglerascal.hero.body.HeroBody
+import artwork.junglerascal.hero.clothing.HeroClothing
+import artwork.junglerascal.hero.head.HeroHead
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderPlanOutput
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiModule
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiName
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiTarget
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiValue
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptOrigin
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptPlan
+import aurora.dreamiverse.sarga.contracts.core.ArtifactKind
+import aurora.dreamiverse.sarga.contracts.core.PlanEntry
+import aurora.dreamiverse.sarga.contracts.core.PlanRecordingRequest
+import aurora.dreamiverse.sarga.contracts.core.resources.model.PortableRelativePath
+import aurora.dreamiverse.sarga.libraries.contracts.blender.NativeName
+import aurora.dreamiverse.sarga.libraries.foundation.buffers.operation.OwnedBufferStore
+import aurora.dreamiverse.sarga.libraries.foundation.plan.SourcePlan
+
+private const val heroAsset = "JR-CHR-HERO-01"
+
+/** Build the four editable parts in the same metric frame and native Blender scene. */
+@SourcePlan(id = "jungle-hero-assembly", outputs = ["blend"])
+class HeroAssembly : PlanEntry {
+    override fun record(request: PlanRecordingRequest) = OwnedBufferStore(
+        request.payloadDirectory.resolve("hero-assembly"), "jungle-hero-assembly",
+    ).use { storage ->
+        val plan = BlenderScriptPlan.Builder()
+        val origin = BlenderScriptOrigin(heroAsset, "Assemble the neutral hero at the floor origin", "HeroAssembly.sarga")
+        plan.sceneScale(origin, 1.0)
+        plan.writeApi(origin, sceneSetting("name"), BlenderScriptApiValue.Text("Jungle Rascal • Hero"))
+        plan.writeApi(origin, sceneSetting("unit_settings", "length_unit"), BlenderScriptApiValue.Text("METERS"))
+        val collection = plan.collection(origin, heroAsset)
+        val root = plan.empty(origin, NativeName(heroAsset), collection)
+        plan.property(origin, collection, "asset_id", heroAsset)
+        plan.property(origin, collection, "asset_role", "hero")
+        plan.property(origin, root, "asset_id", heroAsset)
+
+        val skin = HeroBody().recordInto(plan, storage, collection, root)
+        HeroHead().recordInto(plan, storage, collection, root, skin)
+        HeroClothing().recordInto(plan, storage, collection, root)
+        HeroAccessories().recordInto(plan, storage, collection, root)
+        plan.build().asPlanEntry(
+            listOf(BlenderPlanOutput("blend", ArtifactKind.TOOL_OUTPUT, PortableRelativePath("models/$heroAsset.blend"))),
+        ).record(request)
+    }
+
+    private fun sceneSetting(vararg path: String) = BlenderScriptApiTarget.Qualified(
+        BlenderScriptApiModule.Bpy, (listOf("context", "scene") + path).map(::BlenderScriptApiName),
+    )
+}

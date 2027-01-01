@@ -1,0 +1,27 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Track / Canopy / Vine Network
+modules:
+- id: design
+  title: Design
+- id: design/track
+  title: Track
+- id: design/track/canopy
+  title: Canopy
+- id: design/track/canopy/vine-network
+  title: Vine Network
+boards:
+- moduleId: design/track/canopy/vine-network
+  id: track-canopy-vine-network-geometry-and-seams
+  version: 1.0.0
+  title: Vine Network — Geometry And Seams
+  subject:
+    namespace: jungle-rascal.track.canopy
+    id: vine-network
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: geometry-and-seams
+  document: track-canopy-vine-network-geometry-and-seams/1.0.0/storyboard.yaml
+  cover: media/asset-p021.avif

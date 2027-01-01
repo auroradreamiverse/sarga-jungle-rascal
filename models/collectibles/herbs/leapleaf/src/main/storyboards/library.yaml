@@ -1,0 +1,27 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Collectibles / Herbs / Leapleaf
+modules:
+- id: design
+  title: Design
+- id: design/collectibles
+  title: Collectibles
+- id: design/collectibles/herbs
+  title: Herbs
+- id: design/collectibles/herbs/leapleaf
+  title: Leapleaf
+boards:
+- moduleId: design/collectibles/herbs/leapleaf
+  id: collectibles-herbs-leapleaf-geometry
+  version: 1.0.0
+  title: Leapleaf — Geometry
+  subject:
+    namespace: jungle-rascal.collectibles.herbs
+    id: leapleaf
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: geometry
+  document: collectibles-herbs-leapleaf-geometry/1.0.0/storyboard.yaml
+  cover: media/asset-p058.avif

@@ -1,0 +1,53 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Props
+modules:
+- id: design
+  title: Design
+- id: design/props
+  title: Props
+- id: design/props/banana-pile
+  title: Banana Pile
+- id: design/props/honey-stash
+  title: Honey Stash
+- id: design/props/nest-and-egg
+  title: Nest And Egg
+boards:
+- moduleId: design/props/banana-pile
+  id: props-banana-pile-materials
+  version: 1.0.0
+  title: Banana Pile — Materials
+  subject:
+    namespace: jungle-rascal.props
+    id: banana-pile
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: materials
+  document: props-banana-pile-materials/1.0.0/storyboard.yaml
+  cover: media/material-p095.avif
+- moduleId: design/props/honey-stash
+  id: props-honey-stash-materials
+  version: 1.0.0
+  title: Honey Stash — Materials
+  subject:
+    namespace: jungle-rascal.props
+    id: honey-stash
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: materials
+  document: props-honey-stash-materials/1.0.0/storyboard.yaml
+  cover: media/material-p093.avif
+- moduleId: design/props/nest-and-egg
+  id: props-nest-and-egg-materials
+  version: 1.0.0
+  title: Nest And Egg — Materials
+  subject:
+    namespace: jungle-rascal.props
+    id: nest-and-egg
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: materials
+  document: props-nest-and-egg-materials/1.0.0/storyboard.yaml
+  cover: media/material-p091.avif

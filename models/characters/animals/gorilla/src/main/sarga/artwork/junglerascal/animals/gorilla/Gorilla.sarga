@@ -1,0 +1,198 @@
+package artwork.junglerascal.animals.gorilla
+
+import artwork.junglerascal.animals.geometry.AnimalMesh
+import artwork.junglerascal.animals.geometry.space
+import artwork.junglerascal.animals.geometry.unit
+import artwork.junglerascal.animals.geometry.zero
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderPlanOutput
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiArguments
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiModule
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiName
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiTarget
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiValue
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptOrigin
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptPlan
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptRef
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptValue
+import aurora.dreamiverse.sarga.contracts.core.ArtifactKind
+import aurora.dreamiverse.sarga.contracts.core.PlanEntry
+import aurora.dreamiverse.sarga.contracts.core.PlanRecordingRequest
+import aurora.dreamiverse.sarga.contracts.core.resources.model.PortableRelativePath
+import aurora.dreamiverse.sarga.libraries.blender.assembly.operation.AssemblyPlacementMatrices
+import aurora.dreamiverse.sarga.libraries.components.blender.model.NativeCoordinatePolicy
+import aurora.dreamiverse.sarga.libraries.components.blender.model.NativeMetadataValue
+import aurora.dreamiverse.sarga.libraries.contracts.blender.NativeName
+import aurora.dreamiverse.sarga.libraries.foundation.buffers.operation.OwnedBufferStore
+import aurora.dreamiverse.sarga.libraries.foundation.plan.SourcePlan
+import aurora.dreamiverse.sarga.libraries.foundation.quantities.model.Length
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Affine3
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.operation.FoundationColorTransfers
+
+private const val asset = "JR-ANI-GOR-01"
+private typealias ObjectRef = BlenderScriptRef<BlenderScriptValue.Object>
+private typealias CollectionRef = BlenderScriptRef<BlenderScriptValue.Collection>
+
+@SourcePlan(id = "jungle-gorilla", outputs = ["blend"])
+class Gorilla : PlanEntry {
+    override fun record(request: PlanRecordingRequest) = OwnedBufferStore(
+        request.payloadDirectory.resolve("gorilla"), "jungle-gorilla",
+    ).use { storage ->
+        GorillaPublication(storage).record().asPlanEntry(
+            listOf(BlenderPlanOutput("blend", ArtifactKind.TOOL_OUTPUT, PortableRelativePath("models/$asset.blend"))),
+        ).record(request)
+    }
+}
+
+private class GorillaPublication(private val storage: OwnedBufferStore) {
+    private val plan = BlenderScriptPlan.Builder()
+    private val source = BlenderScriptOrigin(asset, "Publish the Banana Grab gorilla", "Gorilla.sarga")
+
+    fun record(): BlenderScriptPlan {
+        plan.sceneScale(source, 1.0)
+        val scene = plan.readApi(source, bpy("context", "scene"))
+        write(scene, "name", BlenderScriptApiValue.Text("Jungle Rascal • Gorilla"))
+        write(read(scene, "unit_settings"), "length_unit", BlenderScriptApiValue.Text("METERS"))
+        val collection = plan.collection(source, asset)
+        val body = plan.collection(source, "${asset}__TORSO_AND_LIMBS", collection)
+        val head = plan.collection(source, "${asset}__HEAD", collection)
+        val extremities = plan.collection(source, "${asset}__HANDS_AND_FEET", collection)
+        val guides = plan.collection(source, "${asset}__GUIDES", collection)
+        val root = plan.empty(source, NativeName(asset), collection)
+        plan.property(source, collection, "asset_id", asset)
+        plan.property(source, collection, "asset_role", "gorilla")
+        plan.property(source, root, "asset_id", asset)
+        plan.property(source, root, "locomotion", "ground")
+        plan.property(source, root, "nominal_upper_arm_m", NativeMetadataValue.Floating(nominalArmLength))
+        plan.property(source, root, "nominal_forearm_m", NativeMetadataValue.Floating(nominalArmLength))
+        plan.property(source, root, "upright_elbow_to_wrist_vertical_m", NativeMetadataValue.Floating(.440))
+        write(guides, "hide_render", BlenderScriptApiValue.Bool(true))
+
+        val fur = material("gorilla-charcoal-fur", 0x38332F, .81)
+        val skin = material("gorilla-bare-skin", 0x49413D, .68)
+        val highlights = material("gorilla-skin-accents", 0x645244, .72)
+        val dark = material("gorilla-nose-and-mouth", 0x2F2927, .54)
+        val white = material("gorilla-eye-white", 0xEADFD2, .34)
+        val iris = material("gorilla-eye-amber", 0x875735, .30)
+        val pupil = material("gorilla-eye-pupil", 0x211916, .23)
+        val nails = material("gorilla-nails", 0x79695E, .55)
+        val upright = Pose.Upright
+        val fit = Pose.Knuckle
+
+        part("TORSO", trunk(upright), trunk(fit), body, root, listOf(fur, skin))
+        part("NECK", neck(upright), neck(fit), body, root, listOf(fur))
+        part("SHOULDER_FUR", shoulderFur(upright), shoulderFur(fit), body, root, listOf(fur))
+        val headBase = headPivot(upright)
+        part("SKULL", skull(upright), skull(fit), head, root, listOf(fur, skin), headBase)
+        part("LOWER_JAW", lowerJaw(upright), lowerJaw(fit), head, root, listOf(skin, dark),
+            headBase + Vec3(0.0, .057, .025))
+        part("NOSE", flatNose(upright), flatNose(fit), head, root, listOf(skin), headBase)
+        part("NOSTRILS", nostrils(upright), nostrils(fit), head, root, listOf(dark), headBase)
+        part("LIP_SEAM", lipSeam(upright), lipSeam(fit), head, root, listOf(dark), headBase)
+
+        for (side in listOf(-1, 1)) {
+            val tag = if (side < 0) "L" else "R"
+            val eye = viewEye(upright, side)
+            val fitEye = viewEye(fit, side)
+            part("EAR_$tag", ear(upright, side), ear(fit, side), head, root, listOf(skin, highlights), headBase)
+            part("GLOBE_$tag", globe(eye), globe(fitEye), head, root, listOf(white), eye.center)
+            part("IRIS_AND_PUPIL_$tag", iris(eye), iris(fitEye), head, root, listOf(iris, pupil), eye.center)
+            part("LIDS_$tag", lids(eye), lids(fitEye), head, root, listOf(skin), eye.center)
+            part("BROW_$tag", brow(eye), brow(fitEye), head, root, listOf(skin), eye.center)
+
+            val arm = armJoints(side, upright)
+            val leg = legJoints(side, upright)
+            part("ARM_$tag", arm(upright, side), arm(fit, side), body, root, listOf(fur), arm.start)
+            part("LEG_$tag", leg(upright, side), leg(fit, side), body, root, listOf(fur), leg.start)
+            part("HAND_$tag", hand(side, upright), hand(side, fit), extremities, root,
+                listOf(skin, highlights, nails), arm.end)
+            part("FOOT_$tag", foot(side, upright), foot(side, fit), extremities, root,
+                listOf(skin, highlights, nails), leg.end)
+
+            marker("SHOULDER_$tag", arm.start, guides, root)
+            marker("ELBOW_$tag", arm.hinge, guides, root)
+            marker("WRIST_$tag", arm.end, guides, root)
+            val nominalWrist = arm.hinge + unit(arm.end - arm.hinge) * nominalArmLength
+            marker("FOREARM_NOMINAL_END_$tag", nominalWrist, guides, root)
+            marker("HIP_$tag", leg.start, guides, root)
+            marker("KNEE_$tag", leg.hinge, guides, root)
+            marker("ANKLE_$tag", leg.end, guides, root)
+            marker("SHOULDER_SURFACE_$tag", Vec3(side * .495, .0, 1.360), guides, root)
+        }
+        marker("CHEST", chestCenter, guides, root)
+        marker("PELVIS", pelvisCenter, guides, root)
+        val stance = marker("KNUCKLE_FIT", Vec3(0.0, .046, .710), guides, root)
+        configureGauge(stance, .525, .825, .710)
+        val sweep = marker("CHASE_ENVELOPE", Vec3(0.0, .046, .875), guides, root)
+        configureGauge(sweep, .775, 1.0, .875)
+        marker("MIN_CANOPY_SOLE", Vec3(0.0, 0.0, 3.65), guides, root)
+        return plan.build()
+    }
+
+    private fun configureGauge(gauge: ObjectRef, x: Double, y: Double, z: Double) {
+        write(gauge, "empty_display_type", BlenderScriptApiValue.Text("CUBE"))
+        write(gauge, "empty_display_size", BlenderScriptApiValue.Decimal(1.0))
+        write(gauge, "scale", tuple(x, y, z))
+    }
+
+    private fun part(id: String, neutral: AnimalMesh, fitted: AnimalMesh, owner: CollectionRef, parent: ObjectRef,
+        materials: List<BlenderScriptRef<*>>, pivot: Vec3 = zero, parentPivot: Vec3 = zero): ObjectRef {
+        val name = "${asset}__$id"
+        val mesh = plan.mesh(source, NativeName("${name}_MESH"), neutral.capture(storage, pivot, fitted, NativeName("Knuckle Fit")),
+            NativeCoordinatePolicy.Metres, requireNativeValid = true)
+        val slots = read(mesh, "materials")
+        materials.forEach { call(member(slots, "append"), BlenderScriptApiValue.Ref(it)) }
+        val obj = plan.objectFromMesh(source, name, mesh, owner)
+        val keys = read(read(read(obj, "data"), "shape_keys"), "key_blocks")
+        val fitKey = plan.readApi(source, BlenderScriptApiTarget.Item(keys, BlenderScriptApiValue.Integer(1)))
+        write(fitKey, "value", BlenderScriptApiValue.Decimal(0.0))
+        plan.localTransform(source, obj, parent, offset(pivot - parentPivot))
+        plan.property(source, obj, "asset_id", asset)
+        plan.property(source, obj, "part_role", id.lowercase())
+        return obj
+    }
+
+    private fun marker(id: String, position: Vec3, collection: CollectionRef, parent: ObjectRef): ObjectRef {
+        val obj = plan.empty(source, NativeName("A_GOR_$id"), collection)
+        plan.localTransform(source, obj, parent, offset(position))
+        plan.property(source, obj, "anchor_id", id)
+        write(obj, "empty_display_size", BlenderScriptApiValue.Decimal(.015))
+        return obj
+    }
+
+    private fun material(name: String, srgb: Int, roughness: Double): BlenderScriptRef<*> {
+        val value = call(bpy("data", "materials", "new"), BlenderScriptApiValue.Text(name))
+        val channels = listOf(16, 8, 0).map { shift ->
+            FoundationColorTransfers.srgbToLinear(((srgb shr shift) and 255) / 255.0)
+        } + 1.0
+        val color = tuple(*channels.toDoubleArray())
+        write(value, "diffuse_color", color)
+        write(value, "use_nodes", BlenderScriptApiValue.Bool(true))
+        val shader = item(read(read(value, "node_tree"), "nodes"), "Principled BSDF")
+        val inputs = read(shader, "inputs")
+        write(item(inputs, "Base Color"), "default_value", color)
+        write(item(inputs, "Roughness"), "default_value", BlenderScriptApiValue.Decimal(roughness))
+        plan.property(source, value, "surface_role", name)
+        return value
+    }
+
+    private fun tuple(vararg values: Double) = BlenderScriptApiValue.Sequence(BlenderScriptApiValue.Sequence.Kind.Tuple,
+        values.map(BlenderScriptApiValue::Decimal))
+    private fun offset(position: Vec3) = AssemblyPlacementMatrices.native(Affine3.rowMajor(space, space, listOf(
+        1.0, 0.0, 0.0, position.x,
+        0.0, 1.0, 0.0, position.y,
+        0.0, 0.0, 1.0, position.z,
+        0.0, 0.0, 0.0, 1.0,
+    )), Length::inMeters)
+    private fun bpy(vararg path: String) =
+        BlenderScriptApiTarget.Qualified(BlenderScriptApiModule.Bpy, path.map(::BlenderScriptApiName))
+    private fun member(value: BlenderScriptRef<*>, name: String) =
+        BlenderScriptApiTarget.Member(value, BlenderScriptApiName(name))
+    private fun read(value: BlenderScriptRef<*>, name: String) = plan.readApi(source, member(value, name))
+    private fun write(value: BlenderScriptRef<*>, name: String, data: BlenderScriptApiValue) =
+        plan.writeApi(source, member(value, name), data)
+    private fun item(value: BlenderScriptRef<*>, key: String) =
+        plan.readApi(source, BlenderScriptApiTarget.Item(value, BlenderScriptApiValue.Text(key)))
+    private fun call(target: BlenderScriptApiTarget, vararg args: BlenderScriptApiValue) =
+        plan.callApi(source, target, BlenderScriptApiArguments(positional = args.toList()))
+}

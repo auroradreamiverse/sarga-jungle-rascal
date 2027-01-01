@@ -1,0 +1,37 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Encounters / Egg Snatch
+modules:
+- id: design
+  title: Design
+- id: design/encounters
+  title: Encounters
+- id: design/encounters/egg-snatch
+  title: Egg Snatch
+boards:
+- moduleId: design/encounters/egg-snatch
+  id: encounters-egg-snatch-assembly
+  version: 1.0.0
+  title: Egg Snatch — Assembly
+  subject:
+    namespace: jungle-rascal.encounters
+    id: egg-snatch
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: assembly
+  document: encounters-egg-snatch-assembly/1.0.0/storyboard.yaml
+  cover: media/asset-p066.avif
+- moduleId: design/encounters/egg-snatch
+  id: encounters-egg-snatch-materials
+  version: 1.0.0
+  title: Egg Snatch — Egg Snatch — Ostrich
+  subject:
+    namespace: jungle-rascal.encounters
+    id: egg-snatch
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: materials
+  document: encounters-egg-snatch-materials/1.0.0/storyboard.yaml
+  cover: media/material-p122.avif

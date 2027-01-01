@@ -1,0 +1,45 @@
+package artwork.junglerascal.reference
+
+import aurora.dreamiverse.sarga.contracts.core.buffers.model.PrecisionConversion
+import aurora.dreamiverse.sarga.contracts.core.buffers.model.PrecisionPolicy
+import aurora.dreamiverse.sarga.libraries.components.configuration.schema.authoring.ConfigurationSchema
+import aurora.dreamiverse.sarga.libraries.components.configuration.schema.authoring.IntegerType
+import aurora.dreamiverse.sarga.libraries.components.configuration.schema.authoring.LengthType
+import aurora.dreamiverse.sarga.libraries.components.configuration.schema.authoring.ListType
+import aurora.dreamiverse.sarga.libraries.components.configuration.schema.authoring.RecordType
+import aurora.dreamiverse.sarga.libraries.components.configuration.schema.authoring.ScalarType
+import aurora.dreamiverse.sarga.libraries.components.configuration.schema.authoring.StringType
+import aurora.dreamiverse.sarga.libraries.foundation.quantities.model.LengthUnit
+
+private val metres = LengthType(LengthUnit.METRE, PrecisionPolicy(conversion = PrecisionConversion.AllowRounding))
+private val stations = ListType(metres, minimum = 7L, maximum = 7L)
+
+class TrackRouteSchema : ConfigurationSchema() {
+    val id = required("id", StringType(1L))
+    val centres = required("centre_x_m", stations)
+
+    init { rejectUndeclaredAttributes() }
+}
+
+/** Source values from the modular track, grade, and transverse profile boards. */
+class TrackContractSchema : ConfigurationSchema() {
+    val length = required("length_m", metres)
+    val width = required("width_m", metres)
+    val corridorWidth = required("corridor_width_m", metres)
+    val headroom = required("corridor_headroom_m", metres)
+    val separator = required("minimum_separator_m", metres)
+    val grip = required("canopy_grip_m", metres)
+    val minimumGrip = required("minimum_canopy_grip_above_grade_m", metres)
+    val ground = required("ground_seam_z_m", metres)
+    val bottom = required("shell_bottom_m", metres)
+    val seamTolerance = required("seam_tolerance_m", metres)
+    val seamAngle = required("seam_angle_deg", ScalarType.binary64(PrecisionConversion.AllowRounding))
+    val longitudinal = required("stations_y_m", stations)
+    val grade = required("grade_z_m", stations)
+    val rails = required("rail_x_m", ListType(metres, minimum = 11L, maximum = 11L))
+    val railSubdivisions = required("rail_subdivisions", ListType(IntegerType(1L), minimum = 10L, maximum = 10L))
+    val routeType = RecordType(TrackRouteSchema::class)
+    val routes = required("routes", ListType(routeType, minimum = 3L, maximum = 3L))
+
+    init { rejectUndeclaredAttributes() }
+}

@@ -1,0 +1,29 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Track / Ground / Connectors / Centre To Right
+modules:
+- id: design
+  title: Design
+- id: design/track
+  title: Track
+- id: design/track/ground
+  title: Ground
+- id: design/track/ground/connectors
+  title: Connectors
+- id: design/track/ground/connectors/centre-to-right
+  title: Ground Connector Centre To Right
+boards:
+- moduleId: design/track/ground/connectors/centre-to-right
+  id: track-ground-connectors-centre-to-right-geometry-and-seams
+  version: 1.0.0
+  title: Ground Connector Centre To Right — Geometry And Seams
+  subject:
+    namespace: jungle-rascal.track.ground.connectors
+    id: centre-to-right
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: geometry-and-seams
+  document: track-ground-connectors-centre-to-right-geometry-and-seams/1.0.0/storyboard.yaml
+  cover: media/asset-p012.avif

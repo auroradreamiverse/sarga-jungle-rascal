@@ -1,0 +1,229 @@
+package artwork.junglerascal.hero.clothing
+
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+import kotlin.math.PI
+import kotlin.math.cos
+import kotlin.math.exp
+import kotlin.math.sin
+
+private const val cloth = .0025
+internal const val waistTop = 1.100
+internal const val waistBase = 1.065
+internal const val cuffBottom = .720
+internal const val cuffTop = .770
+internal const val gussetFloor = .860
+internal const val cuffCenter = .150
+
+internal class HeroShorts {
+    private data class Torso(val z: Double, val halfWidth: Double, val front: Double, val rear: Double,
+        val folds: Double = .0)
+    private data class Detail(val point: Vec3, val inward: Vec3, val thickness: Double)
+    private data class Leg(val z: Double, val lateral: Double, val medial: Double, val front: Double,
+        val rear: Double, val thickness: Double, val wave: Double)
+
+    private val torso = listOf(
+        Torso(waistTop, .185, .123, -.117),
+        Torso(1.097, .185, .123, -.120),
+        Torso(1.090, .187, .123, -.120),
+        Torso(1.079, .192, .123, -.125),
+        Torso(1.067, .198, .125, -.128),
+        Torso(waistBase, .198, .125, -.129),
+        Torso(1.057, .202, .124, -.131, .0010),
+        Torso(1.045, .208, .125, -.139, .0015),
+        Torso(1.027, .216, .127, -.146, .0020),
+        Torso(1.008, .221, .129, -.153, .0030),
+        Torso(.990, .221, .131, -.157, .0035),
+        Torso(.970, .220, .132, -.158, .0040),
+        Torso(.958, .220, .134, -.157, .0030),
+        Torso(.950, .221, .137, -.159, .0035),
+    )
+    private val leg = listOf(
+        Leg(.839, .099, .121, .110, .126, cloth, .005),
+        Leg(.823, .097, .114, .109, .121, cloth, .006),
+        Leg(.805, .096, .112, .104, .116, cloth, .004),
+        Leg(.787, .099, .111, .104, .113, cloth, .003),
+        Leg(.777, .101, .110, .105, .112, cloth, .002),
+        Leg(cuffTop, .106, .107, .109, .112, .008, .001),
+        Leg(.765, .113, .113, .113, .114, .0095, .0013),
+        Leg(.751, .1145, .1145, .1145, .115, .0105, .0016),
+        Leg(.735, .115, .115, .115, .115, .0105, .0016),
+        Leg(.726, .114, .114, .114, .114, .010, .0012),
+        Leg(cuffBottom, .110, .110, .110, .110, .009, .000),
+    )
+    val shell = ClothPattern()
+
+    init {
+        val waistIsland = PatternIsland(.018, .790, .964, .190)
+        val hipIsland = PatternIsland(.018, .535, .964, .232)
+        val pelvisrows = torso.map { row ->
+            List(48) { index ->
+                val angle = turn * index / 48
+                val point = torsoPoint(row, angle)
+                val ray = Vec3(cos(angle), sin(angle), 0.0)
+                val inside = if (row.z >= waistBase) {
+                    val radius = minOf(fittedWaistRadius(row.z, angle), point.dot(ray) - cloth)
+                    Vec3(0.0, 0.0, row.z) + ray * radius
+                } else torsoPoint(row, angle, raised = false) - ray * cloth
+                shell.vertex(point, inside)
+            }
+        }
+        pelvisrows.zipWithNext().forEachIndexed { index, (here, next) ->
+            val top = torso[index].z
+            val lower = torso[index + 1].z
+            val band = lower >= waistBase
+            val island = if (band) waistIsland else hipIsland
+            val start = if (band) waistTop else waistBase
+            val height = if (band) waistTop - waistBase else waistBase - torso.last().z
+            shell.join(here, next, island, (start - top) / height, (start - lower) / height,
+                if (band) 2 else 1, if (band) 1 else 0,
+                triangles = top == waistBase || lower == torso.last().z)
+        }
+
+        val hips = pelvisrows.last()
+        val gusset = listOf(
+            .105 to .918, .076 to .888, .042 to .872, .0 to gussetFloor, -.041 to .877, -.086 to .899, -.122 to .925,
+        ).map { (y, z) -> shell.vertex(Vec3(0.0, y, z), Vec3(0.0, 0.0, 1.0), cloth) }
+        val right = (36..60).map { hips[it % 48] } + gusset
+        val left = (12..36).map { hips[it] } + gusset.reversed()
+        makeLeg(1, right)
+        makeLeg(-1, left)
+    }
+
+    private fun makeLeg(side: Int, rim: List<Int>) {
+        val island = PatternIsland(if (side > 0) .515 else .018, .170, .465, .340)
+        val cuffIsland = PatternIsland(if (side > 0) .515 else .018, .018, .465, .135)
+        var previous = rim
+        var height = torso.last().z
+        for (row in leg) {
+            val loop = shell.align(previous, List(rim.size) { column ->
+                val angle = turn * column / rim.size
+                val x = cos(angle)
+                val y = sin(angle)
+                val radius = if (x >= 0.0) row.lateral else row.medial
+                val shaping = row.wave * sin(angle * 4 + row.z * 41) * sin(angle * 2)
+                val foreAft = if (y >= 0.0) row.front else row.rear
+                val point = Vec3(side * (cuffCenter + (radius + shaping) * x),
+                    -.007 + (foreAft + shaping) * y, row.z)
+                shell.vertex(point, Vec3(-side * x, -y, 0.0), row.thickness)
+            })
+            val cuff = height <= cuffTop
+            val paper = if (cuff) cuffIsland else island
+            val start = if (cuff) cuffTop else torso.last().z
+            val range = if (cuff) cuffTop - cuffBottom else torso.last().z - cuffTop
+            val zone = if (cuff) 5 else if (side > 0) 3 else 4
+            if (height == torso.last().z) {
+                val transition = listOf(.25, .50, .75).map { t ->
+                    previous.zip(loop).map { (a, b) ->
+                        val from = shell.outer(a)
+                        val to = shell.outer(b)
+                        val point = from + (to - from) * t
+                        val blend = (shell.inside(a) - from) * (1.0 - t) + (shell.inside(b) - to) * t
+                        val gather = .0032 * sin(PI * t) * sin(point.y * 102.0 + point.x * 17.0)
+                        val shape = point + Vec3(side * gather, .39 * gather, 0.0)
+                        shell.vertex(shape, blend, cloth)
+                    }
+                }
+                (listOf(previous) + transition + listOf(loop)).zipWithNext().forEachIndexed { index, (a, b) ->
+                    val end = (height - row.z) / range
+                    shell.join(a, b, paper, end * index / 4.0, end * (index + 1) / 4.0, zone, 0, triangles = true)
+                }
+            } else {
+                shell.join(previous, loop, paper, (start - height) / range, (start - row.z) / range,
+                    zone, if (cuff) 2 else 0)
+            }
+            previous = loop
+            height = row.z
+        }
+    }
+
+    private fun torsoPoint(row: Torso, angle: Double, raised: Boolean = true): Vec3 {
+        val x = cos(angle)
+        val front = sin(angle)
+        val middle = .5 * (row.front + row.rear)
+        val depth = .5 * (row.front - row.rear)
+        val relieve = row.folds * (sin(3.0 * angle + 52.0 * row.z) + .5 * sin(7.0 * angle - 31.0 * row.z)) *
+            sin(2 * angle) * sin(2 * angle)
+        val standard = Vec3((row.halfWidth + relieve) * x, middle + (depth + relieve) * front, row.z)
+        if (row.z > 1.067 || row.z < .958) return standard
+        val radius = fittedWaistRadius(row.z, angle) + cloth + relieve * .25
+        val fold = if (raised) pelvicRelief(row.z, x, front) else .0
+        val fitted = Vec3((radius + fold) * x, (radius + fold) * front, row.z)
+        return when (row.z) {
+            1.067 -> fitted + (standard - fitted) * .42
+            .958 -> fitted + (standard - fitted) * .34
+            .970 -> Vec3(fitted.x.coerceIn(-.220, .220), fitted.y.coerceIn(-.158, .132), row.z)
+            else -> fitted
+        }
+    }
+
+    /** The outer fold continues the panels, while the inner liner follows the fitted stations. */
+    private fun pelvicRelief(z: Double, x: Double, front: Double): Double {
+        val pelvis = .970
+        val distance = (z - pelvis) / .018
+        val rise = exp(-distance * distance)
+        val sideways = (0.220 - fittedWaistRadius(pelvis, 0.0) - cloth) * Math.pow(kotlin.math.abs(x), 12.0)
+        val facing = (0.132 - fittedWaistRadius(pelvis, PI / 2.0) - cloth) * Math.pow(front.coerceAtLeast(.0), 16.0)
+        val rear = (0.158 - fittedWaistRadius(pelvis, -PI / 2.0) - cloth) * Math.pow((-front).coerceAtLeast(.0), 16.0)
+        return rise * (sideways + facing + rear)
+    }
+
+    fun hipPoint(z: Double, angle: Double): Vec3 {
+        val i = torso.indexOfFirst { it.z <= z }.coerceAtLeast(1)
+        val upper = torso[i - 1]
+        val lower = torso[i]
+        val t = (upper.z - z) / (upper.z - lower.z)
+        val a = torsoPoint(upper, angle)
+        val b = torsoPoint(lower, angle)
+        return a + (b - a) * t
+    }
+
+    fun seams(): ClothPattern = ClothPattern().also { detail ->
+        fun ribbon(island: PatternIsland, steps: Int, zone: Int, slot: Int,
+            point: (Double, Double) -> Detail) {
+            val rows = List(steps + 1) { index ->
+                val t = index.toDouble() / steps
+                List(7) { column ->
+                    val (surface, inward, thickness) = point(t, column / 6.0 - .5)
+                    detail.vertex(surface, inward, thickness)
+                }
+            }
+            rows.zipWithNext().forEachIndexed { index, (a, b) ->
+                detail.join(a, b, island, index.toDouble() / steps, (index + 1.0) / steps, zone, slot, closed = false)
+            }
+        }
+
+        // Front overlap follows the left hip through the crotch split onto the right panel.
+        ribbon(PatternIsland(.018, .02, .285, .960), 45, 6, 0) { t, u ->
+            val z = lerp(1.068, .788, t)
+            val guide = lerp(-.157, .162, sin(t * PI / 2))
+            val width = .034 * (1.0 - .44 * t)
+            val fitted = shell.project(guide + u * width, z, 1, 1)
+            val underSash = ((.997 - z) / .025).coerceIn(0.0, 1.0)
+            val fold = .0018 + (.0018 + .0050 * underSash) *
+                exp(-((u - .16) * 4.7) * ((u - .16) * 4.7))
+            Detail(fitted + Vec3(0.0, fold, 0.0), Vec3(0.0, -1.0, 0.0), fold + .0008)
+        }
+        ribbon(PatternIsland(.320, .02, .105, .960), 32, 7, 1) { t, u ->
+            val z = lerp(1.064, .948, t)
+            val fitted = shell.project(u * .0044, z, 1, -1)
+            Detail(fitted + Vec3(0.0, -.0020 - .001 * cos(u * PI), 0.0), Vec3(0.0, 1.0, 0.0), .0038)
+        }
+        for (side in listOf(-1, 1)) {
+            val across = if (side < 0) .444 else .577
+            ribbon(PatternIsland(across, .02, .112, .960), 39, 8, 1) { t, u ->
+                val z = lerp(1.062, .774, t)
+                val fitted = shell.project(-.006 + u * .0052, z, 0, side)
+                Detail(fitted + Vec3(side * (.0020 + .0009 * cos(u * PI)), 0.0, 0.0), Vec3(-side.toDouble(), 0.0, 0.0), .0037)
+            }
+        }
+        for (side in listOf(-1, 1)) {
+            val patchX = if (side < 0) .710 else .843
+            ribbon(PatternIsland(patchX, .02, .112, .960), 20, 9, 1) { t, u ->
+                val z = lerp(.852, .774, t)
+                val spot = shell.project(u * .004, z, 0, -side, side)
+                Detail(spot + Vec3(-side * (.0020 + .0008 * cos(u * PI)), 0.0, 0.0), Vec3(side.toDouble(), 0.0, 0.0), .0037)
+            }
+        }
+    }
+
+}

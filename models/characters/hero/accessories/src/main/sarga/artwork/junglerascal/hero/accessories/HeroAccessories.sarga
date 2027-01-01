@@ -1,0 +1,169 @@
+package artwork.junglerascal.hero.accessories
+
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderPlanOutput
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiArguments
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiModule
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiName
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiTarget
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiValue
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptOrigin
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptPlan
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptRef
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptValue
+import aurora.dreamiverse.sarga.contracts.core.ArtifactKind
+import aurora.dreamiverse.sarga.contracts.core.PlanEntry
+import aurora.dreamiverse.sarga.contracts.core.PlanRecordingRequest
+import aurora.dreamiverse.sarga.contracts.core.resources.model.PortableRelativePath
+import aurora.dreamiverse.sarga.libraries.blender.assembly.operation.AssemblyPlacementMatrices
+import aurora.dreamiverse.sarga.libraries.components.blender.model.NativeCoordinatePolicy
+import aurora.dreamiverse.sarga.libraries.components.blender.model.NativeMetadataValue
+import aurora.dreamiverse.sarga.libraries.contracts.blender.NativeName
+import aurora.dreamiverse.sarga.libraries.foundation.buffers.operation.OwnedBufferStore
+import aurora.dreamiverse.sarga.libraries.foundation.plan.SourcePlan
+import aurora.dreamiverse.sarga.libraries.foundation.quantities.model.Length
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Affine3
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.operation.FoundationColorTransfers
+
+private const val asset = "JR-CHR-HERO-ACC-01"
+
+@SourcePlan(id = "jungle-hero-accessories", outputs = ["blend"])
+class HeroAccessories : PlanEntry {
+    override fun record(request: PlanRecordingRequest) = OwnedBufferStore(
+        request.payloadDirectory.resolve("hero-accessories"), "jungle-hero-accessories",
+    ).use { storage ->
+        val plan = BlenderScriptPlan.Builder()
+        recordInto(plan, storage)
+        plan.build().asPlanEntry(
+            listOf(BlenderPlanOutput("blend", ArtifactKind.TOOL_OUTPUT, PortableRelativePath("models/$asset.blend"))),
+        ).record(request)
+    }
+
+    internal fun recordInto(
+        plan: BlenderScriptPlan.Builder,
+        storage: OwnedBufferStore,
+        owner: BlenderScriptRef<BlenderScriptValue.Collection>? = null,
+        parent: BlenderScriptRef<BlenderScriptValue.Object>? = null,
+    ) = AccessoryPublication(plan, storage).record(owner, parent)
+}
+
+private class AccessoryPublication(
+    private val plan: BlenderScriptPlan.Builder,
+    private val storage: OwnedBufferStore,
+) {
+    private val origin = BlenderScriptOrigin(asset, "Publish hero satchel and continuous shoulder strap", "HeroAccessories.sarga")
+
+    fun record(
+        owner: BlenderScriptRef<BlenderScriptValue.Collection>?,
+        parent: BlenderScriptRef<BlenderScriptValue.Object>?,
+    ) {
+        if (owner == null) {
+            plan.sceneScale(origin, 1.0)
+            val scene = plan.readApi(origin, bpy("context", "scene"))
+            write(scene, "name", BlenderScriptApiValue.Text("Jungle Rascal • Hero Satchel and Strap"))
+            write(read(scene, "unit_settings"), "length_unit", BlenderScriptApiValue.Text("METERS"))
+        }
+        val collection = plan.collection(origin, asset, owner)
+        val satchel = plan.collection(origin, "${asset}__SATCHEL", collection)
+        val rigging = plan.collection(origin, "${asset}__STRAP", collection)
+        val anchors = plan.collection(origin, "${asset}__ANCHORS", collection)
+        val root = plan.empty(origin, NativeName("${asset}__ROOT"), collection)
+        if (parent != null) write(root, "parent", BlenderScriptApiValue.Ref(parent))
+        plan.property(origin, collection, "asset_id", asset)
+        plan.property(origin, collection, "asset_role", "accessories")
+        plan.property(origin, satchel, "asset_part", "satchel")
+
+        val leather = material("saddle-tan-leather", 0xB17B42, .56, .0)
+        val lining = material("saddle-tan-lining", 0x764C2D, .68, .0)
+        val edge = material("cut-leather-edge", 0x935E34, .66, .0)
+        val piping = material("leather-binding", 0xC5945E, .62, .0)
+        val brass = material("muted-brass", 0xB78B42, .28, 1.0)
+
+        val bag = Satchel()
+        val shell = part("${asset}__BAG_SHELL", bag.shell(), satchel, root, listOf(leather, lining, edge))
+        plan.property(origin, shell, "leather_thickness_m", NativeMetadataValue.Floating(leatherDepth))
+        val cover = part("${asset}__BAG_FLAP", bag.cover(), satchel, root, listOf(leather, lining), pivot = flapHinge)
+        plan.property(origin, cover, "hinge_anchor", "A_HERO_ACC_FLAP_HINGE")
+        part("${asset}__BAG_BINDING", bag.binding(), satchel, root, listOf(piping))
+        part("${asset}__FLAP_BINDING", bag.flapBinding(), satchel, cover, listOf(piping),
+            pivot = flapHinge, position = zero)
+        part("${asset}__CLOSURE_TAB", bag.keeper(), satchel, root, listOf(leather))
+        val flapStud = part("${asset}__BRASS_FLAP", bag.stud(.985), satchel, cover, listOf(brass),
+            pivot = flapHinge, position = zero)
+        val tabStud = part("${asset}__BRASS_TAB", bag.stud(.942), satchel, root, listOf(brass))
+        for (stud in listOf(flapStud, tabStud)) {
+            plan.property(origin, stud, "fastener_diameter_m", NativeMetadataValue.Floating(fastenerRadius * 2.0))
+        }
+        part("${asset}__FITTING_FRONT", bag.fitting(1), satchel, root, listOf(leather, edge))
+        part("${asset}__FITTING_REAR", bag.fitting(-1), satchel, root, listOf(leather, edge))
+        val strap = part("${asset}__CONTINUOUS_STRAP", ShoulderStrap().mesh(), rigging, root, listOf(leather, edge))
+        plan.property(origin, strap, "strap_width_m", NativeMetadataValue.Floating(strapWidth))
+        plan.property(origin, strap, "strap_thickness_m", NativeMetadataValue.Floating(strapThickness))
+        plan.property(origin, strap, "stitch_pitch_m", NativeMetadataValue.Floating(.004))
+
+        for ((name, point) in listOf(
+            "LEFT_SHOULDER" to shoulderGuide,
+            "BAG_FRONT" to frontFitting,
+            "BAG_REAR" to rearFitting,
+            "BAG_CENTER" to bagCenter,
+            "FLAP_HINGE" to flapHinge,
+        )) {
+            val marker = plan.empty(origin, NativeName("A_HERO_ACC_$name"), anchors)
+            plan.localTransform(origin, marker, root, offset(point))
+            plan.property(origin, marker, "asset_id", asset)
+            plan.property(origin, marker, "anchor_id", name)
+            write(marker, "empty_display_size", BlenderScriptApiValue.Decimal(.009))
+        }
+    }
+
+    private fun part(name: String, geometry: LeatherMesh, collection: BlenderScriptRef<BlenderScriptValue.Collection>,
+        parent: BlenderScriptRef<BlenderScriptValue.Object>, slots: List<BlenderScriptRef<*>>,
+        pivot: Vec3 = zero, position: Vec3 = pivot): BlenderScriptRef<BlenderScriptValue.Object> {
+        val mesh = plan.mesh(origin, NativeName("${name}_MESH"), geometry.capture(storage, pivot),
+            NativeCoordinatePolicy.Metres, requireNativeValid = true)
+        val materials = read(mesh, "materials")
+        slots.forEach { call(member(materials, "append"), BlenderScriptApiValue.Ref(it)) }
+        val obj = plan.objectFromMesh(origin, name, mesh, collection)
+        plan.localTransform(origin, obj, parent, offset(position))
+        plan.property(origin, obj, "asset_id", asset)
+        return obj
+    }
+
+    private fun material(name: String, srgb: Int, roughness: Double, metallic: Double): BlenderScriptRef<*> {
+        val material = call(bpy("data", "materials", "new"), BlenderScriptApiValue.Text(name))
+        val values = listOf(16, 8, 0).map { shift ->
+            FoundationColorTransfers.srgbToLinear(((srgb shr shift) and 255) / 255.0)
+        } + 1.0
+        val rgba = BlenderScriptApiValue.Sequence(BlenderScriptApiValue.Sequence.Kind.Tuple,
+            values.map(BlenderScriptApiValue::Decimal))
+        write(material, "diffuse_color", rgba)
+        write(material, "use_nodes", BlenderScriptApiValue.Bool(true))
+        plan.property(origin, material, "surface_role", name)
+        val shader = item(read(read(material, "node_tree"), "nodes"), "Principled BSDF")
+        val sockets = read(shader, "inputs")
+        write(item(sockets, "Base Color"), "default_value", rgba)
+        write(item(sockets, "Roughness"), "default_value", BlenderScriptApiValue.Decimal(roughness))
+        write(item(sockets, "Metallic"), "default_value", BlenderScriptApiValue.Decimal(metallic))
+        return material
+    }
+
+    private fun bpy(vararg path: String) =
+        BlenderScriptApiTarget.Qualified(BlenderScriptApiModule.Bpy, path.map(::BlenderScriptApiName))
+
+    private fun member(owner: BlenderScriptRef<*>, name: String) =
+        BlenderScriptApiTarget.Member(owner, BlenderScriptApiName(name))
+    private fun read(owner: BlenderScriptRef<*>, name: String) = plan.readApi(origin, member(owner, name))
+    private fun write(owner: BlenderScriptRef<*>, name: String, value: BlenderScriptApiValue) =
+        plan.writeApi(origin, member(owner, name), value)
+    private fun item(owner: BlenderScriptRef<*>, key: String) =
+        plan.readApi(origin, BlenderScriptApiTarget.Item(owner, BlenderScriptApiValue.Text(key)))
+    private fun call(target: BlenderScriptApiTarget, vararg arguments: BlenderScriptApiValue) =
+        plan.callApi(origin, target, BlenderScriptApiArguments(positional = arguments.toList()))
+
+    private fun offset(point: Vec3) = AssemblyPlacementMatrices.native(Affine3.rowMajor(accessorySpace, accessorySpace, listOf(
+        1.0, 0.0, 0.0, point.x,
+        0.0, 1.0, 0.0, point.y,
+        0.0, 0.0, 1.0, point.z,
+        0.0, 0.0, 0.0, 1.0,
+    )), Length::inMeters)
+}

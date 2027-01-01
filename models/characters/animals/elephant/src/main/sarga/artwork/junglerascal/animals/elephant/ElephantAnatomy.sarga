@@ -1,0 +1,170 @@
+package artwork.junglerascal.animals.elephant
+
+import artwork.junglerascal.animals.geometry.AnimalMesh
+import artwork.junglerascal.animals.geometry.LimbSection
+import artwork.junglerascal.animals.geometry.Loop
+import artwork.junglerascal.animals.geometry.Patch
+import artwork.junglerascal.animals.geometry.attachLimb
+import artwork.junglerascal.animals.geometry.front
+import artwork.junglerascal.animals.geometry.right
+import artwork.junglerascal.animals.geometry.up
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+import kotlin.math.PI
+import kotlin.math.abs
+import kotlin.math.cos
+import kotlin.math.sin
+
+private const val sides = 64
+internal val elephantShoulder = Vec3(0.0, .674, 3.20)
+internal val elephantCrown = Vec3(0.0, 1.450, 3.35)
+internal val trunkBase = Vec3(0.0, 1.787, 2.537)
+internal val tailBase = Vec3(0.0, -1.950, 2.451)
+
+private data class BarrelRing(val y: Double, val floor: Double, val top: Double, val breadth: Double) {
+    val center get() = Vec3(0.0, y, (floor + top) * .5)
+    val profile get() = Loop(center, right * breadth, -up * ((top - floor) * .5))
+}
+
+private val barrel = listOf(
+    BarrelRing(-2.024, 2.093, 2.522, .127),
+    BarrelRing(-1.967, 1.869, 2.710, .293),
+    BarrelRing(-1.873, 1.642, 2.882, .484),
+    BarrelRing(-1.756, 1.478, 2.982, .620),
+    BarrelRing(-1.612, 1.371, 3.060, .720),
+    BarrelRing(-1.445, 1.291, 3.121, .793),
+    BarrelRing(-1.259, 1.248, 3.159, .844),
+    BarrelRing(-1.071, 1.188, 3.181, .867),
+    BarrelRing(-.874, 1.152, 3.190, .875),
+    BarrelRing(-.657, 1.136, 3.183, .865),
+    BarrelRing(-.452, 1.152, 3.158, .851),
+    BarrelRing(-.239, 1.171, 3.149, .835),
+    BarrelRing(-.042, 1.213, 3.142, .815),
+    BarrelRing(.142, 1.258, 3.156, .807),
+    BarrelRing(.302, 1.292, 3.167, .801),
+    BarrelRing(.448, 1.306, 3.186, .791),
+    BarrelRing(.574, 1.344, 3.195, .767),
+    BarrelRing(elephantShoulder.y, 1.388, elephantShoulder.z, .743),
+    BarrelRing(.797, 1.515, 3.189, .714),
+    BarrelRing(.904, 1.679, 3.187, .671),
+    BarrelRing(1.020, 1.820, 3.189, .624),
+    BarrelRing(1.131, 1.933, 3.217, .576),
+    BarrelRing(1.243, 1.982, 3.279, .542),
+    BarrelRing(1.353, 1.993, 3.326, .516),
+    BarrelRing(elephantCrown.y, 1.984, elephantCrown.z, .497),
+    BarrelRing(1.540, 2.000, 3.308, .456),
+    BarrelRing(1.616, 2.022, 3.220, .408),
+    BarrelRing(1.686, 2.082, 3.073, .350),
+    BarrelRing(1.759, 2.188, 2.939, .290),
+    BarrelRing(1.818, 2.259, 2.791, .237),
+    BarrelRing(1.852, 2.371, 2.671, .139),
+    BarrelRing(1.866, 2.466, 2.587, .075),
+)
+
+internal data class ElephantLeg(val side: Int, val fore: Boolean) {
+    val sign get() = side.toDouble()
+    val tag get() = (if (fore) "FORE" else "HIND") + if (side < 0) "_L" else "_R"
+    val hip get() = if (fore) Vec3(.535 * sign, .691, 2.650) else Vec3(.528 * sign, -1.330, 2.700)
+    val knee get() = if (fore) Vec3(.553 * sign, .667, 1.600) else Vec3(.569 * sign, -1.189, 1.650)
+    val ankle get() = if (fore) Vec3(.537 * sign, .580, .650) else Vec3(.550 * sign, -1.585, .750)
+    val foot get() = if (fore) Vec3(.545 * sign, .650, 0.0) else Vec3(.546 * sign, -1.562, 0.0)
+    val halfWidth get() = if (fore) .245 else .225
+    val halfLength get() = if (fore) .265 else .260
+    val digits get() = if (fore) 5 else 4
+
+    fun opening() = Patch(if (fore) 13 else 3, if (fore) 20 else 8,
+        if (side > 0) 0 else 22, if (side > 0) 10 else 32)
+}
+
+internal fun elephantLegs() =
+    listOf(-1, 1).flatMap { side -> listOf(ElephantLeg(side, true), ElephantLeg(side, false)) }
+
+/** One skin cage joins the chest and rump directly to the four leg collars. */
+internal fun elephantBody(): AnimalMesh {
+    val mesh = AnimalMesh()
+    val hide = mesh.island()
+    val rings = barrel.mapIndexed { index, row ->
+        mesh.ring(row.profile, sides) { theta, point ->
+            val lower = sin(theta).coerceAtLeast(0.0)
+            val crown = if (index in 22..26 && sin(theta) < -.8) {
+                val centre = (1.0 - abs(cos(theta)) * 6.0).coerceAtLeast(0.0)
+                val depth = if (index == 24) .0 else .015
+                depth * centre
+            } else 0.0
+            val hideFold = if (index in 8..13) .010 * sin(index * 2.2 + lower * 4.0) * lower else 0.0
+            point + Vec3(0.0, 0.0, hideFold - crown)
+        }
+    }
+    val legs = elephantLegs()
+    val patches = legs.map(ElephantLeg::opening)
+    fun station(index: Int) = .07 + .86 * index / rings.lastIndex
+
+    for (row in 0 until rings.lastIndex) {
+        mesh.bridge(rings[row], rings[row + 1], hide, station(row), station(row + 1),
+            if (row >= 21) 6 else 1, skip = { edge -> patches.any { it.contains(row, edge) } })
+    }
+    mesh.cap(rings.first(), barrel.first().center, hide, station(0), 0.0, true, 1)
+    mesh.cap(rings.last(), barrel.last().center, hide, station(rings.lastIndex), 1.0, false, 6)
+    for ((index, leg) in legs.withIndex()) {
+        val collar = if (leg.fore) Vec3(.015 * leg.sign, .012, -.099) else Vec3(.011 * leg.sign, -.010, -.103)
+        val sections = legSections(leg)
+        mesh.attachLimb(patches[index].perimeter(rings), index + 2, sections, collar, leg.side,
+            digits = leg.digits, pawRows = 6, grooveDepth = .008, horizontalRings = true) { _, row ->
+            if (row == sections.lastIndex) 1 else 0
+        }
+    }
+    return mesh
+}
+
+private fun legSections(leg: ElephantLeg): List<LimbSection> {
+    val x = leg.foot.x
+    val y = leg.foot.y
+    val sign = leg.sign
+    val upper = if (leg.fore) listOf(
+        LimbSection(Vec3(.578 * sign, .636, 1.337), .281, .364),
+        LimbSection(Vec3(.568 * sign, .640, 1.275), .266, .329),
+        LimbSection(Vec3(.557 * sign, .632, 1.219), .254, .290),
+        LimbSection(Vec3(.548 * sign, .620, 1.162), .242, .263),
+        LimbSection(Vec3(.546 * sign, .610, 1.105), .232, .247),
+        LimbSection(Vec3(.542 * sign, .589, 1.047), .218, .231),
+        LimbSection(Vec3(.541 * sign, .581, .979), .209, .218),
+    ) else listOf(
+        LimbSection(Vec3(.574 * sign, -1.381, 1.252), .275, .361),
+        LimbSection(Vec3(.570 * sign, -1.352, 1.208), .262, .331),
+        LimbSection(Vec3(.564 * sign, -1.354, 1.163), .250, .303),
+        LimbSection(Vec3(.560 * sign, -1.382, 1.110), .237, .276),
+        LimbSection(Vec3(.556 * sign, -1.428, 1.066), .224, .249),
+        LimbSection(Vec3(.552 * sign, -1.476, 1.029), .207, .223),
+        LimbSection(Vec3(.550 * sign, -1.528, .986), .192, .204),
+    )
+    val w = leg.halfWidth
+    val depth = leg.halfLength
+    return upper + listOf(
+        LimbSection(Vec3(x, leg.ankle.y, .855), w * .850, depth * .837),
+        LimbSection(Vec3(x, leg.ankle.y, .802), w * .820, depth * .810),
+        LimbSection(Vec3(x, leg.ankle.y, .761), w * .842, depth * .822),
+        LimbSection(leg.ankle, w * .862, depth * .840),
+        LimbSection(Vec3(x, leg.ankle.y + .008, .599), w * .857, depth * .837),
+        LimbSection(Vec3(x, leg.ankle.y + .020, .530), w * .840, depth * .830),
+        LimbSection(Vec3(x, leg.ankle.y + .027, .433), w * .853, depth * .849),
+        LimbSection(Vec3(x, y - .018, .342), w * .889, depth * .876),
+        LimbSection(Vec3(x, y - .017, .280), w * .908, depth * .891),
+        LimbSection(Vec3(x, y - .010, .200), w * .949, depth * .947),
+        LimbSection(Vec3(x, y - .005, .125), w * .978, depth * .974),
+        LimbSection(Vec3(x, y, .064), w, depth),
+        LimbSection(Vec3(x, y, .023), w * .992, depth * .988),
+        LimbSection(leg.foot, w * .944, depth * .935),
+    )
+}
+
+internal fun toenails(leg: ElephantLeg) = AnimalMesh().apply {
+    val width = leg.halfWidth
+    val depth = leg.halfLength
+    for (digit in 0 until leg.digits) {
+        val angle = -.91 + 1.82 * digit / (leg.digits - 1)
+        val outward = Vec3(sin(angle), cos(angle), 0.0)
+        val across = outward.cross(up)
+        val center = leg.foot + Vec3(width * .950 * sin(angle), depth * .950 * cos(angle), .054)
+        val size = if (leg.fore) .039 else .040
+        ellipsoid(center, outward, across, size, .021, .041)
+    }
+}

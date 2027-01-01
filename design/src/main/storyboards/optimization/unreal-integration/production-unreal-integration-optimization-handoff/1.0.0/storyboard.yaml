@@ -1,0 +1,131 @@
+---
+schemaVersion: 3
+metadata:
+  id: production-unreal-integration-optimization-handoff
+  title: Unreal Integration — Final verification and Blender-to-Unreal integration handoff
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.production
+    id: unreal-integration
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: optimization-handoff
+  description: Jungle Rascal design reference for Unreal Integration — Final verification and Blender-to-Unreal integration
+    handoff.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Unreal Integration — Final verification and Blender-to-Unreal integration handoff.
+  tags:
+  - jungle-rascal
+  - optimization-handoff
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
+groups:
+- id: source-optimization-p125
+  title: Final verification and Blender-to-Unreal integration handoff
+  parent: null
+  description: Game Asset Optimization · page 125
+panels:
+- id: optimization-p125
+  group: source-optimization-p125
+  image: media/optimization-p125.avif
+  caption: Final verification and Blender-to-Unreal integration handoff
+  notes:
+    action: Approved launch scope · Android, iPhone and iPad
+    caption: |2
+      Hand off the same verified Blender asset sources for Android, iPhone and iPad. Device budgets, engine import checks and game qualification belong to the game phase.
+
+      Original source panel · Game Asset Optimization · page 125
+
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      HANDOFF | JR-OPT-125                                                          P1 73; P2 122; P3 135; P4 108; P5 144; PA 10
+
+
+        Final verification and Blender-to-Unreal integration handoff
+
+      Carry the exact design and all 125 optimization specifications into the final export and integration
+      document. Keep source masters and proposed budgets separate from actual verified runtime
+      asset measurements.
+
+                Existing design reference                                      Budget / measurement plan
+
+                                                                        BLENDER
+                                                                        Source + optimized derivatives
+
+
+                                                                        VERIFY
+                                                                        Measured metrics + design gates
+
+
+                                                                        UNREAL
+                                                                        Integration package proposal
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Handoff package               Versioned .blend masters and derivative collections; source IDs, transform/pivot/axis,
+                                      LODs, material/texture manifests, rigs/weights, clips, collision and typed anchors.
+
+        Evidence                      Measured asset counts/bytes, visual comparisons, seam/route/contact/event
+                                      tests, device and thermal results. No unverified test claims.
+
+        Open decisions                Minimum device/render settings, measured budgets, gameplay timings and carry
+                                      policy unresolved; source gorilla .43/.44 arm discrepancy requires approval.
+
+        Next PDF                      Game Asset Export and Integration: naming, export settings, units,
+                                      transforms, skeleton/material mapping and engine import checks.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Audit                                 02 Package                               03 Integrate
+        Check all 125 tracker rows and           When assets exist, verify revision       Hand off to PDF 7; require
+        source crosswalk, PDF pages and          and attach actual metrics; do not        engine-side verification of every
+        bookmarks.                               overwrite masters.                       export/import contract.
+
+
+
+
+       Acceptance gate                                               Design boundary
+       Document specification complete only after page               Proposed production budgets; actual meshes,
+       verification; asset builds, runtime tests and export          device profile and runtime validation pending.
+       remain separate work.
+
+
+
+        JR-OPT-125 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                      125 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 125
+    heading: Final verification and Blender-to-Unreal integration handoff
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 547ba698e6ea11f025da8bc24b10d9ef1f85bd536f2f25ed33788f1f13649c9c
+    mediaSha256: ebafc259bd26ef706890e99a99ce64f6c8af37688e065bf6de8b8b72e9393132
+    avifQuality: 60
+    pixelWidth: 1984
+    pixelHeight: 816
+    designId: JR-OPT-125
+    printedReference: P1 73; P2 122; P3 135; P4 108; P5 144; PA 10
+    relatedSourcePanels:
+    - animation-p144
+    - asset-p073
+    - material-p135
+    - model-p122
+    - rig-p108

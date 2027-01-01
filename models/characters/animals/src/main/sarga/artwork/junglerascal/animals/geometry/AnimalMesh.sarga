@@ -1,0 +1,213 @@
+package artwork.junglerascal.animals.geometry
+
+import aurora.dreamiverse.sarga.contracts.core.buffers.model.LargeSequence
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.authoring.meshData
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.AttributeDomain
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.AttributeValues
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.Edge
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.Face
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.FaceShade
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.MorphTarget
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.TypedAttribute
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.UV2
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.UVMap
+import aurora.dreamiverse.sarga.libraries.contracts.blender.NativeId
+import aurora.dreamiverse.sarga.libraries.contracts.blender.NativeName
+import aurora.dreamiverse.sarga.libraries.foundation.buffers.operation.OwnedBufferStore
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.CoordinateSpaceId
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Point3
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+import kotlin.math.PI
+import kotlin.math.abs
+import kotlin.math.ceil
+import kotlin.math.cos
+import kotlin.math.sin
+import kotlin.math.sqrt
+
+internal val space = CoordinateSpaceId("jungle-rascal-metric")
+internal val zero = Vec3(0.0, 0.0, 0.0)
+internal val right = Vec3(1.0, 0.0, 0.0)
+internal val front = Vec3(0.0, 1.0, 0.0)
+internal val up = Vec3(0.0, 0.0, 1.0)
+internal const val circle = 2.0 * PI
+
+internal fun norm(value: Vec3) = sqrt(value.dot(value))
+internal fun unit(value: Vec3) = value * (1.0 / norm(value))
+internal fun lerp(a: Double, b: Double, t: Double) = a + (b - a) * t
+
+internal data class Loop(val center: Vec3, val across: Vec3, val height: Vec3) {
+    fun point(angle: Double) = center + across * cos(angle) + height * sin(angle)
+}
+
+internal data class Patch(val row: Int, val nextRow: Int, val column: Int, val nextColumn: Int) {
+    fun contains(station: Int, side: Int) = station in row until nextRow && side in column until nextColumn
+
+    /** The orientation is the same as the removed patch. The new limb closes the open torso edges. */
+    fun perimeter(vertices: List<List<Int>>) =
+        (column..nextColumn).map { vertices[row][it] } +
+            (row + 1..nextRow).map { vertices[it][nextColumn] } +
+            (nextColumn - 1 downTo column).map { vertices[nextRow][it] } +
+            (nextRow - 1 downTo row + 1).map { vertices[it][column] }
+}
+
+internal class AnimalMesh {
+    private data class Polygon(val vertices: List<Int>, val uv: List<UV2>, val slot: Int,
+        val island: Int, val region: Int)
+
+    private val vertices = mutableListOf<Vec3>()
+    private val polygons = mutableListOf<Polygon>()
+    private var islandCount = 0
+
+    fun at(index: Int): Vec3 = vertices[index]
+    fun island() = islandCount++
+    private fun vertex(value: Vec3) = vertices.size.also { vertices.add(value) }
+    fun ring(points: List<Vec3>) = points.map(::vertex)
+
+    fun ring(loop: Loop, sides: Int, phase: Double = 0.0,
+        shape: (Double, Vec3) -> Vec3 = { _, point -> point }): List<Int> =
+        List(sides) { i ->
+            val theta = phase + circle * i / sides
+            vertex(shape(theta, loop.point(theta)))
+        }
+
+    fun bridge(a: List<Int>, b: List<Int>, island: Int, from: Double, to: Double, region: Int,
+        skip: (Int) -> Boolean = { false }, slot: (Int) -> Int = { 0 }) {
+        require(a.size == b.size)
+        for (i in a.indices) {
+            if (skip(i)) continue
+            val j = (i + 1) % a.size
+            val u = i.toDouble() / a.size
+            val v = (i + 1.0) / a.size
+            polygons.add(Polygon(listOf(a[i], a[j], b[j], b[i]),
+                listOf(UV2(u, from), UV2(v, from), UV2(v, to), UV2(u, to)), slot(i), island, region))
+        }
+    }
+
+    fun cap(loop: List<Int>, center: Vec3, island: Int, station: Double, tip: Double,
+        reverse: Boolean, region: Int, slot: Int = 0) {
+        val pole = vertex(center)
+        for (i in loop.indices) {
+            val j = (i + 1) % loop.size
+            val indices = listOf(loop[i], loop[j], pole)
+            val u = i.toDouble() / loop.size
+            val v = (i + 1.0) / loop.size
+            val uv = listOf(UV2(u, station), UV2(v, station), UV2((u + v) * .5, tip))
+            polygons.add(Polygon(if (reverse) indices.reversed() else indices,
+                if (reverse) uv.reversed() else uv, slot, island, region))
+        }
+    }
+
+    fun loft(loops: List<Loop>, sides: Int, slot: (Int, Int) -> Int = { _, _ -> 0 }, region: Int = 0) {
+        val strip = island()
+        val rings = loops.map { ring(it, sides) }
+        fun station(row: Int) = .06 + .88 * row / rings.lastIndex
+        cap(rings.first(), loops.first().center, strip, station(0), 0.0, true, region, slot(0, 0))
+        rings.zipWithNext().forEachIndexed { index, (a, b) ->
+            bridge(a, b, strip, station(index), station(index + 1), region, slot = { slot(index, it) })
+        }
+        cap(rings.last(), loops.last().center, strip, station(rings.lastIndex), 1.0, false, region,
+            slot(rings.lastIndex - 1, 0))
+    }
+
+    fun ellipsoid(center: Vec3, axis: Vec3, across: Vec3, width: Double, depth: Double, height: Double,
+        slot: Int = 0) {
+        val vertical = axis.cross(across)
+        val rings = (1..13).map { row ->
+            val angle = PI * row / 14
+            val bulge = sin(angle)
+            Loop(center - axis * (depth * cos(angle)), across * (width * bulge), vertical * (height * bulge))
+        }
+        loft(rings, 24, { _, _ -> slot })
+    }
+
+    /** Set the upper silhouette width while preserving the upper core and the lower limbs. */
+    fun fitUpperWidth(halfWidth: Double, inner: Double, lowerZ: Double, upperZ: Double) {
+        val current = vertices.asSequence().filter { it.z >= upperZ }.maxOf { abs(it.x) }
+        val displacement = (halfWidth - current) / (current - inner)
+        for ((index, point) in vertices.withIndex()) {
+            val exterior = (abs(point.x) - inner).coerceAtLeast(0.0)
+            val weight = ((point.z - lowerZ) / (upperZ - lowerZ)).coerceIn(0.0, 1.0)
+            val signed = if (point.x >= 0.0) 1.0 else -1.0
+            vertices[index] = Vec3(point.x + signed * exterior * displacement * weight, point.y, point.z)
+        }
+    }
+
+    fun reshape(shape: (Vec3) -> Vec3) {
+        for (index in vertices.indices) vertices[index] = shape(vertices[index])
+    }
+
+    fun fitExtents(x: ClosedFloatingPointRange<Double>? = null, y: ClosedFloatingPointRange<Double>? = null,
+        z: ClosedFloatingPointRange<Double>? = null) {
+        fun axis(range: ClosedFloatingPointRange<Double>?, coordinate: (Vec3) -> Double): (Vec3) -> Double {
+            if (range == null) return coordinate
+            val lower = vertices.minOf(coordinate)
+            val span = vertices.maxOf(coordinate) - lower
+            return { point -> lerp(range.start, range.endInclusive, (coordinate(point) - lower) / span) }
+        }
+        val tx = axis(x, Vec3::x)
+        val ty = axis(y, Vec3::y)
+        val tz = axis(z, Vec3::z)
+        reshape { point -> Vec3(tx(point), ty(point), tz(point)) }
+    }
+
+    fun capture(store: OwnedBufferStore, pivot: Vec3, fit: AnimalMesh? = null,
+        fitName: NativeName = NativeName("Static Fit")) = meshData(store, space) {
+        val grid = ceil(sqrt(islandCount.toDouble())).toInt()
+        val ordered = linkedSetOf<Pair<Int, Int>>()
+        val coordinates = polygons.flatMap { polygon ->
+            for (index in polygon.vertices.indices) {
+                val a = polygon.vertices[index]
+                val b = polygon.vertices[(index + 1) % polygon.vertices.size]
+                ordered.add(minOf(a, b) to maxOf(a, b))
+            }
+            val col = polygon.island % grid
+            val row = polygon.island / grid
+            polygon.uv.map { uv -> UV2((col + .03 + .94 * uv.u) / grid, (row + .03 + .94 * uv.v) / grid) }
+        }
+        val ridges = ordered.toList()
+        val used = BooleanArray(vertices.size)
+        for ((first, second) in ridges) {
+            used[first] = true
+            used[second] = true
+        }
+        val active = vertices.indices.filter { used[it] }
+        val retained = IntArray(vertices.size)
+        for ((index, original) in active.withIndex()) retained[original] = index
+        vertices(active.size.toLong()) { i ->
+            val point = vertices[active[i.toInt()]] - pivot
+            Point3.meters(space, point.x, point.y, point.z)
+        }
+        edges(ridges.size.toLong()) { i ->
+            ridges[i.toInt()].let { Edge(retained[it.first], retained[it.second]) }
+        }
+        faces(polygons.size.toLong(), coordinates.size.toLong()) { i ->
+            polygons[i.toInt()].let { Face(it.vertices.map { vertex -> retained[vertex] }, it.slot, FaceShade.Smooth) }
+        }
+        uvMaps(1) { UVMap(NativeId("uv0"), LargeSequence.inline(coordinates), NativeName("UV0")) }
+        fit?.let { pose ->
+            require(vertices.size == pose.vertices.size &&
+                polygons.size == pose.polygons.size &&
+                polygons.indices.all { polygons[it].vertices == pose.polygons[it].vertices }) {
+                "The static fit must retain the authored vertex order and topology."
+            }
+            val positions = active.map { index ->
+                val value = pose.vertices[index] - pivot
+                Point3.meters(space, value.x, value.y, value.z)
+            }
+            morphs(1) { MorphTarget(NativeId("static-fit"), fitName, positions) }
+        }
+        if (polygons.any { it.region != 0 }) {
+            val name = NativeName("coat_region")
+            attributes(1) {
+                TypedAttribute(name, AttributeDomain.FACE,
+                    AttributeValues.Ints(LargeSequence.inline(polygons.map(Polygon::region))), name)
+            }
+        }
+    }
+}
+
+internal fun frame(points: List<Vec3>, index: Int, width: Double, depth: Double): Loop {
+    val tangent = unit(points[minOf(index + 2, points.lastIndex)] - points[maxOf(index - 2, 0)])
+    val horizontal = unit(right - tangent * right.dot(tangent))
+    return Loop(points[index], horizontal * width, tangent.cross(horizontal) * depth)
+}

@@ -1,0 +1,27 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Track / Canopy / Collectible Section
+modules:
+- id: design
+  title: Design
+- id: design/track
+  title: Track
+- id: design/track/canopy
+  title: Canopy
+- id: design/track/canopy/vine-network
+  title: Vine Network
+boards:
+- moduleId: design/track/canopy/vine-network
+  id: track-canopy-vine-network-collectible-lane
+  version: 1.0.0
+  title: Vine Network — Collectible Lane
+  subject:
+    namespace: jungle-rascal.track.canopy
+    id: vine-network
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: collectible-lane
+  document: track-canopy-vine-network-collectible-lane/1.0.0/storyboard.yaml
+  cover: media/asset-p024.avif

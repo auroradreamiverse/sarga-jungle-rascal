@@ -1,0 +1,27 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Collectibles / Herbs / Goldenleaf
+modules:
+- id: design
+  title: Design
+- id: design/collectibles
+  title: Collectibles
+- id: design/collectibles/herbs
+  title: Herbs
+- id: design/collectibles/herbs/goldenleaf
+  title: Goldenleaf
+boards:
+- moduleId: design/collectibles/herbs/goldenleaf
+  id: collectibles-herbs-goldenleaf-geometry
+  version: 1.0.0
+  title: Goldenleaf — Geometry
+  subject:
+    namespace: jungle-rascal.collectibles.herbs
+    id: goldenleaf
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: geometry
+  document: collectibles-herbs-goldenleaf-geometry/1.0.0/storyboard.yaml
+  cover: media/asset-p062.avif

@@ -1,0 +1,27 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Characters / Animals / Ostrich
+modules:
+- id: design
+  title: Design
+- id: design/characters
+  title: Characters
+- id: design/characters/animals
+  title: Animals
+- id: design/characters/animals/ostrich
+  title: Ostrich
+boards:
+- moduleId: design/characters/animals/ostrich
+  id: characters-animals-ostrich-geometry
+  version: 1.0.0
+  title: Ostrich — Geometry
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: ostrich
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: geometry
+  document: characters-animals-ostrich-geometry/1.0.0/storyboard.yaml
+  cover: media/asset-p036.avif

@@ -1,0 +1,191 @@
+package artwork.junglerascal.hero.head
+
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderPlanOutput
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiArguments
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiModule
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiName
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiTarget
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiValue
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptOrigin
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptPlan
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptRef
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptValue
+import aurora.dreamiverse.sarga.contracts.core.ArtifactKind
+import aurora.dreamiverse.sarga.contracts.core.PlanEntry
+import aurora.dreamiverse.sarga.contracts.core.PlanRecordingRequest
+import aurora.dreamiverse.sarga.contracts.core.resources.model.PortableRelativePath
+import aurora.dreamiverse.sarga.libraries.blender.assembly.operation.AssemblyPlacementMatrices
+import aurora.dreamiverse.sarga.libraries.components.blender.model.NativeCoordinatePolicy
+import aurora.dreamiverse.sarga.libraries.components.blender.model.NativeMetadataValue
+import aurora.dreamiverse.sarga.libraries.contracts.blender.NativeName
+import aurora.dreamiverse.sarga.libraries.foundation.buffers.operation.OwnedBufferStore
+import aurora.dreamiverse.sarga.libraries.foundation.plan.SourcePlan
+import aurora.dreamiverse.sarga.libraries.foundation.quantities.model.Length
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Affine3
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.operation.FoundationColorTransfers
+
+private const val faceAsset = "JR-CHR-HERO-FACE-01"
+private const val hairAsset = "JR-CHR-HERO-HAIR-01"
+private val identityPosition = Vec3(0.0, 0.0, 0.0)
+
+@SourcePlan(id = "jungle-hero-head", outputs = ["blend"])
+class HeroHead : PlanEntry {
+    override fun record(request: PlanRecordingRequest) = OwnedBufferStore(
+        request.payloadDirectory.resolve("hero-head"), "jungle-hero-head",
+    ).use { storage ->
+        val plan = BlenderScriptPlan.Builder()
+        recordInto(plan, storage)
+        plan.build().asPlanEntry(
+            listOf(BlenderPlanOutput("blend", ArtifactKind.TOOL_OUTPUT, PortableRelativePath("models/$faceAsset.blend"))),
+        ).record(request)
+    }
+
+    internal fun recordInto(
+        plan: BlenderScriptPlan.Builder,
+        storage: OwnedBufferStore,
+        owner: BlenderScriptRef<BlenderScriptValue.Collection>? = null,
+        parent: BlenderScriptRef<BlenderScriptValue.Object>? = null,
+        bodySkin: BlenderScriptRef<*>? = null,
+    ) = HeadPublication(plan, storage).record(owner, parent, bodySkin)
+}
+
+private class HeadPublication(
+    private val plan: BlenderScriptPlan.Builder,
+    private val storage: OwnedBufferStore,
+) {
+    private val origin = BlenderScriptOrigin(faceAsset, "Publish hero head and hair", "HeroHead.sarga")
+
+    fun record(
+        owner: BlenderScriptRef<BlenderScriptValue.Collection>?,
+        parent: BlenderScriptRef<BlenderScriptValue.Object>?,
+        bodySkin: BlenderScriptRef<*>?,
+    ) {
+        if (owner == null) {
+            plan.sceneScale(origin, 1.0)
+            val scene = plan.readApi(origin, bpy("context", "scene"))
+            write(scene, "name", BlenderScriptApiValue.Text("Jungle Rascal • Hero Head and Hair"))
+            write(read(scene, "unit_settings"), "length_unit", BlenderScriptApiValue.Text("METERS"))
+        }
+        val collection = plan.collection(origin, faceAsset, owner)
+        val skinCollection = plan.collection(origin, "${faceAsset}__GEO", collection)
+        val eyeCollection = plan.collection(origin, "${faceAsset}__EYES", collection)
+        val oralCollection = plan.collection(origin, "${faceAsset}__ORAL", collection)
+        val hairCollection = plan.collection(origin, hairAsset, collection)
+        val facialHair = plan.collection(origin, "${hairAsset}__FACIAL", hairCollection)
+        val anchors = plan.collection(origin, "${faceAsset}__ANCHORS", collection)
+        val root = plan.empty(origin, NativeName("${faceAsset}__ROOT"), collection)
+        if (parent != null) write(root, "parent", BlenderScriptApiValue.Ref(parent))
+        plan.property(origin, collection, "asset_id", faceAsset)
+        plan.property(origin, collection, "asset_role", "head-and-hair")
+        plan.property(origin, hairCollection, "asset_id", hairAsset)
+        plan.property(origin, root, "asset_id", faceAsset)
+        plan.property(origin, root, "anatomical_head_height_m", NativeMetadataValue.Floating(crownLevel - chinLevel))
+
+        val skin = bodySkin ?: material("skin", "JR-CHR-HERO-MAT-01", 0xBB754B, .48)
+        val lips = material("lips", "${faceAsset}-LIPS", 0x945743, .53)
+        val softTissue = material("oral-cavity", "${faceAsset}-ORAL", 0x61362C, .56)
+        val eyelidInterior = material("eyelid-inner", "${faceAsset}-LIDS", 0x854B37, .54)
+        val sclera = material("sclera", "${faceAsset}-SCLERA", 0xE2D6C1, .32)
+        val iris = material("brown-iris", "${faceAsset}-IRIS", 0x603718, .38)
+        val pupil = material("pupil", "${faceAsset}-PUPIL", 0x1C1210, .20)
+        val clear = material("clear-cornea", "${faceAsset}-CORNEA", 0xFFFFFF, .045,
+            transmission = .99, ior = 1.376)
+        val ivory = material("teeth", "${faceAsset}-TEETH", 0xE0D3B7, .31)
+        val gum = material("gums", "${faceAsset}-GUMS", 0x8B433B, .56)
+        val tongueFinish = material("tongue", "${faceAsset}-TONGUE", 0x99473F, .58)
+        val brown = material("deep-brown-hair", "${hairAsset}-BASE", 0x2F1C12, .58)
+        val warmBrown = material("warm-brown-hair", "${hairAsset}-WARM", 0x3D2519, .55)
+        val dark = material("facial-hair", "${hairAsset}-FACIAL", 0x2E2019, .64)
+
+        val face = HeroFace()
+        val hair = HeroHair(face)
+        val facial = part("${faceAsset}__SKIN", face.surface, skinCollection, root,
+            listOf(skin, lips, softTissue, eyelidInterior), zones = true)
+        plan.property(origin, facial, "landmark_zones",
+            "1 skin, 2 right lid, 3 left lid, 4 lip perimeter, 5 oral cavity, 6 right nostril, 7 left nostril")
+        for (side in listOf(-1, 1)) {
+            val tag = if (side > 0) "R" else "L"
+            val at = Vec3(side * eyeHalfSeparation, eyeCenterY, eyeLevel)
+            part("${faceAsset}__EAR_$tag", ears(side), skinCollection, root, listOf(skin))
+            val eyeball = part("${faceAsset}__GLOBE_$tag", globe(), eyeCollection, root,
+                listOf(sclera, iris, pupil), at)
+            part("${faceAsset}__CORNEA_$tag", cornea(), eyeCollection, eyeball, listOf(clear))
+            part("${hairAsset}__BROW_$tag", hair.eyebrows(side), facialHair, root, listOf(dark))
+            part("${hairAsset}__SIDE_$tag", hair.sides(side), hairCollection, root, listOf(brown, warmBrown))
+        }
+        part("${faceAsset}__TEETH_UPPER", teeth(true), oralCollection, root, listOf(ivory))
+        part("${faceAsset}__TEETH_LOWER", teeth(false), oralCollection, root, listOf(ivory))
+        part("${faceAsset}__GUM_UPPER", gums(true), oralCollection, root, listOf(gum))
+        part("${faceAsset}__GUM_LOWER", gums(false), oralCollection, root, listOf(gum))
+        part("${faceAsset}__TONGUE", tongue(), oralCollection, root, listOf(tongueFinish))
+        part("${hairAsset}__SCALP_CAP", hair.scalp(), hairCollection, root, listOf(brown))
+        part("${hairAsset}__QUIFF_AND_CROWN", hair.crown(), hairCollection, root, listOf(brown, warmBrown))
+        part("${hairAsset}__REAR_AND_NAPE", hair.back(), hairCollection, root, listOf(brown, warmBrown))
+        part("${hairAsset}__BEARD", hair.beard(), facialHair, root, listOf(dark))
+        part("${hairAsset}__MOUSTACHE", hair.moustache(), facialHair, root, listOf(dark))
+
+        for ((key, point) in face.landmarks) {
+            val marker = plan.empty(origin, NativeName("A_HERO_HEAD_$key"), anchors)
+            plan.localTransform(origin, marker, root, offset(point))
+            plan.property(origin, marker, "asset_id", faceAsset)
+            plan.property(origin, marker, "anchor_id", key)
+            write(marker, "empty_display_size", BlenderScriptApiValue.Decimal(.005))
+        }
+    }
+
+    private fun part(name: String, surface: HeadSurface, collection: BlenderScriptRef<BlenderScriptValue.Collection>,
+        parent: BlenderScriptRef<BlenderScriptValue.Object>, slots: List<BlenderScriptRef<*>>,
+        point: Vec3 = identityPosition, zones: Boolean = false): BlenderScriptRef<BlenderScriptValue.Object> {
+        val mesh = plan.mesh(origin, NativeName("${name}_MESH"), surface.capture(storage, zones),
+            NativeCoordinatePolicy.Metres, requireNativeValid = true)
+        val materials = read(mesh, "materials")
+        slots.forEach { call(member(materials, "append"), BlenderScriptApiValue.Ref(it)) }
+        val obj = plan.objectFromMesh(origin, name, mesh, collection)
+        plan.localTransform(origin, obj, parent, offset(point))
+        plan.property(origin, obj, "asset_id", if (name.startsWith(hairAsset)) hairAsset else faceAsset)
+        return obj
+    }
+
+    private fun material(name: String, id: String, srgb: Int, roughness: Double,
+        transmission: Double = 0.0, ior: Double = 1.45): BlenderScriptRef<*> {
+        val material = call(bpy("data", "materials", "new"), BlenderScriptApiValue.Text(name))
+        val values = listOf(16, 8, 0).map { shift ->
+            FoundationColorTransfers.srgbToLinear(((srgb shr shift) and 255) / 255.0)
+        } + 1.0
+        val rgba = BlenderScriptApiValue.Sequence(BlenderScriptApiValue.Sequence.Kind.Tuple,
+            values.map(BlenderScriptApiValue::Decimal))
+        write(material, "diffuse_color", rgba)
+        write(material, "use_nodes", BlenderScriptApiValue.Bool(true))
+        plan.property(origin, material, "material_id", id)
+        val shader = item(read(read(material, "node_tree"), "nodes"), "Principled BSDF")
+        val sockets = read(shader, "inputs")
+        write(item(sockets, "Base Color"), "default_value", rgba)
+        write(item(sockets, "Roughness"), "default_value", BlenderScriptApiValue.Decimal(roughness))
+        write(item(sockets, "IOR"), "default_value", BlenderScriptApiValue.Decimal(ior))
+        if (transmission > 0.0) {
+            write(item(sockets, "Transmission Weight"), "default_value", BlenderScriptApiValue.Decimal(transmission))
+        }
+        return material
+    }
+
+    private fun bpy(vararg path: String) =
+        BlenderScriptApiTarget.Qualified(BlenderScriptApiModule.Bpy, path.map(::BlenderScriptApiName))
+
+    private fun member(owner: BlenderScriptRef<*>, name: String) =
+        BlenderScriptApiTarget.Member(owner, BlenderScriptApiName(name))
+    private fun read(owner: BlenderScriptRef<*>, name: String) = plan.readApi(origin, member(owner, name))
+    private fun write(owner: BlenderScriptRef<*>, name: String, value: BlenderScriptApiValue) =
+        plan.writeApi(origin, member(owner, name), value)
+    private fun item(owner: BlenderScriptRef<*>, key: String) =
+        plan.readApi(origin, BlenderScriptApiTarget.Item(owner, BlenderScriptApiValue.Text(key)))
+    private fun call(target: BlenderScriptApiTarget, vararg arguments: BlenderScriptApiValue) =
+        plan.callApi(origin, target, BlenderScriptApiArguments(positional = arguments.toList()))
+
+    private fun offset(point: Vec3) = AssemblyPlacementMatrices.native(Affine3.rowMajor(headSpace, headSpace, listOf(
+        1.0, 0.0, 0.0, point.x,
+        0.0, 1.0, 0.0, point.y,
+        0.0, 0.0, 1.0, point.z,
+        0.0, 0.0, 0.0, 1.0,
+    )), Length::inMeters)
+}

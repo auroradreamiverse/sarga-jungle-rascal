@@ -1,0 +1,37 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Track / Endless Assembly
+modules:
+- id: design
+  title: Design
+- id: design/track
+  title: Track
+- id: design/track/endless-assembly
+  title: Endless Assembly
+boards:
+- moduleId: design/track/endless-assembly
+  id: track-endless-assembly-materials
+  version: 1.0.0
+  title: Endless Assembly — Endless track material continuity
+  subject:
+    namespace: jungle-rascal.track
+    id: endless-assembly
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials
+  document: track-endless-assembly-materials/1.0.0/storyboard.yaml
+  cover: media/material-p121.avif
+- moduleId: design/track/endless-assembly
+  id: track-endless-assembly-source-assembly
+  version: 1.0.0
+  title: Endless Assembly — Source Assembly
+  subject:
+    namespace: jungle-rascal.track
+    id: endless-assembly
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: source-assembly
+  document: track-endless-assembly-source-assembly/1.0.0/storyboard.yaml
+  cover: media/asset-p028.avif

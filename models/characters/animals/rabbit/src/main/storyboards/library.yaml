@@ -1,0 +1,27 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Characters / Animals / Rabbit
+modules:
+- id: design
+  title: Design
+- id: design/characters
+  title: Characters
+- id: design/characters/animals
+  title: Animals
+- id: design/characters/animals/rabbit
+  title: Rabbit
+boards:
+- moduleId: design/characters/animals/rabbit
+  id: characters-animals-rabbit-geometry
+  version: 1.0.0
+  title: Rabbit — Geometry
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: rabbit
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: geometry
+  document: characters-animals-rabbit-geometry/1.0.0/storyboard.yaml
+  cover: media/asset-p043.avif

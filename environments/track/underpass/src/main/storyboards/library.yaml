@@ -1,0 +1,27 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Track / Underpass
+modules:
+- id: design
+  title: Design
+- id: design/track
+  title: Track
+- id: design/track/canopy
+  title: Canopy
+- id: design/track/canopy/ground-underpass
+  title: Ground Underpass
+boards:
+- moduleId: design/track/canopy/ground-underpass
+  id: track-canopy-ground-underpass-materials
+  version: 1.0.0
+  title: Ground Underpass — Ground pursuit beneath canopy
+  subject:
+    namespace: jungle-rascal.track.canopy
+    id: ground-underpass
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials
+  document: track-canopy-ground-underpass-materials/1.0.0/storyboard.yaml
+  cover: media/material-p119.avif

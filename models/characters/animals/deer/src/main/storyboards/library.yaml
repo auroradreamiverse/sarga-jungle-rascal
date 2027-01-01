@@ -1,0 +1,27 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Characters / Animals / Deer
+modules:
+- id: design
+  title: Design
+- id: design/characters
+  title: Characters
+- id: design/characters/animals
+  title: Animals
+- id: design/characters/animals/deer
+  title: Deer
+boards:
+- moduleId: design/characters/animals/deer
+  id: characters-animals-deer-geometry
+  version: 1.0.0
+  title: Deer — Geometry
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: deer
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: geometry
+  document: characters-animals-deer-geometry/1.0.0/storyboard.yaml
+  cover: media/asset-p042.avif

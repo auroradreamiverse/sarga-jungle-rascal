@@ -1,0 +1,204 @@
+package artwork.junglerascal.animals.deer
+
+import artwork.junglerascal.animals.geometry.AnimalMesh
+import artwork.junglerascal.animals.geometry.LimbSection
+import artwork.junglerascal.animals.geometry.Loop
+import artwork.junglerascal.animals.geometry.Patch
+import artwork.junglerascal.animals.geometry.attachLimb
+import artwork.junglerascal.animals.geometry.circle
+import artwork.junglerascal.animals.geometry.front
+import artwork.junglerascal.animals.geometry.right
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+import kotlin.math.abs
+import kotlin.math.cos
+import kotlin.math.pow
+import kotlin.math.sign
+import kotlin.math.sin
+
+private const val sides = 64
+internal val deerChest = Vec3(0.0, .165, .885)
+internal val deerShoulder = Vec3(0.0, .165, 1.10)
+internal val deerTailRoot = Vec3(0.0, -.655, .956)
+internal val deerSkull = Vec3(0.0, .535, 1.360)
+
+private data class SkinSection(
+    val y: Double, val z: Double, val width: Double, val depth: Double, val rise: Double = 0.0,
+) {
+    val center get() = Vec3(0.0, y, z)
+    fun loop() = Loop(center, right * width, Vec3(0.0, sin(rise) * depth, -cos(rise) * depth))
+}
+
+/** The curved neck runs into the skull with the same indexed skin as the torso. */
+private val sections = listOf(
+    SkinSection(deerTailRoot.y, .917, .032, .055),
+    SkinSection(-.638, .897, .065, .087),
+    SkinSection(-.612, .879, .110, .132),
+    SkinSection(-.579, .871, .144, .167),
+    SkinSection(-.542, .869, .168, .187),
+    SkinSection(-.496, .869, .179, .199),
+    SkinSection(-.444, .869, .185, .200),
+    SkinSection(-.391, .868, .183, .196),
+    SkinSection(-.334, .863, .175, .189),
+    SkinSection(-.273, .859, .165, .182),
+    SkinSection(-.210, .852, .162, .178),
+    SkinSection(-.145, .846, .160, .174),
+    SkinSection(-.078, .846, .160, .170),
+    SkinSection(-.015, .848, .164, .176),
+    SkinSection(.046, .856, .174, .190),
+    SkinSection(.103, .869, .187, .204),
+    SkinSection(deerChest.y, deerChest.z, .195, .215),
+    SkinSection(.210, .910, .170, .193, .173),
+    SkinSection(.254, .950, .144, .160, .382),
+    SkinSection(.301, .999, .127, .138, .663),
+    SkinSection(.337, 1.057, .108, .120, .862),
+    SkinSection(.371, 1.127, .094, .104, .985),
+    SkinSection(.405, 1.196, .084, .088, 1.03),
+    SkinSection(.436, 1.252, .080, .083, .983),
+    SkinSection(.470, 1.302, .082, .084, .850),
+    SkinSection(.511, 1.335, .089, .095, .579),
+    SkinSection(.551, 1.349, .093, .096, .294),
+    SkinSection(.589, 1.346, .089, .087, .040),
+    SkinSection(.627, 1.330, .077, .074, -.238),
+    SkinSection(.661, 1.314, .066, .059, -.314),
+    SkinSection(.696, 1.295, .061, .050, -.300),
+    SkinSection(.727, 1.285, .055, .043, -.291),
+    SkinSection(.761, 1.278, .049, .036, -.165),
+    SkinSection(.789, 1.277, .039, .026, -.088),
+    SkinSection(.804, 1.277, .027, .018, -.018),
+)
+
+internal data class DeerLeg(val side: Int, val fore: Boolean) {
+    val stride get() = side.toDouble()
+    val tag get() = (if (fore) "FORE" else "HIND") + if (side < 0) "_L" else "_R"
+    val hip get() = if (fore) Vec3(.136 * stride, .139, 1.000) else Vec3(.130 * stride, -.469, .970)
+    val knee get() = if (fore) Vec3(.121 * stride, .131, .670) else Vec3(.118 * stride, -.353, .650)
+    val ankle get() = if (fore) Vec3(.113 * stride, .110, .330) else Vec3(.118 * stride, -.543, .330)
+    val hoof get() = if (fore) Vec3(.113 * stride, .160, 0.0) else
+        Vec3(.126 * stride, if (side < 0) -.515 else -.575, 0.0)
+
+    fun patch() = Patch(if (fore) 13 else 4, if (fore) 18 else 9,
+        if (side > 0) 0 else 21, if (side > 0) 11 else 32)
+}
+
+internal fun deerLegs() =
+    listOf(-1, 1).flatMap { side -> listOf(DeerLeg(side, true), DeerLeg(side, false)) }
+
+internal fun deerSkin(): AnimalMesh {
+    val mesh = AnimalMesh()
+    val chart = mesh.island()
+    fun falloff(distance: Double, radius: Double): Double {
+        val t = (1.0 - abs(distance) / radius).coerceIn(0.0, 1.0)
+        return t * t * (3.0 - 2.0 * t)
+    }
+    val rings = sections.mapIndexed { index, row ->
+        mesh.ring(row.loop(), sides) { angle, point ->
+            if (index !in 24..29 || sin(angle) >= -.20) point
+            else {
+                val section = falloff(point.y - .516, .083)
+                val pedicle = falloff(abs(point.x) - .055, .061)
+                val brow = .065 * falloff(point.x, .139) + .038 * pedicle
+                point + Vec3(0.0, 0.0, section * brow)
+            }
+        }
+    }
+    val legs = deerLegs()
+    val openings = legs.map(DeerLeg::patch)
+    fun u(index: Int) = .06 + .88 * index / rings.lastIndex
+
+    for (row in 0 until rings.lastIndex) {
+        mesh.bridge(rings[row], rings[row + 1], chart, u(row), u(row + 1),
+            if (row >= 25) 7 else if (row >= 18) 6 else 1,
+            skip = { edge -> openings.any { it.contains(row, edge) } },
+            slot = { column ->
+                val ventral = sin(circle * (column + .5) / sides)
+                val pale = when (row) {
+                    in 0..3 -> ventral > .46
+                    in 4..15 -> ventral > .67
+                    in 16..24 -> ventral > .64
+                    in 25..27 -> ventral > .94
+                    else -> ventral > .53
+                }
+                if (pale) 1 else 0
+            })
+    }
+    mesh.cap(rings.first(), sections.first().center, chart, u(0), 0.0, true, 1)
+    mesh.cap(rings.last(), sections.last().center, chart, u(rings.lastIndex), 1.0, false, 7)
+    for ((index, leg) in legs.withIndex()) {
+        val sections = shank(leg)
+        val offset = Vec3(.007 * leg.stride, if (leg.fore) .008 else -.007, -.027)
+        mesh.attachLimb(openings[index].perimeter(rings), index + 2, sections, offset, leg.side,
+            digits = 2, pawRows = 3, grooveDepth = .0, horizontalRings = true) { side, row ->
+            if (row <= 2 && side < -.22 || row > sections.lastIndex - 3) 1 else 0
+        }
+    }
+    return mesh
+}
+
+private fun shank(leg: DeerLeg): List<LimbSection> {
+    val x = leg.hoof.x
+    val y = leg.hoof.y
+    val sign = leg.stride
+    val upper = if (leg.fore) listOf(
+        LimbSection(Vec3(.132 * sign, .140, .650), .059, .081),
+        LimbSection(Vec3(.127 * sign, .128, .620), .051, .067),
+        LimbSection(Vec3(.123 * sign, .124, .570), .047, .057),
+        LimbSection(Vec3(.118 * sign, .118, .516), .041, .047),
+        LimbSection(Vec3(.115 * sign, .113, .461), .034, .041),
+        LimbSection(Vec3(.114 * sign, .108, .400), .029, .036),
+        LimbSection(Vec3(.113 * sign, .108, .362), .030, .034),
+        LimbSection(leg.ankle, .034, .037),
+        LimbSection(Vec3(.114 * sign, .116, .296), .030, .035),
+    ) else listOf(
+        LimbSection(Vec3(.135 * sign, -.441, .635), .055, .090),
+        LimbSection(Vec3(.129 * sign, -.427, .602), .051, .075),
+        LimbSection(Vec3(.125 * sign, -.439, .546), .043, .062),
+        LimbSection(Vec3(.122 * sign, -.462, .491), .039, .049),
+        LimbSection(Vec3(.119 * sign, -.495, .443), .031, .043),
+        LimbSection(Vec3(.117 * sign, -.526, .392), .028, .037),
+        LimbSection(Vec3(.117 * sign, -.545, .357), .031, .040),
+        LimbSection(leg.ankle, .033, .039),
+        LimbSection(Vec3(.120 * sign, -.540, .296), .028, .034),
+    )
+    val midY = (upper.last().center.y + y) * .5
+    return upper + listOf(
+        LimbSection(Vec3(x, midY, .241), .023, .030),
+        LimbSection(Vec3(x, midY, .182), .021, .026),
+        LimbSection(Vec3(x, y - .021, .131), .022, .027),
+        LimbSection(Vec3(x, y - .018, .096), .027, .030),
+        LimbSection(Vec3(x, y - .011, .070), .029, .035),
+        LimbSection(Vec3(x, y - .006, .049), .026, .035),
+        LimbSection(Vec3(x, y - .004, .031), .021, .030),
+    )
+}
+
+internal fun clovenHoof(leg: DeerLeg): AnimalMesh {
+    val mesh = AnimalMesh()
+    for (toe in listOf(-1, 1)) {
+        val strip = mesh.island()
+        val center = leg.hoof + Vec3(toe * .02075, 0.0, 0.0)
+        val slices = listOf(
+            doubleArrayOf(.000, .0155, .052, .000),
+            doubleArrayOf(.009, .0167, .055, .000),
+            doubleArrayOf(.024, .016, .052, -.001),
+            doubleArrayOf(.039, .0147, .046, -.006),
+            doubleArrayOf(.055, .0132, .034, -.012),
+            doubleArrayOf(.061, .0116, .024, -.015),
+        )
+        val rings = slices.map { values ->
+            val (z, width, length, offset) = values
+            mesh.ring(Loop(center + Vec3(0.0, offset, z), right * width, front * length), 32) { angle, point ->
+                val x = sign(cos(angle)) * abs(cos(angle)).pow(.83)
+                val y = sign(sin(angle)) * abs(sin(angle)).pow(.76)
+                Vec3(center.x + width * x, center.y + offset + length * y, point.z)
+            }
+        }
+        val region = if (toe < 0) 1 else 2
+        mesh.cap(rings.first(), center, strip, .06, 0.0, true, region, 1)
+        for (row in 0 until rings.lastIndex) {
+            mesh.bridge(rings[row], rings[row + 1], strip, .06 + .86 * row / rings.lastIndex,
+                .06 + .86 * (row + 1) / rings.lastIndex, region, slot = { if (row == 0) 1 else 0 })
+        }
+        mesh.cap(rings.last(), center + Vec3(0.0, -.015, .061), strip, .92, 1.0, false, region)
+    }
+    return mesh
+}

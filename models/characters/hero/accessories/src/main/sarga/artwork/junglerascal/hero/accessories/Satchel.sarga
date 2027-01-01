@@ -1,0 +1,205 @@
+package artwork.junglerascal.hero.accessories
+
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+import kotlin.math.PI
+import kotlin.math.abs
+import kotlin.math.cos
+import kotlin.math.sin
+
+internal const val bagTop = 1.060
+internal const val bagBottom = .800
+internal const val leatherDepth = .0035
+internal const val fastenerRadius = .007
+internal val bagCenter = Vec3(.300, 0.0, .930)
+internal val frontFitting = Vec3(.291, .105, bagTop)
+internal val rearFitting = Vec3(.290, -.103, bagTop)
+internal val flapHinge = Vec3(.258, 0.0, 1.055)
+
+internal class Satchel {
+    private data class Profile(val z: Double, val medial: Double, val lateral: Double, val halfDepth: Double)
+    private data class FlapSection(val x: Double, val z: Double, val halfDepth: Double, val liftAtEdge: Double)
+    private val profiles = listOf(
+        Profile(bagBottom, .274, .329, .083),
+        Profile(.805, .268, .338, .096),
+        Profile(.815, .260, .348, .109),
+        Profile(.832, .254, .357, .121),
+        Profile(.851, .253, .361, .128),
+        Profile(.878, .246, .363, .130),
+        Profile(.907, .241, .363, .130),
+        Profile(.936, .238, .362, .128),
+        Profile(.969, .236, .361, .125),
+        Profile(.998, .233, .359, .122),
+        Profile(1.026, .231, .357, .120),
+        Profile(1.049, .230, .353, .117),
+        Profile(bagTop, .230, .351, .115),
+    )
+    private val flap = listOf(
+        FlapSection(.249, 1.055, .106, .0),
+        FlapSection(.268, 1.058, .110, .0),
+        FlapSection(.300, 1.058, .114, .0),
+        FlapSection(.327, 1.055, .116, .0),
+        FlapSection(.346, 1.049, .116, .003),
+        FlapSection(.358, 1.037, .115, .005),
+        FlapSection(.364, 1.020, .114, .006),
+        FlapSection(.366, 1.000, .113, .009),
+        FlapSection(.366, .987, .112, .012),
+        FlapSection(.365, .975, .110, .018),
+        FlapSection(.364, .969, .104, .019),
+    )
+
+    // Recess the loaded side in the forearm contact zone while keeping the envelope at the free edge.
+    private val armClearance = listOf(
+        .900 to .385, .920 to .375, .940 to .366, .960 to .354, .980 to .342,
+        1.000 to .330, 1.020 to .319, 1.040 to .307, bagTop to .298,
+    )
+
+    private fun fittedOuterX(x: Double, y: Double, z: Double, layerSpace: Double = 0.0): Double {
+        val height = z.coerceIn(armClearance.first().first, bagTop)
+        val index = armClearance.indexOfFirst { it.first >= height }.coerceAtLeast(1)
+        val (low, near) = armClearance[index - 1]
+        val (high, far) = armClearance[index]
+        val offset = (abs(y + .020) - .025).coerceAtLeast(0.0)
+        val limit = lerp(near, far, (height - low) / (high - low)) + 18.0 * offset * offset - layerSpace
+        val blend = (.009 - abs(x - limit)).coerceAtLeast(0.0) / .009
+        return minOf(x, limit) - .009 * blend * blend / 4.0
+    }
+
+
+    fun shell(): LeatherMesh = LeatherMesh().apply {
+        val outerUv = Island(.015, .015, .469, .970)
+        val innerUv = Island(.516, .015, .469, .970)
+        val rings = profiles.map { section -> List(64) { index -> shellPoint(section, circle * index / 64) } }
+        val outer = rings.map { ring -> ring.map { vertex(it) } }
+        val inner = rings.mapIndexed { level, ring ->
+            ring.mapIndexed { column, point ->
+                val from = ring[Math.floorMod(column - 1, ring.size)]
+                val to = ring[(column + 1) % ring.size]
+                val delta = to - from
+                val normal = unit(Vec3(delta.y, -delta.x, 0.0))
+                val lift = leatherDepth * (1.0 - (level / 3.0).coerceIn(0.0, 1.0))
+                vertex(point - normal * leatherDepth + Vec3(0.0, 0.0, lift))
+            }
+        }
+        cap(outer.first(), Vec3(.3015, 0.0, bagBottom), outerUv, .022, 0.0, 0)
+        cap(inner.first(), Vec3(.3015, 0.0, bagBottom + leatherDepth), innerUv, .022, 0.0, 1)
+        outer.zipWithNext().forEachIndexed { index, (a, b) ->
+            bridge(a, b, outerUv, .022 + .935 * index / outer.lastIndex, .022 + .935 * (index + 1) / outer.lastIndex, triangles = true) { 0 }
+        }
+        inner.zipWithNext().forEachIndexed { index, (a, b) ->
+            bridge(a, b, innerUv, .022 + .935 * index / inner.lastIndex, .022 + .935 * (index + 1) / inner.lastIndex, triangles = true) { 1 }
+        }
+        bridge(outer.last(), inner.last(), outerUv, .957, .995) { 2 }
+    }
+
+    private fun shellPoint(section: Profile, angle: Double): Vec3 {
+        val span = (section.lateral - section.medial) * .5
+        val middle = (section.lateral + section.medial) * .5
+        val y = section.halfDepth * power(sin(angle), .55)
+        val x = middle + span * power(cos(angle), .55)
+        return Vec3(fittedOuterX(x, y, section.z, layerSpace = .004), y, section.z)
+    }
+
+    private fun outsideX(y: Double, z: Double): Double {
+        val index = profiles.indexOfFirst { it.z >= z }.coerceAtLeast(1)
+        val lower = profiles[index - 1]
+        val upper = profiles[index]
+        val t = (z - lower.z) / (upper.z - lower.z)
+        val medial = lerp(lower.medial, upper.medial, t)
+        val lateral = lerp(lower.lateral, upper.lateral, t)
+        val halfDepth = lerp(lower.halfDepth, upper.halfDepth, t)
+        val width = (lateral - medial) * .5
+        val along = Math.pow(abs(y / halfDepth).coerceIn(0.0, .998), 2.0 / .55)
+        val x = (medial + lateral) * .5 + width * Math.pow(1.0 - along, .55 * .5)
+        return fittedOuterX(x, y, z, layerSpace = .004)
+    }
+
+    fun cover(): LeatherMesh = LeatherMesh().apply {
+        val paper = Island()
+        val sections = flap.map { section -> List(25) { col -> flapPoint(section, col / 12.0 - 1.0) } }
+        val front = sections.map { row -> row.map { vertex(it) } }
+        val back = sections.mapIndexed { index, skin ->
+            val before = sections[(index - 1).coerceAtLeast(0)]
+            val after = sections[(index + 1).coerceAtMost(sections.lastIndex)]
+            skin.mapIndexed { column, point ->
+                val along = after[column] - before[column]
+                val outward = unit(Vec3((-along.z).coerceAtLeast(.0005), 0.0, along.x.coerceAtLeast(.0005)))
+                vertex(point - outward * leatherDepth)
+            }
+        }
+        val rows = front.zip(back).map { (outer, inner) -> outer + inner.reversed() }
+        hem(front.first(), back.first(), paper, .018, 0.0, 1)
+        rows.zipWithNext().forEachIndexed { index, (a, b) ->
+            bridge(a, b, paper, .018 + .964 * index / rows.lastIndex,
+                .018 + .964 * (index + 1) / rows.lastIndex, triangles = true) { column -> if (column < 24) 0 else 1 }
+        }
+        hem(front.last(), back.last(), paper, .982, 1.0, 1)
+    }
+
+    private fun flapPoint(section: FlapSection, across: Double): Vec3 {
+        val side = abs(across)
+        val x = section.x - .0080 * side * side
+        val z = section.z + section.liftAtEdge * side * side
+        val y = section.halfDepth * across
+        return Vec3(fittedOuterX(x, y, z), y, z)
+    }
+
+    fun binding(): LeatherMesh = LeatherMesh().apply {
+        val loop = List(84) { i ->
+            val t = PI / 2.0 + circle * i / 84
+            val y = .112 * power(cos(t), .44)
+            val z = .919 + .105 * power(sin(t), .53)
+            Vec3(outsideX(y, z) + .0013, y, z)
+        }
+        // The small binding ends meet under the flap hinge.
+        pipe(loop, .00165, Island(), Vec3(1.0, 0.0, 0.0))
+    }
+
+    fun flapBinding(): LeatherMesh = LeatherMesh().apply {
+        val bottom = flap[flap.lastIndex - 1]
+        val hem = List(25) { i ->
+            val at = flapPoint(bottom, -.95 + 1.9 * i / 24.0)
+            at + Vec3(.0012, 0.0, 0.0)
+        }
+        val corners = flap.drop(4).dropLast(2)
+        val flapEdge = corners.map { flapPoint(it, -.944) + Vec3(.0012, 0.0, 0.0) } + hem +
+            corners.asReversed().map { flapPoint(it, .944) + Vec3(.0012, 0.0, 0.0) }
+        pipe(flapEdge, .00165, Island(), Vec3(1.0, 0.0, .30))
+    }
+
+    fun keeper(): LeatherMesh = LeatherMesh().apply {
+        val path = listOf(
+            Vec3(.355, .067, .968), Vec3(.359, .067, .961), Vec3(.361, .067, .952),
+            Vec3(.361, .067, .941), Vec3(.359, .067, .931),
+        )
+        tape(path, path.map { Vec3(1.0, 0.0, 0.0) }, .033, .0029, edging = false)
+    }
+
+    fun fitting(side: Int): LeatherMesh = LeatherMesh().apply {
+        val points = listOf(
+            Vec3(.286, side * .118, 1.016),
+            Vec3(.287, side * .123, 1.030),
+            Vec3(.289, side * .121, 1.042),
+            Vec3(.291, side * .116, 1.052),
+            Vec3(.291, side * .109, 1.0565),
+        )
+        val direction = Vec3(.04, side.toDouble(), .48)
+        tape(points, points.map { direction }, .035, .003, edging = true)
+    }
+
+    fun stud(level: Double): LeatherMesh = LeatherMesh().apply {
+        val crossSections = listOf(.3600 to .0060, .3625 to .0070, .3666 to .0070,
+            .3685 to .0058, .3700 to .0031)
+        val rings = crossSections.map { (x, radius) ->
+            List(40) { i ->
+                val angle = circle * i / 40
+                vertex(Vec3(x, .067 + radius * sin(angle), level + radius * cos(angle)))
+            }
+        }
+        val paper = Island()
+        cap(rings.first(), Vec3(.3600, .067, level), paper, .025, 0.0, 0)
+        rings.zipWithNext().forEachIndexed { i, (a, b) ->
+            bridge(a, b, paper, .025 + .95 * i / rings.lastIndex, .025 + .95 * (i + 1) / rings.lastIndex) { 0 }
+        }
+        cap(rings.last(), Vec3(.3700, .067, level), paper, .975, 1.0, 0)
+    }
+}

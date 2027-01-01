@@ -1,0 +1,27 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Characters / Animals / Baby Monkey
+modules:
+- id: design
+  title: Design
+- id: design/characters
+  title: Characters
+- id: design/characters/animals
+  title: Animals
+- id: design/characters/animals/baby-monkey
+  title: Baby Monkey
+boards:
+- moduleId: design/characters/animals/baby-monkey
+  id: characters-animals-baby-monkey-geometry
+  version: 1.0.0
+  title: Baby Monkey — Geometry
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: baby-monkey
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: geometry
+  document: characters-animals-baby-monkey-geometry/1.0.0/storyboard.yaml
+  cover: media/asset-p044.avif

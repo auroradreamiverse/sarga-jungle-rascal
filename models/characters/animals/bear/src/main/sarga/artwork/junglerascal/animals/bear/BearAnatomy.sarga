@@ -1,0 +1,154 @@
+package artwork.junglerascal.animals.bear
+
+import artwork.junglerascal.animals.geometry.AnimalMesh
+import artwork.junglerascal.animals.geometry.LimbSection
+import artwork.junglerascal.animals.geometry.Loop
+import artwork.junglerascal.animals.geometry.Patch
+import artwork.junglerascal.animals.geometry.attachLimb
+import artwork.junglerascal.animals.geometry.circle
+import artwork.junglerascal.animals.geometry.lerp
+import artwork.junglerascal.animals.geometry.right
+import artwork.junglerascal.animals.geometry.up
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+import kotlin.math.cos
+import kotlin.math.sin
+
+private const val sides = 48
+internal val tailRoot = Vec3(0.0, -.690, .760)
+internal val headRoot = Vec3(0.0, .560, .761)
+internal val chestCenter = Vec3(0.0, .320, .775)
+
+private data class CrossSection(val y: Double, val z: Double, val width: Double, val height: Double)
+
+private val spine = listOf(
+    CrossSection(tailRoot.y, tailRoot.z, .054, .061),
+    CrossSection(-.665, .758, .117, .132),
+    CrossSection(-.621, .751, .187, .179),
+    CrossSection(-.566, .739, .241, .218),
+    CrossSection(-.504, .726, .278, .242),
+    CrossSection(-.435, .719, .298, .257),
+    CrossSection(-.366, .718, .302, .269),
+    CrossSection(-.292, .716, .292, .280),
+    CrossSection(-.221, .719, .282, .284),
+    CrossSection(-.151, .727, .290, .283),
+    CrossSection(-.081, .732, .304, .289),
+    CrossSection(-.011, .740, .318, .299),
+    CrossSection(.060, .750, .326, .309),
+    CrossSection(.125, .760, .331, .320),
+    CrossSection(.184, .770, .334, .324),
+    CrossSection(.235, .775, .339, .325),
+    CrossSection(.278, .775, .340, .325),
+    CrossSection(chestCenter.y, chestCenter.z, .340, .325),
+    CrossSection(.357, .771, .327, .300),
+    CrossSection(.402, .765, .298, .254),
+    CrossSection(.447, .763, .263, .201),
+    CrossSection(.493, .762, .218, .167),
+    CrossSection(.530, .764, .164, .135),
+    CrossSection(headRoot.y, headRoot.z, .143, .119),
+)
+
+internal data class BearLimb(val side: Int, val fore: Boolean) {
+    val lateral get() = side.toDouble()
+    val tag get() = (if (fore) "FORE" else "HIND") + if (side < 0) "_L" else "_R"
+    val hip get() = if (fore) Vec3(.273 * lateral, .287, .890) else Vec3(.250 * lateral, -.462, .880)
+    val knee get() = if (fore) Vec3(.290 * lateral, .225, .500) else Vec3(.245 * lateral, -.391, .550)
+    val ankle get() = if (fore) Vec3(.295 * lateral, .284, .170) else Vec3(.270 * lateral, -.521, .210)
+    val paw get() = Vec3(if (fore) .295 * lateral else .270 * lateral, if (fore) .320 else -.483, 0.0)
+    val halfWidth get() = if (fore) .090 else .085
+    val halfLength get() = if (fore) .130 else .140
+
+    fun opening() = Patch(if (fore) 12 else 2, if (fore) 19 else 9,
+        if (side > 0) 0 else 13, if (side > 0) 11 else 24)
+}
+
+internal fun bearLimbs() = listOf(-1, 1).flatMap { side -> listOf(BearLimb(side, true), BearLimb(side, false)) }
+
+/** Shared vertices at the shoulder and hip openings preserve a single coat surface. */
+internal fun bearCoat(): AnimalMesh {
+    val mesh = AnimalMesh()
+    val island = mesh.island()
+    val torso = spine.map { profile ->
+        Loop(Vec3(0.0, profile.y, profile.z), right * profile.width, -up * profile.height)
+    }
+    val anatomy = torso + skullSections()
+    val rings = anatomy.map { mesh.ring(it, sides) }
+    val limbs = bearLimbs()
+    val openings = limbs.map(BearLimb::opening)
+    fun station(index: Int) = .07 + .86 * index / rings.lastIndex
+    for (row in 0 until rings.lastIndex) {
+        val headRow = row - spine.lastIndex
+        mesh.bridge(rings[row], rings[row + 1], island, station(row), station(row + 1),
+            if (headRow >= 0) 6 else 1, skip = { side -> openings.any { it.contains(row, side) } },
+            slot = { column ->
+                val lowerFace = sin(circle * (column + .5) / sides)
+                if (headRow >= 8 || headRow >= 6 && lowerFace > .18) 2 else 0
+            })
+    }
+    mesh.cap(rings.first(), tailRoot, island, station(0), 0.0, true, 1)
+    mesh.cap(rings.last(), anatomy.last().center, island, station(rings.lastIndex), 1.0, false, 6, 2)
+    for ((index, limb) in limbs.withIndex()) {
+        val offset = if (limb.fore) Vec3(.033 * limb.lateral, -.005, -.027)
+            else Vec3(.031 * limb.lateral, -.003, -.030)
+        mesh.attachLimb(openings[index].perimeter(rings), index + 2, limbSections(limb), offset, limb.side,
+            digits = 5, pawRows = 7, grooveDepth = .010, toeInset = .008) { side, station ->
+            if (station >= 4 || (station >= 2 && side < -.58)) 1 else 0
+        }
+    }
+    mesh.fitUpperWidth(halfWidth = .415, inner = .340, lowerZ = .125, upperZ = .38)
+    return mesh
+}
+
+private fun limbSections(limb: BearLimb): List<LimbSection> {
+    val x = limb.paw.x
+    val y = limb.paw.y
+    val side = limb.lateral
+    val upper = if (limb.fore) listOf(
+        LimbSection(Vec3(.264 * side, .237, .556), .113, .132),
+        LimbSection(Vec3(.282 * side, .230, .526), .133, .118),
+        LimbSection(limb.knee, .103, .119),
+        LimbSection(Vec3(.294 * side, .224, .450), .095, .102),
+        LimbSection(Vec3(.295 * side, .230, .388), .084, .089),
+        LimbSection(Vec3(x, .250, .303), .072, .077),
+        LimbSection(Vec3(x, .270, .231), .070, .075),
+        LimbSection(limb.ankle, .073, .080),
+    ) else hindThigh(limb) + listOf(
+        LimbSection(Vec3(.275 * side, -.482, .350), .085, .092),
+        LimbSection(Vec3(.273 * side, -.504, .279), .076, .081),
+        LimbSection(limb.ankle, .071, .079),
+        LimbSection(Vec3(x, -.522, .166), .068, .081),
+    )
+    val w = limb.halfWidth
+    val l = limb.halfLength
+    return upper + listOf(
+        LimbSection(Vec3(x, y - .039, .135), w * .81, l - .039),
+        LimbSection(Vec3(x, y - .032, .110), w * .86, l - .032),
+        LimbSection(Vec3(x, y - .017, .085), w * .93, l - .017),
+        LimbSection(Vec3(x, y - .007, .063), w * .98, l - .007),
+        LimbSection(Vec3(x, y, .039), w, l),
+        LimbSection(Vec3(x, y, .017), w * .97, l * .94),
+        LimbSection(Vec3(x, y, 0.0), w * .91, l * .91),
+    )
+}
+
+internal fun mantlePoint(y: Double, theta: Double, depth: Double): Vec3 {
+    val after = spine.indexOfFirst { it.y >= y }.coerceIn(1, spine.lastIndex)
+    val a = spine[after - 1]
+    val b = spine[after]
+    val t = ((y - a.y) / (b.y - a.y)).coerceIn(0.0, 1.0)
+    return Vec3((lerp(a.width, b.width, t) + depth) * sin(theta), y,
+        lerp(a.z, b.z, t) + (lerp(a.height, b.height, t) + depth) * cos(theta))
+}
+
+private fun hindThigh(limb: BearLimb): List<LimbSection> {
+    val side = limb.lateral
+    val from = Vec3(.225 * side, -.399, .550)
+    val around = Vec3(.273 * side, -.396, .455)
+    val lower = Vec3(.277 * side, -.462, .395)
+    val width = listOf(.127, .122, .115, .107, .101, .097, .092, .089)
+    val depth = listOf(.141, .124, .112, .102, .096, .093, .091, .090)
+    return width.indices.map { index ->
+        val t = index.toDouble() / width.lastIndex
+        val s = 1.0 - t
+        LimbSection(from * (s * s) + around * (2.0 * s * t) + lower * (t * t), width[index], depth[index])
+    }
+}

@@ -1,0 +1,123 @@
+package artwork.junglerascal.animals.deer
+
+import artwork.junglerascal.animals.geometry.AnimalMesh
+import artwork.junglerascal.animals.geometry.Loop
+import artwork.junglerascal.animals.geometry.frame
+import artwork.junglerascal.animals.geometry.unit
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+import kotlin.math.atan2
+
+private data class BeamStation(val x: Double, val y: Double, val z: Double, val radius: Double) {
+    fun point(side: Int) = Vec3(x * side, y, z)
+}
+
+private data class Fork(val medial: List<Int>, val lateral: List<Int>)
+
+internal data class DeerAntler(val cage: AnimalMesh, val tips: List<Vec3>)
+
+private val crown = listOf(
+    BeamStation(.060, .526, 1.455, .021), BeamStation(.071, .513, 1.467, .023),
+    BeamStation(.085, .501, 1.480, .023), BeamStation(.104, .487, 1.492, .021),
+    BeamStation(.126, .474, 1.507, .019),
+)
+
+private val brow = listOf(
+    BeamStation(.125, .454, 1.547, .0083), BeamStation(.119, .459, 1.563, .0083),
+    BeamStation(.117, .473, 1.581, .0072), BeamStation(.119, .491, 1.597, .0053),
+    BeamStation(.125, .505, 1.617, .0031), BeamStation(.131, .515, 1.637, .0007),
+)
+
+private val middle = listOf(
+    BeamStation(.153, .457, 1.522, .0148), BeamStation(.175, .444, 1.539, .015),
+    BeamStation(.198, .429, 1.554, .014), BeamStation(.219, .413, 1.571, .0132),
+    BeamStation(.240, .397, 1.596, .0135),
+)
+
+private val outer = listOf(
+    BeamStation(.264, .383, 1.610, .0088), BeamStation(.278, .374, 1.626, .0083),
+    BeamStation(.286, .370, 1.644, .0068), BeamStation(.291, .366, 1.661, .0051),
+    BeamStation(.294, .362, 1.680, .0035), BeamStation(.293, .363, 1.696, .0011),
+)
+
+private val terminal = listOf(
+    BeamStation(.231, .386, 1.623, .0090), BeamStation(.237, .374, 1.642, .0087),
+    BeamStation(.243, .361, 1.665, .0067), BeamStation(.248, .350, 1.686, .0048),
+    BeamStation(.248, .345, 1.705, .0031), BeamStation(.243, .342, 1.721, .00085),
+)
+
+private fun stationLoops(data: List<BeamStation>, side: Int): List<Loop> {
+    val points = data.map { it.point(side) }
+    return data.indices.map { frame(points, it, data[it].radius, data[it].radius * .91) }
+}
+
+/** Split the last beam rim into half-rims that share one manifold dividing edge. */
+private fun AnimalMesh.split(loop: Loop, rim: List<Int>, side: Int): Fork {
+    val top = rim.indices.maxBy { index -> (at(rim[index]) - loop.center).dot(loop.height) }
+    val bottom = rim.indices.minBy { index -> (at(rim[index]) - loop.center).dot(loop.height) }
+    val a = at(rim[bottom])
+    val b = at(rim[top])
+    val seam = ring((1..5).map { station -> a + (b - a) * (station / 6.0) })
+    fun arc(start: Int, end: Int): List<Int> {
+        val count = (end - start + rim.size) % rim.size
+        return (0..count).map { rim[(start + it) % rim.size] }
+    }
+    val negative = arc(top, bottom) + seam
+    val positive = arc(bottom, top) + seam.reversed()
+    return if (side > 0) Fork(negative, positive) else Fork(positive, negative)
+}
+
+private fun AnimalMesh.branch(
+    parent: Loop, boundary: List<Int>, towardX: Int, stations: List<Loop>, region: Int,
+): List<Int> {
+    val chart = island()
+    val axis = unit(parent.across.cross(parent.height))
+    val join = parent.center + parent.across * (towardX * .50)
+    val angles = boundary.map { vertex ->
+        val out = at(vertex) - join
+        atan2(out.dot(parent.height) / parent.height.dot(parent.height),
+            out.dot(parent.across) / parent.across.dot(parent.across))
+    }
+    val root = Loop(join + axis * .007, parent.across * .338, parent.height * .69)
+    val path = listOf(root) + stations
+    val rings = path.map { loop -> ring(angles.map(loop::point)) }
+    bridge(boundary, rings.first(), chart, .06, .16, region)
+    for (row in 0 until rings.lastIndex) {
+        bridge(rings[row], rings[row + 1], chart, .16 + .76 * row / rings.lastIndex,
+            .16 + .76 * (row + 1) / rings.lastIndex, region)
+    }
+    return rings.last()
+}
+
+internal fun deerAntler(side: Int): DeerAntler {
+    val mesh = AnimalMesh()
+    val rootChart = mesh.island()
+    val base = stationLoops(crown, side)
+    val rings = base.map { mesh.ring(it, 40) }
+    mesh.cap(rings.first(), base.first().center, rootChart, .05, .0, true, 1)
+    for (row in 0 until rings.lastIndex) {
+        mesh.bridge(rings[row], rings[row + 1], rootChart, .05 + .9 * row / rings.lastIndex,
+            .05 + .9 * (row + 1) / rings.lastIndex, 1)
+    }
+    val first = mesh.split(base.last(), rings.last(), side)
+    val browLoops = stationLoops(brow, side)
+    val browTip = mesh.branch(base.last(), first.medial, -side, browLoops, 2)
+    val risingLoops = stationLoops(middle, side)
+    val rising = mesh.branch(base.last(), first.lateral, side, risingLoops, 1)
+
+    val secondLoop = risingLoops.last()
+    val second = mesh.split(secondLoop, rising, side)
+    val outerLoops = stationLoops(outer, side)
+    val outerTip = mesh.branch(secondLoop, second.lateral, side, outerLoops, 3)
+    val terminalLoops = stationLoops(terminal, side)
+    val terminalTip = mesh.branch(secondLoop, second.medial, -side, terminalLoops, 4)
+    for ((index, pair) in listOf(browTip to browLoops.last(), outerTip to outerLoops.last(),
+        terminalTip to terminalLoops.last()).withIndex()) {
+        val (ring, loop) = pair
+        mesh.cap(ring, loop.center, mesh.island(), .88, 1.0, false, index + 2)
+    }
+    mesh.fitExtents(x = if (side > 0) .042.. .300 else -.300..-.042, z = 1.440..1.720)
+    val tips = listOf(browTip, outerTip, terminalTip).map { ring ->
+        ring.map(mesh::at).reduce(Vec3::plus) * (1.0 / ring.size)
+    }
+    return DeerAntler(mesh, tips)
+}

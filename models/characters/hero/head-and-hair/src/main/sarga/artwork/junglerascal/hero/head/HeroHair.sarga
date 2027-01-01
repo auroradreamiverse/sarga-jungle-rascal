@@ -1,0 +1,190 @@
+package artwork.junglerascal.hero.head
+
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+import kotlin.math.PI
+import kotlin.math.abs
+import kotlin.math.cos
+import kotlin.math.sin
+
+private fun knot(x: Double, y: Double, z: Double, radius: Double) = LockKnot(Vec3(x, y, z), radius)
+
+internal class HeroHair(private val face: HeroFace) {
+    fun scalp(): HeadSurface = HeadSurface().apply {
+        val uv = HeadIsland()
+        val slices = (1..13).map { it / 13.0 }
+        val rings = (slices.map { it to false } + slices.asReversed().map { it to true }).map { (t, outside) ->
+            List(72) { column ->
+                val angle = circle * column / 72
+                val frontal = cos(angle)
+                val hairline = if (frontal > 0) lerp(1.702, 1.757, frontal * frontal) else
+                    lerp(1.702, 1.581, -frontal)
+                val z = lerp(1.799, hairline + if (outside) .0006 else .0, t)
+                val base = face.point(z, angle)
+                val thickness = if (outside) .0035 + (.008 + .002 * cos(11.0 * angle + 2.0 * t)) * sin(t * PI) else -.001
+                val normal = unit(Vec3(sin(angle) * t, cos(angle) * t, 1.02 - t))
+                add(base + normal * thickness)
+            }
+        }
+        cap(rings.first(), Vec3(0.0, -.024, 1.799), uv, .025, 0.0, 0)
+        rings.zipWithNext().forEachIndexed { index, (a, b) ->
+            loft(a, b, uv, .025 + .95 * index / rings.lastIndex, .025 + .95 * (index + 1) / rings.lastIndex, 0)
+        }
+        cap(rings.last(), Vec3(0.0, -.025, 1.808), uv, .975, 1.0, 0)
+    }
+
+    /** The front quiff is laid out separately from the crown and outer curls. */
+    fun crown(): HeadSurface = locks(listOf(
+        listOf(knot(.069,.034,1.749,.004), knot(.056,.052,1.765,.010), knot(.026,.066,1.784,.016),
+            knot(-.008,.067,1.801,.016), knot(-.042,.057,1.793,.017), knot(-.067,.041,1.771,.014),
+            knot(-.085,.020,1.766,.009), knot(-.087,.006,1.777,.004), knot(-.081,.002,1.782,.0018)),
+        listOf(knot(-.019,.051,1.751,.003), knot(-.038,.057,1.756,.009), knot(-.059,.050,1.750,.013),
+            knot(-.077,.032,1.731,.013), knot(-.091,.011,1.720,.009), knot(-.093,-.002,1.731,.0026)),
+        listOf(knot(-.050,.047,1.747,.006), knot(-.037,.066,1.773,.014),
+            knot(-.006,.052,1.806,.017), knot(.020,.022,1.838,.019), knot(.011,-.019,1.855,.014),
+            knot(-.018,-.054,1.843,.010), knot(-.039,-.069,1.831,.0029)),
+        listOf(knot(-.020,.038,1.748,.007), knot(-.005,.064,1.771,.014),
+            knot(.024,.043,1.793,.018), knot(.048,.004,1.817,.015), knot(.055,-.031,1.832,.011),
+            knot(.037,-.064,1.834,.006), knot(.021,-.077,1.825,.0028)),
+        listOf(knot(-.074,.020,1.748,.007), knot(-.072,.048,1.772,.016),
+            knot(-.044,.047,1.806,.017), knot(-.039,.014,1.830,.016),
+            knot(-.063,-.020,1.840,.012), knot(-.081,-.047,1.831,.007), knot(-.086,-.060,1.822,.0029)),
+        listOf(knot(.049,.031,1.747,.006), knot(.063,.043,1.769,.015),
+            knot(.080,.014,1.795,.015), knot(.086,-.028,1.812,.016), knot(.072,-.060,1.813,.011),
+            knot(.076,-.086,1.807,.004), knot(.088,-.091,1.815,.0023)),
+        listOf(knot(-.029,-.021,1.788,.008), knot(-.033,-.052,1.818,.017),
+            knot(-.012,-.090,1.835,.017), knot(.011,-.118,1.818,.014), knot(.020,-.134,1.792,.010),
+            knot(.004,-.134,1.786,.003)),
+        listOf(knot(.036,-.007,1.786,.007), knot(.046,-.034,1.816,.014),
+            knot(.035,-.076,1.835,.017), knot(.051,-.110,1.818,.014), knot(.069,-.125,1.788,.011),
+            knot(.078,-.116,1.780,.003)),
+        listOf(knot(-.073,-.031,1.775,.008), knot(-.081,-.062,1.800,.013),
+            knot(-.078,-.094,1.809,.014), knot(-.055,-.115,1.798,.013),
+            knot(-.049,-.137,1.778,.008), knot(-.061,-.136,1.774,.0028)),
+    ))
+
+    fun sides(side: Int): HeadSurface {
+        val curves = listOf(
+            listOf(knot(.059,.022,1.754,.006), knot(.087,.027,1.733,.016),
+                knot(.101,.000,1.714,.015), knot(.094,-.033,1.710,.014), knot(.086,-.055,1.723,.009),
+                knot(.095,-.065,1.738,.004), knot(.110,-.066,1.738,.002)),
+            listOf(knot(.072,-.014,1.779,.008), knot(.094,-.022,1.761,.015),
+                knot(.105,-.051,1.745,.016), knot(.110,-.076,1.729,.017),
+                knot(.106,-.093,1.716,.012), knot(.088,-.109,1.716,.009), knot(.086,-.123,1.724,.0025)),
+            listOf(knot(.077,-.054,1.736,.007), knot(.100,-.054,1.719,.014),
+                knot(.109,-.036,1.695,.013), knot(.111,-.009,1.688,.011), knot(.100,.011,1.687,.009),
+                knot(.089,.013,1.696,.005), knot(.085,.008,1.709,.0021)),
+            listOf(knot(.077,-.071,1.701,.006), knot(.094,-.083,1.684,.015),
+                knot(.102,-.072,1.657,.016), knot(.112,-.048,1.638,.012),
+                knot(.117,-.028,1.646,.009), knot(.113,-.024,1.662,.0027)),
+            listOf(knot(.073,-.083,1.667,.006), knot(.086,-.095,1.639,.015),
+                knot(.095,-.077,1.616,.014), knot(.096,-.055,1.594,.013), knot(.101,-.035,1.594,.008),
+                knot(.110,-.030,1.608,.0026)),
+            listOf(knot(.066,-.074,1.620,.007), knot(.076,-.092,1.598,.015),
+                knot(.087,-.077,1.573,.014), knot(.087,-.053,1.558,.011), knot(.097,-.038,1.569,.007),
+                knot(.095,-.034,1.582,.0025)),
+            listOf(knot(.047,-.082,1.590,.008), knot(.061,-.097,1.568,.014),
+                knot(.062,-.074,1.546,.012), knot(.073,-.054,1.546,.009),
+                knot(.085,-.045,1.560,.005), knot(.085,-.047,1.567,.0025)),
+        )
+        return locks(curves.mapIndexed { i, curve ->
+            curve.mapIndexed { j, sample ->
+                val point = sample.point
+                val phase = if (side > 0 || j == 0) 0.0 else .004 * sin(j * .76 + i)
+                LockKnot(Vec3(point.x * side, point.y + phase, point.z + phase), sample.radius)
+            }
+        })
+    }
+
+    fun back(): HeadSurface {
+        val rows = listOf(
+            listOf(knot(-.033,-.097,1.785,.007), knot(-.049,-.121,1.771,.014),
+                knot(-.050,-.135,1.741,.016), knot(-.033,-.138,1.710,.015),
+                knot(-.038,-.135,1.687,.012), knot(-.058,-.126,1.678,.006), knot(-.065,-.124,1.688,.0025)),
+            listOf(knot(.012,-.107,1.792,.008), knot(.002,-.129,1.759,.016),
+                knot(.013,-.141,1.726,.017), knot(.019,-.140,1.695,.016),
+                knot(.002,-.137,1.668,.011), knot(-.022,-.132,1.665,.007), knot(-.032,-.135,1.676,.003)),
+            listOf(knot(.049,-.098,1.771,.008), knot(.057,-.123,1.744,.016),
+                knot(.046,-.138,1.712,.016), knot(.055,-.135,1.682,.014),
+                knot(.076,-.125,1.664,.012), knot(.083,-.113,1.671,.005), knot(.077,-.109,1.684,.0024)),
+            listOf(knot(-.069,-.091,1.722,.007), knot(-.078,-.109,1.691,.016),
+                knot(-.071,-.125,1.659,.015), knot(-.053,-.126,1.636,.014),
+                knot(-.068,-.113,1.614,.010), knot(-.086,-.100,1.617,.0027)),
+            listOf(knot(-.026,-.112,1.710,.007), knot(-.043,-.132,1.677,.016),
+                knot(-.031,-.132,1.648,.016), knot(-.011,-.117,1.625,.015),
+                knot(-.023,-.102,1.605,.010), knot(-.043,-.101,1.615,.0026)),
+            listOf(knot(.030,-.117,1.708,.007), knot(.040,-.137,1.676,.016),
+                knot(.023,-.130,1.648,.016), knot(.038,-.118,1.620,.015),
+                knot(.053,-.107,1.604,.010), knot(.060,-.096,1.614,.003)),
+            listOf(knot(-.052,-.094,1.631,.009), knot(-.054,-.112,1.602,.015),
+                knot(-.035,-.104,1.575,.015), knot(-.043,-.081,1.552,.012),
+                knot(-.064,-.074,1.556,.009), knot(-.071,-.071,1.573,.003)),
+            listOf(knot(.002,-.105,1.629,.008), knot(-.008,-.121,1.600,.016),
+                knot(.010,-.111,1.567,.015), knot(.006,-.086,1.537,.011),
+                knot(-.013,-.068,1.542,.007), knot(-.022,-.069,1.552,.0027)),
+            listOf(knot(.053,-.099,1.632,.009), knot(.055,-.116,1.603,.016),
+                knot(.045,-.104,1.578,.014), knot(.052,-.086,1.554,.011),
+                knot(.070,-.075,1.554,.006), knot(.073,-.070,1.568,.0025)),
+        )
+        return locks(rows)
+    }
+
+    fun eyebrows(side: Int): HeadSurface {
+        val knots = listOf(
+            Triple(.011, 1.715, .0023), Triple(.019, 1.717, .0037), Triple(.030, 1.721, .0037),
+            Triple(.043, 1.720, .0037), Triple(.054, 1.713, .00245), Triple(.059, 1.709, .0010),
+        ).map { (x, z, radius) ->
+            val y = (face.surface.frontY(x, z) ?: face.faceY(x, z)) + .0021
+            knot(x * side, y, z, radius)
+        }
+        return HeadSurface().apply { lock(this, knots, HeadIsland(), .08, .73) }
+    }
+
+    fun moustache(): HeadSurface = HeadSurface().apply {
+        for (side in listOf(-1, 1)) {
+            val knots = listOf(
+                Triple(.0015, 1.630, .0010), Triple(.008, 1.630, .0032), Triple(.018, 1.628, .0037),
+                Triple(.027, 1.623, .0035), Triple(.034, 1.616, .0028), Triple(.039, 1.611, .0013),
+            ).map { (x, z, radius) ->
+                knot(x * side, (face.surface.frontY(x, z) ?: face.faceY(x, z)) + .0025, z, radius)
+            }
+            lock(this, knots, HeadIsland(if (side > 0) .515 else .015, .015, .470, .970), .10, .72)
+        }
+    }
+
+    fun beard(): HeadSurface = HeadSurface().apply {
+        val island = HeadIsland()
+        val rows = List(57) { row ->
+            val t = (row / 56.0 - .5) * 2.0
+            val side = abs(t)
+            val angle = t * 1.43
+            val bottom = lerp(1.542, 1.606, side * side) + .0013 * cos(t * 19.0)
+            val top = lerp(1.606, 1.669, side * side) - .003 * cos(side * PI / 2)
+            val depths = listOf(0.0, .13, .33, .61, .83, 1.0)
+            fun vertex(height: Double, outside: Boolean): Int {
+                val point = face.point(lerp(bottom, top, height), angle)
+                val normal = unit(Vec3(sin(angle), cos(angle), -.19 * (1.0 - height)))
+                val taper = sin(height * PI) * .83 + .11
+                val thickness = if (outside) (lerp(.018, .008, side) * taper +
+                    .00075 * sin(t * 89.0 + height * 3.0)) else -.0011
+                return add(point + normal * thickness)
+            }
+            depths.map { vertex(it, true) } + depths.asReversed().map { vertex(it, false) }
+        }
+        val seamOffset = Vec3(0.0, .001, 0.0)
+        val a = face.point(1.631, -1.43)
+        val b = face.point(1.631, 1.43)
+        cap(rows.first(), a + seamOffset, island, .015, 0.0, 0)
+        rows.zipWithNext().forEachIndexed { i, (from, to) ->
+            loft(from, to, island, .015 + .97 * i / rows.lastIndex,
+                .015 + .97 * (i + 1) / rows.lastIndex, 0)
+        }
+        cap(rows.last(), b + seamOffset, island, .985, 1.0, 0)
+    }
+
+    private fun locks(curves: List<List<LockKnot>>): HeadSurface = HeadSurface().apply {
+        curves.forEachIndexed { index, points ->
+            val island = HeadIsland(.015 + index % 5 * .197, .018 + index / 5 * .49, .177, .461)
+            lock(this, points, island, grooves = .085, flatten = .83, sides = 24, slot = if (index % 4 == 1) 1 else 0)
+        }
+    }
+}

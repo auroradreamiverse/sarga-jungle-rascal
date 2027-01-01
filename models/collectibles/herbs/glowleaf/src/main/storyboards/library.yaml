@@ -1,0 +1,27 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Collectibles / Herbs / Glowleaf
+modules:
+- id: design
+  title: Design
+- id: design/collectibles
+  title: Collectibles
+- id: design/collectibles/herbs
+  title: Herbs
+- id: design/collectibles/herbs/glowleaf
+  title: Glowleaf
+boards:
+- moduleId: design/collectibles/herbs/glowleaf
+  id: collectibles-herbs-glowleaf-geometry
+  version: 1.0.0
+  title: Glowleaf — Geometry
+  subject:
+    namespace: jungle-rascal.collectibles.herbs
+    id: glowleaf
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: geometry
+  document: collectibles-herbs-glowleaf-geometry/1.0.0/storyboard.yaml
+  cover: media/asset-p061.avif

@@ -1,0 +1,2849 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Jungle Rascal — Design
+modules:
+- id: design
+  title: Design
+- id: design/architecture
+  title: Architecture
+- id: design/architecture/client-and-content
+  title: Client And Content
+- id: design/architecture/data-and-operations
+  title: Data And Operations
+- id: design/architecture/online-services
+  title: Online Services
+- id: design/characters
+  title: Characters
+- id: design/characters/animals
+  title: Animals
+- id: design/characters/animals/baby-monkey
+  title: Baby Monkey
+- id: design/characters/animals/bear
+  title: Bear
+- id: design/characters/animals/cheetah
+  title: Cheetah
+- id: design/characters/animals/deer
+  title: Deer
+- id: design/characters/animals/elephant
+  title: Elephant
+- id: design/characters/animals/gorilla
+  title: Gorilla
+- id: design/characters/animals/ostrich
+  title: Ostrich
+- id: design/characters/animals/python
+  title: Python
+- id: design/characters/animals/rabbit
+  title: Rabbit
+- id: design/characters/hero
+  title: Hero
+- id: design/characters/hero/accessories
+  title: Hero Accessories
+- id: design/characters/hero/assembly
+  title: Hero Assembly
+- id: design/characters/hero/body
+  title: Hero Body
+- id: design/characters/hero/clothing
+  title: Hero Clothing
+- id: design/characters/hero/head-and-hair
+  title: Hero Head And Hair
+- id: design/characters/hero/movement
+  title: Hero Movement
+- id: design/collectibles
+  title: Collectibles
+- id: design/collectibles/fruit
+  title: Fruit
+- id: design/collectibles/herbs
+  title: Herbs
+- id: design/collectibles/herbs/leapleaf
+  title: Leapleaf
+- id: design/collectibles/host-plants
+  title: Host Plants
+- id: design/effects
+  title: Effects
+- id: design/effects/ambient-motion
+  title: Ambient Motion
+- id: design/effects/jungle-lighting
+  title: Jungle Lighting
+- id: design/effects/pickups-and-jump
+  title: Pickups And Jump
+- id: design/encounters
+  title: Encounters
+- id: design/encounters/banana-grab
+  title: Banana Grab
+- id: design/encounters/egg-snatch
+  title: Egg Snatch
+- id: design/encounters/honey-heist
+  title: Honey Heist
+- id: design/encounters/monkey-rescue
+  title: Monkey Rescue
+- id: design/encounters/rabbit-rescue
+  title: Rabbit Rescue
+- id: design/environment
+  title: Environment
+- id: design/environment/branches-and-deadwood
+  title: Branches And Deadwood
+- id: design/environment/terrain-and-path-surfaces
+  title: Terrain And Path Surfaces
+- id: design/environment/trees-and-roots
+  title: Trees And Roots
+- id: design/environment/understory-and-ground-cover
+  title: Understory And Ground Cover
+- id: design/environment/vines-and-foliage
+  title: Vines And Foliage
+- id: design/game
+  title: Game
+- id: design/game/concept-and-visual-identity
+  title: Concept And Visual Identity
+- id: design/game/input-and-movement
+  title: Input And Movement
+- id: design/game/pickups-and-effects
+  title: Pickups And Effects
+- id: design/game/pursuit-and-collisions
+  title: Pursuit And Collisions
+- id: design/game/route-generation
+  title: Route Generation
+- id: design/game/run-lifecycle
+  title: Run Lifecycle
+- id: design/production
+  title: Production
+- id: design/production/authoring-standards
+  title: Authoring Standards
+- id: design/production/optimization
+  title: Optimization
+- id: design/production/unreal-integration
+  title: Unreal Integration
+- id: design/production/verification
+  title: Verification
+- id: design/props
+  title: Props
+- id: design/props/banana-pile
+  title: Banana Pile
+- id: design/props/honey-stash
+  title: Honey Stash
+- id: design/props/nest-and-egg
+  title: Nest And Egg
+- id: design/track
+  title: Track
+- id: design/track/canopy
+  title: Canopy
+- id: design/track/canopy/ascent
+  title: Ascent
+- id: design/track/canopy/connectors
+  title: Canopy Connectors
+- id: design/track/canopy/connectors/centre-to-left
+  title: Canopy Connector Centre To Left
+- id: design/track/canopy/connectors/centre-to-right
+  title: Canopy Connector Centre To Right
+- id: design/track/canopy/connectors/left-to-centre
+  title: Canopy Connector Left To Centre
+- id: design/track/canopy/connectors/right-to-centre
+  title: Canopy Connector Right To Centre
+- id: design/track/canopy/descent
+  title: Descent
+- id: design/track/canopy/ground-underpass
+  title: Ground Underpass
+- id: design/track/canopy/vine-network
+  title: Vine Network
+- id: design/track/endless-assembly
+  title: Endless Assembly
+- id: design/track/ground
+  title: Ground
+- id: design/track/ground/connectors
+  title: Connectors
+- id: design/track/ground/connectors/centre-to-left
+  title: Ground Connector Centre To Left
+- id: design/track/ground/connectors/centre-to-right
+  title: Ground Connector Centre To Right
+- id: design/track/ground/connectors/left-to-centre
+  title: Ground Connector Left To Centre
+- id: design/track/ground/connectors/right-to-centre
+  title: Ground Connector Right To Centre
+- id: design/track/ground/curves-and-staggered-paths
+  title: Curves And Staggered Paths
+- id: design/track/ground/forward
+  title: Forward
+- id: design/track/obstacle-sections
+  title: Obstacle Sections
+- id: design/track/placement-anchors
+  title: Placement Anchors
+- id: design/track/seam-contract
+  title: Seam Contract
+boards:
+- moduleId: design/architecture/client-and-content
+  id: architecture-client-and-content-approvals-and-open-decisions
+  version: 1.0.0
+  title: Client And Content — Verification | Technical decisions and implementation scope
+  subject:
+    namespace: jungle-rascal.architecture
+    id: client-and-content
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: approvals-and-open-decisions
+  document: architecture/client-and-content/architecture-client-and-content-approvals-and-open-decisions/1.0.0/storyboard.yaml
+  cover: media/architecture-p037.avif
+- moduleId: design/architecture/client-and-content
+  id: architecture-client-and-content-asset-content-and-release
+  version: 1.0.0
+  title: Client And Content — Asset Content And Release
+  subject:
+    namespace: jungle-rascal.architecture
+    id: client-and-content
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: asset-content-and-release
+  document: architecture/client-and-content/architecture-client-and-content-asset-content-and-release/1.0.0/storyboard.yaml
+  cover: media/architecture-p019.avif
+- moduleId: design/architecture/client-and-content
+  id: architecture-client-and-content-authority-and-runtime-boundaries
+  version: 1.0.0
+  title: Client And Content — Authority And Runtime Boundaries
+  subject:
+    namespace: jungle-rascal.architecture
+    id: client-and-content
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: authority-and-runtime-boundaries
+  document: architecture/client-and-content/architecture-client-and-content-authority-and-runtime-boundaries/1.0.0/storyboard.yaml
+  cover: media/architecture-p001.avif
+- moduleId: design/architecture/data-and-operations
+  id: architecture-data-and-operations-data-ownership-and-retention
+  version: 1.0.0
+  title: Data And Operations — Data Ownership And Retention
+  subject:
+    namespace: jungle-rascal.architecture
+    id: data-and-operations
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: data-ownership-and-retention
+  document: architecture/data-and-operations/architecture-data-and-operations-data-ownership-and-retention/1.0.0/storyboard.yaml
+  cover: media/architecture-p029.avif
+- moduleId: design/architecture/data-and-operations
+  id: architecture-data-and-operations-operations-and-recovery
+  version: 1.0.0
+  title: Data And Operations — Operations And Recovery
+  subject:
+    namespace: jungle-rascal.architecture
+    id: data-and-operations
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: operations-and-recovery
+  document: architecture/data-and-operations/architecture-data-and-operations-operations-and-recovery/1.0.0/storyboard.yaml
+  cover: media/architecture-p032.avif
+- moduleId: design/architecture/online-services
+  id: architecture-online-services-deployment-api-and-identity
+  version: 1.0.0
+  title: Online Services — Deployment API And Identity
+  subject:
+    namespace: jungle-rascal.architecture
+    id: online-services
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: deployment-api-and-identity
+  document: architecture/online-services/architecture-online-services-deployment-api-and-identity/1.0.0/storyboard.yaml
+  cover: media/architecture-p023.avif
+- moduleId: design/architecture/online-services
+  id: architecture-online-services-run-intake-and-offline-retry
+  version: 1.0.0
+  title: Online Services — Run Intake And Offline Retry
+  subject:
+    namespace: jungle-rascal.architecture
+    id: online-services
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: run-intake-and-offline-retry
+  document: architecture/online-services/architecture-online-services-run-intake-and-offline-retry/1.0.0/storyboard.yaml
+  cover: media/architecture-p026.avif
+- moduleId: design/characters/animals/baby-monkey
+  id: characters-animals-baby-monkey-optimization-and-import
+  version: 1.0.0
+  title: Baby Monkey — Optimization And Import
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: baby-monkey
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: optimization-and-import
+  document: optimization/characters/animals/baby-monkey/characters-animals-baby-monkey-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p040.avif
+- moduleId: design/characters/animals/baby-monkey
+  id: characters-animals-baby-monkey-rescue-clips
+  version: 1.0.0
+  title: Baby Monkey — Rescue Clips
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: baby-monkey
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: rescue-clips
+  document: animation/characters/animals/baby-monkey/characters-animals-baby-monkey-rescue-clips/1.0.0/storyboard.yaml
+  cover: media/animation-p119.avif
+- moduleId: design/characters/animals/baby-monkey
+  id: characters-animals-baby-monkey-rig-and-skinning
+  version: 1.0.0
+  title: Baby Monkey — Rig And Skinning
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: baby-monkey
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: rig-and-skinning
+  document: rigging/characters/animals/baby-monkey/characters-animals-baby-monkey-rig-and-skinning/1.0.0/storyboard.yaml
+  cover: media/rig-p076.avif
+- moduleId: design/characters/animals/bear
+  id: characters-animals-bear-optimization-and-import
+  version: 1.0.0
+  title: Bear — Optimization And Import
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: bear
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: optimization-and-import
+  document: optimization/characters/animals/bear/characters-animals-bear-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p028.avif
+- moduleId: design/characters/animals/bear
+  id: characters-animals-bear-pursuit-clips
+  version: 1.0.0
+  title: Bear — Pursuit Clips
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: bear
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: pursuit-clips
+  document: animation/characters/animals/bear/characters-animals-bear-pursuit-clips/1.0.0/storyboard.yaml
+  cover: media/animation-p092.avif
+- moduleId: design/characters/animals/bear
+  id: characters-animals-bear-rig-and-skinning
+  version: 1.0.0
+  title: Bear — Rig And Skinning
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: bear
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: rig-and-skinning
+  document: rigging/characters/animals/bear/characters-animals-bear-rig-and-skinning/1.0.0/storyboard.yaml
+  cover: media/rig-p045.avif
+- moduleId: design/characters/animals/cheetah
+  id: characters-animals-cheetah-optimization-and-import
+  version: 1.0.0
+  title: Cheetah — Optimization And Import
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: cheetah
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: optimization-and-import
+  document: optimization/characters/animals/cheetah/characters-animals-cheetah-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p026.avif
+- moduleId: design/characters/animals/cheetah
+  id: characters-animals-cheetah-pursuit-clips
+  version: 1.0.0
+  title: Cheetah — Pursuit Clips
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: cheetah
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: pursuit-clips
+  document: animation/characters/animals/cheetah/characters-animals-cheetah-pursuit-clips/1.0.0/storyboard.yaml
+  cover: media/animation-p087.avif
+- moduleId: design/characters/animals/cheetah
+  id: characters-animals-cheetah-rig-and-skinning
+  version: 1.0.0
+  title: Cheetah — Rig And Skinning
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: cheetah
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: rig-and-skinning
+  document: rigging/characters/animals/cheetah/characters-animals-cheetah-rig-and-skinning/1.0.0/storyboard.yaml
+  cover: media/rig-p040.avif
+- moduleId: design/characters/animals/deer
+  id: characters-animals-deer-moving-obstacle-clips
+  version: 1.0.0
+  title: Deer — Moving Obstacle Clips
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: deer
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: moving-obstacle-clips
+  document: animation/characters/animals/deer/characters-animals-deer-moving-obstacle-clips/1.0.0/storyboard.yaml
+  cover: media/animation-p111.avif
+- moduleId: design/characters/animals/deer
+  id: characters-animals-deer-optimization-and-import
+  version: 1.0.0
+  title: Deer — Optimization And Import
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: deer
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: optimization-and-import
+  document: optimization/characters/animals/deer/characters-animals-deer-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p036.avif
+- moduleId: design/characters/animals/deer
+  id: characters-animals-deer-rig-and-skinning
+  version: 1.0.0
+  title: Deer — Rig And Skinning
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: deer
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: rig-and-skinning
+  document: rigging/characters/animals/deer/characters-animals-deer-rig-and-skinning/1.0.0/storyboard.yaml
+  cover: media/rig-p066.avif
+- moduleId: design/characters/animals/elephant
+  id: characters-animals-elephant-moving-obstacle-clips
+  version: 1.0.0
+  title: Elephant — Moving Obstacle Clips
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: elephant
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: moving-obstacle-clips
+  document: animation/characters/animals/elephant/characters-animals-elephant-moving-obstacle-clips/1.0.0/storyboard.yaml
+  cover: media/animation-p107.avif
+- moduleId: design/characters/animals/elephant
+  id: characters-animals-elephant-optimization-and-import
+  version: 1.0.0
+  title: Elephant — Optimization And Import
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: elephant
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: optimization-and-import
+  document: optimization/characters/animals/elephant/characters-animals-elephant-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p034.avif
+- moduleId: design/characters/animals/elephant
+  id: characters-animals-elephant-rig-and-skinning
+  version: 1.0.0
+  title: Elephant — Rig And Skinning
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: elephant
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: rig-and-skinning
+  document: rigging/characters/animals/elephant/characters-animals-elephant-rig-and-skinning/1.0.0/storyboard.yaml
+  cover: media/rig-p061.avif
+- moduleId: design/characters/animals/gorilla
+  id: characters-animals-gorilla-optimization-and-import
+  version: 1.0.0
+  title: Gorilla — Optimization And Import
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: gorilla
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: optimization-and-import
+  document: optimization/characters/animals/gorilla/characters-animals-gorilla-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p032.avif
+- moduleId: design/characters/animals/gorilla
+  id: characters-animals-gorilla-pursuit-clips
+  version: 1.0.0
+  title: Gorilla — Pursuit Clips
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: gorilla
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: pursuit-clips
+  document: animation/characters/animals/gorilla/characters-animals-gorilla-pursuit-clips/1.0.0/storyboard.yaml
+  cover: media/animation-p102.avif
+- moduleId: design/characters/animals/gorilla
+  id: characters-animals-gorilla-rig-and-skinning
+  version: 1.0.0
+  title: Gorilla — Rig And Skinning
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: gorilla
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: rig-and-skinning
+  document: rigging/characters/animals/gorilla/characters-animals-gorilla-rig-and-skinning/1.0.0/storyboard.yaml
+  cover: media/rig-p055.avif
+- moduleId: design/characters/animals/ostrich
+  id: characters-animals-ostrich-optimization-and-import
+  version: 1.0.0
+  title: Ostrich — Optimization And Import
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: ostrich
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: optimization-and-import
+  document: optimization/characters/animals/ostrich/characters-animals-ostrich-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p024.avif
+- moduleId: design/characters/animals/ostrich
+  id: characters-animals-ostrich-pursuit-clips
+  version: 1.0.0
+  title: Ostrich — Pursuit Clips
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: ostrich
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: pursuit-clips
+  document: animation/characters/animals/ostrich/characters-animals-ostrich-pursuit-clips/1.0.0/storyboard.yaml
+  cover: media/animation-p082.avif
+- moduleId: design/characters/animals/ostrich
+  id: characters-animals-ostrich-rig-and-skinning
+  version: 1.0.0
+  title: Ostrich — Rig And Skinning
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: ostrich
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: rig-and-skinning
+  document: rigging/characters/animals/ostrich/characters-animals-ostrich-rig-and-skinning/1.0.0/storyboard.yaml
+  cover: media/rig-p035.avif
+- moduleId: design/characters/animals/python
+  id: characters-animals-python-optimization-and-import
+  version: 1.0.0
+  title: Python — Optimization And Import
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: python
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: optimization-and-import
+  document: optimization/characters/animals/python/characters-animals-python-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p030.avif
+- moduleId: design/characters/animals/python
+  id: characters-animals-python-pursuit-clips
+  version: 1.0.0
+  title: Python — Pursuit Clips
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: python
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: pursuit-clips
+  document: animation/characters/animals/python/characters-animals-python-pursuit-clips/1.0.0/storyboard.yaml
+  cover: media/animation-p097.avif
+- moduleId: design/characters/animals/python
+  id: characters-animals-python-rig-and-skinning
+  version: 1.0.0
+  title: Python — Rig And Skinning
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: python
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: rig-and-skinning
+  document: rigging/characters/animals/python/characters-animals-python-rig-and-skinning/1.0.0/storyboard.yaml
+  cover: media/rig-p050.avif
+- moduleId: design/characters/animals/rabbit
+  id: characters-animals-rabbit-optimization-and-import
+  version: 1.0.0
+  title: Rabbit — Optimization And Import
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: rabbit
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: optimization-and-import
+  document: optimization/characters/animals/rabbit/characters-animals-rabbit-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p038.avif
+- moduleId: design/characters/animals/rabbit
+  id: characters-animals-rabbit-rescue-clips
+  version: 1.0.0
+  title: Rabbit — Rescue Clips
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: rabbit
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: rescue-clips
+  document: animation/characters/animals/rabbit/characters-animals-rabbit-rescue-clips/1.0.0/storyboard.yaml
+  cover: media/animation-p115.avif
+- moduleId: design/characters/animals/rabbit
+  id: characters-animals-rabbit-rig-and-skinning
+  version: 1.0.0
+  title: Rabbit — Rig And Skinning
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: rabbit
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: rig-and-skinning
+  document: rigging/characters/animals/rabbit/characters-animals-rabbit-rig-and-skinning/1.0.0/storyboard.yaml
+  cover: media/rig-p071.avif
+- moduleId: design/characters/hero/accessories
+  id: characters-hero-accessories-optimization
+  version: 1.0.0
+  title: Hero Accessories — Optimization
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: accessories
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: optimization
+  document: optimization/characters/hero/accessories/characters-hero-accessories-optimization/1.0.0/storyboard.yaml
+  cover: media/optimization-p019.avif
+- moduleId: design/characters/hero/accessories
+  id: characters-hero-accessories-rig
+  version: 1.0.0
+  title: Hero Accessories — Rig
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: accessories
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: rig
+  document: rigging/characters/hero/accessories/characters-hero-accessories-rig/1.0.0/storyboard.yaml
+  cover: media/rig-p032.avif
+- moduleId: design/characters/hero/accessories
+  id: characters-hero-accessories-secondary-motion
+  version: 1.0.0
+  title: Hero Accessories — Secondary Motion
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: accessories
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: secondary-motion
+  document: animation/characters/hero/accessories/characters-hero-accessories-secondary-motion/1.0.0/storyboard.yaml
+  cover: media/animation-p070.avif
+- moduleId: design/characters/hero/accessories
+  id: characters-hero-accessories-unreal-integration
+  version: 1.0.0
+  title: Hero Accessories — Unreal Integration
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: accessories
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: unreal-integration
+  document: unreal-integration/characters/hero/accessories/characters-hero-accessories-unreal-integration/1.0.0/storyboard.yaml
+  cover: media/integration-p023.avif
+- moduleId: design/characters/hero/assembly
+  id: characters-hero-assembly-animation-optimization
+  version: 1.0.0
+  title: Hero Assembly — Facial, clothing and secondary movement optimization
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: assembly
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: animation-optimization
+  document: optimization/characters/hero/assembly/characters-hero-assembly-animation-optimization/1.0.0/storyboard.yaml
+  cover: media/optimization-p115.avif
+- moduleId: design/characters/hero/assembly
+  id: characters-hero-assembly-optimization
+  version: 1.0.0
+  title: Hero Assembly — Optimization
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: assembly
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: optimization
+  document: optimization/characters/hero/assembly/characters-hero-assembly-optimization/1.0.0/storyboard.yaml
+  cover: media/optimization-p013.avif
+- moduleId: design/characters/hero/assembly
+  id: characters-hero-assembly-rig-and-deformation
+  version: 1.0.0
+  title: Hero Assembly — Complete hero deformation validation
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: assembly
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: rig-and-deformation
+  document: rigging/characters/hero/assembly/characters-hero-assembly-rig-and-deformation/1.0.0/storyboard.yaml
+  cover: media/rig-p034.avif
+- moduleId: design/characters/hero/assembly
+  id: characters-hero-assembly-unreal-integration
+  version: 1.0.0
+  title: Hero Assembly — Unreal Integration
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: assembly
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: unreal-integration
+  document: unreal-integration/characters/hero/assembly/characters-hero-assembly-unreal-integration/1.0.0/storyboard.yaml
+  cover: media/integration-p017.avif
+- moduleId: design/characters/hero/assembly
+  id: characters-hero-assembly-unreal-secondary-motion
+  version: 1.0.0
+  title: Hero Assembly — Facial, clothing and secondary movement integration
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: assembly
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: unreal-secondary-motion
+  document: unreal-integration/characters/hero/assembly/characters-hero-assembly-unreal-secondary-motion/1.0.0/storyboard.yaml
+  cover: media/integration-p119.avif
+- moduleId: design/characters/hero/body
+  id: characters-hero-body-arm-and-hand-rig
+  version: 1.0.0
+  title: Hero Body — Arm And Hand Rig
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: body
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: arm-and-hand-rig
+  document: rigging/characters/hero/body/characters-hero-body-arm-and-hand-rig/1.0.0/storyboard.yaml
+  cover: media/rig-p016.avif
+- moduleId: design/characters/hero/body
+  id: characters-hero-body-leg-and-foot-rig
+  version: 1.0.0
+  title: Hero Body — Leg And Foot Rig
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: body
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: leg-and-foot-rig
+  document: rigging/characters/hero/body/characters-hero-body-leg-and-foot-rig/1.0.0/storyboard.yaml
+  cover: media/rig-p021.avif
+- moduleId: design/characters/hero/body
+  id: characters-hero-body-optimization
+  version: 1.0.0
+  title: Hero Body — Body mesh optimization
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: body
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: optimization
+  document: optimization/characters/hero/body/characters-hero-body-optimization/1.0.0/storyboard.yaml
+  cover: media/optimization-p014.avif
+- moduleId: design/characters/hero/body
+  id: characters-hero-body-root-and-torso-rig
+  version: 1.0.0
+  title: Hero Body — Root And Torso Rig
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: body
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: root-and-torso-rig
+  document: rigging/characters/hero/body/characters-hero-body-root-and-torso-rig/1.0.0/storyboard.yaml
+  cover: media/rig-p010.avif
+- moduleId: design/characters/hero/body
+  id: characters-hero-body-skinning
+  version: 1.0.0
+  title: Hero Body — Body skinning
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: body
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: skinning
+  document: rigging/characters/hero/body/characters-hero-body-skinning/1.0.0/storyboard.yaml
+  cover: media/rig-p029.avif
+- moduleId: design/characters/hero/body
+  id: characters-hero-body-unreal-integration
+  version: 1.0.0
+  title: Hero Body — Body mesh and skin material integration
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: body
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: unreal-integration
+  document: unreal-integration/characters/hero/body/characters-hero-body-unreal-integration/1.0.0/storyboard.yaml
+  cover: media/integration-p018.avif
+- moduleId: design/characters/hero/clothing
+  id: characters-hero-clothing-optimization
+  version: 1.0.0
+  title: Hero Clothing — Optimization
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: clothing
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: optimization
+  document: optimization/characters/hero/clothing/characters-hero-clothing-optimization/1.0.0/storyboard.yaml
+  cover: media/optimization-p017.avif
+- moduleId: design/characters/hero/clothing
+  id: characters-hero-clothing-rig
+  version: 1.0.0
+  title: Hero Clothing — Rig
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: clothing
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: rig
+  document: rigging/characters/hero/clothing/characters-hero-clothing-rig/1.0.0/storyboard.yaml
+  cover: media/rig-p030.avif
+- moduleId: design/characters/hero/clothing
+  id: characters-hero-clothing-secondary-motion
+  version: 1.0.0
+  title: Hero Clothing — Secondary Motion
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: clothing
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: secondary-motion
+  document: animation/characters/hero/clothing/characters-hero-clothing-secondary-motion/1.0.0/storyboard.yaml
+  cover: media/animation-p068.avif
+- moduleId: design/characters/hero/clothing
+  id: characters-hero-clothing-unreal-integration
+  version: 1.0.0
+  title: Hero Clothing — Unreal Integration
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: clothing
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: unreal-integration
+  document: unreal-integration/characters/hero/clothing/characters-hero-clothing-unreal-integration/1.0.0/storyboard.yaml
+  cover: media/integration-p021.avif
+- moduleId: design/characters/hero/head-and-hair
+  id: characters-hero-head-and-hair-facial-animation
+  version: 1.0.0
+  title: Hero Head And Hair — Facial Animation
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: head-and-hair
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: facial-animation
+  document: animation/characters/hero/head-and-hair/characters-hero-head-and-hair-facial-animation/1.0.0/storyboard.yaml
+  cover: media/animation-p066.avif
+- moduleId: design/characters/hero/head-and-hair
+  id: characters-hero-head-and-hair-geometry-02
+  version: 1.0.0
+  title: Hero Head And Hair — Geometry · Part 2
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: head-and-hair
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: geometry/part-2
+  document: gameplay/characters/hero/head-and-hair/characters-hero-head-and-hair-geometry-02/1.0.0/storyboard.yaml
+  cover: media/model-p024.avif
+- moduleId: design/characters/hero/head-and-hair
+  id: characters-hero-head-and-hair-optimization
+  version: 1.0.0
+  title: Hero Head And Hair — Optimization
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: head-and-hair
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: optimization
+  document: optimization/characters/hero/head-and-hair/characters-hero-head-and-hair-optimization/1.0.0/storyboard.yaml
+  cover: media/optimization-p015.avif
+- moduleId: design/characters/hero/head-and-hair
+  id: characters-hero-head-and-hair-rig
+  version: 1.0.0
+  title: Hero Head And Hair — Rig
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: head-and-hair
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: rig
+  document: rigging/characters/hero/head-and-hair/characters-hero-head-and-hair-rig/1.0.0/storyboard.yaml
+  cover: media/rig-p015.avif
+- moduleId: design/characters/hero/head-and-hair
+  id: characters-hero-head-and-hair-unreal-integration
+  version: 1.0.0
+  title: Hero Head And Hair — Unreal Integration
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: head-and-hair
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: unreal-integration
+  document: unreal-integration/characters/hero/head-and-hair/characters-hero-head-and-hair-unreal-integration/1.0.0/storyboard.yaml
+  cover: media/integration-p019.avif
+- moduleId: design/characters/hero/movement
+  id: characters-hero-movement-animation-optimization
+  version: 1.0.0
+  title: Hero Movement — Animation Optimization
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: movement
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: animation-optimization
+  document: optimization/characters/hero/movement/characters-hero-movement-animation-optimization/1.0.0/storyboard.yaml
+  cover: media/optimization-p112.avif
+- moduleId: design/characters/hero/movement
+  id: characters-hero-movement-animation-state-machine
+  version: 1.0.0
+  title: Hero Movement — Complete hero animation state machine
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: movement
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: animation-state-machine
+  document: animation/characters/hero/movement/characters-hero-movement-animation-state-machine/1.0.0/storyboard.yaml
+  cover: media/animation-p136.avif
+- moduleId: design/characters/hero/movement
+  id: characters-hero-movement-ascent-and-grip
+  version: 1.0.0
+  title: Hero Movement — Ascent And Grip
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: movement
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: ascent-and-grip
+  document: animation/characters/hero/movement/characters-hero-movement-ascent-and-grip/1.0.0/storyboard.yaml
+  cover: media/animation-p039.avif
+- moduleId: design/characters/hero/movement
+  id: characters-hero-movement-canopy-switches-and-seams
+  version: 1.0.0
+  title: Hero Movement — Canopy Switches And Seams
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: movement
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: canopy-switches-and-seams
+  document: animation/characters/hero/movement/characters-hero-movement-canopy-switches-and-seams/1.0.0/storyboard.yaml
+  cover: media/animation-p050.avif
+- moduleId: design/characters/hero/movement
+  id: characters-hero-movement-descent-and-run-reentry
+  version: 1.0.0
+  title: Hero Movement — Descent And Run Reentry
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: movement
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: descent-and-run-reentry
+  document: animation/characters/hero/movement/characters-hero-movement-descent-and-run-reentry/1.0.0/storyboard.yaml
+  cover: media/animation-p055.avif
+- moduleId: design/characters/hero/movement
+  id: characters-hero-movement-hand-over-hand-cycle
+  version: 1.0.0
+  title: Hero Movement — Hand Over Hand Cycle
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: movement
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: hand-over-hand-cycle
+  document: animation/characters/hero/movement/characters-hero-movement-hand-over-hand-cycle/1.0.0/storyboard.yaml
+  cover: media/animation-p044.avif
+- moduleId: design/characters/hero/movement
+  id: characters-hero-movement-hazard-avoidance
+  version: 1.0.0
+  title: Hero Movement — Hazard Avoidance
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: movement
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: hazard-avoidance
+  document: animation/characters/hero/movement/characters-hero-movement-hazard-avoidance/1.0.0/storyboard.yaml
+  cover: media/animation-p034.avif
+- moduleId: design/characters/hero/movement
+  id: characters-hero-movement-neutral-and-running
+  version: 1.0.0
+  title: Hero Movement — Neutral And Running · Part 1
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: movement
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: neutral-and-running
+  document: animation/characters/hero/movement/characters-hero-movement-neutral-and-running/1.0.0/storyboard.yaml
+  cover: media/animation-p009.avif
+- moduleId: design/characters/hero/movement
+  id: characters-hero-movement-neutral-and-running-02
+  version: 1.0.0
+  title: Hero Movement — Neutral And Running · Part 2
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: movement
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: neutral-and-running/part-2
+  document: animation/characters/hero/movement/characters-hero-movement-neutral-and-running-02/1.0.0/storyboard.yaml
+  cover: media/animation-p015.avif
+- moduleId: design/characters/hero/movement
+  id: characters-hero-movement-optimization
+  version: 1.0.0
+  title: Hero Movement — Hero collision envelopes for all movements
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: movement
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: optimization
+  document: optimization/characters/hero/movement/characters-hero-movement-optimization/1.0.0/storyboard.yaml
+  cover: media/optimization-p023.avif
+- moduleId: design/characters/hero/movement
+  id: characters-hero-movement-ordinary-jump
+  version: 1.0.0
+  title: Hero Movement — Ordinary Jump
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: movement
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: ordinary-jump
+  document: animation/characters/hero/movement/characters-hero-movement-ordinary-jump/1.0.0/storyboard.yaml
+  cover: media/animation-p023.avif
+- moduleId: design/characters/hero/movement
+  id: characters-hero-movement-pickup-and-enhanced-jump
+  version: 1.0.0
+  title: Hero Movement — Pickup And Enhanced Jump · Part 1
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: movement
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: pickup-and-enhanced-jump
+  document: animation/characters/hero/movement/characters-hero-movement-pickup-and-enhanced-jump/1.0.0/storyboard.yaml
+  cover: media/animation-p059.avif
+- moduleId: design/characters/hero/movement
+  id: characters-hero-movement-pickup-and-enhanced-jump-02
+  version: 1.0.0
+  title: Hero Movement — Pickup And Enhanced Jump · Part 2
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: movement
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: pickup-and-enhanced-jump/part-2
+  document: animation/characters/hero/movement/characters-hero-movement-pickup-and-enhanced-jump-02/1.0.0/storyboard.yaml
+  cover: media/animation-p065.avif
+- moduleId: design/characters/hero/movement
+  id: characters-hero-movement-slide-and-roll
+  version: 1.0.0
+  title: Hero Movement — Slide And Roll
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: movement
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: slide-and-roll
+  document: animation/characters/hero/movement/characters-hero-movement-slide-and-roll/1.0.0/storyboard.yaml
+  cover: media/animation-p028.avif
+- moduleId: design/characters/hero/movement
+  id: characters-hero-movement-slopes-curves-and-switching
+  version: 1.0.0
+  title: Hero Movement — Slopes Curves And Switching · Part 1
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: movement
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: slopes-curves-and-switching
+  document: animation/characters/hero/movement/characters-hero-movement-slopes-curves-and-switching/1.0.0/storyboard.yaml
+  cover: media/animation-p016.avif
+- moduleId: design/characters/hero/movement
+  id: characters-hero-movement-slopes-curves-and-switching-02
+  version: 1.0.0
+  title: Hero Movement — Slopes Curves And Switching · Part 2
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: movement
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: slopes-curves-and-switching/part-2
+  document: animation/characters/hero/movement/characters-hero-movement-slopes-curves-and-switching-02/1.0.0/storyboard.yaml
+  cover: media/animation-p022.avif
+- moduleId: design/characters/hero/movement
+  id: characters-hero-movement-unreal-animation-integration
+  version: 1.0.0
+  title: Hero Movement — Unreal Animation Integration
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: movement
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: unreal-animation-integration
+  document: unreal-integration/characters/hero/movement/characters-hero-movement-unreal-animation-integration/1.0.0/storyboard.yaml
+  cover: media/integration-p116.avif
+- moduleId: design/characters/hero/movement
+  id: characters-hero-movement-unreal-integration
+  version: 1.0.0
+  title: Hero Movement — Hero collision and movement system integration
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: movement
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: unreal-integration
+  document: unreal-integration/characters/hero/movement/characters-hero-movement-unreal-integration/1.0.0/storyboard.yaml
+  cover: media/integration-p027.avif
+- moduleId: design/collectibles/fruit
+  id: collectibles-fruit-optimization-and-import
+  version: 1.0.0
+  title: Fruit — Optimization And Import
+  subject:
+    namespace: jungle-rascal.collectibles
+    id: fruit
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: optimization-and-import
+  document: optimization/collectibles/fruit/collectibles-fruit-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p062.avif
+- moduleId: design/collectibles/herbs/leapleaf
+  id: collectibles-herbs-leapleaf-optimization-and-import
+  version: 1.0.0
+  title: Leapleaf — Optimization And Import
+  subject:
+    namespace: jungle-rascal.collectibles.herbs
+    id: leapleaf
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: optimization-and-import
+  document: optimization/collectibles/herbs/leapleaf/collectibles-herbs-leapleaf-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p065.avif
+- moduleId: design/collectibles/herbs
+  id: collectibles-herbs-attachments
+  version: 1.0.0
+  title: Herbs — Leapleaf and reserved herbs
+  subject:
+    namespace: jungle-rascal.collectibles
+    id: herbs
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: attachments
+  document: rigging/collectibles/herbs/collectibles-herbs-attachments/1.0.0/storyboard.yaml
+  cover: media/rig-p089.avif
+- moduleId: design/collectibles/herbs
+  id: collectibles-herbs-candidate-herbs-h02-to-h05
+  version: 1.0.0
+  title: Herbs — Candidate Herbs H02 To H05
+  subject:
+    namespace: jungle-rascal.collectibles
+    id: herbs
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: candidate-herbs-h02-to-h05
+  document: gameplay/collectibles/herbs/collectibles-herbs-candidate-herbs-h02-to-h05/1.0.0/storyboard.yaml
+  cover: media/optimization-p066.avif
+- moduleId: design/collectibles/host-plants
+  id: collectibles-host-plants-attachments
+  version: 1.0.0
+  title: Host Plants — Fruit and host attachments
+  subject:
+    namespace: jungle-rascal.collectibles
+    id: host-plants
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: attachments
+  document: rigging/collectibles/host-plants/collectibles-host-plants-attachments/1.0.0/storyboard.yaml
+  cover: media/rig-p088.avif
+- moduleId: design/collectibles/host-plants
+  id: collectibles-host-plants-optimization-and-import
+  version: 1.0.0
+  title: Host Plants — Optimization And Import
+  subject:
+    namespace: jungle-rascal.collectibles
+    id: host-plants
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: optimization-and-import
+  document: optimization/collectibles/host-plants/collectibles-host-plants-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p064.avif
+- moduleId: design/effects/ambient-motion
+  id: effects-ambient-motion-attachments
+  version: 1.0.0
+  title: Ambient Motion — Foot-contact sockets
+  subject:
+    namespace: jungle-rascal.effects
+    id: ambient-motion
+    version: 1.0.0
+  type: sarga.storyboard.visual-effects-design
+  aspect: attachments
+  document: rigging/effects/ambient-motion/effects-ambient-motion-attachments/1.0.0/storyboard.yaml
+  cover: media/rig-p102.avif
+- moduleId: design/effects/ambient-motion
+  id: effects-ambient-motion-foot-contact-dust
+  version: 1.0.0
+  title: Ambient Motion — Foot-contact dust animation
+  subject:
+    namespace: jungle-rascal.effects
+    id: ambient-motion
+    version: 1.0.0
+  type: sarga.storyboard.visual-effects-design
+  aspect: foot-contact-dust
+  document: animation/effects/ambient-motion/effects-ambient-motion-foot-contact-dust/1.0.0/storyboard.yaml
+  cover: media/animation-p132.avif
+- moduleId: design/effects/ambient-motion
+  id: effects-ambient-motion-forest-motion
+  version: 1.0.0
+  title: Ambient Motion — Forest Motion
+  subject:
+    namespace: jungle-rascal.effects
+    id: ambient-motion
+    version: 1.0.0
+  type: sarga.storyboard.visual-effects-design
+  aspect: forest-motion
+  document: animation/effects/ambient-motion/effects-ambient-motion-forest-motion/1.0.0/storyboard.yaml
+  cover: media/animation-p126.avif
+- moduleId: design/effects/ambient-motion
+  id: effects-ambient-motion-optimization
+  version: 1.0.0
+  title: Ambient Motion — Optimization
+  subject:
+    namespace: jungle-rascal.effects
+    id: ambient-motion
+    version: 1.0.0
+  type: sarga.storyboard.visual-effects-design
+  aspect: optimization
+  document: optimization/effects/ambient-motion/effects-ambient-motion-optimization/1.0.0/storyboard.yaml
+  cover: media/optimization-p106.avif
+- moduleId: design/effects/ambient-motion
+  id: effects-ambient-motion-unreal-integration
+  version: 1.0.0
+  title: Ambient Motion — Unreal Integration
+  subject:
+    namespace: jungle-rascal.effects
+    id: ambient-motion
+    version: 1.0.0
+  type: sarga.storyboard.visual-effects-design
+  aspect: unreal-integration
+  document: unreal-integration/effects/ambient-motion/effects-ambient-motion-unreal-integration/1.0.0/storyboard.yaml
+  cover: media/integration-p110.avif
+- moduleId: design/effects/jungle-lighting
+  id: effects-jungle-lighting-optimization
+  version: 1.0.0
+  title: Jungle Lighting — Environmental daylight, shadows and lighting
+  subject:
+    namespace: jungle-rascal.effects
+    id: jungle-lighting
+    version: 1.0.0
+  type: sarga.storyboard.visual-effects-design
+  aspect: optimization
+  document: optimization/effects/jungle-lighting/effects-jungle-lighting-optimization/1.0.0/storyboard.yaml
+  cover: media/optimization-p105.avif
+- moduleId: design/effects/jungle-lighting
+  id: effects-jungle-lighting-unreal-integration
+  version: 1.0.0
+  title: Jungle Lighting — Environmental daylight, shadows and lighting
+  subject:
+    namespace: jungle-rascal.effects
+    id: jungle-lighting
+    version: 1.0.0
+  type: sarga.storyboard.visual-effects-design
+  aspect: unreal-integration
+  document: unreal-integration/effects/jungle-lighting/effects-jungle-lighting-unreal-integration/1.0.0/storyboard.yaml
+  cover: media/integration-p109.avif
+- moduleId: design/effects/pickups-and-jump
+  id: effects-pickups-and-jump-animation
+  version: 1.0.0
+  title: Pickups And Jump — Animation
+  subject:
+    namespace: jungle-rascal.effects
+    id: pickups-and-jump
+    version: 1.0.0
+  type: sarga.storyboard.visual-effects-design
+  aspect: animation
+  document: animation/effects/pickups-and-jump/effects-pickups-and-jump-animation/1.0.0/storyboard.yaml
+  cover: media/animation-p129.avif
+- moduleId: design/effects/pickups-and-jump
+  id: effects-pickups-and-jump-attachments
+  version: 1.0.0
+  title: Pickups And Jump — Attachments
+  subject:
+    namespace: jungle-rascal.effects
+    id: pickups-and-jump
+    version: 1.0.0
+  type: sarga.storyboard.visual-effects-design
+  aspect: attachments
+  document: rigging/effects/pickups-and-jump/effects-pickups-and-jump-attachments/1.0.0/storyboard.yaml
+  cover: media/rig-p103.avif
+- moduleId: design/effects/pickups-and-jump
+  id: effects-pickups-and-jump-optimization
+  version: 1.0.0
+  title: Pickups And Jump — Optimization
+  subject:
+    namespace: jungle-rascal.effects
+    id: pickups-and-jump
+    version: 1.0.0
+  type: sarga.storyboard.visual-effects-design
+  aspect: optimization
+  document: optimization/effects/pickups-and-jump/effects-pickups-and-jump-optimization/1.0.0/storyboard.yaml
+  cover: media/optimization-p108.avif
+- moduleId: design/effects/pickups-and-jump
+  id: effects-pickups-and-jump-unreal-integration
+  version: 1.0.0
+  title: Pickups And Jump — Unreal Integration
+  subject:
+    namespace: jungle-rascal.effects
+    id: pickups-and-jump
+    version: 1.0.0
+  type: sarga.storyboard.visual-effects-design
+  aspect: unreal-integration
+  document: unreal-integration/effects/pickups-and-jump/effects-pickups-and-jump-unreal-integration/1.0.0/storyboard.yaml
+  cover: media/integration-p112.avif
+- moduleId: design/encounters/banana-grab
+  id: encounters-banana-grab-hero-and-response-clips
+  version: 1.0.0
+  title: Banana Grab — Hero And Response Clips
+  subject:
+    namespace: jungle-rascal.encounters
+    id: banana-grab
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: hero-and-response-clips
+  document: animation/encounters/banana-grab/encounters-banana-grab-hero-and-response-clips/1.0.0/storyboard.yaml
+  cover: media/animation-p080.avif
+- moduleId: design/encounters/banana-grab
+  id: encounters-banana-grab-optimization-and-import
+  version: 1.0.0
+  title: Banana Grab — Optimization And Import
+  subject:
+    namespace: jungle-rascal.encounters
+    id: banana-grab
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: optimization-and-import
+  document: optimization/encounters/banana-grab/encounters-banana-grab-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p104.avif
+- moduleId: design/encounters/banana-grab
+  id: encounters-banana-grab-rig-integration
+  version: 1.0.0
+  title: Banana Grab — Banana Grab — Gorilla
+  subject:
+    namespace: jungle-rascal.encounters
+    id: banana-grab
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: rig-integration
+  document: rigging/encounters/banana-grab/encounters-banana-grab-rig-integration/1.0.0/storyboard.yaml
+  cover: media/rig-p101.avif
+- moduleId: design/encounters/egg-snatch
+  id: encounters-egg-snatch-hero-and-response-clips
+  version: 1.0.0
+  title: Egg Snatch — Hero And Response Clips
+  subject:
+    namespace: jungle-rascal.encounters
+    id: egg-snatch
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: hero-and-response-clips
+  document: animation/encounters/egg-snatch/encounters-egg-snatch-hero-and-response-clips/1.0.0/storyboard.yaml
+  cover: media/animation-p072.avif
+- moduleId: design/encounters/egg-snatch
+  id: encounters-egg-snatch-optimization-and-import
+  version: 1.0.0
+  title: Egg Snatch — Optimization And Import
+  subject:
+    namespace: jungle-rascal.encounters
+    id: egg-snatch
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: optimization-and-import
+  document: optimization/encounters/egg-snatch/encounters-egg-snatch-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p100.avif
+- moduleId: design/encounters/egg-snatch
+  id: encounters-egg-snatch-rig-integration
+  version: 1.0.0
+  title: Egg Snatch — Egg Snatch — Ostrich
+  subject:
+    namespace: jungle-rascal.encounters
+    id: egg-snatch
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: rig-integration
+  document: rigging/encounters/egg-snatch/encounters-egg-snatch-rig-integration/1.0.0/storyboard.yaml
+  cover: media/rig-p097.avif
+- moduleId: design/encounters/honey-heist
+  id: encounters-honey-heist-hero-and-response-clips
+  version: 1.0.0
+  title: Honey Heist — Hero And Response Clips
+  subject:
+    namespace: jungle-rascal.encounters
+    id: honey-heist
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: hero-and-response-clips
+  document: animation/encounters/honey-heist/encounters-honey-heist-hero-and-response-clips/1.0.0/storyboard.yaml
+  cover: media/animation-p076.avif
+- moduleId: design/encounters/honey-heist
+  id: encounters-honey-heist-optimization-and-import
+  version: 1.0.0
+  title: Honey Heist — Optimization And Import
+  subject:
+    namespace: jungle-rascal.encounters
+    id: honey-heist
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: optimization-and-import
+  document: optimization/encounters/honey-heist/encounters-honey-heist-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p102.avif
+- moduleId: design/encounters/honey-heist
+  id: encounters-honey-heist-rig-integration
+  version: 1.0.0
+  title: Honey Heist — Honey Heist — Bear
+  subject:
+    namespace: jungle-rascal.encounters
+    id: honey-heist
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: rig-integration
+  document: rigging/encounters/honey-heist/encounters-honey-heist-rig-integration/1.0.0/storyboard.yaml
+  cover: media/rig-p099.avif
+- moduleId: design/encounters/monkey-rescue
+  id: encounters-monkey-rescue-hero-and-response-clips
+  version: 1.0.0
+  title: Monkey Rescue — Hero And Response Clips
+  subject:
+    namespace: jungle-rascal.encounters
+    id: monkey-rescue
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: hero-and-response-clips
+  document: animation/encounters/monkey-rescue/encounters-monkey-rescue-hero-and-response-clips/1.0.0/storyboard.yaml
+  cover: media/animation-p078.avif
+- moduleId: design/encounters/monkey-rescue
+  id: encounters-monkey-rescue-optimization-and-import
+  version: 1.0.0
+  title: Monkey Rescue — Optimization And Import
+  subject:
+    namespace: jungle-rascal.encounters
+    id: monkey-rescue
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: optimization-and-import
+  document: optimization/encounters/monkey-rescue/encounters-monkey-rescue-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p103.avif
+- moduleId: design/encounters/monkey-rescue
+  id: encounters-monkey-rescue-rig-integration
+  version: 1.0.0
+  title: Monkey Rescue — Monkey Rescue — Python
+  subject:
+    namespace: jungle-rascal.encounters
+    id: monkey-rescue
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: rig-integration
+  document: rigging/encounters/monkey-rescue/encounters-monkey-rescue-rig-integration/1.0.0/storyboard.yaml
+  cover: media/rig-p100.avif
+- moduleId: design/encounters/rabbit-rescue
+  id: encounters-rabbit-rescue-hero-and-response-clips
+  version: 1.0.0
+  title: Rabbit Rescue — Hero And Response Clips
+  subject:
+    namespace: jungle-rascal.encounters
+    id: rabbit-rescue
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: hero-and-response-clips
+  document: animation/encounters/rabbit-rescue/encounters-rabbit-rescue-hero-and-response-clips/1.0.0/storyboard.yaml
+  cover: media/animation-p074.avif
+- moduleId: design/encounters/rabbit-rescue
+  id: encounters-rabbit-rescue-optimization-and-import
+  version: 1.0.0
+  title: Rabbit Rescue — Optimization And Import
+  subject:
+    namespace: jungle-rascal.encounters
+    id: rabbit-rescue
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: optimization-and-import
+  document: optimization/encounters/rabbit-rescue/encounters-rabbit-rescue-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p101.avif
+- moduleId: design/encounters/rabbit-rescue
+  id: encounters-rabbit-rescue-rig-integration
+  version: 1.0.0
+  title: Rabbit Rescue — Rabbit Rescue — Cheetah
+  subject:
+    namespace: jungle-rascal.encounters
+    id: rabbit-rescue
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: rig-integration
+  document: rigging/encounters/rabbit-rescue/encounters-rabbit-rescue-rig-integration/1.0.0/storyboard.yaml
+  cover: media/rig-p098.avif
+- moduleId: design/environment/branches-and-deadwood
+  id: environment-branches-and-deadwood-optimization-and-import
+  version: 1.0.0
+  title: Branches And Deadwood — Optimization And Import
+  subject:
+    namespace: jungle-rascal.environment
+    id: branches-and-deadwood
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import
+  document: >-
+    optimization/environment/branches-and-deadwood/environment-branches-and-deadwood-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p045.avif
+- moduleId: design/environment/terrain-and-path-surfaces
+  id: environment-terrain-and-path-surfaces-materials-02
+  version: 1.0.0
+  title: Terrain And Path Surfaces — Materials · Part 2
+  subject:
+    namespace: jungle-rascal.environment
+    id: terrain-and-path-surfaces
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials/part-2
+  document: gameplay/environment/terrain-and-path-surfaces/environment-terrain-and-path-surfaces-materials-02/1.0.0/storyboard.yaml
+  cover: media/material-p016.avif
+- moduleId: design/environment/terrain-and-path-surfaces
+  id: environment-terrain-and-path-surfaces-optimization-and-import
+  version: 1.0.0
+  title: Terrain And Path Surfaces — Optimization And Import
+  subject:
+    namespace: jungle-rascal.environment
+    id: terrain-and-path-surfaces
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import
+  document: >-
+    optimization/environment/terrain-and-path-surfaces/environment-terrain-and-path-surfaces-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p059.avif
+- moduleId: design/environment/terrain-and-path-surfaces
+  id: environment-terrain-and-path-surfaces-static-environment
+  version: 1.0.0
+  title: Terrain And Path Surfaces — Static environment asset requirements
+  subject:
+    namespace: jungle-rascal.environment
+    id: terrain-and-path-surfaces
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: static-environment
+  document: >-
+    gameplay/environment/terrain-and-path-surfaces/environment-terrain-and-path-surfaces-static-environment/1.0.0/storyboard.yaml
+  cover: media/rig-p082.avif
+- moduleId: design/environment/trees-and-roots
+  id: environment-trees-and-roots-geometry-02
+  version: 1.0.0
+  title: Trees And Roots — Geometry · Part 2
+  subject:
+    namespace: jungle-rascal.environment
+    id: trees-and-roots
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: geometry/part-2
+  document: gameplay/environment/trees-and-roots/environment-trees-and-roots-geometry-02/1.0.0/storyboard.yaml
+  cover: media/model-p055.avif
+- moduleId: design/environment/trees-and-roots
+  id: environment-trees-and-roots-geometry-03
+  version: 1.0.0
+  title: Trees And Roots — Geometry · Part 3
+  subject:
+    namespace: jungle-rascal.environment
+    id: trees-and-roots
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: geometry/part-3
+  document: gameplay/environment/trees-and-roots/environment-trees-and-roots-geometry-03/1.0.0/storyboard.yaml
+  cover: media/model-p061.avif
+- moduleId: design/environment/trees-and-roots
+  id: environment-trees-and-roots-materials-02
+  version: 1.0.0
+  title: Trees And Roots — Materials · Part 2
+  subject:
+    namespace: jungle-rascal.environment
+    id: trees-and-roots
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials/part-2
+  document: gameplay/environment/trees-and-roots/environment-trees-and-roots-materials-02/1.0.0/storyboard.yaml
+  cover: media/material-p059.avif
+- moduleId: design/environment/trees-and-roots
+  id: environment-trees-and-roots-optimization-and-import
+  version: 1.0.0
+  title: Trees And Roots — Optimization And Import
+  subject:
+    namespace: jungle-rascal.environment
+    id: trees-and-roots
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import
+  document: optimization/environment/trees-and-roots/environment-trees-and-roots-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p042.avif
+- moduleId: design/environment/understory-and-ground-cover
+  id: environment-understory-and-ground-cover-geometry-02
+  version: 1.0.0
+  title: Understory And Ground Cover — Geometry · Part 2
+  subject:
+    namespace: jungle-rascal.environment
+    id: understory-and-ground-cover
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: geometry/part-2
+  document: >-
+    gameplay/environment/understory-and-ground-cover/environment-understory-and-ground-cover-geometry-02/1.0.0/storyboard.yaml
+  cover: media/model-p072.avif
+- moduleId: design/environment/understory-and-ground-cover
+  id: environment-understory-and-ground-cover-geometry-03
+  version: 1.0.0
+  title: Understory And Ground Cover — Geometry · Part 3
+  subject:
+    namespace: jungle-rascal.environment
+    id: understory-and-ground-cover
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: geometry/part-3
+  document: >-
+    gameplay/environment/understory-and-ground-cover/environment-understory-and-ground-cover-geometry-03/1.0.0/storyboard.yaml
+  cover: media/model-p078.avif
+- moduleId: design/environment/understory-and-ground-cover
+  id: environment-understory-and-ground-cover-materials-02
+  version: 1.0.0
+  title: Understory And Ground Cover — Materials · Part 2
+  subject:
+    namespace: jungle-rascal.environment
+    id: understory-and-ground-cover
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials/part-2
+  document: >-
+    gameplay/environment/understory-and-ground-cover/environment-understory-and-ground-cover-materials-02/1.0.0/storyboard.yaml
+  cover: media/material-p076.avif
+- moduleId: design/environment/understory-and-ground-cover
+  id: environment-understory-and-ground-cover-optimization-and-import
+  version: 1.0.0
+  title: Understory And Ground Cover — Optimization And Import · Part 1
+  subject:
+    namespace: jungle-rascal.environment
+    id: understory-and-ground-cover
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import
+  document: >-
+    optimization/environment/understory-and-ground-cover/environment-understory-and-ground-cover-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p053.avif
+- moduleId: design/environment/understory-and-ground-cover
+  id: environment-understory-and-ground-cover-optimization-and-import-02
+  version: 1.0.0
+  title: Understory And Ground Cover — Optimization And Import · Part 2
+  subject:
+    namespace: jungle-rascal.environment
+    id: understory-and-ground-cover
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import/part-2
+  document: >-
+    optimization/environment/understory-and-ground-cover/environment-understory-and-ground-cover-optimization-and-import-02/1.0.0/storyboard.yaml
+  cover: media/integration-p057.avif
+- moduleId: design/environment/understory-and-ground-cover
+  id: environment-understory-and-ground-cover-rig
+  version: 1.0.0
+  title: Understory And Ground Cover — Rig
+  subject:
+    namespace: jungle-rascal.environment
+    id: understory-and-ground-cover
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: rig
+  document: rigging/environment/understory-and-ground-cover/environment-understory-and-ground-cover-rig/1.0.0/storyboard.yaml
+  cover: media/rig-p086.avif
+- moduleId: design/environment/understory-and-ground-cover
+  id: environment-understory-and-ground-cover-vegetation-instancing
+  version: 1.0.0
+  title: Understory And Ground Cover — Vegetation Instancing
+  subject:
+    namespace: jungle-rascal.environment
+    id: understory-and-ground-cover
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: vegetation-instancing
+  document: >-
+    gameplay/environment/understory-and-ground-cover/environment-understory-and-ground-cover-vegetation-instancing/1.0.0/storyboard.yaml
+  cover: media/optimization-p061.avif
+- moduleId: design/environment/vines-and-foliage
+  id: environment-vines-and-foliage-foliage-optimization-and-import
+  version: 1.0.0
+  title: Vines And Foliage — Foliage Optimization And Import
+  subject:
+    namespace: jungle-rascal.environment
+    id: vines-and-foliage
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: foliage-optimization-and-import
+  document: >-
+    optimization/environment/vines-and-foliage/environment-vines-and-foliage-foliage-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p050.avif
+- moduleId: design/environment/vines-and-foliage
+  id: environment-vines-and-foliage-foliage-rig
+  version: 1.0.0
+  title: Vines And Foliage — Canopy foliage C01–C04
+  subject:
+    namespace: jungle-rascal.environment
+    id: vines-and-foliage
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: foliage-rig
+  document: rigging/environment/vines-and-foliage/environment-vines-and-foliage-foliage-rig/1.0.0/storyboard.yaml
+  cover: media/rig-p085.avif
+- moduleId: design/environment/vines-and-foliage
+  id: environment-vines-and-foliage-vine-optimization-and-import
+  version: 1.0.0
+  title: Vines And Foliage — Vine Optimization And Import
+  subject:
+    namespace: jungle-rascal.environment
+    id: vines-and-foliage
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: vine-optimization-and-import
+  document: >-
+    optimization/environment/vines-and-foliage/environment-vines-and-foliage-vine-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p047.avif
+- moduleId: design/environment/vines-and-foliage
+  id: environment-vines-and-foliage-vine-rig-and-sockets
+  version: 1.0.0
+  title: Vines And Foliage — Vine Rig And Sockets
+  subject:
+    namespace: jungle-rascal.environment
+    id: vines-and-foliage
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: vine-rig-and-sockets
+  document: rigging/environment/vines-and-foliage/environment-vines-and-foliage-vine-rig-and-sockets/1.0.0/storyboard.yaml
+  cover: media/rig-p083.avif
+- moduleId: design/game/concept-and-visual-identity
+  id: game-concept-and-visual-identity-camera-and-presentation
+  version: 1.0.0
+  title: Concept And Visual Identity — Automatic camera and character presentation integration
+  subject:
+    namespace: jungle-rascal.game
+    id: concept-and-visual-identity
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: camera-and-presentation
+  document: gameplay/concept-and-visual-identity/game-concept-and-visual-identity-camera-and-presentation/1.0.0/storyboard.yaml
+  cover: media/integration-p126.avif
+- moduleId: design/game/concept-and-visual-identity
+  id: game-concept-and-visual-identity-identity
+  version: 1.0.0
+  title: Concept And Visual Identity — Identity
+  subject:
+    namespace: jungle-rascal.game
+    id: concept-and-visual-identity
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: identity
+  document: gameplay/concept-and-visual-identity/game-concept-and-visual-identity-identity/1.0.0/storyboard.yaml
+  cover: media/concept-p001.avif
+- moduleId: design/game/input-and-movement
+  id: game-input-and-movement-canopy-route-changes
+  version: 1.0.0
+  title: Input And Movement — Changing Routes and Collecting Overhead
+  subject:
+    namespace: jungle-rascal.game
+    id: input-and-movement
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: canopy-route-changes
+  document: gameplay/input-and-movement/game-input-and-movement-canopy-route-changes/1.0.0/storyboard.yaml
+  cover: media/concept-p015.avif
+- moduleId: design/game/input-and-movement
+  id: game-input-and-movement-ground-and-canopy-transitions
+  version: 1.0.0
+  title: Input And Movement — Moving Between Ground and Canopy
+  subject:
+    namespace: jungle-rascal.game
+    id: input-and-movement
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: ground-and-canopy-transitions
+  document: gameplay/input-and-movement/game-input-and-movement-ground-and-canopy-transitions/1.0.0/storyboard.yaml
+  cover: media/concept-p016.avif
+- moduleId: design/game/input-and-movement
+  id: game-input-and-movement-input-motor-and-traversal
+  version: 1.0.0
+  title: Input And Movement — Input Motor And Traversal
+  subject:
+    namespace: jungle-rascal.game
+    id: input-and-movement
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: input-motor-and-traversal
+  document: gameplay/input-and-movement/game-input-and-movement-input-motor-and-traversal/1.0.0/storyboard.yaml
+  cover: media/architecture-p011.avif
+- moduleId: design/game/input-and-movement
+  id: game-input-and-movement-jump-slide-and-roll
+  version: 1.0.0
+  title: Input And Movement — Jump Slide And Roll
+  subject:
+    namespace: jungle-rascal.game
+    id: input-and-movement
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: jump-slide-and-roll
+  document: gameplay/input-and-movement/game-input-and-movement-jump-slide-and-roll/1.0.0/storyboard.yaml
+  cover: media/concept-p007.avif
+- moduleId: design/game/input-and-movement
+  id: game-input-and-movement-switching-routes
+  version: 1.0.0
+  title: Input And Movement — Choosing a Path While Moving Forward
+  subject:
+    namespace: jungle-rascal.game
+    id: input-and-movement
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: switching-routes
+  document: gameplay/input-and-movement/game-input-and-movement-switching-routes/1.0.0/storyboard.yaml
+  cover: media/concept-p006.avif
+- moduleId: design/game/input-and-movement
+  id: game-input-and-movement-unreal-movement-synchronization
+  version: 1.0.0
+  title: Input And Movement — Player movement, route and animation synchronization
+  subject:
+    namespace: jungle-rascal.game
+    id: input-and-movement
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: unreal-movement-synchronization
+  document: unreal-integration/input-and-movement/game-input-and-movement-unreal-movement-synchronization/1.0.0/storyboard.yaml
+  cover: media/integration-p123.avif
+- moduleId: design/game/pickups-and-effects
+  id: game-pickups-and-effects-effect-engine
+  version: 1.0.0
+  title: Pickups And Effects — Gameplay Runtime | Collectibles and herb-effect engine
+  subject:
+    namespace: jungle-rascal.game
+    id: pickups-and-effects
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: effect-engine
+  document: gameplay/pickups-and-effects/game-pickups-and-effects-effect-engine/1.0.0/storyboard.yaml
+  cover: media/architecture-p016.avif
+- moduleId: design/game/pickups-and-effects
+  id: game-pickups-and-effects-fruit-and-herb-rules
+  version: 1.0.0
+  title: Pickups And Effects — Fruit And Herb Rules
+  subject:
+    namespace: jungle-rascal.game
+    id: pickups-and-effects
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: fruit-and-herb-rules
+  document: gameplay/pickups-and-effects/game-pickups-and-effects-fruit-and-herb-rules/1.0.0/storyboard.yaml
+  cover: media/concept-p011.avif
+- moduleId: design/game/pickups-and-effects
+  id: game-pickups-and-effects-query-and-pooling
+  version: 1.0.0
+  title: Pickups And Effects — Query And Pooling
+  subject:
+    namespace: jungle-rascal.game
+    id: pickups-and-effects
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: query-and-pooling
+  document: optimization/pickups-and-effects/game-pickups-and-effects-query-and-pooling/1.0.0/storyboard.yaml
+  cover: media/optimization-p067.avif
+- moduleId: design/game/pickups-and-effects
+  id: game-pickups-and-effects-unreal-gameplay-events
+  version: 1.0.0
+  title: Pickups And Effects — Obstacles, collectibles and gameplay event integration
+  subject:
+    namespace: jungle-rascal.game
+    id: pickups-and-effects
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: unreal-gameplay-events
+  document: unreal-integration/pickups-and-effects/game-pickups-and-effects-unreal-gameplay-events/1.0.0/storyboard.yaml
+  cover: media/integration-p125.avif
+- moduleId: design/game/pursuit-and-collisions
+  id: game-pursuit-and-collisions-animal-state-machines
+  version: 1.0.0
+  title: Pursuit And Collisions — Complete animal animation state machines
+  subject:
+    namespace: jungle-rascal.game
+    id: pursuit-and-collisions
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: animal-state-machines
+  document: gameplay/pursuit-and-collisions/game-pursuit-and-collisions-animal-state-machines/1.0.0/storyboard.yaml
+  cover: media/animation-p137.avif
+- moduleId: design/game/pursuit-and-collisions
+  id: game-pursuit-and-collisions-collision-animation
+  version: 1.0.0
+  title: Pursuit And Collisions — Hero obstacle collision animation
+  subject:
+    namespace: jungle-rascal.game
+    id: pursuit-and-collisions
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: collision-animation
+  document: animation/pursuit-and-collisions/game-pursuit-and-collisions-collision-animation/1.0.0/storyboard.yaml
+  cover: media/animation-p133.avif
+- moduleId: design/game/pursuit-and-collisions
+  id: game-pursuit-and-collisions-gait-optimization
+  version: 1.0.0
+  title: Pursuit And Collisions — Animal animation compression and gait preservation
+  subject:
+    namespace: jungle-rascal.game
+    id: pursuit-and-collisions
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: gait-optimization
+  document: optimization/pursuit-and-collisions/game-pursuit-and-collisions-gait-optimization/1.0.0/storyboard.yaml
+  cover: media/optimization-p114.avif
+- moduleId: design/game/pursuit-and-collisions
+  id: game-pursuit-and-collisions-pursuit-capture-and-results
+  version: 1.0.0
+  title: Pursuit And Collisions — Pursuit Capture And Results
+  subject:
+    namespace: jungle-rascal.game
+    id: pursuit-and-collisions
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: pursuit-capture-and-results
+  document: gameplay/pursuit-and-collisions/game-pursuit-and-collisions-pursuit-capture-and-results/1.0.0/storyboard.yaml
+  cover: media/concept-p017.avif
+- moduleId: design/game/pursuit-and-collisions
+  id: game-pursuit-and-collisions-spawning-collisions-and-pursuit
+  version: 1.0.0
+  title: Pursuit And Collisions — Spawning Collisions And Pursuit
+  subject:
+    namespace: jungle-rascal.game
+    id: pursuit-and-collisions
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: spawning-collisions-and-pursuit
+  document: gameplay/pursuit-and-collisions/game-pursuit-and-collisions-spawning-collisions-and-pursuit/1.0.0/storyboard.yaml
+  cover: media/architecture-p014.avif
+- moduleId: design/game/pursuit-and-collisions
+  id: game-pursuit-and-collisions-unreal-animation-integration
+  version: 1.0.0
+  title: Pursuit And Collisions — Animal animation state machines
+  subject:
+    namespace: jungle-rascal.game
+    id: pursuit-and-collisions
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: unreal-animation-integration
+  document: unreal-integration/pursuit-and-collisions/game-pursuit-and-collisions-unreal-animation-integration/1.0.0/storyboard.yaml
+  cover: media/integration-p118.avif
+- moduleId: design/game/pursuit-and-collisions
+  id: game-pursuit-and-collisions-unreal-pursuer-synchronization
+  version: 1.0.0
+  title: Pursuit And Collisions — Pursuing animal movement and route synchronization
+  subject:
+    namespace: jungle-rascal.game
+    id: pursuit-and-collisions
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: unreal-pursuer-synchronization
+  document: >-
+    unreal-integration/pursuit-and-collisions/game-pursuit-and-collisions-unreal-pursuer-synchronization/1.0.0/storyboard.yaml
+  cover: media/integration-p124.avif
+- moduleId: design/game/pursuit-and-collisions
+  id: game-pursuit-and-collisions-wildlife-on-the-route
+  version: 1.0.0
+  title: Pursuit And Collisions — Animals Entering the Route
+  subject:
+    namespace: jungle-rascal.game
+    id: pursuit-and-collisions
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: wildlife-on-the-route
+  document: gameplay/pursuit-and-collisions/game-pursuit-and-collisions-wildlife-on-the-route/1.0.0/storyboard.yaml
+  cover: media/concept-p010.avif
+- moduleId: design/game/route-generation
+  id: game-route-generation-graphs-and-streaming
+  version: 1.0.0
+  title: Route Generation — Graphs And Streaming
+  subject:
+    namespace: jungle-rascal.game
+    id: route-generation
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: graphs-and-streaming
+  document: gameplay/route-generation/game-route-generation-graphs-and-streaming/1.0.0/storyboard.yaml
+  cover: media/architecture-p009.avif
+- moduleId: design/game/route-generation
+  id: game-route-generation-pooling-and-streaming
+  version: 1.0.0
+  title: Route Generation — Endless track streaming and module pooling
+  subject:
+    namespace: jungle-rascal.game
+    id: route-generation
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: pooling-and-streaming
+  document: optimization/route-generation/game-route-generation-pooling-and-streaming/1.0.0/storyboard.yaml
+  cover: media/optimization-p117.avif
+- moduleId: design/game/route-generation
+  id: game-route-generation-unreal-streaming-and-blueprints
+  version: 1.0.0
+  title: Route Generation — Unreal Streaming And Blueprints
+  subject:
+    namespace: jungle-rascal.game
+    id: route-generation
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: unreal-streaming-and-blueprints
+  document: unreal-integration/route-generation/game-route-generation-unreal-streaming-and-blueprints/1.0.0/storyboard.yaml
+  cover: media/integration-p121.avif
+- moduleId: design/game/run-lifecycle
+  id: game-run-lifecycle-capture-result-and-retry-animation
+  version: 1.0.0
+  title: Run Lifecycle — Capture Result And Retry Animation
+  subject:
+    namespace: jungle-rascal.game
+    id: run-lifecycle
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: capture-result-and-retry-animation
+  document: animation/run-lifecycle/game-run-lifecycle-capture-result-and-retry-animation/1.0.0/storyboard.yaml
+  cover: media/animation-p134.avif
+- moduleId: design/game/run-lifecycle
+  id: game-run-lifecycle-continuous-chase
+  version: 1.0.0
+  title: Run Lifecycle — One Continuous Chase
+  subject:
+    namespace: jungle-rascal.game
+    id: run-lifecycle
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: continuous-chase
+  document: gameplay/run-lifecycle/game-run-lifecycle-continuous-chase/1.0.0/storyboard.yaml
+  cover: media/concept-p002.avif
+- moduleId: design/game/run-lifecycle
+  id: game-run-lifecycle-encounter-animation-optimization
+  version: 1.0.0
+  title: Run Lifecycle — Encounter animation and attachment optimization
+  subject:
+    namespace: jungle-rascal.game
+    id: run-lifecycle
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: encounter-animation-optimization
+  document: optimization/run-lifecycle/game-run-lifecycle-encounter-animation-optimization/1.0.0/storyboard.yaml
+  cover: media/optimization-p116.avif
+- moduleId: design/game/run-lifecycle
+  id: game-run-lifecycle-encounter-factory
+  version: 1.0.0
+  title: Run Lifecycle — Gameplay Runtime | Encounter factory and chase binding
+  subject:
+    namespace: jungle-rascal.game
+    id: run-lifecycle
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: encounter-factory
+  document: gameplay/run-lifecycle/game-run-lifecycle-encounter-factory/1.0.0/storyboard.yaml
+  cover: media/architecture-p008.avif
+- moduleId: design/game/run-lifecycle
+  id: game-run-lifecycle-lifecycle-state-and-clock
+  version: 1.0.0
+  title: Run Lifecycle — Lifecycle State And Clock
+  subject:
+    namespace: jungle-rascal.game
+    id: run-lifecycle
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: lifecycle-state-and-clock
+  document: gameplay/run-lifecycle/game-run-lifecycle-lifecycle-state-and-clock/1.0.0/storyboard.yaml
+  cover: media/architecture-p005.avif
+- moduleId: design/game/run-lifecycle
+  id: game-run-lifecycle-opening-selection
+  version: 1.0.0
+  title: Run Lifecycle — Five Random Game Beginnings
+  subject:
+    namespace: jungle-rascal.game
+    id: run-lifecycle
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: opening-selection
+  document: gameplay/run-lifecycle/game-run-lifecycle-opening-selection/1.0.0/storyboard.yaml
+  cover: media/concept-p003.avif
+- moduleId: design/game/run-lifecycle
+  id: game-run-lifecycle-result-retry-and-recovery
+  version: 1.0.0
+  title: Run Lifecycle — Result Retry And Recovery
+  subject:
+    namespace: jungle-rascal.game
+    id: run-lifecycle
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: result-retry-and-recovery
+  document: gameplay/run-lifecycle/game-run-lifecycle-result-retry-and-recovery/1.0.0/storyboard.yaml
+  cover: media/architecture-p017.avif
+- moduleId: design/game/run-lifecycle
+  id: game-run-lifecycle-unreal-encounter-synchronization
+  version: 1.0.0
+  title: Run Lifecycle — Encounter animations, attachments and event synchronization
+  subject:
+    namespace: jungle-rascal.game
+    id: run-lifecycle
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: unreal-encounter-synchronization
+  document: unreal-integration/run-lifecycle/game-run-lifecycle-unreal-encounter-synchronization/1.0.0/storyboard.yaml
+  cover: media/integration-p120.avif
+- moduleId: design/game/run-lifecycle
+  id: game-run-lifecycle-worked-gameplay-example
+  version: 1.0.0
+  title: Run Lifecycle — A Continuous Gameplay Example
+  subject:
+    namespace: jungle-rascal.game
+    id: run-lifecycle
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: worked-gameplay-example
+  document: gameplay/run-lifecycle/game-run-lifecycle-worked-gameplay-example/1.0.0/storyboard.yaml
+  cover: media/concept-p019.avif
+- moduleId: design/production/authoring-standards
+  id: production-authoring-standards-action-and-timing-standards
+  version: 1.0.0
+  title: Authoring Standards — Action And Timing Standards · Part 1
+  subject:
+    namespace: jungle-rascal.production
+    id: authoring-standards
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: action-and-timing-standards
+  document: >-
+    production-standards/authoring-standards/production-authoring-standards-action-and-timing-standards/1.0.0/storyboard.yaml
+  cover: media/animation-p001.avif
+- moduleId: design/production/authoring-standards
+  id: production-authoring-standards-action-and-timing-standards-02
+  version: 1.0.0
+  title: Authoring Standards — Action And Timing Standards · Part 2
+  subject:
+    namespace: jungle-rascal.production
+    id: authoring-standards
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: action-and-timing-standards/part-2
+  document: >-
+    production-standards/authoring-standards/production-authoring-standards-action-and-timing-standards-02/1.0.0/storyboard.yaml
+  cover: media/animation-p007.avif
+- moduleId: design/production/authoring-standards
+  id: production-authoring-standards-blender-and-measurement
+  version: 1.0.0
+  title: Authoring Standards — Blender And Measurement
+  subject:
+    namespace: jungle-rascal.production
+    id: authoring-standards
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: blender-and-measurement
+  document: production-standards/authoring-standards/production-authoring-standards-blender-and-measurement/1.0.0/storyboard.yaml
+  cover: media/model-p001.avif
+- moduleId: design/production/authoring-standards
+  id: production-authoring-standards-materials-and-uv
+  version: 1.0.0
+  title: Authoring Standards — Materials And UV · Part 1
+  subject:
+    namespace: jungle-rascal.production
+    id: authoring-standards
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: materials-and-uv
+  document: production-standards/authoring-standards/production-authoring-standards-materials-and-uv/1.0.0/storyboard.yaml
+  cover: media/material-p001.avif
+- moduleId: design/production/authoring-standards
+  id: production-authoring-standards-materials-and-uv-02
+  version: 1.0.0
+  title: Authoring Standards — Materials And UV · Part 2
+  subject:
+    namespace: jungle-rascal.production
+    id: authoring-standards
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: materials-and-uv/part-2
+  document: production-standards/authoring-standards/production-authoring-standards-materials-and-uv-02/1.0.0/storyboard.yaml
+  cover: media/material-p007.avif
+- moduleId: design/production/authoring-standards
+  id: production-authoring-standards-rig-and-socket-standards
+  version: 1.0.0
+  title: Authoring Standards — Rig And Socket Standards · Part 1
+  subject:
+    namespace: jungle-rascal.production
+    id: authoring-standards
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: rig-and-socket-standards
+  document: production-standards/authoring-standards/production-authoring-standards-rig-and-socket-standards/1.0.0/storyboard.yaml
+  cover: media/rig-p001.avif
+- moduleId: design/production/authoring-standards
+  id: production-authoring-standards-rig-and-socket-standards-02
+  version: 1.0.0
+  title: Authoring Standards — Rig And Socket Standards · Part 2
+  subject:
+    namespace: jungle-rascal.production
+    id: authoring-standards
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: rig-and-socket-standards/part-2
+  document: >-
+    production-standards/authoring-standards/production-authoring-standards-rig-and-socket-standards-02/1.0.0/storyboard.yaml
+  cover: media/rig-p007.avif
+- moduleId: design/production/authoring-standards
+  id: production-authoring-standards-scale-and-dimensions
+  version: 1.0.0
+  title: Authoring Standards — Master scale, dimensions & proportions
+  subject:
+    namespace: jungle-rascal.production
+    id: authoring-standards
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: scale-and-dimensions
+  document: production-standards/authoring-standards/production-authoring-standards-scale-and-dimensions/1.0.0/storyboard.yaml
+  cover: media/asset-p002.avif
+- moduleId: design/production/optimization
+  id: production-optimization-budgets-and-measurement
+  version: 1.0.0
+  title: Optimization — Budgets And Measurement · Part 1
+  subject:
+    namespace: jungle-rascal.production
+    id: optimization
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: budgets-and-measurement
+  document: optimization/production-optimization-budgets-and-measurement/1.0.0/storyboard.yaml
+  cover: media/optimization-p001.avif
+- moduleId: design/production/optimization
+  id: production-optimization-budgets-and-measurement-02
+  version: 1.0.0
+  title: Optimization — Budgets And Measurement · Part 2
+  subject:
+    namespace: jungle-rascal.production
+    id: optimization
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: budgets-and-measurement/part-2
+  document: optimization/production-optimization-budgets-and-measurement-02/1.0.0/storyboard.yaml
+  cover: media/optimization-p007.avif
+- moduleId: design/production/optimization
+  id: production-optimization-runtime-resources
+  version: 1.0.0
+  title: Optimization — Runtime Resources
+  subject:
+    namespace: jungle-rascal.production
+    id: optimization
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: runtime-resources
+  document: optimization/production-optimization-runtime-resources/1.0.0/storyboard.yaml
+  cover: media/optimization-p118.avif
+- moduleId: design/production/optimization
+  id: production-optimization-unreal-resource-management
+  version: 1.0.0
+  title: Optimization — Asset loading, memory and resource management
+  subject:
+    namespace: jungle-rascal.production
+    id: optimization
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: unreal-resource-management
+  document: unreal-integration/optimization/production-optimization-unreal-resource-management/1.0.0/storyboard.yaml
+  cover: media/integration-p127.avif
+- moduleId: design/production/unreal-integration
+  id: production-unreal-integration-export-and-import-standards
+  version: 1.0.0
+  title: Unreal Integration — Export And Import Standards · Part 1
+  subject:
+    namespace: jungle-rascal.production
+    id: unreal-integration
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: export-and-import-standards
+  document: unreal-integration/production-unreal-integration-export-and-import-standards/1.0.0/storyboard.yaml
+  cover: media/integration-p001.avif
+- moduleId: design/production/unreal-integration
+  id: production-unreal-integration-export-and-import-standards-02
+  version: 1.0.0
+  title: Unreal Integration — Export And Import Standards · Part 2
+  subject:
+    namespace: jungle-rascal.production
+    id: unreal-integration
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: export-and-import-standards/part-2
+  document: unreal-integration/production-unreal-integration-export-and-import-standards-02/1.0.0/storyboard.yaml
+  cover: media/integration-p007.avif
+- moduleId: design/production/unreal-integration
+  id: production-unreal-integration-export-and-import-standards-03
+  version: 1.0.0
+  title: Unreal Integration — Export And Import Standards · Part 3
+  subject:
+    namespace: jungle-rascal.production
+    id: unreal-integration
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: export-and-import-standards/part-3
+  document: unreal-integration/production-unreal-integration-export-and-import-standards-03/1.0.0/storyboard.yaml
+  cover: media/integration-p013.avif
+- moduleId: design/production/unreal-integration
+  id: production-unreal-integration-game-development-handoff
+  version: 1.0.0
+  title: Unreal Integration — Final integration verification and game development handoff
+  subject:
+    namespace: jungle-rascal.production
+    id: unreal-integration
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: game-development-handoff
+  document: unreal-integration/production-unreal-integration-game-development-handoff/1.0.0/storyboard.yaml
+  cover: media/integration-p134.avif
+- moduleId: design/production/unreal-integration
+  id: production-unreal-integration-optimization-handoff
+  version: 1.0.0
+  title: Unreal Integration — Final verification and Blender-to-Unreal integration handoff
+  subject:
+    namespace: jungle-rascal.production
+    id: unreal-integration
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: optimization-handoff
+  document: optimization/unreal-integration/production-unreal-integration-optimization-handoff/1.0.0/storyboard.yaml
+  cover: media/optimization-p125.avif
+- moduleId: design/production/verification
+  id: production-verification-animation-acceptance
+  version: 1.0.0
+  title: Verification — Animation Acceptance
+  subject:
+    namespace: jungle-rascal.production
+    id: verification
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: animation-acceptance
+  document: verification/production-verification-animation-acceptance/1.0.0/storyboard.yaml
+  cover: media/animation-p139.avif
+- moduleId: design/production/verification
+  id: production-verification-complete-asset-catalogue
+  version: 1.0.0
+  title: Verification — Complete asset catalogue and design consistency
+  subject:
+    namespace: jungle-rascal.production
+    id: verification
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: complete-asset-catalogue
+  document: verification/production-verification-complete-asset-catalogue/1.0.0/storyboard.yaml
+  cover: media/asset-p073.avif
+- moduleId: design/production/verification
+  id: production-verification-materials-acceptance
+  version: 1.0.0
+  title: Verification — Materials Acceptance
+  subject:
+    namespace: jungle-rascal.production
+    id: verification
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: materials-acceptance
+  document: verification/production-verification-materials-acceptance/1.0.0/storyboard.yaml
+  cover: media/material-p133.avif
+- moduleId: design/production/verification
+  id: production-verification-modeling-acceptance
+  version: 1.0.0
+  title: Verification — Modeling Acceptance
+  subject:
+    namespace: jungle-rascal.production
+    id: verification
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: modeling-acceptance
+  document: verification/production-verification-modeling-acceptance/1.0.0/storyboard.yaml
+  cover: media/model-p121.avif
+- moduleId: design/production/verification
+  id: production-verification-optimization-acceptance
+  version: 1.0.0
+  title: Verification — Optimization Acceptance
+  subject:
+    namespace: jungle-rascal.production
+    id: verification
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: optimization-acceptance
+  document: optimization/verification/production-verification-optimization-acceptance/1.0.0/storyboard.yaml
+  cover: media/optimization-p120.avif
+- moduleId: design/production/verification
+  id: production-verification-rig-acceptance
+  version: 1.0.0
+  title: Verification — Rig Acceptance
+  subject:
+    namespace: jungle-rascal.production
+    id: verification
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: rig-acceptance
+  document: verification/production-verification-rig-acceptance/1.0.0/storyboard.yaml
+  cover: media/rig-p105.avif
+- moduleId: design/production/verification
+  id: production-verification-system-acceptance
+  version: 1.0.0
+  title: Verification — Verification | Functional, service and performance acceptance
+  subject:
+    namespace: jungle-rascal.production
+    id: verification
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: system-acceptance
+  document: verification/production-verification-system-acceptance/1.0.0/storyboard.yaml
+  cover: media/architecture-p036.avif
+- moduleId: design/production/verification
+  id: production-verification-unreal-acceptance
+  version: 1.0.0
+  title: Verification — Unreal Acceptance
+  subject:
+    namespace: jungle-rascal.production
+    id: verification
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: unreal-acceptance
+  document: unreal-integration/verification/production-verification-unreal-acceptance/1.0.0/storyboard.yaml
+  cover: media/integration-p128.avif
+- moduleId: design/props/banana-pile
+  id: props-banana-pile-attachment-clips
+  version: 1.0.0
+  title: Banana Pile — Banana bunch attachment animation
+  subject:
+    namespace: jungle-rascal.props
+    id: banana-pile
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: attachment-clips
+  document: animation/props/banana-pile/props-banana-pile-attachment-clips/1.0.0/storyboard.yaml
+  cover: media/animation-p125.avif
+- moduleId: design/props/banana-pile
+  id: props-banana-pile-optimization-and-import
+  version: 1.0.0
+  title: Banana Pile — Optimization And Import
+  subject:
+    namespace: jungle-rascal.props
+    id: banana-pile
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: optimization-and-import
+  document: optimization/props/banana-pile/props-banana-pile-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p099.avif
+- moduleId: design/props/honey-stash
+  id: props-honey-stash-attachment-clips
+  version: 1.0.0
+  title: Honey Stash — Honeycomb attachment animation
+  subject:
+    namespace: jungle-rascal.props
+    id: honey-stash
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: attachment-clips
+  document: animation/props/honey-stash/props-honey-stash-attachment-clips/1.0.0/storyboard.yaml
+  cover: media/animation-p124.avif
+- moduleId: design/props/honey-stash
+  id: props-honey-stash-optimization-and-import
+  version: 1.0.0
+  title: Honey Stash — Optimization And Import
+  subject:
+    namespace: jungle-rascal.props
+    id: honey-stash
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: optimization-and-import
+  document: optimization/props/honey-stash/props-honey-stash-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p098.avif
+- moduleId: design/props/nest-and-egg
+  id: props-nest-and-egg-attachment-clips
+  version: 1.0.0
+  title: Nest And Egg — Egg attachment animation
+  subject:
+    namespace: jungle-rascal.props
+    id: nest-and-egg
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: attachment-clips
+  document: animation/props/nest-and-egg/props-nest-and-egg-attachment-clips/1.0.0/storyboard.yaml
+  cover: media/animation-p123.avif
+- moduleId: design/props/nest-and-egg
+  id: props-nest-and-egg-optimization-and-import
+  version: 1.0.0
+  title: Nest And Egg — Optimization And Import
+  subject:
+    namespace: jungle-rascal.props
+    id: nest-and-egg
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: optimization-and-import
+  document: optimization/props/nest-and-egg/props-nest-and-egg-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p097.avif
+- moduleId: design/track/canopy/ascent
+  id: track-canopy-ascent-optimization-and-import
+  version: 1.0.0
+  title: Ascent — Optimization And Import
+  subject:
+    namespace: jungle-rascal.track.canopy
+    id: ascent
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import
+  document: optimization/track/canopy/ascent/track-canopy-ascent-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p086.avif
+- moduleId: design/track/canopy/ascent
+  id: track-canopy-ascent-rig-integration
+  version: 1.0.0
+  title: Ascent — Automatic canopy ascent
+  subject:
+    namespace: jungle-rascal.track.canopy
+    id: ascent
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: rig-integration
+  document: rigging/track/canopy/ascent/track-canopy-ascent-rig-integration/1.0.0/storyboard.yaml
+  cover: media/rig-p092.avif
+- moduleId: design/track/canopy/connectors/centre-to-left
+  id: track-canopy-connectors-centre-to-left-optimization-and-import
+  version: 1.0.0
+  title: Canopy Connector Centre To Left — Optimization And Import
+  subject:
+    namespace: jungle-rascal.track.canopy.connectors
+    id: centre-to-left
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import
+  document: >-
+    optimization/track/canopy/connectors/centre-to-left/track-canopy-connectors-centre-to-left-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p089.avif
+- moduleId: design/track/canopy/connectors/centre-to-right
+  id: track-canopy-connectors-centre-to-right-optimization-and-import
+  version: 1.0.0
+  title: Canopy Connector Centre To Right — Optimization And Import
+  subject:
+    namespace: jungle-rascal.track.canopy.connectors
+    id: centre-to-right
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import
+  document: >-
+    optimization/track/canopy/connectors/centre-to-right/track-canopy-connectors-centre-to-right-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p090.avif
+- moduleId: design/track/canopy/connectors/left-to-centre
+  id: track-canopy-connectors-left-to-centre-optimization-and-import
+  version: 1.0.0
+  title: Canopy Connector Left To Centre — Optimization And Import
+  subject:
+    namespace: jungle-rascal.track.canopy.connectors
+    id: left-to-centre
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import
+  document: >-
+    optimization/track/canopy/connectors/left-to-centre/track-canopy-connectors-left-to-centre-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p088.avif
+- moduleId: design/track/canopy/connectors/right-to-centre
+  id: track-canopy-connectors-right-to-centre-optimization-and-import
+  version: 1.0.0
+  title: Canopy Connector Right To Centre — Optimization And Import
+  subject:
+    namespace: jungle-rascal.track.canopy.connectors
+    id: right-to-centre
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import
+  document: >-
+    optimization/track/canopy/connectors/right-to-centre/track-canopy-connectors-right-to-centre-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p091.avif
+- moduleId: design/track/canopy/connectors
+  id: track-canopy-connectors-directional-rig-integration
+  version: 1.0.0
+  title: Canopy Connectors — Canopy lateral connections
+  subject:
+    namespace: jungle-rascal.track.canopy
+    id: connectors
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: directional-rig-integration
+  document: rigging/track/canopy/connectors/track-canopy-connectors-directional-rig-integration/1.0.0/storyboard.yaml
+  cover: media/rig-p094.avif
+- moduleId: design/track/canopy/descent
+  id: track-canopy-descent-optimization-and-import
+  version: 1.0.0
+  title: Descent — Optimization And Import
+  subject:
+    namespace: jungle-rascal.track.canopy
+    id: descent
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import
+  document: optimization/track/canopy/descent/track-canopy-descent-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p093.avif
+- moduleId: design/track/canopy/descent
+  id: track-canopy-descent-rig-integration
+  version: 1.0.0
+  title: Descent — Automatic canopy descent
+  subject:
+    namespace: jungle-rascal.track.canopy
+    id: descent
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: rig-integration
+  document: rigging/track/canopy/descent/track-canopy-descent-rig-integration/1.0.0/storyboard.yaml
+  cover: media/rig-p095.avif
+- moduleId: design/track/canopy/ground-underpass
+  id: track-canopy-ground-underpass-optimization-and-import
+  version: 1.0.0
+  title: Ground Underpass — Optimization And Import
+  subject:
+    namespace: jungle-rascal.track.canopy
+    id: ground-underpass
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import
+  document: optimization/track/canopy/ground-underpass/track-canopy-ground-underpass-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p094.avif
+- moduleId: design/track/canopy/ground-underpass
+  id: track-canopy-ground-underpass-rig-integration
+  version: 1.0.0
+  title: Ground Underpass — Ground pursuit beneath canopy
+  subject:
+    namespace: jungle-rascal.track.canopy
+    id: ground-underpass
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: rig-integration
+  document: rigging/track/canopy/ground-underpass/track-canopy-ground-underpass-rig-integration/1.0.0/storyboard.yaml
+  cover: media/rig-p096.avif
+- moduleId: design/track/canopy/vine-network
+  id: track-canopy-vine-network-continuous-canopy
+  version: 1.0.0
+  title: Vine Network — Continuous Canopy
+  subject:
+    namespace: jungle-rascal.track.canopy
+    id: vine-network
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: continuous-canopy
+  document: gameplay/track/canopy/vine-network/track-canopy-vine-network-continuous-canopy/1.0.0/storyboard.yaml
+  cover: media/concept-p013.avif
+- moduleId: design/track/canopy/vine-network
+  id: track-canopy-vine-network-optimization-and-import
+  version: 1.0.0
+  title: Vine Network — Optimization And Import
+  subject:
+    namespace: jungle-rascal.track.canopy
+    id: vine-network
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import
+  document: optimization/track/canopy/vine-network/track-canopy-vine-network-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p049.avif
+- moduleId: design/track/canopy/vine-network
+  id: track-canopy-vine-network-rig-integration
+  version: 1.0.0
+  title: Vine Network — Overhead canopy traversal
+  subject:
+    namespace: jungle-rascal.track.canopy
+    id: vine-network
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: rig-integration
+  document: rigging/track/canopy/vine-network/track-canopy-vine-network-rig-integration/1.0.0/storyboard.yaml
+  cover: media/rig-p093.avif
+- moduleId: design/track/endless-assembly
+  id: track-endless-assembly-animation-continuity
+  version: 1.0.0
+  title: Endless Assembly — Endless track animation continuity
+  subject:
+    namespace: jungle-rascal.track
+    id: endless-assembly
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: animation-continuity
+  document: animation/track/endless-assembly/track-endless-assembly-animation-continuity/1.0.0/storyboard.yaml
+  cover: media/animation-p138.avif
+- moduleId: design/track/endless-assembly
+  id: track-endless-assembly-optimization-and-import
+  version: 1.0.0
+  title: Endless Assembly — Optimization And Import
+  subject:
+    namespace: jungle-rascal.track
+    id: endless-assembly
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import
+  document: optimization/track/endless-assembly/track-endless-assembly-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p096.avif
+- moduleId: design/track/ground/connectors/centre-to-left
+  id: track-ground-connectors-centre-to-left-optimization-and-import
+  version: 1.0.0
+  title: Ground Connector Centre To Left — Optimization And Import
+  subject:
+    namespace: jungle-rascal.track.ground.connectors
+    id: centre-to-left
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import
+  document: >-
+    optimization/track/ground/connectors/centre-to-left/track-ground-connectors-centre-to-left-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p076.avif
+- moduleId: design/track/ground/connectors/centre-to-right
+  id: track-ground-connectors-centre-to-right-optimization-and-import
+  version: 1.0.0
+  title: Ground Connector Centre To Right — Optimization And Import
+  subject:
+    namespace: jungle-rascal.track.ground.connectors
+    id: centre-to-right
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import
+  document: >-
+    optimization/track/ground/connectors/centre-to-right/track-ground-connectors-centre-to-right-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p077.avif
+- moduleId: design/track/ground/connectors/left-to-centre
+  id: track-ground-connectors-left-to-centre-optimization-and-import
+  version: 1.0.0
+  title: Ground Connector Left To Centre — Optimization And Import
+  subject:
+    namespace: jungle-rascal.track.ground.connectors
+    id: left-to-centre
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import
+  document: >-
+    optimization/track/ground/connectors/left-to-centre/track-ground-connectors-left-to-centre-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p075.avif
+- moduleId: design/track/ground/connectors/right-to-centre
+  id: track-ground-connectors-right-to-centre-optimization-and-import
+  version: 1.0.0
+  title: Ground Connector Right To Centre — Optimization And Import
+  subject:
+    namespace: jungle-rascal.track.ground.connectors
+    id: right-to-centre
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import
+  document: >-
+    optimization/track/ground/connectors/right-to-centre/track-ground-connectors-right-to-centre-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p078.avif
+- moduleId: design/track/ground/curves-and-staggered-paths
+  id: track-ground-curves-and-staggered-paths-optimization-and-import
+  version: 1.0.0
+  title: Curves And Staggered Paths — Optimization And Import
+  subject:
+    namespace: jungle-rascal.track.ground
+    id: curves-and-staggered-paths
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import
+  document: >-
+    optimization/track/ground/curves-and-staggered-paths/track-ground-curves-and-staggered-paths-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p072.avif
+- moduleId: design/track/ground/forward
+  id: track-ground-forward-optimization-and-import
+  version: 1.0.0
+  title: Forward — Optimization And Import
+  subject:
+    namespace: jungle-rascal.track.ground
+    id: forward
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import
+  document: optimization/track/ground/forward/track-ground-forward-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p071.avif
+- moduleId: design/track/ground/forward
+  id: track-ground-forward-route-readability
+  version: 1.0.0
+  title: Forward — Three Natural Paths Through the Forest
+  subject:
+    namespace: jungle-rascal.track.ground
+    id: forward
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: route-readability
+  document: gameplay/track/ground/forward/track-ground-forward-route-readability/1.0.0/storyboard.yaml
+  cover: media/concept-p005.avif
+- moduleId: design/track/obstacle-sections
+  id: track-obstacle-sections-optimization-and-import
+  version: 1.0.0
+  title: Obstacle Sections — Optimization And Import · Part 1
+  subject:
+    namespace: jungle-rascal.track
+    id: obstacle-sections
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import
+  document: optimization/track/obstacle-sections/track-obstacle-sections-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p079.avif
+- moduleId: design/track/obstacle-sections
+  id: track-obstacle-sections-optimization-and-import-02
+  version: 1.0.0
+  title: Obstacle Sections — Optimization And Import · Part 2
+  subject:
+    namespace: jungle-rascal.track
+    id: obstacle-sections
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import/part-2
+  document: optimization/track/obstacle-sections/track-obstacle-sections-optimization-and-import-02/1.0.0/storyboard.yaml
+  cover: media/optimization-p085.avif
+- moduleId: design/track/obstacle-sections
+  id: track-obstacle-sections-optimization-and-import-03
+  version: 1.0.0
+  title: Obstacle Sections — Optimization And Import · Part 3
+  subject:
+    namespace: jungle-rascal.track
+    id: obstacle-sections
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import/part-3
+  document: optimization/track/obstacle-sections/track-obstacle-sections-optimization-and-import-03/1.0.0/storyboard.yaml
+  cover: media/integration-p088.avif
+- moduleId: design/track/obstacle-sections
+  id: track-obstacle-sections-rig-and-clearance
+  version: 1.0.0
+  title: Obstacle Sections — Obstacle clearance controls
+  subject:
+    namespace: jungle-rascal.track
+    id: obstacle-sections
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: rig-and-clearance
+  document: rigging/track/obstacle-sections/track-obstacle-sections-rig-and-clearance/1.0.0/storyboard.yaml
+  cover: media/rig-p091.avif
+- moduleId: design/track/obstacle-sections
+  id: track-obstacle-sections-tree-hazards
+  version: 1.0.0
+  title: Obstacle Sections — Trees, Trunks, and Branches
+  subject:
+    namespace: jungle-rascal.track
+    id: obstacle-sections
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: tree-hazards
+  document: gameplay/track/obstacle-sections/track-obstacle-sections-tree-hazards/1.0.0/storyboard.yaml
+  cover: media/concept-p009.avif
+- moduleId: design/track/placement-anchors
+  id: track-placement-anchors-optimization-and-import
+  version: 1.0.0
+  title: Placement Anchors — Optimization And Import
+  subject:
+    namespace: jungle-rascal.track
+    id: placement-anchors
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import
+  document: optimization/track/placement-anchors/track-placement-anchors-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p095.avif
+- moduleId: design/track/seam-contract
+  id: track-seam-contract-ground-rig-integration
+  version: 1.0.0
+  title: Seam Contract — Ground movement rig integration
+  subject:
+    namespace: jungle-rascal.track
+    id: seam-contract
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: ground-rig-integration
+  document: rigging/track/seam-contract/track-seam-contract-ground-rig-integration/1.0.0/storyboard.yaml
+  cover: media/rig-p090.avif
+- moduleId: design/track/seam-contract
+  id: track-seam-contract-optimization-and-import
+  version: 1.0.0
+  title: Seam Contract — Optimization And Import
+  subject:
+    namespace: jungle-rascal.track
+    id: seam-contract
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import
+  document: optimization/track/seam-contract/track-seam-contract-optimization-and-import/1.0.0/storyboard.yaml
+  cover: media/optimization-p069.avif

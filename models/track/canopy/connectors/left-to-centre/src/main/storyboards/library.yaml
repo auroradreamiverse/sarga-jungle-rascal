@@ -1,0 +1,29 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Track / Canopy / Connectors / Left To Centre
+modules:
+- id: design
+  title: Design
+- id: design/track
+  title: Track
+- id: design/track/canopy
+  title: Canopy
+- id: design/track/canopy/connectors
+  title: Canopy Connectors
+- id: design/track/canopy/connectors/left-to-centre
+  title: Canopy Connector Left To Centre
+boards:
+- moduleId: design/track/canopy/connectors/left-to-centre
+  id: track-canopy-connectors-left-to-centre-geometry-and-seams
+  version: 1.0.0
+  title: Canopy Connector Left To Centre — Geometry And Seams
+  subject:
+    namespace: jungle-rascal.track.canopy.connectors
+    id: left-to-centre
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: geometry-and-seams
+  document: track-canopy-connectors-left-to-centre-geometry-and-seams/1.0.0/storyboard.yaml
+  cover: media/asset-p022.avif

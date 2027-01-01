@@ -1,0 +1,73 @@
+{
+  "sourceDependencies": {
+    "models/characters/hero/assembly/src/main/sarga/artwork/junglerascal/hero/assembly/HeroAssembly.sarga": [
+      "models/characters/hero/body/src/main/sarga/artwork/junglerascal/hero/body/HeroBody.sarga",
+      "models/characters/hero/head-and-hair/src/main/sarga/artwork/junglerascal/hero/head/HeroHead.sarga",
+      "models/characters/hero/clothing/src/main/sarga/artwork/junglerascal/hero/clothing/HeroClothing.sarga",
+      "models/characters/hero/accessories/src/main/sarga/artwork/junglerascal/hero/accessories/HeroAccessories.sarga"
+    ],
+    "models/characters/hero/body/src/main/sarga/artwork/junglerascal/hero/body/HeroBody.sarga": [
+      "models/characters/hero/body/src/main/sarga/artwork/junglerascal/hero/body/HeroAnatomy.sarga",
+      "models/characters/hero/body/src/main/sarga/artwork/junglerascal/hero/body/HeroTopology.sarga"
+    ],
+    "models/characters/hero/head-and-hair/src/main/sarga/artwork/junglerascal/hero/head/HeroHead.sarga": [
+      "models/characters/hero/head-and-hair/src/main/sarga/artwork/junglerascal/hero/head/HeadFeatures.sarga",
+      "models/characters/hero/head-and-hair/src/main/sarga/artwork/junglerascal/hero/head/HeadSurface.sarga",
+      "models/characters/hero/head-and-hair/src/main/sarga/artwork/junglerascal/hero/head/HeroFace.sarga",
+      "models/characters/hero/head-and-hair/src/main/sarga/artwork/junglerascal/hero/head/HeroHair.sarga"
+    ],
+    "models/characters/hero/clothing/src/main/sarga/artwork/junglerascal/hero/clothing/HeroClothing.sarga": [
+      "models/characters/hero/clothing/src/main/sarga/artwork/junglerascal/hero/clothing/ClothPattern.sarga",
+      "models/characters/hero/clothing/src/main/sarga/artwork/junglerascal/hero/clothing/HeroSash.sarga",
+      "models/characters/hero/clothing/src/main/sarga/artwork/junglerascal/hero/clothing/HeroShorts.sarga",
+      "models/characters/hero/clothing/src/main/sarga/artwork/junglerascal/hero/clothing/WaistFit.sarga"
+    ],
+    "models/characters/hero/accessories/src/main/sarga/artwork/junglerascal/hero/accessories/HeroAccessories.sarga": [
+      "models/characters/hero/accessories/src/main/sarga/artwork/junglerascal/hero/accessories/LeatherMesh.sarga",
+      "models/characters/hero/accessories/src/main/sarga/artwork/junglerascal/hero/accessories/Satchel.sarga",
+      "models/characters/hero/accessories/src/main/sarga/artwork/junglerascal/hero/accessories/ShoulderStrap.sarga"
+    ],
+    "models/characters/animals/cheetah/src/main/sarga/artwork/junglerascal/animals/cheetah/Cheetah.sarga": [
+      "models/characters/animals/cheetah/src/main/sarga/artwork/junglerascal/animals/cheetah/CheetahCoat.sarga",
+      "models/characters/animals/cheetah/src/main/sarga/artwork/junglerascal/animals/cheetah/CheetahDetails.sarga",
+      "models/characters/animals/src/main/sarga/artwork/junglerascal/animals/geometry/AnimalMesh.sarga",
+      "models/characters/animals/src/main/sarga/artwork/junglerascal/animals/geometry/LimbLoft.sarga"
+    ],
+    "models/characters/animals/bear/src/main/sarga/artwork/junglerascal/animals/bear/Bear.sarga": [
+      "models/characters/animals/bear/src/main/sarga/artwork/junglerascal/animals/bear/BearAnatomy.sarga",
+      "models/characters/animals/bear/src/main/sarga/artwork/junglerascal/animals/bear/BearDetails.sarga",
+      "models/characters/animals/src/main/sarga/artwork/junglerascal/animals/geometry/AnimalMesh.sarga",
+      "models/characters/animals/src/main/sarga/artwork/junglerascal/animals/geometry/LimbLoft.sarga"
+    ],
+    "models/characters/animals/python/src/main/sarga/artwork/junglerascal/animals/python/Python.sarga": [
+      "models/characters/animals/python/src/main/sarga/artwork/junglerascal/animals/python/PythonBody.sarga",
+      "models/characters/animals/python/src/main/sarga/artwork/junglerascal/animals/python/PythonFace.sarga",
+      "models/characters/animals/src/main/sarga/artwork/junglerascal/animals/geometry/AnimalMesh.sarga"
+    ],
+    "models/characters/animals/gorilla/src/main/sarga/artwork/junglerascal/animals/gorilla/Gorilla.sarga": [
+      "models/characters/animals/gorilla/src/main/sarga/artwork/junglerascal/animals/gorilla/GorillaAnatomy.sarga",
+      "models/characters/animals/gorilla/src/main/sarga/artwork/junglerascal/animals/gorilla/GorillaExtremities.sarga",
+      "models/characters/animals/gorilla/src/main/sarga/artwork/junglerascal/animals/gorilla/GorillaFace.sarga",
+      "models/characters/animals/src/main/sarga/artwork/junglerascal/animals/geometry/AnimalMesh.sarga"
+    ],
+    "models/characters/animals/elephant/src/main/sarga/artwork/junglerascal/animals/elephant/Elephant.sarga": [
+      "models/characters/animals/elephant/src/main/sarga/artwork/junglerascal/animals/elephant/ElephantAnatomy.sarga",
+      "models/characters/animals/elephant/src/main/sarga/artwork/junglerascal/animals/elephant/ElephantDetails.sarga",
+      "models/characters/animals/elephant/src/main/sarga/artwork/junglerascal/animals/elephant/ElephantFace.sarga",
+      "models/characters/animals/src/main/sarga/artwork/junglerascal/animals/geometry/AnimalMesh.sarga",
+      "models/characters/animals/src/main/sarga/artwork/junglerascal/animals/geometry/LimbLoft.sarga"
+    ],
+    "models/characters/animals/deer/src/main/sarga/artwork/junglerascal/animals/deer/Deer.sarga": [
+      "models/characters/animals/deer/src/main/sarga/artwork/junglerascal/animals/deer/DeerAnatomy.sarga",
+      "models/characters/animals/deer/src/main/sarga/artwork/junglerascal/animals/deer/DeerAntlers.sarga",
+      "models/characters/animals/deer/src/main/sarga/artwork/junglerascal/animals/deer/DeerDetails.sarga",
+      "models/characters/animals/src/main/sarga/artwork/junglerascal/animals/geometry/AnimalMesh.sarga",
+      "models/characters/animals/src/main/sarga/artwork/junglerascal/animals/geometry/LimbLoft.sarga"
+    ],
+    "models/characters/animals/rabbit/src/main/sarga/artwork/junglerascal/animals/rabbit/Rabbit.sarga": [
+      "models/characters/animals/rabbit/src/main/sarga/artwork/junglerascal/animals/rabbit/RabbitAnatomy.sarga",
+      "models/characters/animals/rabbit/src/main/sarga/artwork/junglerascal/animals/rabbit/RabbitFace.sarga",
+      "models/characters/animals/src/main/sarga/artwork/junglerascal/animals/geometry/AnimalMesh.sarga"
+    ]
+  }
+}

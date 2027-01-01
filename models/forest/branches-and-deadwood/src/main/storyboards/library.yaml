@@ -1,0 +1,25 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Forest / Branches And Deadwood
+modules:
+- id: design
+  title: Design
+- id: design/environment
+  title: Environment
+- id: design/environment/branches-and-deadwood
+  title: Branches And Deadwood
+boards:
+- moduleId: design/environment/branches-and-deadwood
+  id: environment-branches-and-deadwood-geometry
+  version: 1.0.0
+  title: Branches And Deadwood — Geometry
+  subject:
+    namespace: jungle-rascal.environment
+    id: branches-and-deadwood
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: geometry
+  document: environment-branches-and-deadwood-geometry/1.0.0/storyboard.yaml
+  cover: media/asset-p048.avif

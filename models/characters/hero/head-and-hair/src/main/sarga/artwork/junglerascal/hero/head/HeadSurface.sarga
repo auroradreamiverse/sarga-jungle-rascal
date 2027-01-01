@@ -1,0 +1,201 @@
+package artwork.junglerascal.hero.head
+
+import aurora.dreamiverse.sarga.contracts.core.buffers.model.LargeSequence
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.authoring.meshData
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.AttributeDomain
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.AttributeValues
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.Edge
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.Face
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.FaceShade
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.TypedAttribute
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.UV2
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.UVMap
+import aurora.dreamiverse.sarga.libraries.contracts.blender.NativeId
+import aurora.dreamiverse.sarga.libraries.contracts.blender.NativeName
+import aurora.dreamiverse.sarga.libraries.foundation.buffers.operation.OwnedBufferStore
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.CoordinateSpaceId
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Point3
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+import kotlin.math.PI
+import kotlin.math.abs
+import kotlin.math.cos
+import kotlin.math.sin
+import kotlin.math.sqrt
+
+internal val headSpace = CoordinateSpaceId("jungle-rascal-metric")
+internal const val circle = 2.0 * PI
+
+internal data class HeadIsland(val u: Double = .015, val v: Double = .015,
+    val width: Double = .970, val height: Double = .970) {
+    fun point(s: Double, t: Double) = UV2(u + width * s, v + height * t)
+}
+
+internal class HeadSurface {
+    private data class Polygon(val vertices: List<Int>, val uv: List<UV2>, val slot: Int, val zone: Int)
+    private data class Use(val face: Int, val rising: Boolean)
+    private val coordinates = mutableListOf<Vec3>()
+    private val faces = mutableListOf<Polygon>()
+    private val landmarks = mutableMapOf<Int, Int>()
+
+    fun add(position: Vec3): Int = coordinates.size.also { coordinates.add(position) }
+    fun position(index: Int): Vec3 = coordinates[index]
+
+    fun mark(loop: List<Int>, landmark: Int) = loop.forEach { landmarks[it] = landmark }
+
+    fun loft(a: List<Int>, b: List<Int>, island: HeadIsland, v0: Double, v1: Double, zone: Int,
+        slot: (Int) -> Int = { 0 }, omit: (Int) -> Boolean = { false }) {
+        require(a.size == b.size)
+        val count = a.size
+        for (i in a.indices) {
+            if (omit(i)) continue
+            val next = (i + 1) % count
+            val u0 = i.toDouble() / count
+            val u1 = (i + 1.0) / count
+            faces.add(Polygon(listOf(a[i], a[next], b[next], b[i]), listOf(
+                island.point(u0, v0), island.point(u1, v0), island.point(u1, v1), island.point(u0, v1),
+            ), slot(i), zone))
+        }
+    }
+
+    fun cap(loop: List<Int>, point: Vec3, island: HeadIsland, base: Double, end: Double, zone: Int, slot: Int = 0) {
+        val pole = add(point)
+        loop.indices.forEach { index ->
+            val start = index.toDouble() / loop.size
+            val finish = (index + 1.0) / loop.size
+            faces.add(Polygon(listOf(loop[index], loop[(index + 1) % loop.size], pole),
+                listOf(island.point(start, base), island.point(finish, base),
+                    island.point((start + finish) * .5, end)), slot, zone))
+        }
+    }
+
+    fun gridBoundary(rows: List<List<Int>>, firstRow: Int, lastRow: Int,
+        firstColumn: Int, lastColumn: Int): List<Int> {
+        fun vertex(row: Int, col: Int) = rows[row][Math.floorMod(col, rows[row].size)]
+        return (firstColumn..lastColumn).map { vertex(firstRow, it) } +
+            (firstRow + 1..lastRow).map { vertex(it, lastColumn) } +
+            (lastColumn - 1 downTo firstColumn).map { vertex(lastRow, it) } +
+            (lastRow - 1 downTo firstRow + 1).map { vertex(it, firstColumn) }
+    }
+
+    /** Put matching rectangular and anatomical rim samples in the same cyclic order. */
+    fun fitRim(boundary: List<Int>, radiusX: Double, radiusZ: Double, midpoint: Vec3): List<Int> {
+        val ring = boundary.map { vertex ->
+            val point = position(vertex)
+            unit(Vec3((point.x - midpoint.x) / radiusX, 0.0, (point.z - midpoint.z) / radiusZ))
+        }
+        fun candidate(start: Int, direction: Int): List<Int> =
+            List(boundary.size) { Math.floorMod(start + direction * it, boundary.size) }
+        val mapped = boundary.indices.flatMap { start -> listOf(candidate(start, -1), candidate(start, 1)) }
+            .maxBy { order ->
+                order.indices.sumOf { i ->
+                    val theta = circle * i / order.size
+                    ring[order[i]].dot(Vec3(cos(theta), 0.0, sin(theta)))
+                }
+            }
+        return mapped.map { boundary[it] }
+    }
+
+    /** Front projection of the fitted skin and lips for the separate brow and moustache parts. */
+    fun frontY(x: Double, z: Double): Double? {
+        var result: Double? = null
+        for (face in faces) {
+            val a = position(face.vertices.first())
+            for (i in 1 until face.vertices.lastIndex) {
+                val b = position(face.vertices[i])
+                val c = position(face.vertices[i + 1])
+                if (x < minOf(a.x, b.x, c.x) || x > maxOf(a.x, b.x, c.x) ||
+                    z < minOf(a.z, b.z, c.z) || z > maxOf(a.z, b.z, c.z)) continue
+                val denominator = (b.z - c.z) * (a.x - c.x) + (c.x - b.x) * (a.z - c.z)
+                if (abs(denominator) < 1e-12) continue
+                val u = ((b.z - c.z) * (x - c.x) + (c.x - b.x) * (z - c.z)) / denominator
+                val v = ((c.z - a.z) * (x - c.x) + (a.x - c.x) * (z - c.z)) / denominator
+                val w = 1.0 - u - v
+                if (u < -1e-6 || v < -1e-6 || w < -1e-6) continue
+                val y = a.y * u + b.y * v + c.y * w
+                result = maxOf(result ?: y, y)
+            }
+        }
+        return result
+    }
+
+    fun capture(store: OwnedBufferStore, withZones: Boolean = false) = meshData(store, headSpace) {
+        val edges = linkedMapOf<Pair<Int, Int>, MutableList<Use>>()
+        faces.forEachIndexed { index, face ->
+            for (i in face.vertices.indices) {
+                val a = face.vertices[i]
+                val b = face.vertices[(i + 1) % face.vertices.size]
+                val key = minOf(a, b) to maxOf(a, b)
+                edges.getOrPut(key, ::mutableListOf).add(Use(index, a < b))
+            }
+        }
+        val neighbors = List(faces.size) { mutableListOf<Pair<Int, Boolean>>() }
+        edges.forEach { (edge, uses) ->
+            require(uses.size == 2) { "Head asset edge $edge has ${uses.size} incident polygons." }
+            val (a, b) = uses
+            val flip = a.rising == b.rising
+            neighbors[a.face].add(b.face to flip)
+            neighbors[b.face].add(a.face to flip)
+        }
+        val orientation = arrayOfNulls<Boolean>(faces.size)
+        for (start in faces.indices) {
+            if (orientation[start] != null) continue
+            val component = mutableListOf<Int>()
+            val queue = ArrayDeque<Int>()
+            orientation[start] = false
+            queue.addLast(start)
+            while (queue.isNotEmpty()) {
+                val face = queue.removeFirst()
+                component.add(face)
+                for ((neighbor, flip) in neighbors[face]) {
+                    val reverse = requireNotNull(orientation[face]) xor flip
+                    if (orientation[neighbor] == null) {
+                        orientation[neighbor] = reverse
+                        queue.addLast(neighbor)
+                    }
+                    require(orientation[neighbor] == reverse)
+                }
+            }
+            val volume = component.sumOf { index ->
+                val loop = faces[index].vertices
+                val first = position(loop.first())
+                val signed = (1 until loop.lastIndex).sumOf { i ->
+                    first.dot(position(loop[i]).cross(position(loop[i + 1])))
+                }
+                if (orientation[index] == true) -signed else signed
+            }
+            if (volume < 0.0) component.forEach { orientation[it] = orientation[it] != true }
+        }
+        val used = edges.keys.flatMap { listOf(it.first, it.second) }.toSortedSet().toList()
+        val remap = used.withIndex().associate { it.value to it.index }
+        val links = edges.keys.map { (a, b) -> Edge(remap.getValue(a), remap.getValue(b)) }
+        val uvs = faces.flatMapIndexed { index, face ->
+            if (orientation[index] == true) face.uv.reversed() else face.uv
+        }
+        vertices(used.size.toLong()) { i ->
+            val vertex = position(used[i.toInt()])
+            Point3.meters(headSpace, vertex.x, vertex.y, vertex.z)
+        }
+        edges(links.size.toLong()) { links[it.toInt()] }
+        faces(faces.size.toLong(), uvs.size.toLong()) { i ->
+            val face = faces[i.toInt()]
+            val loop = if (orientation[i.toInt()] == true) face.vertices.reversed() else face.vertices
+            Face(loop.map(remap::getValue), face.slot, FaceShade.Smooth)
+        }
+        uvMaps(1) { UVMap(NativeId("uv0"), LargeSequence.inline(uvs), NativeName("UV0")) }
+        if (withZones) {
+            val zone = NativeName("face_landmark_zone")
+            val rim = NativeName("face_landmark_rim")
+            val typed = listOf(
+                TypedAttribute(zone, AttributeDomain.FACE,
+                    AttributeValues.Ints(LargeSequence.inline(faces.map(Polygon::zone))), zone),
+                TypedAttribute(rim, AttributeDomain.POINT,
+                    AttributeValues.Ints(LargeSequence.inline(used.map { landmarks[it] ?: 0 })), rim),
+            )
+            attributes(typed.size.toLong()) { typed[it.toInt()] }
+        }
+    }
+}
+
+internal fun unit(vector: Vec3) = vector * (1.0 / sqrt(vector.dot(vector)))
+internal fun lerp(a: Double, b: Double, t: Double) = a + (b - a) * t
+internal fun absolutePower(value: Double, power: Double) = Math.pow(abs(value), power)

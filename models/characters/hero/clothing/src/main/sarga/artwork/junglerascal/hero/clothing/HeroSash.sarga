@@ -1,0 +1,121 @@
+package artwork.junglerascal.hero.clothing
+
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+import kotlin.math.PI
+import kotlin.math.cos
+import kotlin.math.sin
+import kotlin.math.sqrt
+
+internal val knotCenter = Vec3(-.245, .030, 1.030)
+internal const val tailWidth = .055
+internal const val wrapTop = 1.080
+internal const val wrapBottom = .990
+internal val sashKnotSize = Vec3(.090, .080, .070)
+
+internal class HeroSash(private val shorts: HeroShorts) {
+    fun wrap(): ClothPattern = ClothPattern().apply {
+        val sections = List(15) { row ->
+            val t = row / 14.0
+            List(64) { column ->
+                val angle = turn * column / 64
+                val wave = sin(2 * angle + .45) * sin(t * PI) * .0070
+                val z = lerp(wrapBottom, wrapTop, t) + wave
+                val hip = shorts.hipPoint(z, angle)
+                val outward = Vec3(cos(angle), sin(angle), 0.0)
+                val gather = .5 + .5 * cos(6 * PI * t + .75 * sin(angle * 2 + .65))
+                val thickness = .009 + gather * .003
+                vertex(hip + outward * (thickness - .0003), -outward, thickness)
+            }
+        }
+        sections.zipWithNext().forEachIndexed { index, (a, b) ->
+            join(a, b, PatternIsland(), index / 14.0, (index + 1.0) / 14.0, 1, 0)
+        }
+    }
+
+    fun knot(): ClothPattern = ClothPattern().apply {
+        ribbon(this, listOf(
+            Vec3(-.206,.017,1.016), Vec3(-.225,.026,1.037), Vec3(-.248,.064,1.047),
+            Vec3(-.272,.057,1.054), Vec3(-.284,.033,1.039), Vec3(-.272,.013,1.021), Vec3(-.244,.012,1.022),
+        ), .035, .006, null, PatternIsland(.018, .020, .301, .960), 2, null, roll = .95)
+        ribbon(this, listOf(
+            Vec3(-.214,.015,1.039), Vec3(-.234,.008,1.018), Vec3(-.267,-.001,1.008),
+            Vec3(-.280,.021,1.014), Vec3(-.267,.046,1.030), Vec3(-.243,.046,1.034), Vec3(-.228,.024,1.024),
+        ), .035, .006, null, PatternIsland(.341, .020, .300, .960), 3, null, roll = -.80)
+        ribbon(this, listOf(
+            Vec3(-.231,.005,1.021), Vec3(-.243,.013,1.045), Vec3(-.250,.039,1.048),
+            Vec3(-.257,.055,1.028), Vec3(-.259,.047,1.012), Vec3(-.255,.031,1.008),
+        ), .029, .008, null, PatternIsland(.668, .020, .300, .960), 4, null, roll = .45)
+        fitEnvelope(knotCenter, sashKnotSize)
+    }
+
+    fun shortTail() = tail(listOf(
+        Vec3(-.258,.037,1.020), Vec3(-.282,.067,.988), Vec3(-.300,.084,.945),
+        Vec3(-.326,.088,.899), Vec3(-.337,.081,.874),
+    ), .180, roll = .88)
+
+    fun longTail() = tail(listOf(
+        Vec3(-.251,.048,1.018), Vec3(-.268,.091,.981), Vec3(-.272,.121,.931),
+        Vec3(-.284,.140,.885), Vec3(-.310,.151,.830), Vec3(-.306,.167,.810),
+    ), .240, roll = -.55)
+
+    private fun tail(path: List<Vec3>, length: Double, roll: Double): ClothPattern = ClothPattern().apply {
+        ribbon(this, path, tailWidth, .0030, length, PatternIsland(), 5, 1, roll)
+    }
+
+    private fun ribbon(pattern: ClothPattern, guides: List<Vec3>, width: Double, thickness: Double,
+        length: Double?, island: PatternIsland, zone: Int, centreline: Int?, roll: Double) {
+        val samples = smoothPath(guides)
+        val fitted = if (length == null) samples else {
+            val start = samples.first()
+            val measure = samples.zipWithNext().sumOf { (a, b) -> distance(a, b) }
+            samples.map { start + (it - start) * (length / measure) }
+        }
+        val initial = unit(fitted[1] - fitted.first())
+        val base = if (kotlin.math.abs(initial.x) < .88) Vec3(1.0, 0.0, 0.0) else Vec3(0.0, 0.0, 1.0)
+        var a = unit(base - initial * initial.dot(base))
+        val sections = fitted.mapIndexed { i, point ->
+            val t = i.toDouble() / fitted.lastIndex
+            val tangent = unit(fitted[(i + 1).coerceAtMost(fitted.lastIndex)] - fitted[(i - 1).coerceAtLeast(0)])
+            a = unit(a - tangent * tangent.dot(a))
+            val b = unit(tangent.cross(a))
+            val rotation = roll * sin(t * PI * 1.3) + .21 * sin(t * 3 * PI)
+            val across = a * cos(rotation) + b * sin(rotation)
+            val normal = unit(tangent.cross(across))
+            val taper = if (t <= .90) 1.0 else lerp(1.0, .79, (t - .90) / .10)
+            val halfWidth = if (length != null || i == 0 || i == fitted.lastIndex) width * .5 else {
+                val ab = point - fitted[i - 1]
+                val bc = fitted[i + 1] - point
+                val ac = ab + bc
+                val cross = ab.cross(bc)
+                val bend = cross.dot(cross)
+                if (bend <= 1e-14) width * .5 else
+                    minOf(width * .5, .31 * sqrt(ab.dot(ab) * bc.dot(bc) * ac.dot(ac) / bend))
+            }
+            List(9) { col ->
+                val u = col / 8.0 - .5
+                val pleat = (sin(turn * u) * .0040 * sin(t * PI) + sin(turn * 2 * u) * .0014) *
+                    (halfWidth * 2.0 / width)
+                val position = point + across * (2.0 * halfWidth * taper * u) + normal * pleat
+                val marker = if (centreline != null && col == 4) i + centreline else 0
+                pattern.vertex(position, -normal, thickness, marker)
+            }
+        }
+        sections.zipWithNext().forEachIndexed { i, (a, b) ->
+            pattern.join(a, b, island, i.toDouble() / sections.lastIndex, (i + 1.0) / sections.lastIndex,
+                zone, 0, closed = false)
+        }
+    }
+
+    private fun smoothPath(points: List<Vec3>): List<Vec3> = points.flatMapIndexed { index, point ->
+        val before = points[(index - 1).coerceAtLeast(0)]
+        val after = points[(index + 1).coerceAtMost(points.lastIndex)]
+        val start = (before + point) * .5
+        val end = (after + point) * .5
+        val count = if (index == points.lastIndex) 11 else 10
+        List(count) { i ->
+            val t = i / 10.0
+            val s = 1.0 - t
+            start * (s * s) + point * (2 * s * t) + end * (t * t)
+        }
+    }
+}

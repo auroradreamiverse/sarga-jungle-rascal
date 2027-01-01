@@ -1,0 +1,25 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Forest / Trees And Roots
+modules:
+- id: design
+  title: Design
+- id: design/environment
+  title: Environment
+- id: design/environment/trees-and-roots
+  title: Trees And Roots
+boards:
+- moduleId: design/environment/trees-and-roots
+  id: environment-trees-and-roots-geometry
+  version: 1.0.0
+  title: Trees And Roots — Geometry · Part 1
+  subject:
+    namespace: jungle-rascal.environment
+    id: trees-and-roots
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: geometry
+  document: environment-trees-and-roots-geometry/1.0.0/storyboard.yaml
+  cover: media/asset-p045.avif

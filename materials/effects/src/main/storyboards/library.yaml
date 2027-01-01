@@ -1,0 +1,39 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Effects
+modules:
+- id: design
+  title: Design
+- id: design/effects
+  title: Effects
+- id: design/effects/ambient-motion
+  title: Ambient Motion
+- id: design/effects/pickups-and-jump
+  title: Pickups And Jump
+boards:
+- moduleId: design/effects/ambient-motion
+  id: effects-ambient-motion-materials
+  version: 1.0.0
+  title: Ambient Motion — Materials
+  subject:
+    namespace: jungle-rascal.effects
+    id: ambient-motion
+    version: 1.0.0
+  type: sarga.storyboard.visual-effects-design
+  aspect: materials
+  document: effects-ambient-motion-materials/1.0.0/storyboard.yaml
+  cover: media/material-p128.avif
+- moduleId: design/effects/pickups-and-jump
+  id: effects-pickups-and-jump-materials
+  version: 1.0.0
+  title: Pickups And Jump — Materials
+  subject:
+    namespace: jungle-rascal.effects
+    id: pickups-and-jump
+    version: 1.0.0
+  type: sarga.storyboard.visual-effects-design
+  aspect: materials
+  document: effects-pickups-and-jump-materials/1.0.0/storyboard.yaml
+  cover: media/material-p130.avif

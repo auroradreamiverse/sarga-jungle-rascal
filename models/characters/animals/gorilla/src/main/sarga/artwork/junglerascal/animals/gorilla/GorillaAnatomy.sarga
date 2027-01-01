@@ -1,0 +1,194 @@
+package artwork.junglerascal.animals.gorilla
+
+import artwork.junglerascal.animals.geometry.AnimalMesh
+import artwork.junglerascal.animals.geometry.Loop
+import artwork.junglerascal.animals.geometry.circle
+import artwork.junglerascal.animals.geometry.frame
+import artwork.junglerascal.animals.geometry.right
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+import kotlin.math.abs
+import kotlin.math.cos
+import kotlin.math.sin
+import kotlin.math.sqrt
+
+internal enum class Pose { Upright, Knuckle }
+
+internal const val nominalArmLength = .430
+internal val chestCenter = Vec3(0.0, -.024, 1.172)
+internal val pelvisCenter = Vec3(0.0, -.018, .775)
+
+internal fun headPivot(pose: Pose) =
+    if (pose == Pose.Upright) Vec3(0.0, .027, 1.350) else Vec3(0.0, .405, 1.120)
+
+internal data class Joints(val start: Vec3, val hinge: Vec3, val end: Vec3)
+
+internal fun armJoints(side: Int, pose: Pose): Joints {
+    val shoulderY = -.035
+    val upperLateral = .128
+    val elbowBack = sqrt(nominalArmLength * nominalArmLength - .400 * .400 - upperLateral * upperLateral)
+    return if (pose == Pose.Upright) Joints(
+        Vec3(side * .414, shoulderY, 1.360),
+        Vec3(side * (.414 + upperLateral), shoulderY - elbowBack, .960),
+        Vec3(side * .553, shoulderY - elbowBack + .023, .520),
+    ) else Joints(
+        Vec3(side * .356, .272, 1.035),
+        Vec3(side * .411, .459, .631),
+        Vec3(side * .435, .653, .218),
+    )
+}
+
+internal fun legJoints(side: Int, pose: Pose): Joints =
+    if (pose == Pose.Upright) Joints(
+        Vec3(side * .197, -.025, .750), Vec3(side * .213, .047, .400), Vec3(side * .226, -.055, .100),
+    ) else Joints(
+        Vec3(side * .246, -.410, .705), Vec3(side * .258, -.377, .405), Vec3(side * .265, -.645, .111),
+    )
+
+private data class TorsoRing(val z: Double, val y: Double, val width: Double, val depth: Double)
+
+private val torso = listOf(
+    TorsoRing(.596, -.040, .080, .099),
+    TorsoRing(.624, -.043, .162, .149),
+    TorsoRing(.667, -.036, .233, .181),
+    TorsoRing(.718, -.027, .268, .201),
+    TorsoRing(pelvisCenter.z, pelvisCenter.y, .285, .210),
+    TorsoRing(.831, -.019, .270, .200),
+    TorsoRing(.886, -.021, .264, .196),
+    TorsoRing(.941, -.021, .276, .201),
+    TorsoRing(.998, -.018, .300, .219),
+    TorsoRing(1.055, -.021, .325, .226),
+    TorsoRing(1.116, -.023, .350, .236),
+    TorsoRing(chestCenter.z, chestCenter.y, .360, .240),
+    TorsoRing(1.232, -.028, .380, .224),
+    TorsoRing(1.291, -.037, .420, .217),
+    TorsoRing(1.330, -.041, .414, .207),
+    TorsoRing(1.364, -.043, .374, .190),
+    TorsoRing(1.399, -.041, .265, .172),
+    TorsoRing(1.425, -.031, .128, .144),
+    TorsoRing(1.437, -.025, .103, .114),
+)
+
+internal fun torsoFrame(pose: Pose, q: Vec3): Vec3 {
+    if (pose == Pose.Upright) return q
+    val h = q.z - .596
+    val tilt = .72
+    return Vec3(q.x * .91, -.471 + h * sin(tilt) + q.y * cos(tilt),
+        .6758 + h * cos(tilt) - q.y * sin(tilt))
+}
+
+/** The exposed chest follows the same cage as the back and the shoulder shelf. */
+internal fun trunk(pose: Pose): AnimalMesh {
+    val mesh = AnimalMesh()
+    val coat = mesh.island()
+    val sections = torso.map { row ->
+        val center = torsoFrame(pose, Vec3(0.0, row.y, row.z))
+        Loop(center, torsoFrame(pose, Vec3(row.width, row.y, row.z)) - center,
+            torsoFrame(pose, Vec3(0.0, row.y + row.depth, row.z)) - center)
+    }
+    val rings = sections.mapIndexed { i, section ->
+        mesh.ring(section, 56) { angle, point ->
+            val front = sin(angle)
+            if (i !in 7..12 || i == 11 || front < .53) point
+            else {
+                val centreSeam = (1.0 - abs(cos(angle)) * 5.0).coerceAtLeast(0.0)
+                val depth = -.016 * centreSeam * front
+                point + (if (pose == Pose.Upright) Vec3(0.0, depth, 0.0)
+                    else Vec3(0.0, depth * cos(.72), -depth * sin(.72)))
+            }
+        }
+    }
+    fun strip(index: Int) = .08 + .84 * index / rings.lastIndex
+    mesh.cap(rings.first(), sections.first().center, coat, strip(0), 0.0, true, 1)
+    for (row in 0 until rings.lastIndex) {
+        mesh.bridge(rings[row], rings[row + 1], coat, strip(row), strip(row + 1), 1,
+            slot = { column ->
+                val latitude = sin(circle * (column + .5) / 56)
+                if (row in 6..14 && latitude > if (row in 9..12) .43 else .64) 1 else 0
+            })
+    }
+    mesh.cap(rings.last(), sections.last().center, coat, strip(rings.lastIndex), 1.0, false, 1)
+    return mesh
+}
+
+internal fun neck(pose: Pose): AnimalMesh {
+    val points = if (pose == Pose.Upright) listOf(
+        Vec3(0.0, -.054, 1.296), Vec3(0.0, -.043, 1.336), Vec3(0.0, -.033, 1.369),
+        Vec3(0.0, -.024, 1.394), Vec3(0.0, -.006, 1.422), Vec3(0.0, .020, 1.447),
+    ) else listOf(
+        Vec3(0.0, .028, 1.210), Vec3(0.0, .095, 1.235), Vec3(0.0, .163, 1.233),
+        Vec3(0.0, .231, 1.225), Vec3(0.0, .299, 1.214), Vec3(0.0, .359, 1.207),
+    )
+    val breadth = listOf(.185, .197, .173, .146, .117, .083)
+    val profile = listOf(.133, .143, .127, .107, .087, .055)
+    return AnimalMesh().apply {
+        loft(points.indices.map { index -> frame(points, index, breadth[index], profile[index]) }, 48)
+    }
+}
+
+private fun between(a: Vec3, b: Vec3, proportion: Double): Vec3 = a + (b - a) * proportion
+
+internal fun arm(pose: Pose, side: Int): AnimalMesh {
+    val joints = armJoints(side, pose)
+    val shoulder = joints.start
+    val elbow = joints.hinge
+    val wrist = joints.end
+    val span = side.toDouble()
+    val neutral = pose == Pose.Upright
+    val crest = shoulder + if (neutral) Vec3(-.125 * span, -.012, .012) else Vec3(-.115 * span, -.083, .105)
+    val points = listOf(
+        crest,
+        between(crest, shoulder, .55) + Vec3(-.019 * span, .003, if (neutral) -.008 else .008),
+        shoulder + Vec3(.000, .010, -.037),
+        between(shoulder, elbow, .27) + Vec3(.012 * span, .002, .000),
+        between(shoulder, elbow, .55) + Vec3(.011 * span, -.006, .000),
+        between(shoulder, elbow, .82) + Vec3(.008 * span, -.007, .001),
+        elbow,
+        between(elbow, wrist, .15) + Vec3(.010 * span, .000, .000),
+        between(elbow, wrist, .34) + Vec3(.012 * span, .012, .000),
+        between(elbow, wrist, .55) + Vec3(.015 * span, .012, .000),
+        between(elbow, wrist, .76) + Vec3(.008 * span, .008, .000),
+        between(elbow, wrist, .92),
+        wrist + if (neutral) Vec3(.000, .010, -.017) else Vec3(.000, .027, -.015),
+        wrist + if (neutral) Vec3(.000, .014, -.044) else Vec3(.000, .052, -.049),
+    )
+    val radii = listOf(.078, .132, .157, .139, .120, .109, .096, .103, .115, .105, .083, .065, .054, .036)
+    val thickness = listOf(.099, .151, .176, .160, .138, .119, .108, .125, .134, .120, .096, .081, .070, .033)
+    return AnimalMesh().apply {
+        loft(points.indices.map { frame(points, it, radii[it], thickness[it]) }, 44)
+        fitUpperWidth(if (neutral) .6340 else .5253, if (neutral) .420 else .340,
+            if (neutral) .530 else .237, if (neutral) .800 else .425)
+        if (neutral) reshape { point ->
+            val t = ((.150 - abs(point.z - 1.360)) / .115).coerceIn(0.0, 1.0)
+            val taper = t * t * (3.0 - 2.0 * t)
+            val outer = ((abs(point.x) - .275) / .205).coerceIn(0.0, 1.0)
+            Vec3(point.x - span * .048 * taper * outer, point.y, point.z)
+        }
+    }
+}
+
+internal fun leg(pose: Pose, side: Int): AnimalMesh {
+    val joints = legJoints(side, pose)
+    val hip = joints.start
+    val knee = joints.hinge
+    val ankle = joints.end
+    val points = listOf(
+        hip + Vec3(-.033 * side, -.024, .053),
+        hip + Vec3(.004 * side, -.012, -.018),
+        between(hip, knee, .26) + Vec3(.006 * side, .020, .000),
+        between(hip, knee, .48) + Vec3(.007 * side, .027, .000),
+        between(hip, knee, .72) + Vec3(.007 * side, .018, .000),
+        between(hip, knee, .87),
+        knee,
+        between(knee, ankle, .19) - Vec3(.000, .012, .000),
+        between(knee, ankle, .39) - Vec3(.000, .025, .000),
+        between(knee, ankle, .57) - Vec3(.000, .025, .000),
+        between(knee, ankle, .78) - Vec3(.000, .014, .000),
+        between(knee, ankle, .94),
+        ankle - Vec3(.000, .000, .027),
+    )
+    val radii = listOf(.100, .138, .142, .132, .113, .096, .087, .094, .098, .088, .074, .063, .056)
+    val depth = listOf(.121, .160, .160, .146, .131, .106, .094, .109, .111, .099, .085, .072, .065)
+    return AnimalMesh().apply {
+        loft(points.indices.map { frame(points, it, radii[it], depth[it]) }, 40)
+    }
+}

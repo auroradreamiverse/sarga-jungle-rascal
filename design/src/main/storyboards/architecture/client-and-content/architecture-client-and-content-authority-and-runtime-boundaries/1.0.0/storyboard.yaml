@@ -1,0 +1,286 @@
+---
+schemaVersion: 3
+metadata:
+  id: architecture-client-and-content-authority-and-runtime-boundaries
+  title: Client And Content — Authority And Runtime Boundaries
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.architecture
+    id: client-and-content
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: authority-and-runtime-boundaries
+  description: Jungle Rascal design reference for Client And Content — Authority And Runtime Boundaries.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Client And Content — Authority And Runtime Boundaries.
+  tags:
+  - jungle-rascal
+  - authority-and-runtime-boundaries
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1440
+      height: 971
+    aspect_ratio: 1440:971
+groups:
+- id: source-architecture-p001
+  title: System Overview | Overall system architecture
+  parent: null
+  description: System Architecture · page 1
+- id: source-architecture-p002
+  title: System Overview | Execution model and trust boundary
+  parent: null
+  description: System Architecture · page 2
+- id: source-architecture-p003
+  title: System Overview | Runtime module boundaries
+  parent: null
+  description: System Architecture · page 3
+- id: source-architecture-p004
+  title: System Overview | Versioned run context
+  parent: null
+  description: System Architecture · page 4
+panels:
+- id: architecture-p001
+  group: source-architecture-p001
+  image: media/architecture-p001.avif
+  caption: System Overview | Overall system architecture
+  notes:
+    action: System Architecture · page 1
+    caption: |2
+       JUNGLE
+       RASCAL
+                           Jungle Rascal
+                           System Architecture • Technical design proposal
+
+
+
+
+        System Overview | Overall system architecture
+
+      Recommended baseline: a complete single-player simulation on the device, with an independent online service plane.
+
+
+
+                        Distribution                                             Game client                                         Content delivery
+             Signed application + base content                     Runner simulation • presentation • save                  Signed manifest + compatible content
+
+
+
+                                  asynchronous HTTPS
+
+
+
+
+                        HTTPS API                                           Backend modules                                            Durable data
+        Version/config • optional identity • result sync            Release catalog • profile • run intake                SQL records • object storage • job outbox
+
+
+                                                              Independent online service plane (conditional)
+
+
+
+        Device owns the run                                                                   Server owns shared records
+        Input, paths, wildlife, collision, pickups and capture execute locally. No            Server validates requests and persists accepted data. Online features
+        network request is required per frame.                                                are conditional on product approval.
+
+
+
+
+       Architecture proposal • offline-first baseline; no dedicated game instance per run.
+
+
+      JUNGLE RASCAL / TECHNICAL DESIGN                                Proposed architecture • 23 December 2026                                                     01 / 37
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: architecture
+    page: 1
+    heading: System Overview | Overall system architecture
+    pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
+    renderedRgbSha256: 31761e2fc547f429508839bf68d8d61554e5b25438ff385341482ab2ab82d3da
+    mediaSha256: dd686f1e6f7536490a4113a2b1796b11661f98cc290a5aa72f9b1c0a1a3ff1d2
+    avifQuality: 60
+    pixelWidth: 1440
+    pixelHeight: 971
+- id: architecture-p002
+  group: source-architecture-p002
+  image: media/architecture-p002.avif
+  caption: System Overview | Execution model and trust boundary
+  notes:
+    action: System Architecture · page 2
+    caption: |2
+       JUNGLE
+       RASCAL
+                           Jungle Rascal
+                           System Architecture • Technical design proposal
+
+
+
+
+        System Overview | Execution model and trust boundary
+
+      Separate simulation authority for immediate play from authority over shared records. This is the main architectural decision.
+
+
+
+       Local execution (recommended)                                                          Always-online server simulation (alternative)
+        Latency          Input reaches the movement system immediately.                       Latency            Input and state traverse the network; prediction required.
+
+
+        Connectivity     An installed compatible game can run offline.                        Connectivity       Run requires a usable connection and server capacity.
+
+
+        Trust            Device results are claims, not verified evidence.                    Trust              Server determines gameplay outcomes.
+
+
+        Infrastructure   HTTP services only when shared data is enabled.                      Infrastructure     Realtime instances, session allocation and recovery.
+
+
+
+
+        Choose local for the first release                                                    If competitive features arrive
+        A single-player chase needs no synchronised opponents. A remote                       Design server-verified runs separately using a compact rules
+        server outage should not interrupt an active local run.                               simulation; choose realtime authority only if the feature actually
+                                                                                              requires it.
+
+
+
+       Decision pending confirmation: local runtime + asynchronous backend; public competition not yet a requirement.
+
+
+      JUNGLE RASCAL / TECHNICAL DESIGN                                Proposed architecture • 23 December 2026                                                          02 / 37
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: architecture
+    page: 2
+    heading: System Overview | Execution model and trust boundary
+    pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
+    renderedRgbSha256: 3e2d25c620ad6e8c0489123c1e3334e57c45bf0586a1c4eb1e5e6b12ae0cde7e
+    mediaSha256: 2ebc2bd0d17b12b042298235eb8654091627b37d7e1aa7b6f084b32e49e9d4c3
+    avifQuality: 60
+    pixelWidth: 1440
+    pixelHeight: 971
+- id: architecture-p003
+  group: source-architecture-p003
+  image: media/architecture-p003.avif
+  caption: System Overview | Runtime module boundaries
+  notes:
+    action: Approved launch scope · Android, iPhone and iPad
+    caption: |2
+      Android, iPhone and iPad are the approved launch targets. The runtime module boundaries apply across all three targets.
+
+      Original source panel · System Architecture · page 3
+
+       JUNGLE
+       RASCAL
+                           Jungle Rascal
+                           System Architecture • Technical design proposal
+
+
+
+
+        System Overview | Runtime module boundaries
+
+      The controller owns lifecycle; gameplay systems publish typed events. Rendering and networking consume state rather than mutating it.
+
+
+
+        Game shell                        Boot / menus / settings / input mapping
+
+
+
+            Run coordinator                   Run context, state machine, simulation clock, event dispatcher
+
+
+
+                Gameplay                          Route graph + chunk manager | runner motor | hazards + chaser | pickup + herb effects
+
+
+
+                     Platform adapters                Rendering / animation / audio | local store | HTTPS client / sync queue
+
+
+
+
+        Dependency rule                                                                   Implementation mapping
+        Gameplay modules receive RunContext, route data and input                         Proposed Unreal project: C++ gameplay rules and subsystems;
+        commands. They never call UI widgets, HTTP endpoints or persistent                authored asset data and Blueprint presentation. Keep online adapter
+        profile writes.                                                                   behind an interface.
+
+
+
+       Engine/platform are proposed, not selected in the concept. Core boundaries do not depend on a vendor.
+
+
+      JUNGLE RASCAL / TECHNICAL DESIGN                            Proposed architecture • 23 December 2026                                                      03 / 37
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: architecture
+    page: 3
+    heading: System Overview | Runtime module boundaries
+    pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
+    renderedRgbSha256: d89f8b92a4a638c9d5fe8b50af49836e14a6ef76bf6f6c3810fcbb6f74018021
+    mediaSha256: a225ead2868b2e1e3aeb52e5aa5b5e9dfe835ab9e04f85922da932374e7689c1
+    avifQuality: 60
+    pixelWidth: 1440
+    pixelHeight: 971
+- id: architecture-p004
+  group: source-architecture-p004
+  image: media/architecture-p004.avif
+  caption: System Overview | Versioned run context
+  notes:
+    action: System Architecture · page 4
+    caption: |2
+       JUNGLE
+       RASCAL
+                          Jungle Rascal
+                          System Architecture • Technical design proposal
+
+
+
+
+        System Overview | Versioned run context
+
+      Start each run with an immutable context; content changes and configuration refreshes are staged for the next run.
+
+
+
+
+        Compatible release                                 Create RunContext                                       Run + finalize
+        manifestId • buildId • contentId •                 runId • seed • encounterId                              Tick sequence • captured terminal state
+        rulesVersion                                       Freeze movement and generation                          Persist summary with the same version
+        Validate compatibility and required assets.        parameters.                                             tuple.
+
+
+
+
+        One source of truth                                                              Reproducibility
+        The release catalog describes which builds can use which content and             Use versioned, independent seeded random streams for encounter,
+        rules. The client must not mix incompatible templates.                           route, hazards and pickups. Include seed and generator version in
+                                                                                         diagnostics.
+
+
+
+       RunContext is read-only from start to result; visual settings may change without changing rules.
+
+
+      JUNGLE RASCAL / TECHNICAL DESIGN                           Proposed architecture • 23 December 2026                                                    04 / 37
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: architecture
+    page: 4
+    heading: System Overview | Versioned run context
+    pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
+    renderedRgbSha256: affa1bbd0ec456db1a68774174b1b1abd83269e139b618f607b3b84b4620ea7f
+    mediaSha256: dd36ecc8edaaca9bd3b9f353c74351aeb9377c44fc3efb77f854c276c8bd6d18
+    avifQuality: 60
+    pixelWidth: 1440
+    pixelHeight: 971

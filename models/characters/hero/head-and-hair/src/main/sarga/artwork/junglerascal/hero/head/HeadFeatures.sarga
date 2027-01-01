@@ -1,0 +1,171 @@
+package artwork.junglerascal.hero.head
+
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+import kotlin.math.PI
+import kotlin.math.abs
+import kotlin.math.asin
+import kotlin.math.cos
+import kotlin.math.sin
+import kotlin.math.sqrt
+
+internal data class LockKnot(val point: Vec3, val radius: Double)
+
+/** Swept closed mesh lock with a transported cross-section and longitudinal sculpt grooves. */
+internal fun lock(surface: HeadSurface, knots: List<LockKnot>, island: HeadIsland, grooves: Double,
+    flatten: Double = .75, sides: Int = 16, slot: Int = 0) {
+    val steps = 7
+    val path = knots.flatMapIndexed { index, knot ->
+        val previous = knots[(index - 1).coerceAtLeast(0)]
+        val next = knots[(index + 1).coerceAtMost(knots.lastIndex)]
+        val start = (previous.point + knot.point) * .5
+        val end = (knot.point + next.point) * .5
+        val startRadius = (previous.radius + knot.radius) * .5
+        val endRadius = (knot.radius + next.radius) * .5
+        val count = if (index == knots.lastIndex) steps + 1 else steps
+        List(count) { step ->
+            val t = step.toDouble() / steps
+            val u = 1.0 - t
+            LockKnot(start * (u * u) + knot.point * (2 * u * t) + end * (t * t),
+                startRadius * u * u + knot.radius * 2 * u * t + endRadius * t * t)
+        }
+    }
+    var direction = unit(path[1].point - path.first().point)
+    val orientation = if (abs(direction.z) > .85) Vec3(0.0, 1.0, 0.0) else Vec3(0.0, 0.0, 1.0)
+    var normal = unit(orientation - direction * direction.dot(orientation))
+    val loops = path.mapIndexed { i, sample ->
+        direction = unit(path[(i + 1).coerceAtMost(path.lastIndex)].point - path[(i - 1).coerceAtLeast(0)].point)
+        normal = unit(normal - direction * direction.dot(normal))
+        val cross = unit(direction.cross(normal))
+        val scale = if (i == 0 || i == path.lastIndex) sample.radius else {
+            val a = sample.point - path[i - 1].point
+            val b = path[i + 1].point - sample.point
+            val c = a + b
+            val turn = a.cross(b)
+            val turnSquared = turn.dot(turn)
+            if (turnSquared == 0.0) sample.radius else {
+                val bendRadius = sqrt(a.dot(a) * b.dot(b) * c.dot(c) / turnSquared) * .5
+                minOf(sample.radius, bendRadius * .60 / (1.0 + grooves))
+            }
+        }
+        List(sides) { j ->
+            val theta = circle * j / sides
+            val groovesPhase = theta * 5 + .4 * (i.toDouble() / path.lastIndex)
+            val radius = scale * (1.0 + grooves * cos(groovesPhase))
+            surface.add(sample.point + normal * (cos(theta) * radius) + cross * (sin(theta) * radius * flatten))
+        }
+    }
+    surface.cap(loops.first(), knots.first().point, island, .015, 0.0, slot, slot)
+    loops.zipWithNext().forEachIndexed { index, (here, next) ->
+        surface.loft(here, next, island, .015 + .97 * index / loops.lastIndex,
+            .015 + .97 * (index + 1) / loops.lastIndex, slot, slot = { slot })
+    }
+    surface.cap(loops.last(), knots.last().point, island, .985, 1.0, slot, slot)
+}
+
+internal fun globe(): HeadSurface = HeadSurface().apply {
+    val angles = listOf(.06, .095, asin(.00265 / eyeRadius), .188, .252,
+        asin(irisRadius / eyeRadius), .369, .43, .52, .64, .80, 1.00, 1.23, 1.47, 1.72, 1.96, 2.19, 2.40, 2.61,
+        2.79, 2.94, 3.08)
+    val loops = angles.map { phi -> List(48) { i ->
+        val angle = circle * i / 48
+        val rho = eyeRadius * sin(phi)
+        add(Vec3(rho * cos(angle), eyeRadius * cos(phi), rho * sin(angle)))
+    } }
+    val uv = HeadIsland()
+    cap(loops.first(), Vec3(0.0, eyeRadius, 0.0), uv, .025, 0.0, 3, 2)
+    loops.zipWithNext().forEachIndexed { i, (a, b) ->
+        val hue = when {
+            i < 2 -> 2
+            i < 5 -> 1
+            else -> 0
+        }
+        loft(a, b, uv, .025 + .95 * i / loops.lastIndex, .025 + .95 * (i + 1) / loops.lastIndex, hue,
+            slot = { hue })
+    }
+    cap(loops.last(), Vec3(0.0, -eyeRadius, 0.0), uv, .975, 1.0, 0)
+}
+
+internal fun cornea(): HeadSurface = HeadSurface().apply {
+    val radii = listOf(.0006, .0015, .0030, .0045, .006, .0076, .0083)
+    val uv = HeadIsland()
+    val loops = (radii.map { it to true } + radii.asReversed().map { it to false }).map { (rho, front) ->
+        val span = rho / .0083
+        val offset = if (front) lerp(.0010, .00030, span * span) else .00010
+        val y = eyeRadius * cos(asin(rho / eyeRadius)) + offset
+        List(40) { i ->
+            val angle = circle * i / 40
+            add(Vec3(rho * cos(angle), y, rho * sin(angle)))
+        }
+    }
+    cap(loops.first(), Vec3(0.0, eyeRadius + .0010, 0.0), uv, .018, 0.0, 0)
+    loops.zipWithNext().forEachIndexed { i, (a, b) ->
+        loft(a, b, uv, .018 + .964 * i / loops.lastIndex, .018 + .964 * (i + 1) / loops.lastIndex, 0)
+    }
+    cap(loops.last(), Vec3(0.0, eyeRadius + .00010, 0.0), uv, .982, 1.0, 0)
+}
+
+internal fun ears(side: Int): HeadSurface = HeadSurface().apply {
+    val uv = HeadIsland()
+    val centerZ = 1.678
+    val levels = listOf(.10, .45, .80, 1.0, .94, .74, .55, .40, .25, .10)
+    val depth = listOf(-.018, -.016, -.010, .000, .010, .012, .007, .007, .002, .001)
+    val loops = levels.mapIndexed { j, scale ->
+        List(40) { i ->
+            val angle = circle * i / 40
+            val x = (.075 + .010 * cos(angle) * scale - .0015 * sin(angle) * scale).coerceAtMost(.085)
+            val z = centerZ + .0275 * sin(angle) * scale
+            val y = -.035 - .005 * sin(angle) + depth[j] - .006 * cos(angle)
+            add(Vec3(x * side, y, z))
+        }
+    }
+    cap(loops.first(), Vec3(.075 * side, -.053, centerZ), uv, .02, 0.0, 0)
+    loops.zipWithNext().forEachIndexed { i, (a, b) ->
+        loft(a, b, uv, .02 + .96 * i / loops.lastIndex, .02 + .96 * (i + 1) / loops.lastIndex, 0)
+    }
+    cap(loops.last(), Vec3(.075 * side, -.034, centerZ), uv, .98, 1.0, 0)
+}
+
+internal fun teeth(upper: Boolean): HeadSurface = HeadSurface().apply {
+    val z = if (upper) lipLevel + .0059 else lipLevel - .0059
+    for (i in 0..9) {
+        val x = (i - 4.5) * .0045
+        val depth = .044 - 20.0 * x * x
+        val canine = i == 1 || i == 8
+        val center = Vec3(x, depth, z + if (canine) 0.0 else if (upper) .00065 else -.00065)
+        roundedVolume(this, center, Vec3(.00215, if (canine) .0035 else .003,
+            if (canine) .0035 else .00265), HeadIsland(.015 + i * .098, .02, .077, .95), lattice = true)
+    }
+}
+
+internal fun gums(upper: Boolean): HeadSurface = HeadSurface().apply {
+    val z = if (upper) lipLevel + .0071 else lipLevel - .0076
+    val knots = (-4..4).map { index ->
+        val x = index * .00525
+        LockKnot(Vec3(x, .041 - x * x * 21.0, z), if (abs(index) == 4) .0015 else .0035)
+    }
+    lock(this, knots, HeadIsland(), .0, .64, sides = 12)
+}
+
+internal fun tongue(): HeadSurface = HeadSurface().apply {
+    roundedVolume(this, Vec3(0.0, .025, lipLevel - .006), Vec3(.013, .018, .0035), HeadIsland(), lattice = false)
+}
+
+private fun roundedVolume(surface: HeadSurface, center: Vec3, radii: Vec3, island: HeadIsland, lattice: Boolean) {
+    fun power(value: Double) = if (lattice) Math.copySign(absolutePower(value, .65), value) else value
+    val loops = (1..11).map { i ->
+        val phi = PI * i / 12
+        List(16) { j ->
+            val angle = circle * j / 16
+            surface.add(center + Vec3(
+                radii.x * power(sin(phi) * cos(angle)), radii.y * power(sin(phi) * sin(angle)),
+                radii.z * power(cos(phi)),
+            ))
+        }
+    }
+    surface.cap(loops.first(), center + Vec3(0.0, 0.0, radii.z), island, .018, 0.0, 0)
+    loops.zipWithNext().forEachIndexed { index, (a, b) ->
+        surface.loft(a, b, island, .018 + .964 * index / loops.lastIndex,
+            .018 + .964 * (index + 1) / loops.lastIndex, 0)
+    }
+    surface.cap(loops.last(), center - Vec3(0.0, 0.0, radii.z), island, .982, 1.0, 0)
+}

@@ -1,0 +1,158 @@
+package artwork.junglerascal.animals.elephant
+
+import artwork.junglerascal.animals.geometry.AnimalMesh
+import artwork.junglerascal.animals.geometry.Loop
+import artwork.junglerascal.animals.geometry.circle
+import artwork.junglerascal.animals.geometry.frame
+import artwork.junglerascal.animals.geometry.lerp
+import artwork.junglerascal.animals.geometry.norm
+import artwork.junglerascal.animals.geometry.unit
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+import kotlin.math.PI
+import kotlin.math.cos
+import kotlin.math.sin
+import kotlin.math.sqrt
+
+private data class GuideWeights(val width: Double, val depth: Double)
+
+private fun smoothPiece(a: Vec3, b: Vec3, c: Vec3, d: Vec3, t: Double): Vec3 =
+    (b * 2.0 + (c - a) * t + (a * 2.0 - b * 5.0 + c * 4.0 - d) * (t * t) +
+        (b * 3.0 - a - c * 3.0 + d) * (t * t * t)) * .5
+
+private fun measuredPath(controls: List<Vec3>, segmentSamples: Int, metres: Double): List<Vec3> {
+    val samples = controls.zipWithNext().flatMapIndexed { index, (a, b) ->
+        val before = controls[(index - 1).coerceAtLeast(0)]
+        val after = controls[(index + 2).coerceAtMost(controls.lastIndex)]
+        (0 until segmentSamples).map { station -> smoothPiece(before, a, b, after, station.toDouble() / segmentSamples) }
+    } + controls.last()
+    val length = samples.zipWithNext().sumOf { (a, b) -> norm(b - a) }
+    val start = samples.first()
+    return samples.map { start + (it - start) * (metres / length) }
+}
+
+internal fun trunkGuide() = measuredPath(listOf(
+    trunkBase,
+    Vec3(.000, 1.967, 2.404), Vec3(.005, 2.088, 2.158), Vec3(.007, 2.127, 1.816),
+    Vec3(.009, 2.107, 1.466), Vec3(.018, 2.072, 1.099), Vec3(.022, 2.046, .783),
+    Vec3(.033, 1.996, .542), Vec3(.054, 1.889, .454),
+), 8, 2.25)
+
+private val trunkProfile = listOf(
+    GuideWeights(.266, .253), GuideWeights(.253, .224), GuideWeights(.223, .190),
+    GuideWeights(.184, .163), GuideWeights(.151, .146), GuideWeights(.126, .125),
+    GuideWeights(.099, .107), GuideWeights(.082, .095), GuideWeights(.067, .077),
+)
+
+internal fun elephantTrunk(guide: List<Vec3>): AnimalMesh {
+    val mesh = AnimalMesh()
+    val chart = mesh.island()
+    val sides = 48
+    val sections = guide.indices.map { index ->
+        val key = index * (trunkProfile.lastIndex.toDouble() / guide.lastIndex)
+        val a = key.toInt()
+        val b = (a + 1).coerceAtMost(trunkProfile.lastIndex)
+        val first = trunkProfile[a]
+        val next = trunkProfile[b]
+        frame(guide, index, lerp(first.width, next.width, key - a), lerp(first.depth, next.depth, key - a))
+    }
+    val rings = sections.mapIndexed { station, loop ->
+        mesh.ring(loop, sides) { theta, point ->
+            val weight = sin(PI * station / sections.lastIndex)
+            val outside = (.55 + .45 * sin(theta)).coerceIn(0.0, 1.0)
+            val fold = .035 * cos(1.34 * station + .75 * cos(theta)) * weight * outside
+            point + (point - loop.center) * fold
+        }
+    }
+    mesh.cap(rings.first(), guide.first(), chart, .04, 0.0, true, 1)
+    for (row in 0 until rings.lastIndex) {
+        mesh.bridge(rings[row], rings[row + 1], chart, .04 + .86 * row / rings.lastIndex,
+            .04 + .86 * (row + 1) / rings.lastIndex, 1)
+    }
+    val towardTip = unit(guide.last() - guide[guide.lastIndex - 1])
+    mesh.nostrilCups(sections.last(), towardTip, rings.last())
+    return mesh
+}
+
+/** Two recessed, closed passages share the centre wall of the editable trunk tip. */
+private fun AnimalMesh.nostrilCups(face: Loop, tangent: Vec3, rim: List<Int>) {
+    val quadrant = rim.size / 4
+    val upper = quadrant
+    val lower = 3 * quadrant
+    val seam = ring((1..6).map { i ->
+        face.center + face.height * lerp(-1.0, 1.0, i / 7.0) + tangent * (.006 * sin(PI * i / 7.0))
+    })
+    val heightScale = face.height.dot(face.height)
+    val widthScale = face.across.dot(face.across)
+    for (side in listOf(-1, 1)) {
+        val boundary = if (side < 0) (upper..lower).map(rim::get) + seam
+            else (lower until lower + 2 * quadrant + 1).map { rim[it % rim.size] } + seam.reversed()
+        val horizontal = side * .399
+        val center = face.center + face.across * horizontal
+        val radial = boundary.map { vertex ->
+            val direction = at(vertex) - center
+            val x = direction.dot(face.across) / widthScale
+            val y = direction.dot(face.height) / heightScale
+            val scale = 1.0 / sqrt(x * x + y * y)
+            face.across * (x * scale * .231) + face.height * (y * scale * .351)
+        }
+        val lip = ring(radial.map { center + it + tangent * .003 })
+        val throat = ring(radial.map { center + it * .73 - tangent * .029 })
+        val cavity = island()
+        bridge(boundary, lip, cavity, .06, .42, if (side < 0) 2 else 3)
+        bridge(lip, throat, cavity, .42, .83, if (side < 0) 2 else 3, slot = { 1 })
+        cap(throat, center - tangent * .032, cavity, .83, 1.0, false, if (side < 0) 2 else 3, 1)
+    }
+}
+
+internal fun tuskGuide(side: Int): List<Vec3> {
+    val sign = side.toDouble()
+    return measuredPath(listOf(
+        Vec3(.303 * sign, 1.6374, 2.2502), Vec3(.351 * sign, 1.735, 2.093),
+        Vec3(.401 * sign, 1.898, 1.940), Vec3(.416 * sign, 2.038, 1.906),
+        Vec3(.407 * sign, 2.181, 1.941),
+    ), 8, .650)
+}
+
+internal fun tusk(guide: List<Vec3>): AnimalMesh {
+    val direction = unit(guide[1] - guide[0])
+    val seated = listOf(guide.first() - direction * .184, guide.first() - direction * .097)
+    val points = seated + guide
+    return AnimalMesh().apply {
+        loft(points.indices.map { index ->
+            val phase = ((index - seated.size).toDouble() / guide.lastIndex).coerceIn(0.0, 1.0)
+            val taper = .013 + .081 * (1.0 - phase) * (1.0 - .32 * phase)
+            frame(points, index, taper, taper * .94)
+        }, 36, region = 1)
+    }
+}
+
+internal fun tailGuide() = measuredPath(listOf(
+    tailBase, Vec3(.015, -2.104, 2.281), Vec3(.026, -2.198, 2.023),
+    Vec3(.041, -2.259, 1.749), Vec3(.066, -2.293, 1.486), Vec3(.090, -2.313, 1.329),
+), 6, 1.20)
+
+internal fun elephantTail(guide: List<Vec3>) = AnimalMesh().apply {
+    loft(guide.indices.map { i ->
+        val t = i.toDouble() / guide.lastIndex
+        val radius = lerp(.104, .028, t * (2.0 - t))
+        frame(guide, i, radius, radius * .9)
+    }, 28, region = 1)
+}
+
+internal fun tailBrush(guide: List<Vec3>) = AnimalMesh().apply {
+    val start = guide[guide.lastIndex - 3]
+    for (strand in 0 until 9) {
+        val angle = circle * strand / 9
+        val direction = Vec3(cos(angle), sin(angle), 0.0)
+        val length = .154 + .019 * cos(angle * 2)
+        val centers = (0..5).map { station ->
+            val t = station / 5.0
+            start + direction * (.016 + .031 * sin(PI * t)) +
+                Vec3(.039 * t, -.010 * t, -length * t)
+        }
+        loft(centers.indices.map { i ->
+            val radius = .003 + .010 * sin(PI * (i + 1) / (centers.size + 1))
+            frame(centers, i, radius, radius * .73)
+        }, 12)
+    }
+}

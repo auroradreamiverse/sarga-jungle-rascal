@@ -1,0 +1,37 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Encounters / Monkey Rescue
+modules:
+- id: design
+  title: Design
+- id: design/encounters
+  title: Encounters
+- id: design/encounters/monkey-rescue
+  title: Monkey Rescue
+boards:
+- moduleId: design/encounters/monkey-rescue
+  id: encounters-monkey-rescue-assembly
+  version: 1.0.0
+  title: Monkey Rescue — Assembly
+  subject:
+    namespace: jungle-rascal.encounters
+    id: monkey-rescue
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: assembly
+  document: encounters-monkey-rescue-assembly/1.0.0/storyboard.yaml
+  cover: media/asset-p069.avif
+- moduleId: design/encounters/monkey-rescue
+  id: encounters-monkey-rescue-materials
+  version: 1.0.0
+  title: Monkey Rescue — Monkey Rescue — Python
+  subject:
+    namespace: jungle-rascal.encounters
+    id: monkey-rescue
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: materials
+  document: encounters-monkey-rescue-materials/1.0.0/storyboard.yaml
+  cover: media/material-p125.avif

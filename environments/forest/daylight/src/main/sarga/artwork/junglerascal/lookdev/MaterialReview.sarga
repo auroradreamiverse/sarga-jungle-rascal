@@ -1,0 +1,208 @@
+package artwork.junglerascal.lookdev
+
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderPlanOutput
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiArguments
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiModule
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiName
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiTarget
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiValue
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptOrigin
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptPlan
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptRef
+import aurora.dreamiverse.sarga.contracts.core.ArtifactKind
+import aurora.dreamiverse.sarga.contracts.core.PlanEntry
+import aurora.dreamiverse.sarga.contracts.core.PlanRecordingRequest
+import aurora.dreamiverse.sarga.contracts.core.PlanRecordingResult
+import aurora.dreamiverse.sarga.contracts.core.PlanValue
+import aurora.dreamiverse.sarga.contracts.core.SargaResult
+import aurora.dreamiverse.sarga.contracts.core.resources.model.PortableRelativePath
+import aurora.dreamiverse.sarga.libraries.blender.assembly.operation.AssemblyPlacementMatrices
+import aurora.dreamiverse.sarga.libraries.blender.artwork.evaluation.model.ObjectDetails
+import aurora.dreamiverse.sarga.libraries.components.blender.model.CameraProjection
+import aurora.dreamiverse.sarga.libraries.components.blender.model.DepthOfField
+import aurora.dreamiverse.sarga.libraries.components.blender.model.IrradianceWm2
+import aurora.dreamiverse.sarga.libraries.components.blender.model.LightColor
+import aurora.dreamiverse.sarga.libraries.components.blender.model.LightSource
+import aurora.dreamiverse.sarga.libraries.components.blender.model.LinearRgb
+import aurora.dreamiverse.sarga.libraries.components.blender.model.NativeCoordinatePolicy
+import aurora.dreamiverse.sarga.libraries.components.blender.model.ObjectTrackingAxis
+import aurora.dreamiverse.sarga.libraries.components.blender.model.ObjectUpAxis
+import aurora.dreamiverse.sarga.libraries.components.blender.model.TemperatureK
+import aurora.dreamiverse.sarga.libraries.contracts.blender.NativeName
+import aurora.dreamiverse.sarga.libraries.foundation.plan.SourcePlan
+import aurora.dreamiverse.sarga.libraries.foundation.quantities.model.Angle
+import aurora.dreamiverse.sarga.libraries.foundation.quantities.model.Length
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Affine3
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.CoordinateSpaceId
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.operation.FoundationColorTransfers
+import java.net.URI
+import java.nio.file.Files
+import java.nio.file.Path
+import java.util.Properties
+import kotlin.math.hypot
+import kotlin.math.tan
+
+private const val paletteSource = "materials/pbr-foundation/src/main/resources/lookdev-palette.properties"
+
+@SourcePlan(id = "jungle-lookdev-neutral", inputs = [paletteSource], outputs = ["blend"])
+class NeutralLookReference : PlanEntry {
+    override fun record(request: PlanRecordingRequest) = MaterialReview(request).record(warm = false, render = false)
+}
+
+@SourcePlan(id = "jungle-lookdev-daylight", inputs = [paletteSource], outputs = ["blend"])
+class DaylightLookReference : PlanEntry {
+    override fun record(request: PlanRecordingRequest) = MaterialReview(request).record(warm = true, render = false)
+}
+
+@SourcePlan(id = "jungle-lookdev-neutral-still", inputs = [paletteSource], outputs = ["preview"])
+class NeutralLookStill : PlanEntry {
+    override fun record(request: PlanRecordingRequest) = MaterialReview(request).record(warm = false, render = true)
+}
+
+@SourcePlan(id = "jungle-lookdev-daylight-still", inputs = [paletteSource], outputs = ["preview"])
+class DaylightLookStill : PlanEntry {
+    override fun record(request: PlanRecordingRequest) = MaterialReview(request).record(warm = true, render = true)
+}
+
+private class MaterialReview(private val request: PlanRecordingRequest) {
+    private val plan = BlenderScriptPlan.Builder()
+    private val origin = BlenderScriptOrigin("Jungle Rascal", "Material review fixture", "MaterialReview.sarga")
+    private val coordinates = NativeCoordinatePolicy.Metres
+    private val space = CoordinateSpaceId("jungle-rascal-metric")
+    private val palette = Properties().apply {
+        val path = (request.inputs.getValue(paletteSource).value as PlanValue.Text).value
+        Files.newInputStream(Path.of(URI.create(path))).use(::load)
+    }
+
+    fun record(warm: Boolean, render: Boolean): SargaResult<PlanRecordingResult> {
+        val lighting = if (warm) "DAYLIGHT" else "NEUTRAL"
+        plan.sceneScale(origin, 1.0)
+        val scene = plan.readApi(origin, bpy("context", "scene"))
+        write(scene, "name", BlenderScriptApiValue.Text("Jungle Rascal • $lighting"))
+        val units = read(scene, "unit_settings")
+        write(units, "length_unit", BlenderScriptApiValue.Text("METERS"))
+        val samples = plan.collection(origin, "REF_QA__MATERIALS")
+        val studio = plan.collection(origin, "REF_QA__STUDIO")
+        val subjects = listOf(
+            Triple("Hero Skin", "hero-skin", 0.48),
+            Triple("Forest Foliage", "forest-foliage", 0.56),
+            Triple("Earth and Bark", "earth-bark", 0.82),
+            Triple("Ostrich Shell", "ostrich-shell", 0.59),
+        )
+        subjects.forEachIndexed { index, (label, key, roughness) ->
+            val x = (index - 1.5) * 1.34
+            val finish = material(label, key, roughness)
+            val sphere = plan.primitiveMesh(origin, NativeName("$label sphere"), mapOf(
+                "operator" to "sphere", "segments" to 64, "rings" to 32, "radius" to 0.48, "smooth" to true,
+            ))
+            val tile = plan.primitiveMesh(origin, NativeName("$label plane"), mapOf("operator" to "plane", "size" to 1.12))
+            for ((mesh, labelAndPosition) in listOf(sphere to ("Sphere" to 0.48), tile to ("Plane" to 0.004))) {
+                val (shape, height) = labelAndPosition
+                call(member(read(mesh, "materials"), "append"), BlenderScriptApiValue.Ref(finish))
+                val sample = plan.objectFromMesh(origin, "$label $shape", mesh, samples)
+                plan.transform(origin, sample, offset(x, 0.0, height))
+            }
+        }
+        val floor = plan.primitiveMesh(origin, NativeName("Neutral floor"), mapOf("operator" to "plane", "size" to 200.0))
+        call(member(read(floor, "materials"), "append"),
+            BlenderScriptApiValue.Ref(material("Neutral floor", "neutral-floor", 0.85)))
+        plan.objectFromMesh(origin, "Neutral floor", floor, studio)
+
+        val target = plan.empty(origin, NativeName("Reference aim"), studio)
+        plan.transform(origin, target, offset(0.0, 0.0, 0.43))
+        val camera = plan.camera(origin, NativeName("Reference camera"), NativeName("Reference optics"),
+            ObjectDetails.Camera(
+                CameraProjection.Perspective(Length.meters(0.049), Length.meters(0.036), 0.0, 0.0),
+                Length.meters(0.03), Length.meters(250.0), DepthOfField.Off),
+            coordinates, studio)
+        plan.transform(origin, camera, offset(0.0, -8.8, 3.2))
+        plan.trackTo(origin, camera, target, ObjectTrackingAxis.NegativeZ, ObjectUpAxis.Y)
+        plan.activeCamera(origin, camera)
+
+        val white = LinearRgb(1.0, 1.0, 1.0)
+        val sun = plan.light(origin, NativeName("Reference daylight key"), NativeName("Reference sun"),
+            ObjectDetails.Light(LightSource.Sun(Angle.degrees(12.0), IrradianceWm2(2.4)),
+                if (warm) LightColor.Temperature(TemperatureK(5200.0), white) else LightColor.Rgb(white),
+                0.0, true), coordinates, studio)
+        plan.transform(origin, sun, offset(4.0, 4.0, 0.43 + hypot(4.0, 4.0) * tan(Math.toRadians(50.0))))
+        plan.trackTo(origin, sun, target, ObjectTrackingAxis.NegativeZ, ObjectUpAxis.Y)
+        val world = call(bpy("data", "worlds", "new"), BlenderScriptApiValue.Text("Reference ambient"))
+        write(world, "use_nodes", BlenderScriptApiValue.Bool(true))
+        val background = item(read(read(world, "node_tree"), "nodes"), "Background")
+        val ambient = if (warm) colour("forest-ambient") else listOf(1.0, 1.0, 1.0, 1.0)
+        socket(background, "Color", tuple(ambient))
+        socket(background, "Strength", BlenderScriptApiValue.Decimal(0.35))
+        write(scene, "world", BlenderScriptApiValue.Ref(world))
+
+        val settings = read(scene, "render")
+        write(settings, "engine", BlenderScriptApiValue.Text("CYCLES"))
+        write(settings, "resolution_x", BlenderScriptApiValue.Integer(1440))
+        write(settings, "resolution_y", BlenderScriptApiValue.Integer(740))
+        write(settings, "resolution_percentage", BlenderScriptApiValue.Integer(100))
+        write(read(settings, "image_settings"), "file_format", BlenderScriptApiValue.Text("PNG"))
+        write(read(scene, "cycles"), "samples", BlenderScriptApiValue.Integer(24))
+        write(read(scene, "cycles"), "use_denoising", BlenderScriptApiValue.Bool(true))
+        val view = read(scene, "view_settings")
+        write(view, "view_transform", BlenderScriptApiValue.Text("AgX"))
+        write(view, "exposure", BlenderScriptApiValue.Decimal(0.0))
+        write(view, "gamma", BlenderScriptApiValue.Decimal(1.0))
+        if (render) plan.renderStill(origin, scene, null, 1, 0.0, camera)
+        val port = if (render) "preview" else "blend"
+        val extension = if (render) "png" else "blend"
+        return plan.build().asPlanEntry(listOf(BlenderPlanOutput(port, ArtifactKind.TOOL_OUTPUT,
+            PortableRelativePath("references/JR-REF-MATERIALS-$lighting.$extension"))))
+            .record(request.copy(inputs = emptyMap()))
+    }
+
+    private fun material(label: String, key: String, roughness: Double): BlenderScriptRef<*> {
+        val material = call(bpy("data", "materials", "new"), BlenderScriptApiValue.Text(label))
+        val rgba = tuple(colour(key))
+        write(material, "diffuse_color", rgba)
+        write(material, "use_nodes", BlenderScriptApiValue.Bool(true))
+        val shader = item(read(read(material, "node_tree"), "nodes"), "Principled BSDF")
+        socket(shader, "Base Color", rgba)
+        socket(shader, "Roughness", BlenderScriptApiValue.Decimal(roughness))
+        socket(shader, "Metallic", BlenderScriptApiValue.Decimal(0.0))
+        return material
+    }
+
+    private fun colour(key: String): List<Double> {
+        val srgb = requireNotNull(palette.getProperty(key)).toInt(16)
+        return listOf(16, 8, 0).map { shift ->
+            FoundationColorTransfers.srgbToLinear(((srgb shr shift) and 255) / 255.0)
+        } + 1.0
+    }
+
+    private fun socket(node: BlenderScriptRef<*>, name: String, value: BlenderScriptApiValue) =
+        write(item(read(node, "inputs"), name), "default_value", value)
+
+    private fun bpy(vararg path: String) =
+        BlenderScriptApiTarget.Qualified(BlenderScriptApiModule.Bpy, path.map(::BlenderScriptApiName))
+
+    private fun member(owner: BlenderScriptRef<*>, name: String) =
+        BlenderScriptApiTarget.Member(owner, BlenderScriptApiName(name))
+
+    private fun read(owner: BlenderScriptRef<*>, name: String) = plan.readApi(origin, member(owner, name))
+
+    private fun item(owner: BlenderScriptRef<*>, key: String) =
+        plan.readApi(origin, BlenderScriptApiTarget.Item(owner, BlenderScriptApiValue.Text(key)))
+
+    private fun write(owner: BlenderScriptRef<*>, name: String, value: BlenderScriptApiValue) =
+        plan.writeApi(origin, member(owner, name), value)
+
+    private fun call(target: BlenderScriptApiTarget, vararg arguments: BlenderScriptApiValue) =
+        plan.callApi(origin, target, BlenderScriptApiArguments(positional = arguments.toList()))
+
+    private fun tuple(values: List<Double>) = BlenderScriptApiValue.Sequence(BlenderScriptApiValue.Sequence.Kind.Tuple,
+        values.map(BlenderScriptApiValue::Decimal))
+
+    private fun offset(x: Double, y: Double, z: Double) = AssemblyPlacementMatrices.native(
+        Affine3.rowMajor(space, space, listOf(
+            1.0, 0.0, 0.0, x,
+            0.0, 1.0, 0.0, y,
+            0.0, 0.0, 1.0, z,
+            0.0, 0.0, 0.0, 1.0,
+        )),
+        Length::inMeters,
+    )
+}

@@ -1,0 +1,37 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Encounters / Banana Grab
+modules:
+- id: design
+  title: Design
+- id: design/encounters
+  title: Encounters
+- id: design/encounters/banana-grab
+  title: Banana Grab
+boards:
+- moduleId: design/encounters/banana-grab
+  id: encounters-banana-grab-assembly
+  version: 1.0.0
+  title: Banana Grab — Assembly
+  subject:
+    namespace: jungle-rascal.encounters
+    id: banana-grab
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: assembly
+  document: encounters-banana-grab-assembly/1.0.0/storyboard.yaml
+  cover: media/asset-p070.avif
+- moduleId: design/encounters/banana-grab
+  id: encounters-banana-grab-materials
+  version: 1.0.0
+  title: Banana Grab — Banana Grab — Gorilla
+  subject:
+    namespace: jungle-rascal.encounters
+    id: banana-grab
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: materials
+  document: encounters-banana-grab-materials/1.0.0/storyboard.yaml
+  cover: media/material-p126.avif

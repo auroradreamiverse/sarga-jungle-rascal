@@ -1,0 +1,203 @@
+package artwork.junglerascal.reference
+
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiName
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiTarget
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiValue
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptRef
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptValue
+import aurora.dreamiverse.sarga.contracts.core.PlanEntry
+import aurora.dreamiverse.sarga.contracts.core.PlanRecordingRequest
+import aurora.dreamiverse.sarga.contracts.core.PlanValue
+import aurora.dreamiverse.sarga.contracts.core.buffers.model.LargeSequence
+import aurora.dreamiverse.sarga.contracts.core.buffers.model.TypeRef
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.authoring.meshData
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.Edge
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.Face
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.FaceShade
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.MeshData
+import aurora.dreamiverse.sarga.libraries.components.blender.model.NativeCoordinatePolicy
+import aurora.dreamiverse.sarga.libraries.components.blender.model.NativeMetadataValue
+import aurora.dreamiverse.sarga.libraries.components.configuration.format.model.ConfigurationFormat
+import aurora.dreamiverse.sarga.libraries.components.data.model.SchemaDataEncoding
+import aurora.dreamiverse.sarga.libraries.components.data.operation.DataSchemas
+import aurora.dreamiverse.sarga.libraries.components.schema.model.ComponentOwner
+import aurora.dreamiverse.sarga.libraries.contracts.blender.NativeName
+import aurora.dreamiverse.sarga.libraries.core.registry.ValueCodecContext
+import aurora.dreamiverse.sarga.libraries.foundation.artist.model.RecipeRevision
+import aurora.dreamiverse.sarga.libraries.foundation.artist.operation.ArtistValues
+import aurora.dreamiverse.sarga.libraries.foundation.buffers.operation.OwnedBufferStore
+import aurora.dreamiverse.sarga.libraries.foundation.plan.SourcePlan
+import aurora.dreamiverse.sarga.libraries.foundation.quantities.model.FiniteScalar
+import aurora.dreamiverse.sarga.libraries.foundation.quantities.model.Length
+import aurora.dreamiverse.sarga.libraries.foundation.registry.FoundationRegistry
+import aurora.dreamiverse.sarga.libraries.foundation.registry.Types
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.CoordinateSpaceId
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Frame
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Point3
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+import aurora.dreamiverse.sarga.libraries.geometry.curves.authoring.PathAlgorithms
+import aurora.dreamiverse.sarga.libraries.geometry.curves.authoring.registerPathValues
+import aurora.dreamiverse.sarga.libraries.geometry.curves.model.CurveSamples
+import aurora.dreamiverse.sarga.libraries.geometry.curves.model.PathSpec
+import aurora.dreamiverse.sarga.libraries.geometry.curves.operation.PathConstruction
+import aurora.dreamiverse.sarga.libraries.geometry.curves.operation.PreparedPaths
+import java.net.URI
+import java.nio.file.Files
+import java.nio.file.Path
+import kotlin.math.hypot
+
+private const val trackResource = "models/track/terrain-shell/src/main/resources/modular-track.json"
+
+/** Displays canonical seam and width gauges in Blender before any production module is meshed. */
+@SourcePlan(id = "jungle-track-reference", inputs = [trackResource], outputs = ["blend"])
+class TrackReference : PlanEntry {
+    override fun record(request: PlanRecordingRequest) = OwnedBufferStore(
+        request.payloadDirectory.resolve("track-reference"), "jungle-track-reference",
+    ).use { storage ->
+        val resource = request.inputs.getValue(trackResource).value as PlanValue.Text
+        val contract = DataSchemas.prepare(TrackContractSchema::class,
+            ComponentOwner.ProjectLocal("jungle-rascal", "1.0.0"), "modular-track", 1)
+        Files.newInputStream(Path.of(URI.create(resource.value))).use { input ->
+            contract.decode(input, SchemaDataEncoding(ConfigurationFormat.JSON), storage)
+        }.use { authored ->
+            val schema = contract.declaration
+            val v = authored.values
+            val routes = v.get(schema.routes).map { route ->
+                route.get(schema.routeType.schema.id) to route.get(schema.routeType.schema.centres).map(Length::inMeters)
+            }
+            val scale = v.get(schema.longitudinal).map(Length::inMeters)
+            val grade = v.get(schema.grade).map(Length::inMeters)
+            val rail = v.get(schema.rails).map(Length::inMeters)
+            val subdivisions = v.get(schema.railSubdivisions).map(Long::toInt)
+            val width = v.get(schema.corridorWidth).inMeters()
+            val length = v.get(schema.length).inMeters()
+            val grip = v.get(schema.grip).inMeters()
+            val ground = v.get(schema.ground).inMeters()
+            val bottom = v.get(schema.bottom).inMeters()
+            val seamXs = rail.zipWithNext().zip(subdivisions).flatMap { (span, count) ->
+                (0 until count).map { i -> span.first + (span.second - span.first) * i / count }
+            } + rail.last()
+            require(seamXs.size == 43 && rail.last() - rail.first() == v.get(schema.width).inMeters()) {
+                "The canonical terrain seam must retain both authored span and its 43 transverse vertices."
+            }
+
+            val refs = ReferenceBlender("TrackReference.sarga", "Measure canonical track seams and route gauges")
+            refs.run {
+                setMetricScene("Jungle Rascal Track Reference")
+                val id = "JR-REF-TRACK"
+                val collection = plan.collection(origin, "REF_QA")
+                val sockets = plan.collection(origin, "${id}__ANCHORS", collection)
+                val guides = plan.collection(origin, "${id}__GUIDES", collection)
+                val root = plan.empty(origin, NativeName("${id}__ROOT"), collection)
+                plan.property(origin, root, "asset_id", id)
+                plan.property(origin, root, "minimum_separator_m", NativeMetadataValue.Floating(v.get(schema.separator).inMeters()))
+                plan.property(origin, root, "ground_headroom_m", NativeMetadataValue.Floating(v.get(schema.headroom).inMeters()))
+                plan.property(origin, root, "minimum_grip_above_grade_m", NativeMetadataValue.Floating(v.get(schema.minimumGrip).inMeters()))
+                plan.property(origin, root, "seam_tolerance_m", NativeMetadataValue.Floating(v.get(schema.seamTolerance).inMeters()))
+                for ((side, y) in listOf("IN" to 0.0, "OUT" to length)) {
+                    val seam = seamMesh(storage, space, seamXs, y, ground, bottom)
+                    guideObject(this, seam, "REF_QA__SEAM_$side", guides)
+                    for ((route, xs) in routes) {
+                        val x = if (side == "IN") xs.first() else xs.last()
+                        for ((mode, z) in listOf("G" to ground, "C" to grip)) {
+                            val name = "${mode}_${side}_$route"
+                            val socket = plan.empty(origin, NativeName(name), sockets)
+                            plan.localTransform(origin, socket, root, offset(x, y, z))
+                            plan.property(origin, socket, "asset_id", id)
+                            plan.property(origin, socket, "anchor_id", name)
+                            plan.property(origin, socket, "route", route)
+                            plan.property(origin, socket, "yaw_deg", NativeMetadataValue.Floating(0.0))
+                        }
+                    }
+                }
+                val registry = FoundationRegistry.withBuiltins().apply { registerPathValues() }.freeze()
+                val context = ValueCodecContext(storage, registry)
+                val frame = Frame(Point3.meters(space, 0.0, 0.0, 0.0), Vec3(1.0, 0.0, 0.0),
+                    Vec3(0.0, 1.0, 0.0), Vec3(0.0, 0.0, 1.0))
+                for ((route, centers) in routes) {
+                    val gauge = corridorMesh(storage, context, frame, scale, grade, centers, width)
+                    guideObject(this, gauge, "REF_QA__ROUTE_$route", guides)
+                }
+                blend(request, id)
+            }
+        }
+    }
+}
+
+private fun seamMesh(store: OwnedBufferStore, space: CoordinateSpaceId, xs: List<Double>,
+    y: Double, top: Double, bottom: Double) = meshData(store, space) {
+    val n = xs.size
+    vertices(2L * n) { i -> Point3.meters(space, xs[i.toInt() % n], y, if (i < n) top else bottom) }
+    val links = (0 until n).map { Edge(it, n + it) } +
+        (0 until n - 1).flatMap { listOf(Edge(it, it + 1), Edge(n + it, n + it + 1)) }
+    edges(links.size.toLong()) { links[it.toInt()] }
+    faces(n.toLong() - 1) { i ->
+        val j = i.toInt()
+        Face(listOf(j, j + 1, n + j + 1, n + j), -1, FaceShade.Flat)
+    }
+}
+
+private fun corridorMesh(store: OwnedBufferStore, context: ValueCodecContext, frame: Frame,
+    stations: List<Double>, grades: List<Double>, xs: List<Double>, width: Double): MeshData {
+    val registry = requireNotNull(context.registry)
+    val space = frame.origin.space
+    fun grade(y: Double): Double {
+        val station = stations.indexOfLast { it <= y }.coerceIn(0, stations.lastIndex - 1)
+        val t = ((y - stations[station]) / (stations[station + 1] - stations[station])).coerceIn(0.0, 1.0)
+        return grades[station] + (grades[station + 1] - grades[station]) * (t * t * (3.0 - 2.0 * t))
+    }
+    val frameInput = ArtistValues.literal(frame, Types.frame, registry, context)
+    val revision = RecipeRevision(TypeRef(Types.length.id, Types.length.valueSchemaVersion), PathAlgorithms.evaluation,
+        TypeRef("sarga.artist.no-defaults", 1))
+    val intervals = 10
+    val pairs = stations.zipWithNext().indices.flatMap { span ->
+        val start = stations[span]
+        val end = stations[span + 1]
+        val third = (end - start) / 3.0
+        fun control(x: Double, y: Double, z: Double) =
+            ArtistValues.literal(Point3.meters(space, x, y, z), Types.point3, registry, context)
+        val spec = PathSpec.Bezier(LargeSequence.of(
+            control(xs[span], start, grades[span]), control(xs[span], start + third, grades[span]),
+            control(xs[span + 1], end - third, grades[span + 1]), control(xs[span + 1], end, grades[span + 1]),
+        ), ArtistValues.literal(false), frameInput, CurveSamples.Count(ArtistValues.literal(intervals.toLong() + 1)))
+        PathConstruction.guide(spec, revision).use { path ->
+            PreparedPaths.prepare(path, context).use { prepared ->
+                val first = if (span == 0) 0 else 1
+                (first..intervals).map { index ->
+                    val sample = prepared.sample(FiniteScalar(index.toDouble() / intervals))
+                    val tangent = sample.tangent
+                    val length = hypot(tangent.x, tangent.y)
+                    val x = sample.point.x.inMeters()
+                    val y = sample.point.y.inMeters()
+                    val dx = width * tangent.y / (2.0 * length)
+                    val dy = -width * tangent.x / (2.0 * length)
+                    Point3.meters(space, x - dx, y - dy, grade(y - dy)) to
+                        Point3.meters(space, x + dx, y + dy, grade(y + dy))
+                }
+            }
+        }
+    }
+    return meshData(store, space) {
+        vertices(pairs.size * 2L) { index ->
+            val (left, right) = pairs[(index / 2L).toInt()]
+            if (index % 2L == 0L) left else right
+        }
+        val links = pairs.indices.map { Edge(2 * it, 2 * it + 1) } +
+            (0 until pairs.lastIndex).flatMap { listOf(Edge(2 * it, 2 * it + 2), Edge(2 * it + 1, 2 * it + 3)) }
+        edges(links.size.toLong()) { links[it.toInt()] }
+        faces(pairs.size.toLong() - 1L) { index ->
+            val i = (index * 2L).toInt()
+            Face(listOf(i, i + 1, i + 3, i + 2), -1, FaceShade.Flat)
+        }
+    }
+}
+
+private fun guideObject(fixture: ReferenceBlender, mesh: MeshData, label: String,
+    parent: BlenderScriptRef<BlenderScriptValue.Collection>) = fixture.run {
+    val native = plan.mesh(origin, NativeName("${label}_MESH"), mesh, NativeCoordinatePolicy.Metres)
+    val obj = plan.objectFromMesh(origin, label, native, parent)
+    plan.writeApi(origin, BlenderScriptApiTarget.Member(obj, BlenderScriptApiName("display_type")),
+        BlenderScriptApiValue.Text("WIRE"))
+    plan.writeApi(origin, BlenderScriptApiTarget.Member(obj, BlenderScriptApiName("hide_render")),
+        BlenderScriptApiValue.Bool(true))
+}

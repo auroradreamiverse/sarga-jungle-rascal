@@ -1,0 +1,152 @@
+package artwork.junglerascal.animals.python
+
+import artwork.junglerascal.animals.geometry.AnimalMesh
+import artwork.junglerascal.animals.geometry.Loop
+import artwork.junglerascal.animals.geometry.circle
+import artwork.junglerascal.animals.geometry.lerp
+import artwork.junglerascal.animals.geometry.right
+import artwork.junglerascal.animals.geometry.up
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+import kotlin.math.abs
+import kotlin.math.cos
+import kotlin.math.pow
+import kotlin.math.roundToInt
+import kotlin.math.sin
+
+internal const val pythonLength = 4.0
+internal const val headLength = .260
+internal const val headLift = .020
+private const val sides = 48
+
+internal data class TaperStation(val distance: Double, val diameter: Double)
+
+internal val taperStations = listOf(
+    TaperStation(.270, .140),
+    TaperStation(.750, .220),
+    TaperStation(1.500, .280),
+    TaperStation(2.500, .260),
+    TaperStation(3.350, .120),
+    TaperStation(pythonLength, .015),
+)
+
+private data class HeadRing(val distance: Double, val width: Double, val floor: Double, val crown: Double) {
+    fun loop() = Loop(Vec3(0.0, -distance, (crown + floor) * .5 + headLift),
+        right * width, up * ((crown - floor) * .5))
+}
+
+private val head = listOf(
+    HeadRing(.000, .028, .039, .069),
+    HeadRing(.008, .041, .037, .076),
+    HeadRing(.020, .054, .035, .082),
+    HeadRing(.037, .065, .032, .086),
+    HeadRing(.055, .074, .031, .092),
+    HeadRing(.073, .081, .030, .103),
+    HeadRing(.090, .086, .028, .112),
+    HeadRing(.109, .091, .023, .117),
+    HeadRing(.128, .094, .018, .120),
+    HeadRing(.147, .095, .011, .120),
+    HeadRing(.165, .093, .008, .117),
+    HeadRing(.184, .088, .005, .113),
+    HeadRing(.203, .080, .003, .111),
+    HeadRing(.222, .073, .000, .112),
+    HeadRing(.243, .068, .000, .115),
+    HeadRing(headLength, .069, .000, .120),
+)
+
+private val course = buildSet {
+    addAll(head.map { (it.distance * 10_000).roundToInt() })
+    addAll(listOf(2625, 2650, 2675))
+    addAll(taperStations.map { (it.distance * 10_000).roundToInt() })
+    for (index in 6..79) add(index * 500)
+    for (index in 5..79) {
+        val seam = index * 500 + 250
+        add(seam - 25)
+        add(seam)
+        add(seam + 25)
+    }
+}.sorted().map { it / 10_000.0 }
+
+/** The spine is the floor-space motion datum. Every ventral ring reaches the floor. */
+internal fun spineGuide() = course.map { Vec3(0.0, -it, 0.0) }
+
+private val slopes = taperStations.indices.map { index ->
+    fun secant(a: Int, b: Int): Double =
+        (taperStations[b].diameter - taperStations[a].diameter) /
+            (taperStations[b].distance - taperStations[a].distance)
+    when (index) {
+        0 -> secant(0, 1)
+        taperStations.lastIndex -> secant(index - 1, index)
+        else -> {
+            val left = secant(index - 1, index)
+            val right = secant(index, index + 1)
+            if (left * right > 0.0) 2.0 * left * right / (left + right) else 0.0
+        }
+    }
+}
+
+/** A local cubic preserves the authored diameters and keeps taper monotone between them. */
+private fun diameter(distance: Double): Double {
+    val end = taperStations.indexOfFirst { it.distance >= distance }.coerceAtLeast(1)
+    val a = taperStations[end - 1]
+    val b = taperStations[end]
+    val span = b.distance - a.distance
+    val t = (distance - a.distance) / span
+    val t2 = t * t
+    val t3 = t2 * t
+    return (2.0 * t3 - 3.0 * t2 + 1.0) * a.diameter +
+        (t3 - 2.0 * t2 + t) * span * slopes[end - 1] +
+        (-2.0 * t3 + 3.0 * t2) * b.diameter +
+        (t3 - t2) * span * slopes[end]
+}
+
+private fun crossSection(distance: Double): Loop {
+    if (distance <= headLength) return head.first { abs(it.distance - distance) < 1e-8 }.loop()
+    if (distance < taperStations[0].distance) {
+        val t = (distance - headLength) / (taperStations[0].distance - headLength)
+        val contact = headLift * (1.0 - t * t * (3.0 - 2.0 * t))
+        return Loop(Vec3(0.0, -distance, (.140 + contact) * .5),
+            right * lerp(.069, .070, t), up * ((.140 - contact) * .5))
+    }
+    val radius = diameter(distance) * .5
+    return Loop(Vec3(0.0, -distance, radius), right * radius, up * radius)
+}
+
+private fun skinSlot(distance: Double, column: Int): Int {
+    val angle = circle * (column + .5) / sides
+    if (distance in 0.035..0.195) {
+        val t = (distance - .035) / .160
+        val stripe = lerp(.22, -.26, t)
+        if (abs(cos(angle)) > .79 && abs(sin(angle) - stripe) < .135) return 2
+    }
+    return if (sin(angle) < -.56) 1 else 0
+}
+
+internal fun pythonSkin(): AnimalMesh {
+    val mesh = AnimalMesh()
+    val island = mesh.island()
+    val sections = course.map(::crossSection)
+    val rings = sections.mapIndexed { index, loop ->
+        val s = course[index]
+        val rim = s > headLength && abs(s * 20.0 % 1.0 - .5) < 1e-6
+        mesh.ring(loop, sides) { angle, point ->
+            val lower = sin(angle)
+            if (s <= headLength || lower >= -.56) point
+            else {
+                val broad = ((lower + 1.0) / .44).pow(1.55)
+                val flatten = loop.height.z * (.44 * broad - (lower + 1.0))
+                val relief = if (rim) loop.height.z * .020 * ((-lower - .56) / .44) else 0.0
+                point + up * (flatten + relief)
+            }
+        }
+    }
+    fun uv(distance: Double) = .04 + .92 * distance / pythonLength
+    mesh.cap(rings.first(), sections.first().center, island, uv(0.0), 0.0, true, 1)
+    for (row in 0 until rings.lastIndex) {
+        val mid = (course[row] + course[row + 1]) * .5
+        val region = if (mid <= headLength) 1 else if (mid < 3.35) 2 else 3
+        mesh.bridge(rings[row], rings[row + 1], island, uv(course[row]), uv(course[row + 1]), region,
+            slot = { column -> skinSlot(mid, column) })
+    }
+    mesh.cap(rings.last(), sections.last().center, island, uv(pythonLength), 1.0, false, 3)
+    return mesh
+}

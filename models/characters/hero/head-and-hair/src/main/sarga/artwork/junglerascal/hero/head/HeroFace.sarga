@@ -1,0 +1,254 @@
+package artwork.junglerascal.hero.head
+
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+import kotlin.math.PI
+import kotlin.math.abs
+import kotlin.math.asin
+import kotlin.math.cos
+import kotlin.math.exp
+import kotlin.math.hypot
+import kotlin.math.sin
+import kotlin.math.sqrt
+
+internal const val chinLevel = 1.560
+internal const val crownLevel = 1.800
+internal const val eyeLevel = 1.697
+internal const val eyeHalfSeparation = .0335
+internal const val browLevel = 1.717
+internal const val lipLevel = 1.618
+internal const val noseBase = 1.653
+internal const val eyeCenterY = .025
+internal const val eyeRadius = .018
+internal const val irisRadius = .006
+
+internal class HeroFace {
+    private data class Profile(val z: Double, val halfWidth: Double, val front: Double, val rear: Double)
+    private data class Cut(val bottom: Double, val top: Double, val from: Int, val to: Int) {
+        fun covers(z: Double, column: Int): Boolean = z >= bottom && z < top &&
+            (column in from until to || column - 96 in from until to)
+    }
+
+    private val sections = listOf(
+        Profile(1.550, .059, .048, -.076),
+        Profile(1.562, .058, .050, -.079),
+        Profile(1.571, .063, .052, -.084),
+        Profile(1.581, .064, .059, -.088),
+        Profile(1.590, .059, .061, -.095),
+        Profile(1.600, .0575, .060, -.101),
+        Profile(1.610, .060, .057, -.107),
+        Profile(1.617, .0615, .055, -.111),
+        Profile(1.624, .064, .052, -.115),
+        Profile(1.632, .066, .053, -.118),
+        Profile(1.640, .0675, .051, -.120),
+        Profile(1.646, .068, .048, -.121),
+        Profile(1.650, .069, .046, -.122),
+        Profile(1.654, .070, .048, -.123),
+        Profile(1.659, .071, .049, -.123),
+        Profile(1.665, .0725, .050, -.123),
+        Profile(1.671, .074, .048, -.122),
+        Profile(1.678, .074, .046, -.121),
+        Profile(1.685, .075, .047, -.120),
+        Profile(1.691, .075, .049, -.119),
+        Profile(1.697, .0755, .050, -.118),
+        Profile(1.703, .076, .051, -.117),
+        Profile(1.709, .077, .051, -.116),
+        Profile(1.715, .077, .054, -.114),
+        Profile(1.721, .077, .059, -.113),
+        Profile(1.729, .078, .063, -.111),
+        Profile(1.738, .079, .064, -.109),
+        Profile(1.748, .078, .063, -.106),
+        Profile(1.758, .075, .058, -.102),
+        Profile(1.768, .069, .050, -.095),
+        Profile(1.778, .058, .039, -.086),
+        Profile(1.787, .045, .023, -.072),
+        Profile(1.794, .029, .008, -.055),
+        Profile(1.799, .012, -.012, -.036),
+    )
+    private val rightEye = Cut(1.671, 1.721, 3, 13)
+    private val leftEye = Cut(1.671, 1.721, -13, -3)
+    private val mouth = Cut(1.600, 1.640, -9, 9)
+    private val rightNostril = Cut(1.650, 1.659, 2, 5)
+    private val leftNostril = Cut(1.650, 1.659, -5, -2)
+    private val openings = listOf(rightEye, leftEye, mouth, rightNostril, leftNostril)
+
+    val surface = HeadSurface()
+    val landmarks = linkedMapOf<String, Vec3>()
+
+    init {
+        val profileUv = HeadIsland(.015, .015, .620, .970)
+        val rings = sections.map { row -> List(96) { index -> surface.add(point(row.z, circle * index / 96)) } }
+        rings.zipWithNext().forEachIndexed { index, (lower, upper) ->
+            surface.loft(lower, upper, profileUv, .025 + index * .95 / rings.lastIndex,
+                .025 + (index + 1) * .95 / rings.lastIndex, 1,
+                omit = { col -> openings.any { it.covers(sections[index].z, col) } })
+        }
+        surface.cap(rings.first(), Vec3(0.0, -.014, 1.550), profileUv, .025, 0.0, 1)
+        surface.cap(rings.last(), Vec3(0.0, -.024, crownLevel), profileUv, .975, 1.0, 1)
+        fun boundary(cut: Cut) = surface.gridBoundary(rings, sections.indexOfFirst { it.z == cut.bottom },
+            sections.indexOfFirst { it.z == cut.top }, cut.from, cut.to)
+        eye(boundary(rightEye), 1)
+        eye(boundary(leftEye), -1)
+        mouth(boundary(mouth))
+        nostril(boundary(rightNostril), 1)
+        nostril(boundary(leftNostril), -1)
+        landmarks["CHIN"] = Vec3(0.0, faceY(0.0, chinLevel), chinLevel)
+        landmarks["CROWN"] = Vec3(0.0, -.024, crownLevel)
+        landmarks["NOSE_BASE"] = Vec3(0.0, faceY(0.0, noseBase), noseBase)
+        landmarks["LIP_LINE"] = Vec3(0.0, .067, lipLevel)
+        for (side in listOf(-1, 1)) {
+            val suffix = if (side > 0) "R" else "L"
+            landmarks["EYE_$suffix"] = Vec3(side * eyeHalfSeparation, eyeCenterY, eyeLevel)
+            landmarks["BROW_$suffix"] = Vec3(side * eyeHalfSeparation, faceY(side * eyeHalfSeparation, browLevel), browLevel)
+            landmarks["MOUTH_CORNER_$suffix"] = Vec3(side * .0275, .055, lipLevel)
+            landmarks["GRIN_CORNER_$suffix"] = Vec3(side * .0325, .053, lipLevel + .004)
+        }
+    }
+
+    fun point(z: Double, angle: Double): Vec3 {
+        val height = z.coerceIn(sections.first().z, sections.last().z)
+        val i = sections.indexOfFirst { it.z >= height }.coerceAtLeast(1)
+        val a = sections[i - 1]
+        val b = sections[i]
+        val t = (height - a.z) / (b.z - a.z)
+        val x = sin(angle) * lerp(a.halfWidth, b.halfWidth, t)
+        val frontal = cos(angle)
+        val front = lerp(a.front, b.front, t)
+        val rear = lerp(a.rear, b.rear, t)
+        val mid = -.023
+        val base = mid + frontal * if (frontal > 0.0) front - mid else mid - rear
+        if (frontal <= 0.0) return Vec3(x, base, z)
+        val y = base + facialRelief(x, z) * frontal
+        return Vec3(x, y, z)
+    }
+
+    fun faceY(x: Double, z: Double): Double {
+        val height = z.coerceIn(sections.first().z, sections.last().z)
+        val i = sections.indexOfFirst { it.z >= height }.coerceAtLeast(1)
+        val low = sections[i - 1]
+        val high = sections[i]
+        val radius = lerp(low.halfWidth, high.halfWidth, (height - low.z) / (high.z - low.z))
+        return point(z, asin((x / radius).coerceIn(-1.0, 1.0))).y
+    }
+
+    private fun facialRelief(x: Double, z: Double): Double {
+        val side = abs(x)
+        val bridge = .014 * bulge(side, 0.0, .012) * bulge(z, 1.685, .032)
+        val tip = .0176 * bulge(side, 0.0, .013) * bulge(z, 1.665, .012)
+        val alae = .009 * bulge(side, .0165, .007) * bulge(z, 1.655, .011)
+        val orbit = .010 * bulge(side, eyeHalfSeparation, .016) * bulge(z, eyeLevel, .016)
+        val cheek = .010 * bulge(side, .048, .017) * bulge(z, 1.668, .018)
+        val brow = .005 * bulge(side, .029, .023) * bulge(z, browLevel, .008)
+        val orbitalRim = .019 * bulge(side, .055, .013) * bulge(z, eyeLevel, .027)
+        val philtrum = .002 * bulge(side, 0.0, .004) * bulge(z, 1.635, .009)
+        return bridge + tip + alae - orbit + cheek + brow + orbitalRim - philtrum
+    }
+
+    private fun eye(boundary: List<Int>, side: Int) {
+        val x = side * eyeHalfSeparation
+        val center = Vec3(x, eyeCenterY, eyeLevel)
+        val island = HeadIsland(.665, if (side > 0) .688 else .365, .315, .298)
+        val outer = surface.fitRim(boundary, .018, .013, center)
+        val count = outer.size
+        val rim = List(count) { i ->
+            val theta = circle * i / count
+            val dx = .0155 * cos(theta)
+            val dz = .0095 * sin(theta) * (.81 + .19 * abs(sin(theta)))
+            val y = eyeCenterY + sqrt(.0187 * .0187 - dx * dx - dz * dz)
+            surface.add(Vec3(x + dx, y, eyeLevel + dz))
+        }
+        val outerLid = rim.map { index ->
+            val at = surface.position(index)
+            val dx = (at.x - x) * 1.17
+            val dz = (at.z - eyeLevel) * 1.21
+            val head = faceY(x + dx, eyeLevel + dz)
+            val outsideGlobe = eyeCenterY + sqrt((.0195 * .0195 - dx * dx - dz * dz).coerceAtLeast(0.0))
+            surface.add(Vec3(x + dx, maxOf(lerp(at.y, head, .8), outsideGlobe), eyeLevel + dz))
+        }
+        val zone = if (side > 0) 2 else 3
+        surface.mark(rim, zone)
+        surface.loft(outer, outerLid, island, 0.0, .22, zone)
+        surface.loft(outerLid, rim, island, .22, .37, zone)
+        var previous = rim
+        val factors = listOf(.075, .23, .47, .74, .94)
+        factors.forEachIndexed { i, t ->
+            val cavity = rim.map { index ->
+                val at = surface.position(index)
+                val dx = at.x - x
+                val dz = at.z - eyeLevel
+                val rho = hypot(dx, dz)
+                val angle = lerp(asin(rho / .0187), PI, t)
+                val radius = lerp(.0187, .0206, (t * 6.0).coerceAtMost(1.0))
+                surface.add(Vec3(x + dx / rho * radius * sin(angle), eyeCenterY + radius * cos(angle),
+                    eyeLevel + dz / rho * radius * sin(angle)))
+            }
+            surface.loft(previous, cavity, island, .37 + i * .112, .37 + (i + 1) * .112, zone,
+                slot = { if (i >= 1) 3 else 0 })
+            previous = cavity
+        }
+        surface.cap(previous, Vec3(x, eyeCenterY - .0206, eyeLevel), island, .93, 1.0, zone, 3)
+    }
+
+    private fun mouth(boundary: List<Int>) {
+        val center = Vec3(0.0, .058, lipLevel)
+        val outer = surface.fitRim(boundary, .034, .015, center)
+        val island = HeadIsland(.665, .099, .315, .243)
+        val count = outer.size
+        fun lipPoint(theta: Double, width: Double, opening: Double, protrusion: Double): Vec3 {
+            val x = cos(theta) * width
+            val side = abs(x) / width
+            val bow = if (sin(theta) > 0.0) 1.0 + .20 * bulge(side, .33, .18) else 1.0
+            return Vec3(x, .0545 + protrusion * (1.0 - side * side),
+                lipLevel + opening * sin(theta) * bow - .0006 * side * side)
+        }
+        val outerLip = List(count) { i -> surface.add(lipPoint(circle * i / count, .030, .006, .009)) }
+        val lip = List(count) { i -> surface.add(lipPoint(circle * i / count, .0275, .0030, .0135)) }
+        val inner = List(count) { i -> surface.add(lipPoint(circle * i / count, .0275, .0006, .0105)) }
+        surface.mark(inner, 4)
+        surface.loft(outer, outerLip, island, 0.0, .23, 4)
+        surface.loft(outerLip, lip, island, .23, .42, 4, slot = { 1 })
+        surface.loft(lip, inner, island, .42, .55, 4, slot = { 1 })
+        var previous = inner
+        val oralSpace = listOf(
+            doubleArrayOf(.028, .009, .054),
+            doubleArrayOf(.028, .019, .040),
+            doubleArrayOf(.025, .019, .023),
+            doubleArrayOf(.017, .011, .004),
+            doubleArrayOf(.006, .005, -.001),
+        )
+        oralSpace.forEachIndexed { index, (width, height, depth) ->
+            val loop = List(count) { i ->
+                val theta = circle * i / count
+                surface.add(Vec3(cos(theta) * width, depth - .006 * abs(cos(theta)), lipLevel + sin(theta) * height))
+            }
+            surface.loft(previous, loop, island, .55 + index * .08, .55 + (index + 1) * .08, 5, slot = { 2 })
+            previous = loop
+        }
+        surface.cap(previous, Vec3(0.0, -.006, lipLevel), island, .95, 1.0, 5, 2)
+    }
+
+    private fun nostril(boundary: List<Int>, side: Int) {
+        val center = Vec3(.0149 * side, .064, 1.6538)
+        val outer = surface.fitRim(boundary, .007, .005, center)
+        val zone = if (side > 0) 6 else 7
+        val island = HeadIsland(if (side > 0) .665 else .833, .015, .147, .065)
+        val lip = List(outer.size) { i ->
+            val theta = circle * i / outer.size
+            val x = center.x + .0047 * cos(theta)
+            val z = center.z + .0021 * sin(theta) + side * cos(theta) * .0011
+            surface.add(Vec3(x, faceY(x, z) - .001, z))
+        }
+        val inside = lip.map {
+            val point = surface.position(it)
+            surface.add(Vec3(lerp(point.x, center.x, .28), point.y - .008, lerp(point.z, center.z, .34)))
+        }
+        surface.mark(lip, zone)
+        surface.loft(outer, lip, island, 0.0, .32, zone)
+        surface.loft(lip, inside, island, .32, .76, zone, slot = { 2 })
+        surface.cap(inside, Vec3(center.x, center.y - .013, center.z), island, .76, 1.0, zone, 2)
+    }
+
+    private fun bulge(value: Double, center: Double, radius: Double): Double {
+        val t = (value - center) / radius
+        return exp(-t * t)
+    }
+}

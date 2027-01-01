@@ -1,0 +1,25 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Track / Terrain Shell
+modules:
+- id: design
+  title: Design
+- id: design/track
+  title: Track
+- id: design/track/seam-contract
+  title: Seam Contract
+boards:
+- moduleId: design/track/seam-contract
+  id: track-seam-contract-track-design-and-sockets
+  version: 1.0.0
+  title: Seam Contract — Track Design And Sockets
+  subject:
+    namespace: jungle-rascal.track
+    id: seam-contract
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: track-design-and-sockets
+  document: track-seam-contract-track-design-and-sockets/1.0.0/storyboard.yaml
+  cover: media/asset-p003.avif

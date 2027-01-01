@@ -1,0 +1,341 @@
+package artwork.junglerascal.animals.ostrich
+
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+import kotlin.math.PI
+import kotlin.math.abs
+import kotlin.math.cos
+import kotlin.math.pow
+import kotlin.math.sin
+import kotlin.math.sqrt
+
+internal const val neckGuideLength = .930
+internal val neckTop = Vec3(0.0, .447, 2.270)
+internal val headPivot = Vec3(0.0, .442, 2.184)
+internal val beakPivot = Vec3(0.0, .570, 2.205)
+internal const val footX = .145
+
+private data class TorsoStation(val y: Double, val centerZ: Double, val width: Double, val height: Double)
+
+private val silhouette = listOf(
+    TorsoStation(-.778, 1.316, .043, .063),
+    TorsoStation(-.738, 1.315, .167, .163),
+    TorsoStation(-.661, 1.309, .299, .243),
+    TorsoStation(-.532, 1.292, .400, .309),
+    TorsoStation(-.366, 1.278, .464, .361),
+    TorsoStation(-.203, 1.275, .490, .367),
+    TorsoStation(-.045, 1.278, .480, .359),
+    TorsoStation(.109, 1.288, .421, .318),
+    TorsoStation(.235, 1.309, .342, .254),
+    TorsoStation(.329, 1.341, .259, .191),
+    TorsoStation(.386, 1.374, .190, .137),
+    TorsoStation(.413, 1.402, .146, .107),
+)
+
+private val neckCurve = (0..32).map { station ->
+    val t = station / 32.0
+    val s = 1.0 - t
+    Vec3(0.0, .414, 1.396) * (s * s * s) +
+        Vec3(0.0, .484, 1.570) * (3 * s * s * t) +
+        Vec3(0.0, .357, 2.068) * (3 * s * t * t) +
+        neckTop * (t * t * t)
+}.let { path ->
+    val measured = path.zipWithNext().sumOf { (a, b) -> length(b - a) }
+    path.map { neckTop + (it - neckTop) * (neckGuideLength / measured) }
+}
+
+internal fun neckGuide() = neckCurve
+
+/** The torso and neck share their transition rings, with a slot boundary under the collar plumage. */
+internal fun trunk(): OstrichMesh {
+    val body = silhouette.mapIndexed { index, station ->
+        val angle = when (index) {
+            silhouette.lastIndex -> .57
+            silhouette.lastIndex - 1 -> .32
+            else -> 0.0
+        }
+        Section(Vec3(0.0, station.y, station.centerZ), lateral * station.width,
+            Vec3(0.0, sin(angle), -cos(angle)) * station.height)
+    }.dropLast(1)
+    val neck = frames(neckCurve,
+        neckCurve.indices.map { index ->
+            val t = index.toDouble() / neckCurve.lastIndex
+            .051 + .097 * (1.0 - t).pow(6) + .023 * t.pow(6)
+        },
+        neckCurve.indices.map { index ->
+            val t = index.toDouble() / neckCurve.lastIndex
+            .048 + .071 * (1.0 - t).pow(6) + .022 * t.pow(6)
+        }, lateral)
+    return OstrichMesh().apply { loft(body + neck, 48, { row, _ -> if (row < body.size + 5) 0 else 1 }) }
+}
+
+private fun featherBed(y: Double, angle: Double, offset: Double): Vec3 {
+    val upper = silhouette.indexOfFirst { it.y >= y }.coerceIn(1, silhouette.lastIndex)
+    val before = silhouette[upper - 1]
+    val after = silhouette[upper]
+    val t = ((y - before.y) / (after.y - before.y)).coerceIn(0.0, 1.0)
+    return Vec3(
+        sin(angle) * (mix(before.width, after.width, t) + offset),
+        y,
+        mix(before.centerZ, after.centerZ, t) + cos(angle) * (mix(before.height, after.height, t) + offset),
+    )
+}
+
+internal fun contourFeathers() = OstrichMesh().apply {
+    val origins = listOf(.376, .286, .187, .063, -.065, -.195, -.325, -.453, -.563, -.655)
+    for ((row, y) in origins.withIndex()) {
+        val members = if (row < 2 || row > 7) 14 else 20
+        for (index in 0 until members) {
+            val angle = (index + (row % 2) * .5) * turn / members
+            val wave = cos(angle * 3.0) * cos(row * .72)
+            val endY = (y - (.21 + .019 * wave)).coerceAtLeast(-.773)
+            val points = (0..8).map { station ->
+                val t = station / 8.0
+                val height = .014 * t + (.017 + .010 * wave) * sin(PI * t) - .009 * (1.0 - t).pow(5)
+                featherBed(mix(y, endY, t), angle + .105 * sin(angle) * t, height)
+            }
+            val width = if (row < 2 || row > 7) .038 else .060 + .007 * wave
+            vane(points, Vec3(cos(angle), 0.0, -sin(angle)), width, if ((row + index) % 4 == 0) 1 else 0)
+        }
+    }
+}.fitEnvelope(x = -0.525..0.525, z = 0.900..1.650)
+
+internal fun collar() = OstrichMesh().apply {
+    for (row in 0..2) {
+        for (index in -5..5) {
+            val angle = (index + (row % 2) * .35) * PI / 7.0
+            val normal = Vec3(sin(angle), cos(angle), .22)
+            val backset = .022 * abs(sin(angle))
+            val from = Vec3(.076 * sin(angle), .430 + .059 * cos(angle), 1.608 - .040 * row - backset)
+            val tip = Vec3((.128 + .025 * row) * sin(angle), .421 + (.093 + .008 * row) * cos(angle),
+                1.468 - .043 * row - backset)
+            feather(from, tip, normal, .024 + .007 * row, .018, if (row == 0) 2 else row - 1)
+        }
+    }
+}
+
+internal fun breast() = OstrichMesh().apply {
+    for (row in 0..2) {
+        for (index in -4..4) {
+            val x = .052 * (index + (row % 2) * .32)
+            val z = 1.406 - .075 * row - .036 * abs(x) / .224
+            fun shell(across: Double, height: Double): Double {
+                val visible = 1.0 - (across / .490).pow(2) - ((height - 1.285) / .350).pow(2)
+                return -.173 + .675 * sqrt(visible.coerceAtLeast(0.0))
+            }
+            val tipX = x * 1.09
+            val tipZ = z - .123
+            feather(Vec3(x, shell(x, z) - .020, z),
+                Vec3(tipX, shell(tipX, tipZ) + .008, tipZ),
+                Vec3(x, 1.0, .13), .036, .020, if ((index + row + 4) % 4 == 0) 1 else 0)
+        }
+    }
+}
+
+internal fun wing(side: Int) = OstrichMesh().apply {
+    val span = side.toDouble()
+    val plane = Vec3(span, -.06, .12)
+    val elbow = Vec3(span * .351, .041, 1.383)
+    oval(Vec3(span * .394, -.151, 1.268), .079, .315, .181, slot = 0)
+    // The primaries slope down and back from under the layered dark coverts.
+    for (index in 0..8) {
+        val t = index / 8.0
+        val from = elbow + Vec3(span * (.027 + .076 * sin(t * PI)), -.046 - .321 * t, -.060 - .030 * t)
+        val tip = Vec3(span * (.432 + .081 * sin(t * PI)), -.129 - .439 * t, 1.024 + .095 * t)
+        feather(from, tip, plane, .050 + .012 * sin(t * PI), .019, if (index % 3 == 1) 3 else 2)
+    }
+    for (row in 0..2) {
+        for (index in 0..6) {
+            val t = (index + .25 * row) / 7.0
+            val shell = .405 + .059 * sin(t * PI)
+            val from = Vec3(span * (shell - .045), .204 - t * .559, 1.407 - .073 * row + .055 * sin(t * PI))
+            val tip = Vec3(span * (shell + .012), .063 - t * .564, 1.300 - .079 * row + .055 * sin(t * PI))
+            feather(from, tip, plane, .047 - row * .004, .022, if ((index + row) % 4 == 0) 1 else 0)
+        }
+    }
+}
+
+internal fun tail() = OstrichMesh().apply {
+    for (row in 0..1) {
+        for (index in -4..4) {
+            val spread = index / 4.0
+            val arch = .035 * (1.0 - spread * spread) + .008 * cos(index * 2.8)
+            val from = Vec3(spread * .242, -.595 - .025 * row, 1.474 - .054 * row + arch)
+            val tip = Vec3(spread * (.326 - .018 * row), -.799 + abs(spread) * .056 + .015 * row,
+                1.346 - .093 * row + (.052 * (1.0 - abs(spread))) + arch)
+            feather(from, tip, Vec3(.22 * spread, -.80, .38), .054, .073 - .02 * row, (row + index + 4) % 2)
+        }
+    }
+}.fitEnvelope(y = -0.800..-0.591)
+
+internal fun head() = OstrichMesh().apply {
+    val rings = listOf(
+        Section(Vec3(0.0, .370, 2.246), lateral * .047, -up * .048),
+        Section(Vec3(0.0, .391, 2.250), lateral * .088, -up * .083),
+        Section(Vec3(0.0, .422, 2.250), lateral * .112, -up * .104),
+        Section(Vec3(0.0, .461, 2.236), lateral * .126, -up * .115),
+        Section(Vec3(0.0, .507, 2.233), lateral * .130, -up * .106),
+        Section(Vec3(0.0, .548, 2.231), lateral * .102, -up * .090),
+        Section(Vec3(0.0, .574, 2.222), lateral * .060, -up * .062),
+        Section(Vec3(0.0, .581, 2.213), lateral * .040, -up * .042),
+    )
+    loft(rings, 48, profile = { row, angle, point ->
+        if (row < 3) point else point - up * (.021 * sin(angle).coerceAtLeast(0.0).pow(4))
+    })
+}
+
+internal fun crest() = OstrichMesh().apply {
+    for (row in 0..1) {
+        for (index in -4..4) {
+            val side = index / 4.0
+            val from = Vec3(side * (.102 - .015 * row), .551 - .076 * row, 2.298 - .012 * abs(side))
+            val tip = Vec3(side * .113, .457 - .053 * row - .029 * abs(side),
+                2.399 - .024 * row - .066 * abs(side))
+            feather(from, tip, Vec3(.24 * side, -.26, 1.0), .025 + .007 * (1.0 - abs(side)),
+                .019, if ((row + index + 4) % 3 == 1) 1 else 0)
+        }
+    }
+    for (side in listOf(-1, 1)) {
+        for (index in 0..3) {
+            feather(Vec3(side * .075, .445 - .010 * index, 2.319 - .028 * index),
+                Vec3(side * (.100 + .006 * index), .389 - .003 * index, 2.309 - .035 * index),
+                Vec3(side * .74, -.14, .44), .028, .020, index % 2)
+        }
+    }
+}.fitEnvelope(x = -0.130..0.130)
+
+internal fun bill(upper: Boolean) = OstrichMesh().apply {
+    val y = listOf(.570, .580, .595, .610, .627, .646, .662, .679, .693, .700)
+    val shape = listOf(.92, 1.00, 1.00, .96, .88, .75, .61, .46, .22, .024)
+    val sections = y.mapIndexed { i, station ->
+        val t = i.toDouble() / y.lastIndex
+        val z = 2.204 - .023 * t.pow(4) + (if (upper) .013 else -.009) * shape[i]
+        Section(Vec3(0.0, station, z), lateral * (.055 * shape[i]),
+            -up * (shape[i] * if (upper) .027 else .011))
+    }
+    loft(sections, 48, { row, column ->
+        val angle = turn * (column + .5) / 48
+        if ((upper && sin(angle) > .71) || (!upper && sin(angle) < -.71)) 1 else if (row > 7) 2 else 0
+    }, profile = { row, angle, point ->
+        if (!upper) point else {
+            val rim = (.012 - abs(y[row] - .610)).coerceAtLeast(0.0) / .012
+            val recess = (.26 - abs(abs(cos(angle)) - .76)).coerceAtLeast(0.0) / .26
+            point - up * (.005 * rim * recess * (-sin(angle)).coerceAtLeast(0.0))
+        }
+    })
+}
+
+internal data class EyeFrame(val center: Vec3, val outlook: Vec3, val across: Vec3)
+
+internal fun eyeFrame(side: Int): EyeFrame {
+    val outlook = unit(Vec3(side * .60, .80, .0))
+    return EyeFrame(Vec3(side * .080, .541, 2.266), outlook, outlook.cross(up))
+}
+
+internal fun globe(eye: EyeFrame) = OstrichMesh().apply {
+    oval(eye.center, .036, .028, .035, eye.outlook)
+}
+
+internal fun iris(eye: EyeFrame) = OstrichMesh().apply {
+    val expressed = unit(Vec3(eye.outlook.x * .60, .90, .0))
+    oval(eye.center + expressed * .025, .023, .009, .023, expressed, 0)
+    oval(eye.center + expressed * .033, .013, .004, .015, expressed, 1)
+}
+
+internal fun lids(eye: EyeFrame, side: Int) = OstrichMesh().apply {
+    for (upper in listOf(false, true)) {
+        val points = (0..20).map { station ->
+            val t = station / 20.0
+            val x = .037 * cos(t * PI)
+            val z = (if (upper) .028 else -.031) * sin(t * PI) + x * .36 * side
+            eye.center + eye.across * x + up * z + eye.outlook * (.015 + .007 * sin(t * PI))
+        }
+        val widths = (0..20).map { .0035 + (if (upper) .008 else .003) * sin(it * PI / 20) }
+        tube(points, widths, widths.map { it * .72 }, eye.outlook, 10, if (upper) 0 else 1)
+    }
+}
+
+internal fun brow(eye: EyeFrame, side: Int) = OstrichMesh().apply {
+    for (index in 0..6) {
+        val t = index / 6.0
+        val start = eye.center + eye.across * (side * mix(-.033, .026, t)) +
+            up * mix(.021, .040, t) + eye.outlook * .020
+        val tip = start + eye.across * (side * .015) + up * (.017 + .004 * t) - eye.outlook * .013
+        feather(start, tip, eye.outlook, .009, .004, if (index % 3 == 0) 1 else 0)
+    }
+}
+
+internal fun nostrils() = OstrichMesh().apply {
+    for (side in listOf(-1, 1)) {
+        oval(Vec3(side * .036, .610, 2.233), .0058, .0096, .0028, unit(Vec3(-side * .23, .97, .0)))
+    }
+}
+
+internal fun hip(side: Int) = Vec3(side * .179, -.077, 1.260)
+internal fun knee(side: Int) = Vec3(side * .153, .033, .980)
+internal fun hock(side: Int) = Vec3(side * .155, -.117, .630)
+internal fun foot(side: Int) = Vec3(side * footX, -.037, .060)
+
+internal fun leg(side: Int) = OstrichMesh().apply {
+    val x = side.toDouble()
+    val upper = listOf(hip(side), Vec3(x * .175, -.050, 1.202), Vec3(x * .165, -.001, 1.115),
+        Vec3(x * .158, .030, 1.040), knee(side), Vec3(x * .149, .002, .901),
+        Vec3(x * .151, -.049, .797), Vec3(x * .153, -.104, .687), hock(side),
+        Vec3(x * .155, -.111, .584), Vec3(x * .154, -.107, .552))
+    val upperRadius = listOf(.110, .115, .100, .080, .059, .048, .042, .046, .060, .052, .038)
+    val shin = (1..24).map { ring ->
+        val t = ring / 24.0
+        Vec3(x * mix(.154, footX, t), -.107 + .063 * t * t, mix(.552, .075, t))
+    }
+    val scales = (1..24).map { ring ->
+        val t = ring / 24.0
+        mix(.035, .032, t) + .014 * t.pow(5) + if (ring % 2 == 0) .0020 else 0.0
+    }
+    val widths = upperRadius + scales
+    val depths = widths.mapIndexed { index, value -> value * if (index < 5) .93 else .87 }
+    loft(frames(upper + shin, widths, depths, lateral), 28, { row, column ->
+        if (row > 10 && row % 2 == 0 && column in 17..24) 1 else 0
+    })
+}
+
+internal fun footPad(side: Int) = OstrichMesh().apply {
+    val x = side * footX
+    val sections = listOf(
+        Section(Vec3(x, -.105, .027), lateral * .010, -up * .016),
+        Section(Vec3(x, -.093, .032), lateral * .035, -up * .028),
+        Section(Vec3(x, -.067, .043), lateral * .052, -up * .043),
+        Section(Vec3(x, -.039, .042), lateral * .058, -up * .042),
+        Section(Vec3(x, -.008, .041), lateral * .051, -up * .037),
+        Section(Vec3(x, .023, .034), lateral * .032, -up * .027),
+    )
+    loft(sections, 28)
+}
+
+internal fun toePivot(side: Int, outer: Boolean) = Vec3(side * (footX + if (outer) .025 else -.019), .008, .036)
+
+internal fun toe(side: Int, outer: Boolean) = OstrichMesh().apply {
+    val pivot = toePivot(side, outer)
+    val direction = if (outer) .053 else -.040
+    val size = if (outer) .93 else 1.0
+    val y = if (outer) .098 else .113
+    val sections = (0..16).map { index ->
+        val t = index / 16.0
+        val z = mix(.034, .016, t)
+        val width = (.029 * (1.0 - .66 * t) + if (index % 3 == 0) .0018 else 0.0) * size
+        Section(Vec3(pivot.x + side * direction * t, mix(-.014, y, t), z),
+            lateral * width, -up * (z * if (t <= .84) 1.0 else .90))
+    }
+    loft(sections, 24, { row, _ -> if (row % 3 == 1 && row > 3) 1 else 0 })
+}
+
+internal fun claw(side: Int, outer: Boolean) = OstrichMesh().apply {
+    val pivot = toePivot(side, outer)
+    val x = pivot.x + side * (if (outer) .050 else -.038)
+    val tipY = if (outer) .113 else .125
+    val section = listOf(
+        Section(Vec3(x, tipY - .025, .017), lateral * .016, -up * .014),
+        Section(Vec3(x, tipY - .017, .017), lateral * .014, -up * .014),
+        Section(Vec3(x, tipY - .008, .012), lateral * .010, -up * .010),
+        Section(Vec3(x, tipY, .006), lateral * .002, -up * .005),
+    )
+    loft(section, 18)
+}

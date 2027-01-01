@@ -1,0 +1,111 @@
+---
+schemaVersion: 2
+library:
+  id: jungle-rascal.storyboards
+  title: Collectibles
+modules:
+- id: design
+  title: Design
+- id: design/collectibles
+  title: Collectibles
+- id: design/collectibles/fruit
+  title: Fruit
+- id: design/collectibles/herbs
+  title: Herbs
+- id: design/collectibles/herbs/glowleaf
+  title: Glowleaf
+- id: design/collectibles/herbs/goldenleaf
+  title: Goldenleaf
+- id: design/collectibles/herbs/leapleaf
+  title: Leapleaf
+- id: design/collectibles/herbs/lureleaf
+  title: Lureleaf
+- id: design/collectibles/herbs/timefern
+  title: Timefern
+- id: design/collectibles/host-plants
+  title: Host Plants
+boards:
+- moduleId: design/collectibles/fruit
+  id: collectibles-fruit-materials
+  version: 1.0.0
+  title: Fruit — Materials
+  subject:
+    namespace: jungle-rascal.collectibles
+    id: fruit
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: materials
+  document: collectibles-fruit-materials/1.0.0/storyboard.yaml
+  cover: media/material-p082.avif
+- moduleId: design/collectibles/herbs/glowleaf
+  id: collectibles-herbs-glowleaf-materials
+  version: 1.0.0
+  title: Glowleaf — Glowleaf H04 — candidate
+  subject:
+    namespace: jungle-rascal.collectibles.herbs
+    id: glowleaf
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: materials
+  document: collectibles-herbs-glowleaf-materials/1.0.0/storyboard.yaml
+  cover: media/material-p089.avif
+- moduleId: design/collectibles/herbs/goldenleaf
+  id: collectibles-herbs-goldenleaf-materials
+  version: 1.0.0
+  title: Goldenleaf — Goldenleaf H05 — candidate
+  subject:
+    namespace: jungle-rascal.collectibles.herbs
+    id: goldenleaf
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: materials
+  document: collectibles-herbs-goldenleaf-materials/1.0.0/storyboard.yaml
+  cover: media/material-p090.avif
+- moduleId: design/collectibles/herbs/leapleaf
+  id: collectibles-herbs-leapleaf-materials
+  version: 1.0.0
+  title: Leapleaf — Leapleaf H01
+  subject:
+    namespace: jungle-rascal.collectibles.herbs
+    id: leapleaf
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: materials
+  document: collectibles-herbs-leapleaf-materials/1.0.0/storyboard.yaml
+  cover: media/material-p086.avif
+- moduleId: design/collectibles/herbs/lureleaf
+  id: collectibles-herbs-lureleaf-materials
+  version: 1.0.0
+  title: Lureleaf — Lureleaf H02 — candidate
+  subject:
+    namespace: jungle-rascal.collectibles.herbs
+    id: lureleaf
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: materials
+  document: collectibles-herbs-lureleaf-materials/1.0.0/storyboard.yaml
+  cover: media/material-p087.avif
+- moduleId: design/collectibles/herbs/timefern
+  id: collectibles-herbs-timefern-materials
+  version: 1.0.0
+  title: Timefern — Timefern H03 — candidate
+  subject:
+    namespace: jungle-rascal.collectibles.herbs
+    id: timefern
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: materials
+  document: collectibles-herbs-timefern-materials/1.0.0/storyboard.yaml
+  cover: media/material-p088.avif
+- moduleId: design/collectibles/host-plants
+  id: collectibles-host-plants-materials
+  version: 1.0.0
+  title: Host Plants — Materials
+  subject:
+    namespace: jungle-rascal.collectibles
+    id: host-plants
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: materials
+  document: collectibles-host-plants-materials/1.0.0/storyboard.yaml
+  cover: media/material-p084.avif

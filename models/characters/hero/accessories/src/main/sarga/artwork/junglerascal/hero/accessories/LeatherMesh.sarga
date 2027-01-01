@@ -1,0 +1,199 @@
+package artwork.junglerascal.hero.accessories
+
+import aurora.dreamiverse.sarga.contracts.core.buffers.model.LargeSequence
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.authoring.meshData
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.AttributeDomain
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.AttributeValues
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.Edge
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.Face
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.FaceShade
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.TypedAttribute
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.UV2
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.UVMap
+import aurora.dreamiverse.sarga.libraries.contracts.blender.NativeId
+import aurora.dreamiverse.sarga.libraries.contracts.blender.NativeName
+import aurora.dreamiverse.sarga.libraries.foundation.buffers.operation.OwnedBufferStore
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.CoordinateSpaceId
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Point3
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+import kotlin.math.PI
+import kotlin.math.abs
+import kotlin.math.cos
+import kotlin.math.sin
+import kotlin.math.sqrt
+
+internal val accessorySpace = CoordinateSpaceId("jungle-rascal-metric")
+internal const val circle = 2.0 * PI
+internal val zero = Vec3(0.0, 0.0, 0.0)
+
+internal data class Island(val left: Double = .015, val bottom: Double = .015,
+    val width: Double = .970, val height: Double = .970) {
+    fun point(u: Double, v: Double) = UV2(left + width * u, bottom + height * v)
+}
+
+internal class LeatherMesh {
+    private data class Polygon(val vertices: List<Int>, val uv: List<UV2>, val slot: Int)
+    private data class Vertex(val point: Vec3, val trace: Int)
+    private data class EdgeUse(val face: Int, val forward: Boolean)
+    private val vertices = mutableListOf<Vertex>()
+    private val polygons = mutableListOf<Polygon>()
+
+    fun vertex(point: Vec3, trace: Int = 0): Int = vertices.size.also { vertices.add(Vertex(point, trace)) }
+
+    fun bridge(a: List<Int>, b: List<Int>, island: Island, from: Double, to: Double,
+        triangles: Boolean = false, material: (Int) -> Int) {
+        require(a.size == b.size)
+        for (i in a.indices) {
+            val j = (i + 1) % a.size
+            val u = i.toDouble() / a.size
+            val v = (i + 1.0) / a.size
+            val face = Polygon(listOf(a[i], a[j], b[j], b[i]), listOf(
+                island.point(u, from), island.point(v, from), island.point(v, to), island.point(u, to),
+            ), material(i))
+            if (triangles) {
+                for (indices in listOf(listOf(0, 1, 2), listOf(0, 2, 3))) {
+                    polygons.add(face.copy(vertices = indices.map(face.vertices::get), uv = indices.map(face.uv::get)))
+                }
+            } else polygons.add(face)
+        }
+    }
+
+    fun hem(front: List<Int>, back: List<Int>, island: Island, from: Double, to: Double, slot: Int) {
+        require(front.size == back.size)
+        for (i in 0 until front.lastIndex) {
+            val a = i.toDouble() / front.lastIndex
+            val b = (i + 1.0) / front.lastIndex
+            polygons.add(Polygon(listOf(front[i], front[i + 1], back[i + 1], back[i]),
+                listOf(island.point(a, from), island.point(b, from), island.point(b, to), island.point(a, to)), slot))
+        }
+    }
+
+    fun cap(loop: List<Int>, center: Vec3, paper: Island, from: Double, to: Double, material: Int) {
+        val pole = vertex(center)
+        loop.indices.forEach { index ->
+            val start = index.toDouble() / loop.size
+            val end = (index + 1.0) / loop.size
+            polygons.add(Polygon(listOf(loop[index], loop[(index + 1) % loop.size], pole),
+                listOf(paper.point(start, from), paper.point(end, from), paper.point((start + end) / 2.0, to)), material))
+        }
+    }
+
+    fun tape(centres: List<Vec3>, normals: List<Vec3>, width: Double, thickness: Double,
+        island: Island = Island(), trace: Boolean = false, edging: Boolean = true) {
+        require(centres.size == normals.size)
+        val rows = centres.mapIndexed { i, centre ->
+            val direction = unit(centres[(i + 1).coerceAtMost(centres.lastIndex)] - centres[(i - 1).coerceAtLeast(0)])
+            val normal = unit(normals[i] - direction * direction.dot(normals[i]))
+            val across = unit(normal.cross(direction))
+            val widths = listOf(-.50, -.445, -.29, .0, .29, .445, .50)
+            val front = widths.mapIndexed { column, u ->
+                val height = if (edging && abs(u) >= .499) thickness * .78 else thickness
+                vertex(centre + across * (width * u) + normal * height, if (trace && column == 3) i + 1 else 0)
+            }
+            val back = widths.asReversed().map { u -> vertex(centre + across * (width * u)) }
+            front + back
+        }
+        cap(rows.first(), centres.first() + unit(normals.first()) * (thickness * .5), island, .018, 0.0, 0)
+        rows.zipWithNext().forEachIndexed { index, (a, b) ->
+            bridge(a, b, island, .018 + .964 * index / rows.lastIndex,
+                .018 + .964 * (index + 1) / rows.lastIndex) { column ->
+                if (edging && (column == 0 || column == 5 || column == 6 || column == 13)) 1 else 0
+            }
+        }
+        cap(rows.last(), centres.last() + unit(normals.last()) * (thickness * .5), island, .982, 1.0, 0)
+    }
+
+    fun pipe(path: List<Vec3>, radius: Double, island: Island, facing: Vec3) {
+        val rows = path.mapIndexed { i, centre ->
+            val direction = unit(path[(i + 1).coerceAtMost(path.lastIndex)] - path[(i - 1).coerceAtLeast(0)])
+            val normal = unit(facing - direction * direction.dot(facing))
+            val across = unit(direction.cross(normal))
+            List(8) { col ->
+                val t = circle * col / 8.0
+                vertex(centre + normal * (radius * cos(t)) + across * (radius * sin(t)))
+            }
+        }
+        cap(rows.first(), path.first(), island, .018, 0.0, 0)
+        rows.zipWithNext().forEachIndexed { index, (a, b) ->
+            bridge(a, b, island, .018 + .964 * index / rows.lastIndex,
+                .018 + .964 * (index + 1) / rows.lastIndex) { 0 }
+        }
+        cap(rows.last(), path.last(), island, .982, 1.0, 0)
+    }
+
+    fun capture(store: OwnedBufferStore, pivot: Vec3 = zero) = meshData(store, accessorySpace) {
+        val links = linkedMapOf<Pair<Int, Int>, MutableList<EdgeUse>>()
+        polygons.forEachIndexed { i, polygon ->
+            polygon.vertices.indices.forEach { j ->
+                val a = polygon.vertices[j]
+                val b = polygon.vertices[(j + 1) % polygon.vertices.size]
+                links.getOrPut(minOf(a, b) to maxOf(a, b), ::mutableListOf).add(EdgeUse(i, a < b))
+            }
+        }
+        val neighbors = List(polygons.size) { mutableListOf<Pair<Int, Boolean>>() }
+        for ((key, uses) in links) {
+            require(uses.size == 2) { "Leather edge $key has ${uses.size} incident polygons." }
+            val (a, b) = uses
+            neighbors[a.face].add(b.face to (a.forward == b.forward))
+            neighbors[b.face].add(a.face to (a.forward == b.forward))
+        }
+        val reversed = arrayOfNulls<Boolean>(polygons.size)
+        for (start in polygons.indices) {
+            if (reversed[start] != null) continue
+            val component = mutableListOf<Int>()
+            val queue = ArrayDeque<Int>()
+            reversed[start] = false
+            queue.addLast(start)
+            while (queue.isNotEmpty()) {
+                val face = queue.removeFirst()
+                component.add(face)
+                for ((adjacent, sameWinding) in neighbors[face]) {
+                    val flip = (reversed[face] == true) xor sameWinding
+                    if (reversed[adjacent] == null) {
+                        reversed[adjacent] = flip
+                        queue.addLast(adjacent)
+                    }
+                    require(reversed[adjacent] == flip) { "Leather panel winding is inconsistent." }
+                }
+            }
+            val volume = component.sumOf { face ->
+                val loop = polygons[face].vertices
+                val a = vertices[loop[0]].point
+                val value = (1 until loop.lastIndex).sumOf { i ->
+                    a.dot(vertices[loop[i]].point.cross(vertices[loop[i + 1]].point))
+                }
+                if (reversed[face] == true) -value else value
+            }
+            if (volume < 0.0) component.forEach { reversed[it] = reversed[it] != true }
+        }
+        val uvs = polygons.flatMapIndexed { index, face ->
+            if (reversed[index] == true) face.uv.reversed() else face.uv
+        }
+        val ordered = links.keys.toList()
+        vertices(vertices.size.toLong()) { i ->
+            val point = vertices[i.toInt()].point - pivot
+            Point3.meters(accessorySpace, point.x, point.y, point.z)
+        }
+        edges(ordered.size.toLong()) { i -> ordered[i.toInt()].let { Edge(it.first, it.second) } }
+        faces(polygons.size.toLong(), uvs.size.toLong()) { i ->
+            val f = polygons[i.toInt()]
+            Face(if (reversed[i.toInt()] == true) f.vertices.reversed() else f.vertices, f.slot, FaceShade.Smooth)
+        }
+        uvMaps(1) { UVMap(NativeId("uv0"), LargeSequence.inline(uvs), NativeName("UV0")) }
+        if (vertices.any { it.trace != 0 }) {
+            val name = NativeName("strap_centreline")
+            attributes(1) {
+                TypedAttribute(name, AttributeDomain.POINT,
+                    AttributeValues.Ints(LargeSequence.inline(vertices.map(Vertex::trace))), name)
+            }
+        }
+    }
+}
+
+internal fun unit(vector: Vec3) = vector * (1.0 / sqrt(vector.dot(vector)))
+internal fun lerp(a: Double, b: Double, t: Double): Double = a + (b - a) * t
+internal fun power(value: Double, exponent: Double) = Math.copySign(Math.pow(abs(value), exponent), value)
+
+internal fun catmull(a: Vec3, b: Vec3, c: Vec3, d: Vec3, t: Double): Vec3 =
+    (b * 2.0 + (c - a) * t + (a * 2.0 - b * 5.0 + c * 4.0 - d) * (t * t) +
+        (-a + b * 3.0 - c * 3.0 + d) * (t * t * t)) * .5

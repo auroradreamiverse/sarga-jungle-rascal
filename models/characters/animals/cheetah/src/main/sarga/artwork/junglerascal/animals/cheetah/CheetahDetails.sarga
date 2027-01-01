@@ -1,0 +1,134 @@
+package artwork.junglerascal.animals.cheetah
+
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+import kotlin.math.PI
+import kotlin.math.abs
+import kotlin.math.cos
+import kotlin.math.sin
+
+private data class FaceSlice(val y: Double, val z: Double, val width: Double, val height: Double)
+
+private fun skullLoop(slice: FaceSlice) =
+    Loop(Vec3(0.0, slice.y, slice.z), right * slice.width, -up * slice.height)
+
+internal fun jaw() = CheetahMesh().apply {
+    val slices = listOf(
+        FaceSlice(.483, .774, .037, .025), FaceSlice(.505, .766, .049, .029),
+        FaceSlice(.527, .757, .048, .026), FaceSlice(.549, .750, .044, .025),
+        FaceSlice(.574, .750, .040, .023), FaceSlice(.598, .756, .034, .020),
+        FaceSlice(.616, .764, .025, .014), FaceSlice(.625, .769, .015, .007),
+    )
+    loft(slices.map(::skullLoop), 36, { row, column ->
+        if (row >= 4 && sin(circle * (column + .5) / 36) < -.24) 1 else 0
+    })
+}
+
+internal fun nose() = CheetahMesh().apply {
+    val slices = listOf(
+        FaceSlice(.615, .793, .026, .016), FaceSlice(.624, .794, .029, .017),
+        FaceSlice(.631, .790, .027, .015), FaceSlice(.638, .787, .019, .011),
+        FaceSlice(.640, .786, .012, .006),
+    )
+    loft(slices.map(::skullLoop), 32)
+}
+
+internal fun earBase(side: Int) = Vec3(side * .065, .433, .879)
+
+internal fun ear(side: Int) = CheetahMesh().apply {
+    val s = side.toDouble()
+    val pivot = earBase(side)
+    val profile = listOf(
+        Loop(pivot + Vec3(s * .004, -.028, .028), right * .020, -up * .023),
+        Loop(pivot + Vec3(s * .004, -.023, .034), right * .024, -up * .036),
+        Loop(pivot + Vec3(s * .004, -.009, .036), right * .025, -up * .043),
+        Loop(pivot + Vec3(s * .004, .006, .038), right * .028, -up * .043),
+        Loop(pivot + Vec3(s * .004, .015, .036), right * .025, -up * .037),
+        Loop(pivot + Vec3(s * .003, .012, .036), right * .019, -up * .028),
+        Loop(pivot + Vec3(s * .002, .004, .032), right * .011, -up * .019),
+        Loop(pivot + Vec3(s * .001, -.003, .029), right * .006, -up * .009),
+    ).map { ring -> ring.copy(across = ring.across + up * (-s * .004)) }
+    loft(profile, 32, { row, _ -> if (row >= 5) 1 else 0 })
+}
+
+internal data class Eye(val center: Vec3, val look: Vec3, val across: Vec3, val side: Int)
+
+internal fun eye(side: Int): Eye {
+    val look = unit(Vec3(side * .49, .85, .061))
+    return Eye(Vec3(side * .059, .532, .849), look, unit(look.cross(up)), side)
+}
+
+internal fun globe(eye: Eye) = CheetahMesh().apply {
+    ellipsoid(eye.center, eye.look, eye.across, .023, .0145, .016)
+}
+
+internal fun iris(eye: Eye) = CheetahMesh().apply {
+    val gaze = unit(Vec3(eye.side * .28, .96, .033))
+    val horizontal = unit(gaze.cross(up))
+    ellipsoid(eye.center + gaze * .014, gaze, horizontal, .013, .0057, .013, 0)
+    ellipsoid(eye.center + gaze * .0194, gaze, horizontal, .0066, .0017, .0093, 1)
+}
+
+internal fun lids(eye: Eye) = CheetahMesh().apply {
+    for (upper in listOf(false, true)) {
+        val path = (0..20).map { index ->
+            val t = index / 20.0
+            val x = .023 * cos(t * PI)
+            val z = (if (upper) .0140 else -.0135) * sin(t * PI) + x * .26 * eye.side
+            eye.center + eye.across * x + up * z + eye.look * (.0065 + .0036 * sin(t * PI))
+        }
+        loft(path.indices.map { index ->
+            val radius = .0019 + .0013 * sin(index * PI / path.lastIndex)
+            val tangent = unit(path[minOf(index+1, path.lastIndex)] - path[maxOf(index-1, 0)])
+            val horizontal = unit(eye.look - tangent * eye.look.dot(tangent))
+            Loop(path[index], horizontal * radius, tangent.cross(horizontal) * radius)
+        }, 12)
+    }
+}
+
+internal fun pads(limb: Limb) = CheetahMesh().apply {
+    val foot = limb.foot
+    ellipsoid(foot + Vec3(0.0, -.017, .007), front, right, .030, .039, .0068)
+    for (index in 0..3) {
+        val outer = abs(index - 1.5) / 1.5
+        val x = (index - 1.5) * .022
+        ellipsoid(foot + Vec3(x, .033 - .010 * outer, .0075),
+            front, right, .0105, .020 - .003 * outer, .0063)
+    }
+}
+
+internal fun claws(limb: Limb) = CheetahMesh().apply {
+    for (index in 0..3) {
+        val outer = abs(index - 1.5) / 1.5
+        val x = (index - 1.5) * .023
+        val tipY = .071 - .014 * outer
+        val sections = listOf(
+            Loop(limb.foot + Vec3(x, tipY - .019, .034), right * .0070, -up * .0090),
+            Loop(limb.foot + Vec3(x, tipY - .011, .033), right * .0060, -up * .0080),
+            Loop(limb.foot + Vec3(x, tipY - .004, .025), right * .0043, -up * .0050),
+            Loop(limb.foot + Vec3(x, tipY, .018), right * .0009, -up * .0011),
+        )
+        loft(sections, 16)
+    }
+}
+
+internal fun extendedTail() = CheetahMesh().apply {
+    val rings = 36
+    val bands = listOf(0.474..0.502, 0.542..0.570, 0.606..0.634, 0.673..0.695)
+    val loops = (0..rings).map { ring ->
+        val t = ring / rings.toDouble()
+        val radius = when {
+            t > .97 -> lerp(.018, .003, (t - .97) / .03)
+            t > .67 -> lerp(.024, .018, (t - .67) / .30)
+            else -> lerp(.035, .024, t / .67)
+        }
+        Loop(tailBase - front * (tailLength * t), right * radius, up * radius)
+    }
+    loft(loops, 24, { row, _ ->
+        val distance = tailLength * (row + .5) / rings
+        when {
+            distance >= .695 -> 1
+            bands.any { distance in it } -> 2
+            else -> 0
+        }
+    })
+}

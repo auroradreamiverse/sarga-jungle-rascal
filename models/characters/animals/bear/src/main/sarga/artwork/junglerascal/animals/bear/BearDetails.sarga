@@ -1,0 +1,237 @@
+package artwork.junglerascal.animals.bear
+
+import artwork.junglerascal.animals.geometry.AnimalMesh
+import artwork.junglerascal.animals.geometry.Loop
+import artwork.junglerascal.animals.geometry.circle
+import artwork.junglerascal.animals.geometry.front
+import artwork.junglerascal.animals.geometry.right
+import artwork.junglerascal.animals.geometry.unit
+import artwork.junglerascal.animals.geometry.up
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+import kotlin.math.PI
+import kotlin.math.abs
+import kotlin.math.cos
+import kotlin.math.sin
+import kotlin.math.sqrt
+
+private data class FaceSlice(val y: Double, val z: Double, val width: Double, val height: Double)
+
+private fun skullLoop(slice: FaceSlice) =
+    Loop(Vec3(0.0, slice.y, slice.z), right * slice.width, -up * slice.height)
+
+internal val jawHinge = Vec3(0.0, .684, .701)
+internal val noseRoot = Vec3(0.0, .895, .743)
+
+internal fun skullSections(): List<Loop> {
+    val profile = listOf(
+        FaceSlice(.588, .776, .158, .130),
+        FaceSlice(.622, .787, .171, .143),
+        FaceSlice(.658, .790, .175, .149),
+        FaceSlice(.695, .788, .172, .148),
+        FaceSlice(.731, .776, .152, .137),
+        FaceSlice(.765, .757, .122, .119),
+        FaceSlice(.795, .737, .104, .094),
+        FaceSlice(.821, .722, .096, .075),
+        FaceSlice(.851, .714, .088, .061),
+        FaceSlice(.879, .718, .074, .050),
+        FaceSlice(.903, .730, .055, .036),
+        FaceSlice(.923, .736, .036, .020),
+    )
+    return profile.map(::skullLoop)
+}
+
+internal fun bearJaw() = AnimalMesh().apply {
+    val profile = listOf(
+        FaceSlice(.682, .689, .093, .051), FaceSlice(.716, .677, .099, .050),
+        FaceSlice(.748, .660, .089, .040), FaceSlice(.781, .649, .079, .032),
+        FaceSlice(.812, .654, .072, .029), FaceSlice(.844, .664, .061, .025),
+        FaceSlice(.872, .684, .048, .021), FaceSlice(.895, .704, .030, .015),
+    )
+    loft(profile.map(::skullLoop), 36, { row, column ->
+        if (row >= 4 && sin(circle * (column + .5) / 36) < -.54) 1 else 0
+    })
+}
+
+internal fun bearNose() = AnimalMesh().apply {
+    val profile = listOf(
+        FaceSlice(.897, .740, .042, .027), FaceSlice(.907, .740, .047, .029),
+        FaceSlice(.924, .738, .045, .026), FaceSlice(.935, .737, .035, .021),
+        FaceSlice(.940, .735, .021, .010),
+    )
+    val rings = profile.map(::skullLoop)
+    val island = island()
+    val vertices = rings.mapIndexed { row, loop ->
+        ring(loop, 36) { angle, point ->
+            val bulge = if (row in 2..3 && sin(angle) < -.2) {
+                val nostril = (1.0 - abs(abs(cos(angle)) - .66) / .20).coerceAtLeast(0.0)
+                front * (-.008 * nostril)
+            } else zeroPoint
+            point + bulge
+        }
+    }
+    cap(vertices.first(), rings.first().center, island, .05, 0.0, true, 0)
+    for (row in 0 until vertices.lastIndex) {
+        bridge(vertices[row], vertices[row+1], island, .05 + .9 * row / vertices.lastIndex,
+            .05 + .9 * (row+1) / vertices.lastIndex, 0)
+    }
+    cap(vertices.last(), rings.last().center, island, .95, 1.0, false, 0)
+}
+
+private val zeroPoint = Vec3(0.0, 0.0, 0.0)
+
+internal fun earPivot(side: Int) = Vec3(.113 * side, .637, .903)
+
+internal fun bearEar(side: Int) = AnimalMesh().apply {
+    val x = .113 * side
+    val profile = listOf(
+        Loop(Vec3(x, .605, .946), right * .028, -up * .031),
+        Loop(Vec3(x, .616, .948), right * .039, -up * .043),
+        Loop(Vec3(x, .632, .950), right * .050, -up * .050),
+        Loop(Vec3(x, .645, .950), right * .049, -up * .048),
+        Loop(Vec3(x, .656, .950), right * .040, -up * .040),
+        Loop(Vec3(x, .651, .949), right * .032, -up * .031),
+        Loop(Vec3(x, .643, .947), right * .022, -up * .023),
+        Loop(Vec3(x, .640, .946), right * .011, -up * .012),
+    )
+    loft(profile, 40, { row, _ -> if (row >= 4) 1 else 0 })
+}
+
+internal data class BearEye(val center: Vec3, val look: Vec3, val across: Vec3, val side: Int)
+
+internal fun bearEye(side: Int): BearEye {
+    val heading = unit(Vec3(.35 * side, .93, .058))
+    return BearEye(Vec3(.090 * side, .771, .827), heading, unit(heading.cross(up)), side)
+}
+
+internal fun globe(eye: BearEye) = AnimalMesh().apply {
+    ellipsoid(eye.center, eye.look, eye.across, .027, .020, .024)
+}
+
+internal fun iris(eye: BearEye) = AnimalMesh().apply {
+    val gaze = unit(Vec3(.17 * eye.side, .98, .055))
+    val cross = unit(gaze.cross(up))
+    ellipsoid(eye.center + gaze * .019, gaze, cross, .014, .0045, .015, 0)
+    ellipsoid(eye.center + gaze * .023, gaze, cross, .006, .0017, .008, 1)
+}
+
+internal fun bearLids(eye: BearEye) = AnimalMesh().apply {
+    for (upper in listOf(false, true)) {
+        val points = (0..20).map { station ->
+            val t = station / 20.0
+            val x = .027 * cos(PI * t)
+            val z = (if (upper) .017 else -.019) * sin(PI * t) + x * .26 * eye.side
+            eye.center + eye.across * x + up * z + eye.look * (.009 + .004 * sin(PI * t))
+        }
+        loft(points.indices.map { index ->
+            val tangent = unit(points[minOf(index+1, points.lastIndex)] - points[maxOf(index-1, 0)])
+            val horizontal = unit(eye.look - tangent * eye.look.dot(tangent))
+            val radius = .0026 + (if (upper) .0037 else .0012) * sin(PI * index / points.lastIndex)
+            Loop(points[index], horizontal * radius, tangent.cross(horizontal) * radius)
+        }, 12)
+    }
+}
+
+internal fun digitCenter(paw: BearLimb, index: Int): Vec3 {
+    val across = (index - 2) * .34 * paw.halfWidth
+    val u = across / paw.halfWidth
+    val offset = paw.halfLength * sqrt(1.0 - u * u) - .018
+    return paw.paw + Vec3(across, offset, .035)
+}
+
+internal fun pawPads(limb: BearLimb) = AnimalMesh().apply {
+    val width = limb.halfWidth
+    ellipsoid(limb.paw + Vec3(0.0, -.024, .012), front, right, width * .73, .072, .011)
+    for (toe in 0..4) {
+        val base = digitCenter(limb, toe)
+        ellipsoid(Vec3(base.x, base.y - .030, .010), front, right, width * .14, .020, .0096)
+    }
+}
+
+internal fun clawCaps(limb: BearLimb) = AnimalMesh().apply {
+    for (toe in 0..4) {
+        val base = digitCenter(limb, toe)
+        val tip = base.y + .018
+        val width = .0105 - .0009 * abs(toe - 2)
+        val rings = listOf(
+            Loop(Vec3(base.x, tip - .039, .048), right * width, -up * .0100),
+            Loop(Vec3(base.x, tip - .024, .061), right * (width * .94), -up * .0101),
+            Loop(Vec3(base.x, tip - .010, .055), right * (width * .76), -up * .0080),
+            Loop(Vec3(base.x, tip - .004, .041), right * (width * .42), -up * .0052),
+            Loop(Vec3(base.x, tip, .024), right * (width * .10), -up * .0014),
+        )
+        loft(rings, 16)
+    }
+}
+
+internal fun stubTail() = AnimalMesh().apply {
+    val slices = listOf(
+        FaceSlice(-.810, .704, .012, .015), FaceSlice(-.797, .712, .031, .035),
+        FaceSlice(-.776, .730, .048, .045), FaceSlice(-.745, .751, .054, .051),
+        FaceSlice(-.715, .760, .052, .049), FaceSlice(-.690, .760, .044, .044),
+    )
+    loft(slices.map(::skullLoop), 32)
+}
+
+/** The coat has broad sculpted locks along its hump and shoulders. The face and paws stay clean. */
+internal fun shoulderLocks() = AnimalMesh().apply {
+    for (row in 0..5) {
+        val y = .470 - .075 * row
+        val members = if (row < 2) 14 else 17
+        for (index in 0..members) {
+            val theta = -1.08 + 2.16 * (index + (row % 2) * .31) / members
+            val jitter = cos(index * 2.61 + row)
+            val points = (0..6).map { station ->
+                val t = station / 6.0
+                val point = mantlePoint(y + .012 * jitter - (.117 + .030 * jitter) * t,
+                    theta + .27 * sin(theta) * t, -.025 + .018 * t + .017 * sin(PI * t))
+                Vec3(point.x, point.y, point.z.coerceAtMost(1.094))
+            }
+            val across = Vec3(cos(theta), 0.0, -sin(theta))
+            lockAlong(points, across, .014 + .005 * sin(PI * index / members),
+                if ((index + 2 * row) % 5 == 0) 1 else 0)
+        }
+    }
+    for (side in listOf(-1, 1)) {
+        val normal = Vec3(.91 * side, .33, .24)
+        for (row in 0..3) {
+            for (index in 0..8) {
+                val t = index / 8.0
+                val from = Vec3(side * (.267 + .061 * sin(PI * t)), .470 - .081 * row - t * .151,
+                    .778 + .034 * row - .163 * t)
+                val to = Vec3(side * (.292 + .087 * sin(PI * t)), .402 - .091 * row - t * .173,
+                    .695 + .034 * row - .175 * t)
+                lock(from,to,normal,.017 + .002 * row,.012, if ((row + index) % 5 == 0) 1 else 0)
+            }
+        }
+    }
+}
+
+internal fun browLocks(eye: BearEye) = AnimalMesh().apply {
+    val start = eye.center + up * .024 + eye.look * .006
+    for (index in 0..3) {
+        val offset = (index - 1.5) * .012 * eye.side
+        val from = start + eye.across * offset
+        val tip = from + eye.across * (.015 * eye.side) + up * .022 - eye.look * .004
+        lock(from,tip,eye.look,.011,.007,0)
+    }
+}
+
+private fun AnimalMesh.lock(from: Vec3, tip: Vec3, normal: Vec3, width: Double, lift: Double, slot: Int) {
+    val facing = unit(normal)
+    val across = unit((tip - from).cross(facing))
+    val points = (0..6).map { index ->
+        val t = index / 6.0
+        from * (1.0 - t) + tip * t + facing * (lift * sin(PI * t))
+    }
+    lockAlong(points, across, width, slot)
+}
+
+private fun AnimalMesh.lockAlong(points: List<Vec3>, across: Vec3, width: Double, slot: Int) {
+    val bulge = listOf(.40, .79, 1.0, .89, .67, .39, .03)
+    loft(points.indices.map { index ->
+        val tangent = unit(points[minOf(index+1, points.lastIndex)] - points[maxOf(index-1, 0)])
+        val spread = bulge[index]
+        val lateral = unit(across - tangent * across.dot(tangent))
+        Loop(points[index], lateral * (spread * width), tangent.cross(lateral) * (.0018 + .19 * spread * width))
+    }, 10, { _, _ -> slot })
+}

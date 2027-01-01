@@ -1,5 +1,9 @@
 package artwork.junglerascal.animals.cheetah
 
+import artwork.junglerascal.animals.geometry.AnimalMesh
+import artwork.junglerascal.animals.geometry.front
+import artwork.junglerascal.animals.geometry.space
+import artwork.junglerascal.animals.geometry.zero
 import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderPlanOutput
 import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiArguments
 import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiModule
@@ -109,7 +113,7 @@ private class CheetahPublication(private val storage: OwnedBufferStore) {
         return plan.build()
     }
 
-    private fun part(id: String, meshData: CheetahMesh, owner: CollectionRef, parent: ObjectRef,
+    private fun part(id: String, meshData: AnimalMesh, owner: CollectionRef, parent: ObjectRef,
         materials: List<BlenderScriptRef<*>>, pivot: Vec3 = zero, parentPivot: Vec3 = zero): ObjectRef {
         val name = "${asset}__$id"
         val mesh = plan.mesh(source, NativeName("${name}_MESH"), meshData.capture(storage, pivot),

@@ -26,6 +26,18 @@
       "models/characters/hero/accessories/src/main/sarga/artwork/junglerascal/hero/accessories/LeatherMesh.sarga",
       "models/characters/hero/accessories/src/main/sarga/artwork/junglerascal/hero/accessories/Satchel.sarga",
       "models/characters/hero/accessories/src/main/sarga/artwork/junglerascal/hero/accessories/ShoulderStrap.sarga"
+    ],
+    "models/characters/animals/cheetah/src/main/sarga/artwork/junglerascal/animals/cheetah/Cheetah.sarga": [
+      "models/characters/animals/cheetah/src/main/sarga/artwork/junglerascal/animals/cheetah/CheetahCoat.sarga",
+      "models/characters/animals/cheetah/src/main/sarga/artwork/junglerascal/animals/cheetah/CheetahDetails.sarga",
+      "models/characters/animals/src/main/sarga/artwork/junglerascal/animals/geometry/AnimalMesh.sarga",
+      "models/characters/animals/src/main/sarga/artwork/junglerascal/animals/geometry/LimbLoft.sarga"
+    ],
+    "models/characters/animals/bear/src/main/sarga/artwork/junglerascal/animals/bear/Bear.sarga": [
+      "models/characters/animals/bear/src/main/sarga/artwork/junglerascal/animals/bear/BearAnatomy.sarga",
+      "models/characters/animals/bear/src/main/sarga/artwork/junglerascal/animals/bear/BearDetails.sarga",
+      "models/characters/animals/src/main/sarga/artwork/junglerascal/animals/geometry/AnimalMesh.sarga",
+      "models/characters/animals/src/main/sarga/artwork/junglerascal/animals/geometry/LimbLoft.sarga"
     ]
   }
 }

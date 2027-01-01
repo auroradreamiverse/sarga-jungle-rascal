@@ -1,5 +1,13 @@
 package artwork.junglerascal.animals.cheetah
 
+import artwork.junglerascal.animals.geometry.AnimalMesh
+import artwork.junglerascal.animals.geometry.Loop
+import artwork.junglerascal.animals.geometry.circle
+import artwork.junglerascal.animals.geometry.front
+import artwork.junglerascal.animals.geometry.lerp
+import artwork.junglerascal.animals.geometry.right
+import artwork.junglerascal.animals.geometry.unit
+import artwork.junglerascal.animals.geometry.up
 import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
 import kotlin.math.PI
 import kotlin.math.abs
@@ -11,7 +19,7 @@ private data class FaceSlice(val y: Double, val z: Double, val width: Double, va
 private fun skullLoop(slice: FaceSlice) =
     Loop(Vec3(0.0, slice.y, slice.z), right * slice.width, -up * slice.height)
 
-internal fun jaw() = CheetahMesh().apply {
+internal fun jaw() = AnimalMesh().apply {
     val slices = listOf(
         FaceSlice(.483, .774, .037, .025), FaceSlice(.505, .766, .049, .029),
         FaceSlice(.527, .757, .048, .026), FaceSlice(.549, .750, .044, .025),
@@ -23,7 +31,7 @@ internal fun jaw() = CheetahMesh().apply {
     })
 }
 
-internal fun nose() = CheetahMesh().apply {
+internal fun nose() = AnimalMesh().apply {
     val slices = listOf(
         FaceSlice(.615, .793, .026, .016), FaceSlice(.624, .794, .029, .017),
         FaceSlice(.631, .790, .027, .015), FaceSlice(.638, .787, .019, .011),
@@ -34,7 +42,7 @@ internal fun nose() = CheetahMesh().apply {
 
 internal fun earBase(side: Int) = Vec3(side * .065, .433, .879)
 
-internal fun ear(side: Int) = CheetahMesh().apply {
+internal fun ear(side: Int) = AnimalMesh().apply {
     val s = side.toDouble()
     val pivot = earBase(side)
     val profile = listOf(
@@ -57,18 +65,18 @@ internal fun eye(side: Int): Eye {
     return Eye(Vec3(side * .059, .532, .849), look, unit(look.cross(up)), side)
 }
 
-internal fun globe(eye: Eye) = CheetahMesh().apply {
+internal fun globe(eye: Eye) = AnimalMesh().apply {
     ellipsoid(eye.center, eye.look, eye.across, .023, .0145, .016)
 }
 
-internal fun iris(eye: Eye) = CheetahMesh().apply {
+internal fun iris(eye: Eye) = AnimalMesh().apply {
     val gaze = unit(Vec3(eye.side * .28, .96, .033))
     val horizontal = unit(gaze.cross(up))
     ellipsoid(eye.center + gaze * .014, gaze, horizontal, .013, .0057, .013, 0)
     ellipsoid(eye.center + gaze * .0194, gaze, horizontal, .0066, .0017, .0093, 1)
 }
 
-internal fun lids(eye: Eye) = CheetahMesh().apply {
+internal fun lids(eye: Eye) = AnimalMesh().apply {
     for (upper in listOf(false, true)) {
         val path = (0..20).map { index ->
             val t = index / 20.0
@@ -85,7 +93,7 @@ internal fun lids(eye: Eye) = CheetahMesh().apply {
     }
 }
 
-internal fun pads(limb: Limb) = CheetahMesh().apply {
+internal fun pads(limb: Limb) = AnimalMesh().apply {
     val foot = limb.foot
     ellipsoid(foot + Vec3(0.0, -.017, .007), front, right, .030, .039, .0068)
     for (index in 0..3) {
@@ -96,7 +104,7 @@ internal fun pads(limb: Limb) = CheetahMesh().apply {
     }
 }
 
-internal fun claws(limb: Limb) = CheetahMesh().apply {
+internal fun claws(limb: Limb) = AnimalMesh().apply {
     for (index in 0..3) {
         val outer = abs(index - 1.5) / 1.5
         val x = (index - 1.5) * .023
@@ -111,7 +119,7 @@ internal fun claws(limb: Limb) = CheetahMesh().apply {
     }
 }
 
-internal fun extendedTail() = CheetahMesh().apply {
+internal fun extendedTail() = AnimalMesh().apply {
     val rings = 36
     val bands = listOf(0.474..0.502, 0.542..0.570, 0.606..0.634, 0.673..0.695)
     val loops = (0..rings).map { ring ->

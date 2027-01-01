@@ -1,4 +1,4 @@
-package artwork.junglerascal.animals.cheetah
+package artwork.junglerascal.animals.geometry
 
 import aurora.dreamiverse.sarga.contracts.core.buffers.model.LargeSequence
 import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.authoring.meshData
@@ -17,6 +17,7 @@ import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.CoordinateSpa
 import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Point3
 import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
 import kotlin.math.PI
+import kotlin.math.abs
 import kotlin.math.ceil
 import kotlin.math.cos
 import kotlin.math.sin
@@ -48,7 +49,7 @@ internal data class Patch(val row: Int, val nextRow: Int, val column: Int, val n
             (nextRow - 1 downTo row + 1).map { vertices[it][column] }
 }
 
-internal class CheetahMesh {
+internal class AnimalMesh {
     private data class Polygon(val vertices: List<Int>, val uv: List<UV2>, val slot: Int,
         val island: Int, val region: Int)
 
@@ -116,6 +117,18 @@ internal class CheetahMesh {
             Loop(center - axis * (depth * cos(angle)), across * (width * bulge), vertical * (height * bulge))
         }
         loft(rings, 24, { _, _ -> slot })
+    }
+
+    /** Set the upper silhouette width while preserving the upper core and the lower limbs. */
+    fun fitUpperWidth(halfWidth: Double, inner: Double, lowerZ: Double, upperZ: Double) {
+        val current = vertices.asSequence().filter { it.z >= upperZ }.maxOf { abs(it.x) }
+        val displacement = (halfWidth - current) / (current - inner)
+        for ((index, point) in vertices.withIndex()) {
+            val exterior = (abs(point.x) - inner).coerceAtLeast(0.0)
+            val weight = ((point.z - lowerZ) / (upperZ - lowerZ)).coerceIn(0.0, 1.0)
+            val signed = if (point.x >= 0.0) 1.0 else -1.0
+            vertices[index] = Vec3(point.x + signed * exterior * displacement * weight, point.y, point.z)
+        }
     }
 
     fun capture(store: OwnedBufferStore, pivot: Vec3) = meshData(store, space) {

@@ -1,10 +1,18 @@
 package artwork.junglerascal.animals.cheetah
 
+import artwork.junglerascal.animals.geometry.AnimalMesh
+import artwork.junglerascal.animals.geometry.LimbSection
+import artwork.junglerascal.animals.geometry.Loop
+import artwork.junglerascal.animals.geometry.Patch
+import artwork.junglerascal.animals.geometry.attachLimb
+import artwork.junglerascal.animals.geometry.circle
+import artwork.junglerascal.animals.geometry.front
+import artwork.junglerascal.animals.geometry.lerp
+import artwork.junglerascal.animals.geometry.right
+import artwork.junglerascal.animals.geometry.up
 import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
 import kotlin.math.abs
 import kotlin.math.cos
-import kotlin.math.pow
-import kotlin.math.round
 import kotlin.math.sin
 
 private const val sides = 48
@@ -67,8 +75,8 @@ internal data class Limb(val side: Int, val fore: Boolean) {
 internal fun limbs() = listOf(-1, 1).flatMap { side -> listOf(Limb(side, true), Limb(side, false)) }
 
 /** One connected surface spans the spine, skull, four hip and shoulder loops, and planted paws. */
-internal fun coat(): CheetahMesh {
-    val mesh = CheetahMesh()
+internal fun coat(): AnimalMesh {
+    val mesh = AnimalMesh()
     val island = mesh.island()
     val rings = spine.map { section ->
         mesh.ring(Loop(Vec3(0.0, section.y, section.z), right * section.width, -up * section.height), sides)
@@ -83,7 +91,11 @@ internal fun coat(): CheetahMesh {
     }
     mesh.cap(rings.first(), tailBase, island, station(0), 0.0, true, 1)
     mesh.cap(rings.last(), Vec3(0.0, .630, .794), island, station(rings.lastIndex), 1.0, false, 6, 2)
-    for ((index, limb) in anatomy.withIndex()) appendLimb(mesh, limb, openings[index].perimeter(rings), index + 2)
+    for ((index, limb) in anatomy.withIndex()) {
+        val collar = Vec3(.022 * limb.x, if (limb.fore) -.008 else .011, -.026)
+        mesh.attachLimb(openings[index].perimeter(rings), index + 2, limbSections(limb), collar, limb.side,
+            digits = 4, pawRows = 7, grooveDepth = .0037) { side, _ -> if (side < -.74) 1 else 0 }
+    }
     return mesh
 }
 
@@ -97,8 +109,6 @@ private fun coatSlot(row: Int, column: Int): Int {
     }
     return if (sin(theta) > if (row >= 22) .40 else .65) 1 else 0
 }
-
-private data class LimbSection(val center: Vec3, val width: Double, val depth: Double)
 
 private fun limbSections(limb: Limb): List<LimbSection> {
     val s = limb.x
@@ -143,44 +153,4 @@ private fun hindThigh(side: Double): List<LimbSection> {
         val center = start * (inverse * inverse) + kneeBend * (2.0 * t * inverse) + exit * (t * t)
         LimbSection(center, widths[index], depths[index])
     }
-}
-
-private fun appendLimb(mesh: CheetahMesh, limb: Limb, rim: List<Int>, region: Int) {
-    val strip = mesh.island()
-    val geometry = limbSections(limb)
-    val centers = geometry.map(LimbSection::center)
-    val aperture = rim.map(mesh::at)
-    val first = aperture.reduce(Vec3::plus) * (1.0 / rim.size)
-    val collarCenter = first + Vec3(.022 * limb.x, if (limb.fore) -.008 else .011, -.026)
-    val collar = aperture.map { edge -> collarCenter + (edge - first) * .80 }
-    val path = listOf(collarCenter) + centers
-    val firstFrame = frame(path, 1, geometry[0].width, geometry[0].depth)
-    val step = circle / rim.size
-    val phase = (0 until rim.size).minBy { shift ->
-        collar.indices.sumOf { index ->
-            val delta = firstFrame.point((shift + index) * step) - collar[index]
-            delta.dot(delta)
-        }
-    } * step
-    var previous = mesh.ring(collar)
-    mesh.bridge(rim, previous, strip, 0.0, .08, region)
-    for ((index, section) in geometry.withIndex()) {
-        val loop = if (index < geometry.size - 7) frame(path, index + 1, section.width, section.depth)
-            else Loop(section.center, right * section.width, -front * section.depth)
-        val footRow = index in geometry.size - 5 until geometry.lastIndex
-        val ring = mesh.ring(loop, rim.size, phase) { angle, point ->
-            if (!footRow || sin(angle) >= -.35) point
-            else {
-                val toe = cos(angle) * 2.0
-                val dimples = (1.0 - abs(toe - round(toe)) * 6.0).coerceAtLeast(0.0)
-                point - front * (.0037 * dimples * (1.0 - (-sin(angle)).pow(10)))
-            }
-        }
-        mesh.bridge(previous, ring, strip, .08 + .82 * index / geometry.size, .08 + .82 * (index + 1) / geometry.size, region,
-            slot = { column ->
-                if (cos(phase + circle * (column + .5) / rim.size) * limb.side < -.74) 1 else 0
-            })
-        previous = ring
-    }
-    mesh.cap(previous, geometry.last().center, strip, .90, 1.0, false, region, 1)
 }

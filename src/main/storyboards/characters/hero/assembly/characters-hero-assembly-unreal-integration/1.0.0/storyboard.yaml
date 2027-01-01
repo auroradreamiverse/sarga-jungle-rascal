@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-integration-p017
   title: Complete hero skeletal mesh export
@@ -122,10 +122,10 @@ panels:
     heading: Complete hero skeletal mesh export
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: de814c7ca9cf5145a5498c5bd8e9af92edd319ecc9137a9247f00f209b145900
-    mediaSha256: 6daa9cd7096b9ec95ef683370aea8a46d594ecc3f772dc65603ad1c9c9c4b271
+    mediaSha256: ebb71657153ac0ea2c6302912ef89c7dccead44a9f9de25b55bf3422e084357c
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-017
     printedReference: P1 29–35; P2 16–29; P4 10–34; P6 13,21
     externalLinks:
@@ -264,10 +264,10 @@ panels:
     heading: Hero skeleton, skin weights and LOD integration
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 579dedadb3bf208c631aaaa92949eeb3bbb631728ea73c592b9719e6e669ca0d
-    mediaSha256: f09ba810ee0f70f442471470dc7c91d9a48efa0869932d1983122f81d67fdb39
+    mediaSha256: 8b0622639117ad245c54cbb4980250ea0f72c14ac40c64ac685d05f5e8244055
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-025
     printedReference: P4 10–34,105–108; P6 13–23
     externalLinks:
@@ -398,10 +398,10 @@ panels:
     heading: Hero materials and texture configuration
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: d7d2173c38b0a4d9d7e596ef73daf5e1014b7dc7dc2f3f35f4b9f7d005d78048
-    mediaSha256: 1c67efe0d8ab5843282a612769bff060766fc38a3b65e31781873023c3893743
+    mediaSha256: 07d84c3bf76601a381b7206356bfa0cea97da092027ffc5005a40ad3c769cbdc
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-026
     printedReference: P1 35; P3 18–29; P6 7–9,22
     externalLinks:

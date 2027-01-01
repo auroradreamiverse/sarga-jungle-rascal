@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-material-p123
   title: Rabbit Rescue — Cheetah
@@ -117,10 +117,10 @@ panels:
     heading: Rabbit Rescue — Cheetah
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 0389bbd71607a2929f64b33e79b3344e5714c291ac278ed612f1e352213e49d7
-    mediaSha256: cc462f597953f82ae35f935a60cd425d4e5b9b4d8ed927fe8d3844fe1e2ac9ce
+    mediaSha256: b76a2c1178a44da0324ecf06982d6a64e99a3f88fadd064e06b3a7f43351e0ed
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-123
     printedReference: 'SOURCE: PDF 1, P. 67; PDF 2, P. 115'
     relatedSourcePanels:

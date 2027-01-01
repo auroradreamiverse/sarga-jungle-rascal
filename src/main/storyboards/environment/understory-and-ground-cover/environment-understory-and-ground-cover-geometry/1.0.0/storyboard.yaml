@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-asset-p051
   title: Bushes and shrubs
@@ -125,10 +125,10 @@ panels:
     heading: Bushes and shrubs
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: d90823951e06241807e15f74c5ea74d5fd64539795f03b26bd7f2501935e0d35
-    mediaSha256: ef4b04fa71f23ce8ff3ae7e8ff9f8552f902d04479da00eaf04aba8ca4322a40
+    mediaSha256: cc82262bffcbc8243c2ac8c36b3bc7c602721c0827f4d3433d6a71e88264fa63
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-ENV-SHR
     printedReference: PROPOSED SHRUB STANDARD
 - id: asset-p052
@@ -207,10 +207,10 @@ panels:
     heading: Ferns and ground vegetation
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 1cdd28c1e5477a65f3da14831c16dc6f94f655d987ad2264d4b233bc484de4bb
-    mediaSha256: 52506919c30b1a447b6b9b8bf0b74a27a91570149e0ede1e4be3bc82482146e1
+    mediaSha256: 590f8ded98b0072a75dd550e3fa1f92917ce13be19c68800282b8bc6bfbd49b0
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-ENV-GRV
     printedReference: PROPOSED PLANT STANDARD
 - id: asset-p053
@@ -289,10 +289,10 @@ panels:
     heading: Grass, moss and leaf litter
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 388642f554e743b7eea8afeb772645a6783cf3ee5170d08957b8858cd24d7d91
-    mediaSha256: 3d3bf144014c959dbc193efda0d9d7ff869bf76c9d300ca1f6c350806f05fd5a
+    mediaSha256: 0dfc6ac15ddc1ff98212f5f24ce87cffbcce7f78bab0b6cc52de8a3ee8f5215a
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-ENV-LIT
     printedReference: PROPOSED GROUND DRESSING
 - id: model-p069
@@ -379,10 +379,10 @@ panels:
     heading: Low jungle bush
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 515385e5dbfa9e4d7a998fe9ad27822d0f8d15315c0bf0dbec761e5080ad3429
-    mediaSha256: a24ceeb2eb05e610941d31b77bf1c853190b6bb501c6cb2c5ea8e5202184d49e
+    mediaSha256: ddebc353f113eadbbcc5145234d88c01acee3cf9cc9492d5bda3daab61e84e49
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-069
     printedReference: 'SOURCE: PDF 1, P. 51'
     relatedSourcePanels:
@@ -471,10 +471,10 @@ panels:
     heading: Upright jungle shrub
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 419a7799009d642a81e5e08059a967fc0cab275571d15e3e8f0822eb8c9fb7a9
-    mediaSha256: cee42665e31f226ee49c5fd7c9f6bb28713de31e7eeca51f330d410f9f925958
+    mediaSha256: aed750a30646b79c3d6413513fd6ee5e4ff5aeb009a1fa9393aa95d206eb4780
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-070
     printedReference: 'SOURCE: PDF 1, P. 51'
     relatedSourcePanels:
@@ -563,10 +563,10 @@ panels:
     heading: Broadleaf heart-shaped bush
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 5d9e1ac12de1d5463005db2aaae2a7d2c53ef24c638d38722c7c32a549813b92
-    mediaSha256: b57c7d1d1345630aaf7eee291425092e0d03e3eaf550876e4826783e7a241ac0
+    mediaSha256: 0aa0ee57a7e856d4e73adb8927a4be349dd83f434be9a12fa72aef2397de56bd
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-071
     printedReference: 'SOURCE: PDF 1, P. 51'
     relatedSourcePanels:

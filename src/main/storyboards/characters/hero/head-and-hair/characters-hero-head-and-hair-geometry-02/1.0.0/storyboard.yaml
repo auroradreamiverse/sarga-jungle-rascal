@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-model-p024
   title: Hero beard, moustache and eyebrows
@@ -115,10 +115,10 @@ panels:
     heading: Hero beard, moustache and eyebrows
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 5f570e0f3f5e3b6de03b2ab1f1131f3aa41b2e182f7c15d7058590e29d1f123c
-    mediaSha256: 82f1d699e152010e139b169d137b1fe0e221204d47effe73445ec94828cfb727
+    mediaSha256: 5330674263ca9e36f2b8e6d3abf34ce8a753441118a119e4c95a79f770e78267
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-024
     printedReference: 'SOURCE: PDF 1, PP. 31–32, 35'
     relatedSourcePanels:

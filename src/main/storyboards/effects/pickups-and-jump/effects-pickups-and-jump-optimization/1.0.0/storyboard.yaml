@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p108
   title: Fruit pickup burst F01
@@ -125,10 +125,10 @@ panels:
     heading: Fruit pickup burst F01
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: ae32232c52c9c4b80a44baae8ed1deba777cc444766fced7fd897453d9661ceb
-    mediaSha256: 918e526bcbdf0dc2fd017e52708859bd25e58e171e0052592bd163fd6606e549
+    mediaSha256: 95feb496c97cb90ebf7b5d8cf2a5028b569d38d929dfa0d2e0daf5d383ffe794
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-108
     printedReference: P1 72; P3 130; P4 104; P5 129
     relatedSourcePanels:
@@ -220,10 +220,10 @@ panels:
     heading: Leapleaf pickup pulse H01
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 910f109efddb1175a6b3ff2188c21a5f2ecf14d2ec99f71b0d0281f35a99d033
-    mediaSha256: 348c5a401224bd78e5e212858bf7b739ddf4f5827f80878e9136cda545e9141d
+    mediaSha256: 30eae9fb44ce8fe361790a1f1c5bf841930b6cc87fb41f430a66cc19c3c69710
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-109
     printedReference: P1 72; P3 131; P4 104; P5 130
     relatedSourcePanels:
@@ -315,10 +315,10 @@ panels:
     heading: Enhanced jump accent J01
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: cdf56453435649e4121b066652088fc767bc7eee02922e275b8c27cf829e60fd
-    mediaSha256: d9d02ceef10802aa8c58d5fa4be2c119e8665a1c004d7bc9c8e9f892e01aef90
+    mediaSha256: 2bd8843e8726c778a4d507c7eb738fc6de92a0783f6fd165b01ffdce8ec643c4
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-110
     printedReference: P1 72; P3 132; P4 103; P5 131
     relatedSourcePanels:
@@ -410,10 +410,10 @@ panels:
     heading: Particle pooling, transparency and overdraw
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 2161b929b0715dafb543097a2c90c1ebcb4501ccd41b9e4cfd173b29d1b826ca
-    mediaSha256: 03880f773cc5856693b4d16778fbb483f5026d47f7e941536fba12d80b74f16f
+    mediaSha256: 7e559f0bae441334c06f9f05cf952e5487c7ecac12de78ff10b3bb56a8cedb12
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-111
     printedReference: P1 71–72; P3 127–132; P5 129–132
     relatedSourcePanels:

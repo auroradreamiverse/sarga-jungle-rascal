@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p091
   title: Canopy right-to-centre connector
@@ -117,10 +117,10 @@ panels:
     heading: Canopy right-to-centre connector
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: b42593b04e947405188ceeccab57fefbdb445d32623ce6d4c9aa6968e7ef5e74
-    mediaSha256: be96b79c626128335dc04dd4d5b3248ac1463c9e1921ab2e248d30ee4e917b56
+    mediaSha256: 7c4f1d1b1174b27af37146b2d9993ad812f118fa20b96e97528b332cec3bb3ad
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-091
     printedReference: P1 23; P2 107; P4 93–94
     relatedSourcePanels:
@@ -213,10 +213,10 @@ panels:
     heading: Canopy right-to-centre connector
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 11bb86d3ca3c7650e78142569a6f37d6cd090d02c838e33565985e5ff429a759
-    mediaSha256: 6413b94b4870822967b3c75ea64808f8126997583a28a1303cd3b9dc63e21bff
+    mediaSha256: a36e87b87e77196eb1c9b4d3cc5946f8d624431986977d7fc0425c5c369de209
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-095
     printedReference: P1 23; P2 107; P4 93–94; P6 91
     externalLinks:

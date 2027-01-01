@@ -91,12 +91,13 @@ attachments:
     sha256: 5a73df92d17db5e2969803d2a060af811c166f3bc7cc8bb84bf47db3700bfd7d
 media:
   codec: AVIF 4:4:4
-  longEdge: 1440
+  longEdge: 1984
   sourceLongEdge: 2400
   encoderSpeed: 5
   defaultQuality: 63
-  bytes: 142710890
-  matchingPngBytes: 547937434
+  bytes: 132898993
+  matchingPngBytes: 687625480
+  layout: landscape
 modules:
   design/architecture/client-and-content: Client And Content
   design/architecture/data-and-operations: Data And Operations

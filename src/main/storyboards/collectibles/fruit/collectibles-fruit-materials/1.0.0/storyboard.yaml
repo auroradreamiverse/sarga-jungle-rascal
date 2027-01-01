@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-material-p082
   title: Red fruit R01
@@ -114,10 +114,10 @@ panels:
     heading: Red fruit R01
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: de06db8e037f88bd35414d9d63306cd0f7646c49af5d43a9dbf6a472bea32ab3
-    mediaSha256: 0d4560d79f13fe9c08728dcfa7c06f8d7d5ceb8bc0a31c62d05831e9d1b39131
+    mediaSha256: e48c047c8c385912a4c73db667cebfe10504f48a955c73b2be788d4c47892ada
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-082
     printedReference: 'SOURCE: PDF 1, P. 56; PDF 2, P. 82'
     relatedSourcePanels:
@@ -204,10 +204,10 @@ panels:
     heading: Golden fruit Y01
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 56643b2f1d03161871adef214453da0f9fe80ee5939892e445f13ed3ecc06906
-    mediaSha256: ec70b800b8436b7c6dcaa768206153a5c79b8806fbb4053ea17fa5e8bc71fc17
+    mediaSha256: 36dfff578e142a717a97c6981a02a3c612018a4a063efa8cf5ffbf6ed36eef29
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-083
     printedReference: 'SOURCE: PDF 1, P. 56; PDF 2, P. 83'
     relatedSourcePanels:

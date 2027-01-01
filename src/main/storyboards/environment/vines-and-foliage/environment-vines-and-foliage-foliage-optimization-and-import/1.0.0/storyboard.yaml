@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p050
   title: Canopy crown foliage C01
@@ -135,10 +135,10 @@ panels:
     heading: Canopy crown foliage C01
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 66da97a5126f93ecfbf68efac07c1c4ebce7a357da8b4e24d838cf0880d4a534
-    mediaSha256: 3891fe1062ece840574910641133d48152a3e6babfd442ccbc97a175de7da82b
+    mediaSha256: 8d7b6f36af034a2eaa6824ac85b1767a8cfc7d01c468485c404f3b3e9ceda5c0
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-050
     printedReference: P1 55; P2 51; P3 53
     relatedSourcePanels:
@@ -231,10 +231,10 @@ panels:
     heading: Branch foliage sprays C02
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: bf2c8b8574c538808a2a25e5670e92a189f973f3803c622fafa990f67a1b8894
-    mediaSha256: aac41d4d467838b1cc44369454b57d238709cf902cc95bc129e90fcd1ab2cc6f
+    mediaSha256: f88929d22c2a1a7fa6efec13ad89538136b88ec4e6cd6c291996bc4dd0dc2b3c
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-051
     printedReference: P1 55; P2 50; P3 52
     relatedSourcePanels:
@@ -327,10 +327,10 @@ panels:
     heading: Sapling tips and leaf details C03–C04
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 4e2e6e30ef430cf434b5f4b2da2887d527bbc5e5064f2876acc1e57d25c6373b
-    mediaSha256: b4315b2b048d0ad9b26b3806044f24f81b37c90a0a28d648f27051d4d97b690e
+    mediaSha256: bd342094aa84c7ecc77d711528bc791490236037d876e6d72ceec7b0fe177869
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-052
     printedReference: P1 55; P2 48–49; P3 50–51
     relatedSourcePanels:
@@ -424,10 +424,10 @@ panels:
     heading: Canopy crown foliage C01
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 31aad5406f7d042536c0b05eeb6e879eb89a1d7b8d426e04080dfb7a1b29eede
-    mediaSha256: d21dec86f05b39a4bc9c028c92c7a876d207bcbe3b1beefb488f86bde476fe25
+    mediaSha256: c4bfacce5ba2a5f91efcdd74737da1b0cf07b2f300fd813aa05ba8c08f8def5f
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-054
     printedReference: P1 55; P2 51; P3 53; P6 50
     externalLinks:
@@ -522,10 +522,10 @@ panels:
     heading: Branch foliage sprays C02
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 9f7ff8c1c5afb99cdcc933cf5e4ec2d2e90da95978f87bb8b46df13289e452b2
-    mediaSha256: 3a2542cd779f8ece1ba8abd276679506613d65a85a76fe43f5b74d485ecef5f0
+    mediaSha256: 7067dbfd1f4c1b83fcdb10ee66480a96be70cf130ac8207a8a166dffd0346762
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-055
     printedReference: P1 55; P2 50; P3 52; P6 51
     externalLinks:
@@ -620,10 +620,10 @@ panels:
     heading: Sapling tips and leaf details C03–C04
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: ad2aa8f2cb4bdf0d6bdcd8d1e57df86f1b8bb4f5edb4a87eb7875b286e4da404
-    mediaSha256: 3b03b07b73b288290de5c7945e6b9cff7aa16060e918bfb65604eb16a187cfcd
+    mediaSha256: b3547ec64249facaa51bca472c2a2def0cafb5dbb2eaa71e2498c468657b9fbc
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-056
     printedReference: P1 55; P2 48–49; P3 50–51; P6 52
     externalLinks:

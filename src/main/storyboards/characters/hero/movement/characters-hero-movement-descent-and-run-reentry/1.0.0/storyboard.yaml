@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p055
   title: Automatic canopy descent
@@ -124,10 +124,10 @@ panels:
     heading: Automatic canopy descent
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: ae9eb40a444f6cfa0a4c76c7a994f8d8c07da9aed7b11c50109d5f7fdb964e1d
-    mediaSha256: 92f04241d7e435f4ad80b5e5c319e497d86d99686aca5c1a987167088c123f7a
+    mediaSha256: 68b918e4c0db75d3fb3747f381125016ac62039e2fb768eae8b8641cc7b81fd6
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-055
     printedReference: Asset 25; Rig 95
     relatedSourcePanels:
@@ -216,10 +216,10 @@ panels:
     heading: Ground-contact preparation
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 4c6c58649891e6c57ba03f9880035eac8480ca0df26958ad9182f17f1c6e53c6
-    mediaSha256: a7fd1ba1a3e42de5df0ca8096aeb55a0be4ce807c3ebd4c3d37f13c4dbd0b6c8
+    mediaSha256: 8a3919b7ae1ed7699062d4e2800b5720eada6e6fc46324575a1ce83df0c25347
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-056
     printedReference: Asset 25; Rig 95
     relatedSourcePanels:
@@ -308,10 +308,10 @@ panels:
     heading: Vine release
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 21119309f89106afe1bcb19115539ce9c91e3ac281fae1149de16106085e1b48
-    mediaSha256: 7ddfd2e3d6d45f36c6b320b86235a359d45e0b31562a252bbdc20d17fa0f0759
+    mediaSha256: 65fa53c0217a1ec53b8d1c2ebca6e2bfbda58f5261b815cd50c2f90d46f12649
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-057
     printedReference: Asset 25; Rig 95
     relatedSourcePanels:
@@ -400,10 +400,10 @@ panels:
     heading: Descent-to-run transition
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: ca9f218b2c64916310d1232a2a25e52be3af5ee57a49971547f9fbc904d1668c
-    mediaSha256: d49cc6a742b4395abe42636ac743ed7a9a4c6384b618ebc681588035a17b0bce
+    mediaSha256: 24bdc12f80e1ff042418422eacbfd8f6f638f2507131030afff0a85975107341
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-058
     printedReference: Asset 25; Rig 95
     relatedSourcePanels:

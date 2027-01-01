@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-material-p042
   title: Deer body coat
@@ -114,10 +114,10 @@ panels:
     heading: Deer body coat
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: bc865f81ce7179dbe23d58cb4b8587396132dcffaacdeaaf84ad5150745d7c32
-    mediaSha256: 193cdda3b38994e17c6a3389df3e24c3cedb198564865be8150e4440e76f6021
+    mediaSha256: bafc7656eab61a06fbc312dfb750675a4da78933016ae702e9defe23073ea20b
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-042
     printedReference: 'SOURCE: PDF 1, P. 42; PDF 2, P. 42'
     relatedSourcePanels:
@@ -204,10 +204,10 @@ panels:
     heading: Deer antlers, face and hooves
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 68bcf7d82058f455d4c293397ced2ab1a23aa2c4e3edd77860c8dc8768cd9116
-    mediaSha256: a46e4f17ae8fb21b2ef1dcbd93e7ec0a5be0250f1228241a89a3585e368bf12f
+    mediaSha256: 4d3d1c3de65613288aee443f6c3d2d6c871892ddbe313ff39356d865564024cd
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-043
     printedReference: 'SOURCE: PDF 1, P. 42; PDF 2, P. 43'
     relatedSourcePanels:

@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-material-p121
   title: Endless track material continuity
@@ -111,10 +111,10 @@ panels:
     heading: Endless track material continuity
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 38d69eba228bd2c48d60e6ddf87360ba607c9fe24bdfb6630a5dc1717bc4b997
-    mediaSha256: 5f55ceba2638c1b37d4d8443ab7a7fdca229be020dd2a6d39498e90666ac2d10
+    mediaSha256: db9aaa42e8478063f0fd568eb205aaaa02ec3f346dfd2127935d788a2e798f9a
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-121
     printedReference: 'SOURCE: PDF 1, P. 28; PDF 2, P. 113'
     relatedSourcePanels:

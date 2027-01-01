@@ -21,8 +21,8 @@ metadata:
   format:
     resolution:
       width: 1440
-      height: 1018
-    aspect_ratio: 1440:1018
+      height: 971
+    aspect_ratio: 1440:971
 groups:
 - id: source-architecture-p011
   title: Gameplay Runtime | Input mapping and runner motor
@@ -95,10 +95,10 @@ panels:
     heading: Gameplay Runtime | Input mapping and runner motor
     pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
     renderedRgbSha256: 6a27ce369332bce1a16eb3b85de3a2369cf3d5d6449e023a3374ad6b4ca6eea0
-    mediaSha256: 17ff108d92ceb4dcdf6dd7801931a85976a28420a7eaf70caf067280cae2ee07
+    mediaSha256: 0010f4ee3bbf8ba954fa3267fabcbd272e91449d253782b676889bcc4d80e3e4
     avifQuality: 60
     pixelWidth: 1440
-    pixelHeight: 1018
+    pixelHeight: 971
 - id: architecture-p012
   group: source-architecture-p012
   image: media/architecture-p012.avif
@@ -153,10 +153,10 @@ panels:
     heading: Gameplay Runtime | Ground-to-canopy transition
     pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
     renderedRgbSha256: 293fe0ddd2fe71e269b51afde50391de6499eb55498a6955d9d9c44e400a1838
-    mediaSha256: dd045fe646539ee319aecf179c82eff32a4e2e4f59611feb416f0e037ec0c6e5
+    mediaSha256: b3497e84bd0c93e69eaaedee376aa74e2ccd7222919cb553872d2b7972ebc370
     avifQuality: 60
     pixelWidth: 1440
-    pixelHeight: 1018
+    pixelHeight: 971
 - id: architecture-p013
   group: source-architecture-p013
   image: media/architecture-p013.avif
@@ -213,7 +213,7 @@ panels:
     heading: Gameplay Runtime | Connected vine mesh and pursuer projection
     pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
     renderedRgbSha256: 5b9b0460e75bf975b5bcc0b768a638c60e94480eb066685267cd19dfe99ea9a8
-    mediaSha256: e64cc0af4296ec1e08fb3a67678e3842ac8df897a550cfaa032f840824ef2203
+    mediaSha256: 5fa9a368fdea340d3d981f98a684d8037258c304010dbeb401bfcb16c25a38e3
     avifQuality: 60
     pixelWidth: 1440
-    pixelHeight: 1018
+    pixelHeight: 971

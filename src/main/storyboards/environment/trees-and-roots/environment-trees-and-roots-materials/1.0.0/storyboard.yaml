@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-material-p048
   title: Shared jungle bark
@@ -130,10 +130,10 @@ panels:
     heading: Shared jungle bark
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 2f24942ecebac37f6977348b7d9579a43093a74015496cf30cd92c572245ada1
-    mediaSha256: fd2da2bba4e21060e3c9b548b7de3f38c08376e5cacdf66c367a7f37054c7b70
+    mediaSha256: f03c745734ad5fdd1a8959fe834858f048ec997db535ee87b69bf6dce94a5470
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-048
     printedReference: 'SOURCE: PDF 1, P. 45; PDF 2, P. 56'
     relatedSourcePanels:
@@ -220,10 +220,10 @@ panels:
     heading: Buttress roots R01
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: c24ee9a12834966a9decbb4dd80f0942d67f0880d73f179becedaa4afe824646
-    mediaSha256: b91829d7cc6dd69162b02d1ff61d76e7e36049c2cb4145510e7e0bea7a76b3c2
+    mediaSha256: 7783f5027e28eaa1ff4321046d50503df8e8e6ec12234a10907ce964432507ef
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-054
     printedReference: 'SOURCE: PDF 1, P. 47; PDF 2, P. 52'
     relatedSourcePanels:
@@ -310,10 +310,10 @@ panels:
     heading: Compact roots R02
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 8bde0c089e4b07b8e68d4e30a867b78988263ba8eb5a8a2438c9332f8ddc5b2a
-    mediaSha256: 8e12730919b2e1edd079c69881a073132842fca01ec1ff70e1bfd61cf5bd29dd
+    mediaSha256: 25c6e6143c9293d6333b5fef75974fa815d4081ec805707a8c935bc8249fa50c
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-055
     printedReference: 'SOURCE: PDF 1, P. 47; PDF 2, P. 53'
     relatedSourcePanels:
@@ -400,10 +400,10 @@ panels:
     heading: Loose roots R03
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: d2a434798550aef65f21d3dd9144b3ee9710dc9a84173a7a6ab1d4f3950c671c
-    mediaSha256: 108bfadb8570dcd2e28c344c5e1ceeab06444f968922727e6992015c3a2499d7
+    mediaSha256: 83bfba5fbc52407ae7f463abb8c85defeef31ff346af1a7850b6a8703dcb5d16
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-056
     printedReference: 'SOURCE: PDF 1, P. 47; PDF 2, P. 54'
     relatedSourcePanels:
@@ -490,10 +490,10 @@ panels:
     heading: Giant tree L01
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 1adf6040112a56d7df6019bdadb7dae48c5b26faf4b7fa244e227ba3afcced26
-    mediaSha256: 5cd3689f92062ef334104935b9db26c59b713f4e774b21fdd7aa3f0ccef40b85
+    mediaSha256: 01f0d39312b8ff3835ee42c5442c9917bbe176be26c7b423e8776a061073cf27
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-057
     printedReference: 'SOURCE: PDF 1, P. 45; PDF 2, P. 56'
     relatedSourcePanels:
@@ -580,10 +580,10 @@ panels:
     heading: Broadleaf tree L02
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: cbb3fd1c15c40877a829e8814a89daaf4c554dc30190aed1a0e9421b28fb4b69
-    mediaSha256: 455697e17838b3f6e32ca9c2d28e6dafe5b6497566b00a52cc403304e193e743
+    mediaSha256: 56d91beaa1718b87dd38601d0afb29003032f4f5334aa752aab7496d9b9e8645
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-058
     printedReference: 'SOURCE: PDF 1, P. 45; PDF 2, P. 57'
     relatedSourcePanels:

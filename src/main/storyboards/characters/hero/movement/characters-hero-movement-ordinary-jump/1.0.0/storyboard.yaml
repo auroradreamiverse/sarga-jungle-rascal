@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p023
   title: Ordinary jump preparation
@@ -128,10 +128,10 @@ panels:
     heading: Ordinary jump preparation
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: d91a4af881783899677ab24893d1d85b7bdef127a64c8fa7670b25a3c152aae4
-    mediaSha256: 06609f3fd7d022cf7955ec31d36eb32d36fa7bc8435fa19e6aa6a12d14847706
+    mediaSha256: ba1bf491fafc642bad7ddd8e7a3da9736bfac011ee7038bf227ca62eab977517
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-023
     printedReference: Concept 7; Asset 2, 15; Rig 24, 34, 91
     relatedSourcePanels:
@@ -223,10 +223,10 @@ panels:
     heading: Ordinary jump takeoff
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 8931b652224718df72cc26aba79f12f71312d0e5c25ed21d0098d9b178ba3c04
-    mediaSha256: 1ca9b94788f86ea1449022bc4d374346e0d28a8f08e2b4e3a5ecc4022d087e3e
+    mediaSha256: 4d7a0432afd4036cbc971f54b687d1c110ae86cab71643be554aca66443dd30a
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-024
     printedReference: Concept 7; Asset 2, 15; Rig 24, 34, 91
     relatedSourcePanels:
@@ -319,10 +319,10 @@ panels:
     heading: Ordinary jump airborne pose
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 5d1f3f0311e852379190daf1eb8377ea48b097f0246f1d98f59d0a2a9a0e19b1
-    mediaSha256: ee3130384c860b0c5e4d2368d43c8c0e0911c22a35c4b95794a2648db18fccae
+    mediaSha256: 1577764cef18654bd514c9a89042f63331f6ac495ad22d6e373854ad15e2900a
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-025
     printedReference: Concept 7; Asset 2, 15; Rig 24, 34, 91
     relatedSourcePanels:
@@ -414,10 +414,10 @@ panels:
     heading: Ordinary jump landing
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 3d3cd40591f50284ee30048baf9bad7719bab1245701029f888e5d06e86b4805
-    mediaSha256: dd2782af46c14a893e552fd39c4158506ed805f8fa50f1424f8e7efc7b814118
+    mediaSha256: 40489fbd5edfbd1ab9211e2e2b2c0bd0a2031b5506a858abdfb76588ae54691a
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-026
     printedReference: Concept 7; Asset 2, 15; Rig 24, 34, 91
     relatedSourcePanels:
@@ -510,10 +510,10 @@ panels:
     heading: Jump-to-run transition
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: ae9d27f035e1f6564669d24ba8c27dc6334261772870d712cf844449e136938d
-    mediaSha256: dd0eaa14cd9e81c0c4d395c143a8d4bee20291ba7d4fa00947e1f763a7acfc19
+    mediaSha256: a55c624c23bd1dea08b4b1d0a92301e78a30dd17418bf958d04a78d16ff29379
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-027
     printedReference: Concept 7; Asset 2, 15; Rig 24, 34, 91
     relatedSourcePanels:

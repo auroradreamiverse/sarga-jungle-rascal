@@ -21,9 +21,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-integration-p134
   title: Final integration verification and game development handoff
@@ -116,10 +116,10 @@ panels:
     heading: Final integration verification and game development handoff
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: f2a0ce996ae1a71f24876dce1c7483fb8f062810ef061632abf64039afec0952
-    mediaSha256: 302bc7093e7616f2ef5648a9d259d257492b5d0c850fa969e423be85c9e75614
+    mediaSha256: 24d269d7ed9510f826bd433ee0a866622a350a716a8f7af369e19a607381ebbb
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-134
     printedReference: P1 73; P2 122; P3 135; P4 108; P5 144; P6 125; PA 10
     externalLinks:

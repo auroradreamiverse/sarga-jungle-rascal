@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-integration-p007
   title: Export formats and compatibility
@@ -134,10 +134,10 @@ panels:
     heading: Export formats and compatibility
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 6355cbda8606734eb738544f5c8e78c6f8643be2144ee883f4c06c2c2a51bf1e
-    mediaSha256: b6c04034452f1f772b3d5c4fcf9a5eed0d43b4cc8824c79740b765b03fa21204
+    mediaSha256: f53d7ecd290e83c4db54ef35c4d3bfd62afca097542545be39fb4e0a1b9e574f
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-007
     printedReference: P2 122; P3 135; P4 108; P5 144; P6 125
     externalLinks:
@@ -233,10 +233,10 @@ panels:
     heading: Static mesh export and import settings
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 49aabbc8b56f03f9de39fe04ac5333e3bffcd8d90c13fb8e69f261a35434efca
-    mediaSha256: 5b748d1cd309075d35f73a666c34697189dffaf1dbb2c1d3487e8c234fa3fad3
+    mediaSha256: ad8a440a172d4161c6085c7be1698bfe961847ce95ed19cbaac258b1770cf878
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-008
     printedReference: P2 4–6,121; P6 4–10
     externalLinks:
@@ -338,10 +338,10 @@ panels:
     heading: Skeletal mesh export and import settings
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: dcd24d97b52f76638f7793ddcd76b39ec8bf7c7f3e7a248e0c26646e1d409f45
-    mediaSha256: 92d42e9359a30c9e1db8427e771a255b732ec6281d5b22c35cd3be0602e1620f
+    mediaSha256: 150324aa72ef21de20f14e1cdb5a3b4b68591b0f67b6ad606ee36eeb2b11efc8
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-009
     printedReference: P4 1–9,105–108; P6 11,21
     externalLinks:
@@ -447,10 +447,10 @@ panels:
     heading: Skeleton, bone hierarchy and socket transfer
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 57c4843ce139315991a8fb81b8877fde7b86b9f1425a14a51606f33c619e5a5b
-    mediaSha256: 05fadb94e00cae41ca7a92388307c6afb23daa0176581a8e96d07b72c102aede
+    mediaSha256: 3ea5aa493b7887ed171801c8b72831004de4824f10f0b636021644bf3a492f6f
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-010
     printedReference: P4 1–9,105–108; P6 11,124
     externalLinks:
@@ -557,10 +557,10 @@ panels:
     heading: Animation export and import settings
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: de3c54cfc901d09c0322bd48828ebe63ae21ef626f21d61162f51da82971b631
-    mediaSha256: eebf37b820b4edd68ea84d2929f783e5e5ed169750546fc01c67fbc008ad4850
+    mediaSha256: 391078be76ff8fa89be6d5338909d664e68a8fb6b74e2b71e71c6e235527ae67
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-011
     printedReference: P5 3–8,141–144; P6 112–116
     externalLinks:
@@ -666,10 +666,10 @@ panels:
     heading: Material and texture export settings
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 174ac239f3a07dacf45aea8c6d7b2ccb133754197e2ee166a0eb57be40ffa48e
-    mediaSha256: 743f9fb3fea761db895dbb7104632401f508f35016eaa862b6f9cbe7e5b32c3e
+    mediaSha256: 7c247a83cb106ff986962af5190530de12c1c1612268a361ab1f84ef27c2e45f
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-012
     printedReference: P3 1–8,133–135; P6 7–9,118
     externalLinks:

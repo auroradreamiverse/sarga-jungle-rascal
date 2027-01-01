@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-concept-p004
   title: The Dense Jungle
@@ -79,7 +79,7 @@ panels:
     heading: The Dense Jungle
     pdfSha256: fa519b7929ebbaaab15caa4d2dbcde32bbf4ff1c4fe4e96477e42d85729ed15e
     renderedRgbSha256: cd7379b924bbe731073e45f03f59f72ce1e96bbf395a00b961efa861661c2b59
-    mediaSha256: 1ef85cd58a184bd377e997e308b2b3624315906e6f1ac294392457f60d819510
+    mediaSha256: cb95cdb30d5041c24795fa8a4b2bd0e94c3e80f61cd8b03f49e6200508413c96
     avifQuality: 80
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800

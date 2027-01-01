@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-asset-p057
   title: Fruit-bearing trees and plants
@@ -113,10 +113,10 @@ panels:
     heading: Fruit-bearing trees and plants
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: ef7facdfc126a3a8c080bde5979a3b31f711eb8008eacc4be4af4350ef963a5a
-    mediaSha256: 234d6c2c8d8278be38b569ec2090ce1db80d17c4eccef3c7d75ca2bda8c7ab99
+    mediaSha256: ce8c9bad408b23ce1959f3fb77f3ef9bb528ce0fbc03c0641af1d931a0df780e
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-COL-HST
     printedReference: PROPOSED PLANT HOST STANDARD
 - id: model-p084
@@ -204,10 +204,10 @@ panels:
     heading: Ground fruit host plant
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 7ede947d2439fe1b47f19c33f44a4f83a8c6e4f1bc21568670e957739927d05a
-    mediaSha256: 63aa877290a05fbb4528db9439dcc77e4597f42bda8aa1d781d28ef808e929cd
+    mediaSha256: 3bfbcea41d403b3efb6f07ed4b4da3df70e1cf1bcb4c04efac8106392e58861b
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-084
     printedReference: 'SOURCE: PDF 1, P. 57'
     relatedSourcePanels:
@@ -298,10 +298,10 @@ panels:
     heading: Canopy fruit branch host
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: c26dc8b92785160c42834d2c056ddc5be532d3bf48e6790e827163ea5ca834ad
-    mediaSha256: aee4dd6496f27dfe2a0908847bc2d2cb20489e791d5a1bf9d178c478de667d6d
+    mediaSha256: 455704b414c20d63e3dca938b0ea3a4e51b68497818f2a5a38b0569c6fc0e7cb
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-085
     printedReference: 'SOURCE: PDF 1, P. 57'
     relatedSourcePanels:

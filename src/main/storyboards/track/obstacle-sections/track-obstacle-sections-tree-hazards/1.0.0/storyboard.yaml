@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-concept-p009
   title: Trees, Trunks, and Branches
@@ -90,7 +90,7 @@ panels:
     heading: Trees, Trunks, and Branches
     pdfSha256: fa519b7929ebbaaab15caa4d2dbcde32bbf4ff1c4fe4e96477e42d85729ed15e
     renderedRgbSha256: fe8506f2f06c0d5953b358ebe06103e5619ef82afd05c3936a41d330102084a1
-    mediaSha256: 7010e47f939cf4b2177a578e2c9a5b9e938988f0c302d9ce33ba0c153f7af3b2
+    mediaSha256: de4103decff725f0a729eb5e9eda4107e7458ab23169a54e140f6ac20433c73e
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800

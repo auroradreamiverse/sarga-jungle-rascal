@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 896
+    aspect_ratio: 1984:896
 groups:
 - id: source-asset-p069
   title: Baby monkey rescue encounter assembly
@@ -121,10 +121,10 @@ panels:
     heading: Baby monkey rescue encounter assembly
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 8fdcb248784a51e1f10edd5190e53887efe5014b16e1aa1eb9c4c952b71b9fac
-    mediaSha256: e334d6b9f152ee4fba00f7a4f3abe3de5630b7168b1576aeab95c98b2d92a85d
+    mediaSha256: 91b9cc95d6e0bddf7f8693f574c5729a3735a07545a1a3e95fdb285cbe550efb
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 896
     designId: JR-ENC-04
     printedReference: PROPOSED OPENING STAGE
 - id: model-p117
@@ -214,10 +214,10 @@ panels:
     heading: Monkey Rescue — python opening
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 849a197e2cb13d98c734bb2dafae05a2ab06dde6f97b07a302c6b35bb7c3629e
-    mediaSha256: b50bdcb46a9310430a9aabf3fbf6b3433fbd38c101d0e580f23372990dad7f65
+    mediaSha256: dc30da3095f35ed5fb940b8944a3bb2b1c829c8d924ff31d51cf642d167e74c4
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-117
     printedReference: 'SOURCE: PDF 1, P. 69'
     relatedSourcePanels:

@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 864
+    aspect_ratio: 1984:864
 groups:
 - id: source-asset-p003
   title: Overall modular track architecture
@@ -120,10 +120,10 @@ panels:
     heading: Overall modular track architecture
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: bd3cb8a57770ed08d9ea5e6f364e7f50ddf2e44dcf3d4c9ea92da78fa253f8e2
-    mediaSha256: 8c9a00b82c5a4ad9e286a22cbb49384de5580e6fea484c10834ee49472059f5e
+    mediaSha256: 3832259f519b742f4645bbb262a40e83236affb2105ebefa8679b01565709f7c
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 864
     designId: JR-TRK-003
     printedReference: PROPOSED MODULE SYSTEM
 - id: asset-p004
@@ -212,10 +212,10 @@ panels:
     heading: Standard module dimensions & connection points
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 266300acb058646a2886e4dba95ea220696d4253956bd1ea794a905b252af3c7
-    mediaSha256: 136ee1d8326eee68cea3f1cd80ca123d55eab8111ebc4fa6cff4f6dcd84d0744
+    mediaSha256: 411b6013ff144314118af19fbe7d09dfd27faee2894b30cf694bb148fb99370c
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 896
     designId: JR-TRK-004
     printedReference: PROPOSED FABRICATION STANDARD
 - id: asset-p005
@@ -296,10 +296,10 @@ panels:
     heading: Three independent natural ground paths
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: b8209d5a1cf376253b9daeccc45551512ad5905e83c403c3eba201197f805b31
-    mediaSha256: 4a28d2f5a33af0032926b4a78d6e3dac6458d9976e07d6f224db8841289e0d2d
+    mediaSha256: c35b66579867bce60151ebd3f460edfb22892498fe8f60f37062be8bca110c04
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 896
     designId: JR-TRK-005
     printedReference: PROPOSED ROUTE STANDARD
 - id: model-p015
@@ -385,10 +385,10 @@ panels:
     heading: Ground module validation and seam contract
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 718ca645b470aa20e5164d253a524bdd006f0c6ed542f8ae1c042b6e689f1903
-    mediaSha256: 29c350639ab452a1a2e7854d155163394b92fa84482ba54f89054f5d1f9078cf
+    mediaSha256: f550ed1d29dd4606691d7c70b1361cb70142a203e443ce91bc2e1af086de11ff
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-015
     printedReference: 'SOURCE: PDF 1, PP. 4–13, 28'
     relatedSourcePanels:

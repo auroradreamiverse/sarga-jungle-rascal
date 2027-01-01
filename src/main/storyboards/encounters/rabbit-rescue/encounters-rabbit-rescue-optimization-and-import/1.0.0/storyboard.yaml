@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p101
   title: Rabbit Rescue - complete assembly
@@ -117,10 +117,10 @@ panels:
     heading: Rabbit Rescue - complete assembly
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 8b613e9bf940f9279ad2ba47087b9e57c21db9bae43bc4c8ec73bfe77d37e034
-    mediaSha256: 9ebc103dffca7c49ffcd284362f8c44e00e4bdd9931223c9d5e110940dfd9b2c
+    mediaSha256: 771d735ca3a7d982d3870ce00028daa70a81f4ae4d818c67f5e8e3579ea5e5a7
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-101
     printedReference: P1 67; P2 115; P3 123; P4 98; P5 74–75,116–118
     relatedSourcePanels:
@@ -218,10 +218,10 @@ panels:
     heading: Rabbit Rescue - complete Unreal assembly
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 258236951714720a55559cee435f4a55806bb1afcda70ab440c66863b4a3a6e7
-    mediaSha256: 1c47f2ccb02daff7ebb3d5fd8fe989ba7796978171639ec66012f5ee8a499272
+    mediaSha256: 66ceec5b933fab41dc34296bc0d862c3d06191bcdc3bd639254240f7222495b2
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-105
     printedReference: P1 67; P2 115; P3 123; P4 98; P5 74–75,116–118; P6 101
     externalLinks:

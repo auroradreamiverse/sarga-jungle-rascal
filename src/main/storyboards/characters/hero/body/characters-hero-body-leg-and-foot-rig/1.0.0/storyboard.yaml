@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-rig-p021
   title: Hip and thigh rig
@@ -119,10 +119,10 @@ panels:
     heading: Hip and thigh rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 3e9a5b30411c44bff6623ac8d76b886e50c96f8fe54c99dc2edae0dee3cc21b8
-    mediaSha256: 61348cdad883b67f5a2625765b68f597a5fc145101de4a4bad336bde1f7d8505
+    mediaSha256: 919ecbb7096bd5e79448e79979a989f4a32c2a58d40df5c670dee6fa9af1bc8a
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-021
     printedReference: 'SOURCE: PDF 1, P. 30; PDF 2, PP. 16–19'
     relatedSourcePanels:
@@ -209,10 +209,10 @@ panels:
     heading: Knee and lower-leg rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 013ac27d3c0d16e5a13d29f8e000958ef9ce3be4b61535fe650196492be57c88
-    mediaSha256: 2f374c82434921baefea4c225f801e3e76538c3503660e53aeca9578841847da
+    mediaSha256: f4e67a63e15334d712b5d8a139c54f4c6a1fd5ebfc5567e6fbdf154346559ac5
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-022
     printedReference: 'SOURCE: PDF 1, P. 30; PDF 2, PP. 16–19'
     relatedSourcePanels:
@@ -299,10 +299,10 @@ panels:
     heading: Ankle, foot and toe rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 6e7b83043ada3110144f29c5c6aad5df72c393ba95f59ca4e9ad7d5bfe517fef
-    mediaSha256: 1087f9807b595ed33d985c7854cf2b89fe7d049607fe09568f3059cf0e85472f
+    mediaSha256: 7a4e9e76ef08ee10a17121b9d112eaeda8392e41b79896019b9c24e508f82eb4
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-023
     printedReference: 'SOURCE: PDF 1, P. 30; PDF 2, PP. 16–19'
     relatedSourcePanels:
@@ -389,10 +389,10 @@ panels:
     heading: Leg IK/FK controls
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 358ee7ae18edc0d2f7200de2a89bcac98fab205744e5681881d0459cb0381921
-    mediaSha256: d2c4e443e250a62c2a2a7df307734a70bde16c47762d2593a2118b66aeebb33a
+    mediaSha256: 1e4902758c1887ccc87fe3a37ca13532d04a9d61fbdd9209513611614e8e78cb
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-024
     printedReference: 'SOURCE: PDF 1, P. 30; PDF 2, PP. 16–19'
     relatedSourcePanels:

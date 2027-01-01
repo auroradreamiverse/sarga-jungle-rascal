@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-material-p115
   title: Centre–right canopy connections
@@ -116,10 +116,10 @@ panels:
     heading: Centre–right canopy connections
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 41a1644f257a1d599322c6743168bd68c9e317f7ce9053502a48529c4748c179
-    mediaSha256: 2f1d650b74334ed5d27fe0fae7ee6308f972e7ff3c6971f4357b5d3c800dfca0
+    mediaSha256: 8f3841a8b7e9bf9a95bb3f2b5c1afb54e2fffeecc5b272752e542dbec0c6abc3
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-115
     printedReference: 'SOURCE: PDF 1, P. 23; PDF 2, P. 107'
     relatedSourcePanels:

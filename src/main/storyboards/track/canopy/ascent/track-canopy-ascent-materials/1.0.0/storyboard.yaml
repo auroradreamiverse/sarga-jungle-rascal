@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-material-p112
   title: Automatic canopy ascent
@@ -115,10 +115,10 @@ panels:
     heading: Automatic canopy ascent
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 2f8d3c2c1a6141200ce66e58a001d62d9e3adb7d94af419eac8affca86081d9d
-    mediaSha256: d3d7af410c85a4cc46103de185faf6b270cbd79648f291b40473600ddb77f2ef
+    mediaSha256: 79067f1e9f4d2090ea5ec92eee35c8467d3d7e1a5e6eebeb1b3090069a032944
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-112
     printedReference: 'SOURCE: PDF 1, P. 20; PDF 2, P. 104'
     relatedSourcePanels:

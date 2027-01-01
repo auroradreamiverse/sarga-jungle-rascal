@@ -21,8 +21,8 @@ metadata:
   format:
     resolution:
       width: 1440
-      height: 1018
-    aspect_ratio: 1440:1018
+      height: 971
+    aspect_ratio: 1440:971
 groups:
 - id: source-architecture-p014
   title: Gameplay Runtime | Obstacle spawning and collision resolution
@@ -83,10 +83,10 @@ panels:
     heading: Gameplay Runtime | Obstacle spawning and collision resolution
     pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
     renderedRgbSha256: 49f551988407199deb7f42372a08d38ed8b8e9bcf5df21be8083668118b942b6
-    mediaSha256: b79504e8f82d31b56ae69cea102cd4525923301b5d240a1c3c59bc3fb6c326c2
+    mediaSha256: 427074133bfdab2a22d16721643a56b55ee9d2c20a0bc42678f8f68f2ba95b71
     avifQuality: 60
     pixelWidth: 1440
-    pixelHeight: 1018
+    pixelHeight: 971
 - id: architecture-p015
   group: source-architecture-p015
   image: media/architecture-p015.avif
@@ -137,7 +137,7 @@ panels:
     heading: Gameplay Runtime | Pursuer controller
     pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
     renderedRgbSha256: 7bdd3d2313abb434c273f5c089eba744ae4bfeba2c0b2350fac8d147d44e32f9
-    mediaSha256: d0ab329a91521a9a80597290a6e6990815573d021ebe094bc7315285213c46af
+    mediaSha256: b9d68084205d7513a8ce90aade082e3f2eeac84a6cecf04b77be66f44df2d770
     avifQuality: 60
     pixelWidth: 1440
-    pixelHeight: 1018
+    pixelHeight: 971

@@ -21,8 +21,8 @@ metadata:
   format:
     resolution:
       width: 1440
-      height: 1018
-    aspect_ratio: 1440:1018
+      height: 971
+    aspect_ratio: 1440:971
 groups:
 - id: source-architecture-p016
   title: Gameplay Runtime | Collectibles and herb-effect engine
@@ -79,7 +79,7 @@ panels:
     heading: Gameplay Runtime | Collectibles and herb-effect engine
     pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
     renderedRgbSha256: 0c77217e93185a4a6c7bc382a5db0bc6cbb7ccbf66e0c3eb8b41b8b357427655
-    mediaSha256: 4502e832776f09fdb1df87d07ba0a5ed6760cafdd5a9e50018379ea6ea19afd7
+    mediaSha256: 48e7d7f21867c4ad6b412618008987ce36479412ac6a23ad26746c39b1cd5ca8
     avifQuality: 60
     pixelWidth: 1440
-    pixelHeight: 1018
+    pixelHeight: 971

@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p059
   title: Flush ground surface detail D04
@@ -125,10 +125,10 @@ panels:
     heading: Flush ground surface detail D04
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 646aaf0f0c9412f54d25971933181c6fc668439e05c0f99a3e8732fc7fd580ee
-    mediaSha256: 5ec18d0f8329b736ca0cafec7887012b1656b78f715f88ff73f897fbd6c49f87
+    mediaSha256: cbebd730f3141a7e137fc5514449c67f39f885939ae59fc22a45e26ca94272e6
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-059
     printedReference: P1 53–54; P2 80; P3 80,97
     relatedSourcePanels:
@@ -223,10 +223,10 @@ panels:
     heading: Forest terrain and path surfaces
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 4c5ad42dcfc7fb58fcdb353543286d0d1f49ca4feaf300612027bf2495a43da5
-    mediaSha256: 859ed34ef607734634688004874829e94784ec72993a9081d7e7290fbba53139
+    mediaSha256: f9439a7542548542478c7c97e658d8910e143b47df6a86c8653b02ed111415e7
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-060
     printedReference: P1 5–6,54; P2 6,81; P3 97–98
     relatedSourcePanels:
@@ -321,10 +321,10 @@ panels:
     heading: Flush ground surface detail D04
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 3d539ac4f35d8c0797fbfbb4e0ebf2d9c3fe04abbcefbdfd072c6866493cc5bc
-    mediaSha256: 3e977606889e15840549a22bf63a456f0dcef4249a44fab6c7357390ee2da782
+    mediaSha256: ee81ad1f02b0f906334a690738f13d77dbf9ac9695c5dfc639f979d28fdd15ac
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-063
     printedReference: P1 53–54; P2 80; P3 80,97; P6 59
     externalLinks:
@@ -421,10 +421,10 @@ panels:
     heading: Forest terrain, scenic stones and path materials
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 98df5a64fba6fda1668b06f027617158198c2109df41972b3dd7e8885be598f5
-    mediaSha256: 7bca5c9735667fd14ac7f4eac60e81ecb5f6ee6bc0210fd51ab60496f722d90b
+    mediaSha256: d31eada0e8a41a84f1a4aa447b84d9698bba1de478c8d3a8c2463ad6f78e9c05
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-064
     printedReference: P1 5–6,54; P2 6,81; P3 97–98; P6 60–61
     externalLinks:

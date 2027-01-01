@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-asset-p048
   title: Fallen trunks and branches
@@ -121,10 +121,10 @@ panels:
     heading: Fallen trunks and branches
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 4b7a9bf3c6952d116e5e9eeae06050ed69af13ad83b54e4d5a63c4a52f2b33f9
-    mediaSha256: b61c6d3e7fef81eb79c837b7568d1e1eb6d4124175561a5e331a8f4a189a729b
+    mediaSha256: bcf842e060ff1e02e28be1e1415c7bba133e003e125826661e03b761b264f895
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-ENV-WOD
     printedReference: PROPOSED WOOD ASSETS
 - id: model-p062
@@ -212,10 +212,10 @@ panels:
     heading: Fallen log obstacle mesh
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: a3799ef39e595a4e0ffa484c87c53eb9ac8982da5412cd90e702e10faa6c505b
-    mediaSha256: 25836244f2a212a33a7a95a28fccf52fc27bc533609de9aaac0a8cbdfb5c1d2e
+    mediaSha256: 1fdafcef1c1b6724df72a97ba6820d1305c9b535b327a3bed662794f804bcbd3
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-062
     printedReference: 'SOURCE: PDF 1, P. 48'
     relatedSourcePanels:
@@ -305,10 +305,10 @@ panels:
     heading: Low living branch A — slide
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 4aabdb7933c39435b209c7c3f2efa3a6ab7d1eb9f7810b8718ebd9cc400847cb
-    mediaSha256: 9f6d05ea8dac64cd1bd581a203eb3abc1f31a7c6c5bedfda7abf6a4acb34eb38
+    mediaSha256: bdf438364eb87662de77b171f8fd38c95530415bc59a701b17ed23c529e12cb0
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-063
     printedReference: 'SOURCE: PDF 1, P. 48'
     relatedSourcePanels:
@@ -398,10 +398,10 @@ panels:
     heading: Low living branch B — roll / slide
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 7f4c7c9675d7b27d9569499dd376ddf678ae001391e67e37e939dd22a59e0e7f
-    mediaSha256: d413e6c4e71b061681a67b1f6efd149b6ad164c64a960312ae5d16d0b700b4c5
+    mediaSha256: 4c5592a59ad31d2b5c42a0355f640d27c4b9378e11ae87337eefdda354a24a30
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-064
     printedReference: 'SOURCE: PDF 1, P. 48'
     relatedSourcePanels:
@@ -491,10 +491,10 @@ panels:
     heading: Decorative broken deadwood
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: f2d7e404ccc445303ed42438e5d04952c1ab42a8283e2378389bf4eea369752c
-    mediaSha256: 760a933e911f8ddb7f8360ff5c3d16b3cfb4420f927fe1a18ccc3f8ee8a78f0d
+    mediaSha256: b82c095bca7f186b3dc3a935d2b85640287185f27948a6fa1dee8b910d591367
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-065
     printedReference: 'SOURCE: PDF 1, P. 48'
     relatedSourcePanels:

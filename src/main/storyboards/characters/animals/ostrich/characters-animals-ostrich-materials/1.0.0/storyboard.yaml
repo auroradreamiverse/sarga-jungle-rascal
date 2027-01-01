@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-material-p030
   title: Ostrich body and feathers
@@ -114,10 +114,10 @@ panels:
     heading: Ostrich body and feathers
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: fb8e2b76de3c36044e581153dd635465f0ae1dea5d80b12e481d7ea5bbc74788
-    mediaSha256: cddb5746363f49292eeaf501669412906f0e6f90a339dc08ff0822d4e5f16b1d
+    mediaSha256: 0ea98a72ea6c417602f2308054fc3499780e68e95c2ecd05798fd34481e4f76e
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-030
     printedReference: 'SOURCE: PDF 1, P. 36; PDF 2, P. 30'
     relatedSourcePanels:
@@ -204,10 +204,10 @@ panels:
     heading: Ostrich head, neck and legs
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: d5853eee2692bd87c29b7efebacf8d109a005b1371c016e899b626da309881bc
-    mediaSha256: b4ac8919c86018722ce3181743733c83874afa697953af7ef39daf27ad189740
+    mediaSha256: ddf22a3a029dcce18c4528c7742e303b1e978338ea4e78cc38081ce3044485c3
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-031
     printedReference: 'SOURCE: PDF 1, P. 36; PDF 2, P. 31'
     relatedSourcePanels:

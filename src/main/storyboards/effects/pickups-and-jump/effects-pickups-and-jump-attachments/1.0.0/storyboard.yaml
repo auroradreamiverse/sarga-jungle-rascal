@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-rig-p103
   title: Enhanced-jump sockets
@@ -115,10 +115,10 @@ panels:
     heading: Enhanced-jump sockets
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 654427bfa1791157485b9a2c514561f4df1f71aa685d737a7fbc456770dc7e0f
-    mediaSha256: 159a943749450f84fcccbfb5f9b0a23d9559c1e284a5c12cbc0cc9aa40a1901d
+    mediaSha256: f814685aa1d8efd357d40d9bd8cc61bd1a72fdd742ac3dc4884686a81814b5a1
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-103
     printedReference: 'SOURCE: PDF 1, P. 72; PDF 3, effects'
     relatedSourcePanels:
@@ -205,10 +205,10 @@ panels:
     heading: Collectible effect origins
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: d7038a3b3a9af89fd0e1d2eaacdb5f84e1d8e525b5a2eb51dcb4385da32750fe
-    mediaSha256: 6b70950bf23c30d534d8ec53df160069e97baff869861f4702a2aa439c4b2312
+    mediaSha256: 9b6dc14a31af875d409e3d3119868cb3626db4b785176a4776c09c9063b2d371
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-104
     printedReference: 'SOURCE: PDF 1, P. 72; PDF 3, effects'
     relatedSourcePanels:

@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-concept-p015
   title: Changing Routes and Collecting Overhead
@@ -80,7 +80,7 @@ panels:
     heading: Changing Routes and Collecting Overhead
     pdfSha256: fa519b7929ebbaaab15caa4d2dbcde32bbf4ff1c4fe4e96477e42d85729ed15e
     renderedRgbSha256: e81be724fa7f2acc982b372a8ae42c70a91dd4d4353e3d17a66808c411204739
-    mediaSha256: f4b50e88b74f95608bedbc13c739ed95189c2dccab27bd14472bc761b9df2ebf
+    mediaSha256: 5ddd0c5df5781093af8f24c2dbde39727e40353bba779417f684f792cc6697f7
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800

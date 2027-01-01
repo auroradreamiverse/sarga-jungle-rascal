@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p117
   title: Endless track streaming and module pooling
@@ -113,10 +113,10 @@ panels:
     heading: Endless track streaming and module pooling
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: db5554385b7bbe4615d5f9e543c534c7ecc876b754da96476da37d8324852632
-    mediaSha256: c81343cb7ac1d47a0ace5a374c0f9a9328c64b92cf93a3ddcd71fa30d48ba4d2
+    mediaSha256: 2f69dac61a2b3ea41bf141332b38c28c3811d31310448240ec0826f70f56e52a
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-117
     printedReference: PA 8–10; P1 28; P2 113; P5 138
     relatedSourcePanels:

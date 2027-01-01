@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-rig-p016
   title: Shoulder and upper-arm rig
@@ -123,10 +123,10 @@ panels:
     heading: Shoulder and upper-arm rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: ef280e4bc5b532294b80733bfe8f882d1a4958d2cf06d55aabf28dffcdbd30ec
-    mediaSha256: 4a5ea2f814bb19c4c052c77a9d54dad919130fa5ba7c5e8afbcaeb215e27e304
+    mediaSha256: 32e1a720347e304b65127497768666fbe0c2c0dd0f1713fa87066f1449e1c29f
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-016
     printedReference: 'SOURCE: PDF 1, P. 30; PDF 2, PP. 16–19'
     relatedSourcePanels:
@@ -213,10 +213,10 @@ panels:
     heading: Elbow and forearm rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 3b526895dc1c7c5e9c56fc5a07c80b65cb2f92a13c289f626490cb87d7015c44
-    mediaSha256: b54a3a5b25d19d8553cc308da47ab26b9b82e88ef94cb77a0099fa5ab2b1c933
+    mediaSha256: 5b5fa798036c4583c4cf534513efe9e0cad3e34dd24d4570fdd041b970ec86a0
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-017
     printedReference: 'SOURCE: PDF 1, P. 30; PDF 2, PP. 16–19'
     relatedSourcePanels:
@@ -303,10 +303,10 @@ panels:
     heading: Wrist and palm rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 22168454499e4b3d35da33110577ecf4a4e33a1916554cd1115171e6fb119b37
-    mediaSha256: 81aa06a9635b7a320d92a4a7c417b3d845a5cbaf8e38fe0749a9284f085a8154
+    mediaSha256: aeababc54fd94c8bdd208421da710bfbbf798a848a5900760d933262cc8e730c
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-018
     printedReference: 'SOURCE: PDF 1, P. 30; PDF 2, PP. 16–19'
     relatedSourcePanels:
@@ -393,10 +393,10 @@ panels:
     heading: Finger and thumb rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 4a207ca324203e9d128b4bb9b0d985bfabd1bb47cb4121d63ac95d8ec5896904
-    mediaSha256: 0552c5b6c14d947cc9166abd334587aca15a18910f257ae61eb69958cb2d12d3
+    mediaSha256: 38b8700da539f99b1f34bd3de4906dd01000390bf92cd6c815dbd1686bf6bbde
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-019
     printedReference: 'SOURCE: PDF 1, P. 30; PDF 2, PP. 16–19'
     relatedSourcePanels:
@@ -483,10 +483,10 @@ panels:
     heading: Arm IK/FK controls
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 966f83fb4a2ddb6008429951d9370202b19f6009ed31dfa0ed90784bdfa6786d
-    mediaSha256: b6a0dc327ba2a6ade3e1dde329b2ca82c72f189dbda684a4b2ef3afc788dc1a4
+    mediaSha256: a8215a4d0363bad340b2e8917209a1360e69e55eceb06fc467b3d2d232deb613
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-020
     printedReference: 'SOURCE: PDF 1, P. 30; PDF 2, PP. 16–19'
     relatedSourcePanels:

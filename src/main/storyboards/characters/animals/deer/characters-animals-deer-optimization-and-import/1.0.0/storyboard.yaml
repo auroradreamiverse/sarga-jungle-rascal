@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p036
   title: Deer - geometry, materials and LODs
@@ -127,10 +127,10 @@ panels:
     heading: Deer - geometry, materials and LODs
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: d2ed0cf4d330dca231513ccb08c8c97e2d4409373211fb74f0cc4e114a09507a
-    mediaSha256: d641a4d90d81a15d4db3c14098fc746a8f1201784c293f738b361ea485aa1f7e
+    mediaSha256: 6fa3c9e80ba7842c9d2ff82559a7b43279b6ee8e09a1fff030cd63ecf8a36d52
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-036
     printedReference: P1 42; P2–3 42–43; P4 66–70
     relatedSourcePanels:
@@ -224,10 +224,10 @@ panels:
     heading: Deer - rig, animation and collision optimization
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: df6a2a52b34d1d227100fc83038d4c150ae1c1579b5b449fde042fa109de421b
-    mediaSha256: 405a43f87087883376bf9f5bef078cd271523f47a8e3752586c89fabcab9e9cd
+    mediaSha256: 475cd54e4013f7b05f4212b9da200f953ac49adf71c8c8748640c7275ccc2845
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-037
     printedReference: P1 42; P4 66–70; P5 111–114
     relatedSourcePanels:
@@ -326,10 +326,10 @@ panels:
     heading: Deer - skeletal mesh, materials and LOD import
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: cd2d42e507c08d6ecaf2a4524916e0b29272e3f8ad72179cf5ea8fa2166359e2
-    mediaSha256: 124a74933ac4660eebc20e87faaf6f4e1e1db564a3e8a3ca6ea50bc27ba00588
+    mediaSha256: 50c16a4265fe2e4dc3e77ea1804f196d563ddcc49825b1f06eee0c78b2210827
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-040
     printedReference: P1 42; P2–3 42–43; P4 66–70; P6 36
     externalLinks:
@@ -426,10 +426,10 @@ panels:
     heading: Deer - skeleton, animations and moving-obstacle integration
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 9df8859f8ec6321af448c7ef551d0ce39de1566b40519cba0691dcb3bcb27c8c
-    mediaSha256: f4a2575e89ea5753365e46334aecadba4ca07c07931b309be34870d551f5fa3a
+    mediaSha256: 477235de5ff8768bb59f3a8b2aee7ffbf041c0a65c0d3e63cd45da7fc50b67a1
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-041
     printedReference: P1 42; P4 66–70; P5 111–114; P6 37
     externalLinks:

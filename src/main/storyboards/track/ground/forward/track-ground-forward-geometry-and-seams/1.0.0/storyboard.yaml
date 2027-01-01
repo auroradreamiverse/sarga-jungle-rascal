@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 864
+    aspect_ratio: 1984:864
 groups:
 - id: source-asset-p006
   title: Standard forward ground section
@@ -117,10 +117,10 @@ panels:
     heading: Standard forward ground section
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 3fb84993834ad8091e0f6baf2cf663a6ae51d854885f87286110880686ff973b
-    mediaSha256: 4371ddfd53d76163ff8c2a1b940dc94e984071adb891ec3f6d5ad6056f3a32d6
+    mediaSha256: db1021feacbf2e2d91aad35daabaa04bd20fd8f783511e8e9b6a6c4152ca958c
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 864
     designId: JR-TRK-GND-FWD-01
     printedReference: PROPOSED ASSET DESIGN
 - id: model-p007
@@ -207,10 +207,10 @@ panels:
     heading: Forward track • independent paths
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: cc56b9bc10228faa7d4236a03be2dfcdd0bcc485778e484bbef6e835cb666e2f
-    mediaSha256: aafc515baca183fda37963de6afa6cb7f5c607d0ce8cad586103de21134e2ea4
+    mediaSha256: 0edc5e425d17ed99cd9bde94d2f6a4af84456987213ff78b9c91764cfb077bf9
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-007
     printedReference: 'SOURCE: PDF 1, PP. 4–6'
     relatedSourcePanels:

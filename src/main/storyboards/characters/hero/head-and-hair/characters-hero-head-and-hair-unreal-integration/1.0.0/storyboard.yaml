@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-integration-p019
   title: Face, eyes and facial controls integration
@@ -118,10 +118,10 @@ panels:
     heading: Face, eyes and facial controls integration
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 6c218455d9f26b4ad99fb9d2cbe979d760ed5fca0c8f0acb44eb3646b9b56696
-    mediaSha256: fe1a8aaaa4cc546b97ea0e15a1a85d24482256de9dbe1648349c75f6da6fbc87
+    mediaSha256: a9f6e9897ed195db668d25a98e2054066fdbc9f13b430d0b1212fd77ed8e8e78
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-019
     printedReference: P1 31,35; P2 20–22; P3 19–20; P4 25–27; P6 15
     externalLinks:
@@ -223,10 +223,10 @@ panels:
     heading: Hair and beard integration
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 739652f82711cb46d41bdf2bd21685f4138b0dd9a72c5d1d0414ea9102161afa
-    mediaSha256: 84bc28dbd3f2cdc3e733bb1685ccdb9ca4dd97157279e2b57e50597b89fd0e37
+    mediaSha256: 6f476bbd603523aba3f67e97ef9a77d3ad374cc9862e3e4f94bd643a8b7f213e
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-020
     printedReference: P1 32,35; P2 23–24; P3 21–22; P4 28; P6 16
     externalLinks:

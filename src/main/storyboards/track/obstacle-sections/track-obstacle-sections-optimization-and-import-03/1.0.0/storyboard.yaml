@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-integration-p088
   title: Animal sideways crossing section
@@ -118,10 +118,10 @@ panels:
     heading: Animal sideways crossing section
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 4ffa03d20a952271b8e9ec35188a8fbeadbabc041860fdb2c8042c6a9fc9fe3c
-    mediaSha256: 16867a752d6fc3b8b094079f5eb615610b11479fed21c07b593ed2d0d66cda35
+    mediaSha256: 35674e984ed5fcfb04b3b48bca03eeaaaad915d0e725b0759d317fc75bd737a1
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-088
     printedReference: P1 18,41–42; P2 102; P5 107–114; P6 84
     externalLinks:
@@ -225,10 +225,10 @@ panels:
     heading: Ground fruit and herb collection section
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: cfd8bfa44fd8f367cabffbca562768d5988309ebb71683cfa4319fa004b5e1fa
-    mediaSha256: d394b8040e8d1fb4c82f8e259eefcb1c04496fd019b40c53e0e0dbff7e6af228
+    mediaSha256: f9ce95a6d7f3753b176c2ed513e138775718a68722484fc7ad9c70194fa5e644
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-089
     printedReference: P1 19,56–58; P2 103; P3 111; P6 85
     externalLinks:

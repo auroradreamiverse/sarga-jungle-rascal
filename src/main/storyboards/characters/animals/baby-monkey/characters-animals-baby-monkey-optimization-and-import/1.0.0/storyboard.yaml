@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p040
   title: Baby monkey - geometry, materials and LODs
@@ -127,10 +127,10 @@ panels:
     heading: Baby monkey - geometry, materials and LODs
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 5a3cd64a2dec02349ee1ca58c1d47dd1cd969e21bbc4c036ec4a09542e686b76
-    mediaSha256: 235bcfadb333aab346fdb81d4804a9d4d6a3706e0b53818399d0f92ecdc383c4
+    mediaSha256: 63d76fbf951772b874a8bbd36f6aae438aade02824c89fa3c8ddae4404365389
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-040
     printedReference: P1 44; P2–3 46–47; P4 76–81
     relatedSourcePanels:
@@ -224,10 +224,10 @@ panels:
     heading: Baby monkey - rig, rescue and shoulder-perch optimization
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: e3b44fbf13d0ff4d78d75c3be7b28742db1c2420d3feb497203fbed89d1b4955
-    mediaSha256: 100959c3b95397adf75d84d61b24bed5e5d739a6d1eed6633ebca7b74e1128aa
+    mediaSha256: a3ea495105ce302166efeaa04a36ae3fb6b4690581eb3fe1a816965d3b4dbcb6
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-041
     printedReference: P1 44; P4 76–81; P5 119–122
     relatedSourcePanels:
@@ -327,10 +327,10 @@ panels:
     heading: Baby monkey - skeletal mesh, materials and LOD import
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: ed868b06fe5df4dfaa5af9ed602f2dd5c191359f35a1cc925bd76a6f45ebaaa3
-    mediaSha256: 8271a35854b433c77b494a671e343b83a2ebe28b1ff6976cc32f24703c6a5fba
+    mediaSha256: 8ef5f9155055e8e062d092f021679dc2dd4e5032479243c8c813f70d43203131
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-044
     printedReference: P1 44; P2–3 46–47; P4 76–81; P6 40
     externalLinks:
@@ -428,10 +428,10 @@ panels:
     heading: Baby monkey - skeleton, rescue animations and shoulder attachment
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 9a37d505169c021da73717b09d32313787eea0d63d86828d6c0fede68b91c39d
-    mediaSha256: 8a9ede5f5c039772cfe29a49d71deaa69ea10285b351510ca0534a7ecd7944a4
+    mediaSha256: 8dcde4085153595718f19c1505307f9f3d6c3c4c0d8659a4e1c4af49b7fede84
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-045
     printedReference: P1 44; P4 76–81; P5 119–122; P6 41
     externalLinks:

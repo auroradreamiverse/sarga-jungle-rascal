@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p072
   title: Left-curving ground section
@@ -135,10 +135,10 @@ panels:
     heading: Left-curving ground section
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 7fa5e225d0efa516c77c5276a41e8d98264f96d8f3cfbde5382e56d23c7e8a64
-    mediaSha256: 381afdfa7d3c51856e4668f6c0252b3260099e73a6ab52af92c20a700316bc4a
+    mediaSha256: e5465b0b0ffe59ff174ad0154e3256df6b11c65b2faba30e766f29d69d64f5b8
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-072
     printedReference: P1 7; P2 8; P3 98
     relatedSourcePanels:
@@ -231,10 +231,10 @@ panels:
     heading: Right-curving ground section
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: e57127b75fdb33ce1a5890420d70bcefc2e595317b9851e56e4f8ca83c2a9460
-    mediaSha256: d0ba4550d412107e3ce5e2b31b2e97c8e8449ea3ffd0166cabd1696f2047a305
+    mediaSha256: bb8a13f38f782c00a5ccc38c62b60bf572bbacc1e37dadf97eb4c3a3bec5cd6f
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-073
     printedReference: P1 8; P2 9; P3 99
     relatedSourcePanels:
@@ -327,10 +327,10 @@ panels:
     heading: Independently curved and staggered section
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 877dd8662858f379fea78d52d129d9db63af12151da192904b230771e0b0b453
-    mediaSha256: 477ff6e21c6701c8f64a9429e488a36e56c4558057450fdc7fd39ab154823ee6
+    mediaSha256: 129b7337080f5f28f414d7ed0f0c70be7655cdcea7b7a3bed37020c4a2c73fd5
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-074
     printedReference: P1 9; P2 10; P3 100
     relatedSourcePanels:
@@ -422,10 +422,10 @@ panels:
     heading: Left-curving ground section
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 1a9ad7da414483e9edb529ca1e278d343d0be5af6e596116aaa3c3dafdc096ec
-    mediaSha256: fe5c4bfb236ea72901b3b22dec1c3fbfb08fac98bfbe1de5fc4909e100c3614e
+    mediaSha256: 98effab293ebb44ee8d3af91bbb7ae33d16a44d4964de60b84f7d09ba5c441af
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-076
     printedReference: P1 7; P2 8; P3 98; P6 72
     externalLinks:
@@ -520,10 +520,10 @@ panels:
     heading: Right-curving ground section
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 2f15368f793de9549e668013367627d98b3a3a453715e5db18607ed9d3f835f1
-    mediaSha256: 5541e263f05a5788d7cd693805a5576a714423ef68cd08cd41788023068948ad
+    mediaSha256: 42316b0561386c08ed6fb8d09138a1d9946858f1badfcf7db40c747be48555ce
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-077
     printedReference: P1 8; P2 9; P3 99; P6 73
     externalLinks:
@@ -618,10 +618,10 @@ panels:
     heading: Independently curved and staggered section
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: e37a3f24f4d367bf40d9a4474d625a88e73e12650506fae2b76bdd867154fe76
-    mediaSha256: e8842ff37d934fd3e937a9d56473f66c128a9542aacd8862bec680a4b6433238
+    mediaSha256: c9b0185662de38d5a27f645a51ef91332b63a1b72dd3351157a0b8f908106127
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-078
     printedReference: P1 9; P2 10; P3 100; P6 74
     externalLinks:

@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p023
   title: Hero collision envelopes for all movements
@@ -113,10 +113,10 @@ panels:
     heading: Hero collision envelopes for all movements
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 82ae27c8105b8444c2cc6f37af02b69c2435ff52aaef2be38bb4811794a9e579
-    mediaSha256: af2c4e1629d3695e8ac00c18554ea424252c10f4c5c30ff3d496b0bfb4fd4123
+    mediaSha256: 9d3152f5cf89fb1679943c6bee714915b0b0e5001be2692d72b58d7b62bbb2fa
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-023
     printedReference: P1 2, 14–16, 20–25; P2 5; P5 139
     relatedSourcePanels:

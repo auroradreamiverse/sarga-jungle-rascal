@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-asset-p033
   title: Player clothing design
@@ -110,10 +110,10 @@ panels:
     heading: Player clothing design
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 4dfae27b83fb4b9d8d1bd7437374ad35f64c8a188f5cfbf5e680555db13cba34
-    mediaSha256: 80d357315cfadf46c5a3775359ca08348136d3672c9a1fa932101e3036a6b893
+    mediaSha256: 5e4c629f517b59dd8b106fcbca9a5a4045c037defc301bbab303a2890fbcc165
     avifQuality: 80
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-CHR-HERO-CLOTH-01
     printedReference: PROPOSED GARMENT STANDARD
 - id: model-p025
@@ -201,10 +201,10 @@ panels:
     heading: Hero olive wrapped shorts
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: f57a43f14ed7993f691a213fc42dbec6a6ab09adbbf18436e521fba7199bd9a5
-    mediaSha256: 8fb9b4eb553ac10c07bc41991ef0f9cc30d70ae86b5796ca2ca0a177a56631ce
+    mediaSha256: 855d989d8ee22422218d61f3b63150129afb72d500ec36c8571ea556179904d9
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-025
     printedReference: 'SOURCE: PDF 1, PP. 30, 33'
     relatedSourcePanels:
@@ -293,10 +293,10 @@ panels:
     heading: Hero orange sash and knot
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 4876ac5ff468a4d7944617b20cc60c414e1de13a5392b1de9eb2bb714746680e
-    mediaSha256: 746b7e0b8e90f3ac2ee1dd5c97c020dc09bb89da29014b9a7b7e7b6995f88991
+    mediaSha256: 5e4e845c464eafffb28ca06763c5e32cc316a858807cc8430714f76bc968da5a
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-026
     printedReference: 'SOURCE: PDF 1, PP. 29, 34'
     relatedSourcePanels:

@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p132
   title: Foot-contact dust animation
@@ -112,10 +112,10 @@ panels:
     heading: Foot-contact dust animation
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: e0ae90a3169931344ec45b78f9b32c6430b89e6a4849f6d758c3818492c5c847
-    mediaSha256: b9db6eb80ddf7e1d822601b9b8fead9d238d20ca56d3e6d46241ef61e0fcaed7
+    mediaSha256: 085c2e31505fbf9a3d21484c4ae538697f9b41f02e663c524e66c8f54be9fbf7
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-132
     printedReference: Asset 71; Rig 102
     relatedSourcePanels:

@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-material-p086
   title: Leapleaf H01
@@ -110,10 +110,10 @@ panels:
     heading: Leapleaf H01
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 54407684e5f13d5e81d73e44ec74d24cf0da2c5fb5d0e197c6a1515bc6c4d54a
-    mediaSha256: 67e99f3db8404860c8f12249ea86d11532427ffacbfe6f37e6f3eb77a0232abf
+    mediaSha256: 5eee024c46d131798616c8b8690c3484c5f7183c5f8748bafc0b9fe77599caa4
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-086
     printedReference: 'SOURCE: PDF 1, P. 58; PDF 2, P. 86'
     relatedSourcePanels:

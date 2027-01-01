@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-rig-p083
   title: Graspable vine V01
@@ -115,10 +115,10 @@ panels:
     heading: Graspable vine V01
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: c8e309fe77442cf83f9626708e3a21bb02c1bb5c709bc656d67e407ab843c4c9
-    mediaSha256: a98d6a6164a3f955da4cced3d2f9addd09f0b13ad081bc5895d5ac0093eaa9ef
+    mediaSha256: 4981ede83d283935692631aa5fa4d96bbec0866779fc04919d132335db27d567
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-083
     printedReference: 'SOURCE: PDF 1, P. 49; PDF 2 / PDF 3'
     relatedSourcePanels:
@@ -205,10 +205,10 @@ panels:
     heading: Tree-wrap and decorative vines V02–V03
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 77df5d52b0b483d5eca8c71aa830564b6db47a6e611e6b49e32e4d2958b3d53a
-    mediaSha256: b8a28195d264134e8220dddb1b6f9fc106cdf98937370e12b0a62fb2232a5127
+    mediaSha256: 5e4066ad2bc651b8e8e1049d1edb137bffef745ce6b86db266bfc09c8d0f84b8
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-084
     printedReference: 'SOURCE: PDF 1, P. 49; PDF 2 / PDF 3'
     relatedSourcePanels:

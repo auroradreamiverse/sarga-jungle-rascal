@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 896
+    aspect_ratio: 1984:896
 groups:
 - id: source-asset-p066
   title: Ostrich egg encounter assembly
@@ -121,10 +121,10 @@ panels:
     heading: Ostrich egg encounter assembly
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: ec4ec84778145c80b68d641ed7aecab95ab35e45ef17baed6c8a8f0b02e832d6
-    mediaSha256: 89e8844bb747a6262ed32316b60cc9cddcd93643fd6b39511c7225f143bf28ba
+    mediaSha256: 59b0fc0f6125537a4cd3f723e31cc22040703c4d80d49acdb2912f7026d37d54
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 896
     designId: JR-ENC-01
     printedReference: PROPOSED OPENING STAGE
 - id: model-p114
@@ -214,10 +214,10 @@ panels:
     heading: Egg Snatch — ostrich opening
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 2db01e4d80663849712e080ff81c9029b0b096785d9c958c293a23e7ab78ae93
-    mediaSha256: bcb49cf01df36933962658389efe68d2090adc5ceff0b2ca8b716d84ff34dd1b
+    mediaSha256: ff0998147bdcfd3fbfd389edef279a2ac4e7ce8fb57223dc0464392faa19d377
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-114
     printedReference: 'SOURCE: PDF 1, P. 66'
     relatedSourcePanels:

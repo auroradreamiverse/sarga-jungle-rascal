@@ -21,8 +21,8 @@ metadata:
   format:
     resolution:
       width: 1440
-      height: 1018
-    aspect_ratio: 1440:1018
+      height: 971
+    aspect_ratio: 1440:971
 groups:
 - id: source-architecture-p026
   title: Online Services | Run intake and trust classification
@@ -87,10 +87,10 @@ panels:
     heading: Online Services | Run intake and trust classification
     pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
     renderedRgbSha256: c8352d6fecf2573e5fe2890508bf9bd0be3adafc8c1e4ea3e975bf844734ce5f
-    mediaSha256: f46d1858794f95c2e86b49059eb5fce6139f0d4b75ac6009ac69b3a7280c8d69
+    mediaSha256: 0a465c7b903938f19d7919d7ac80d04887ad58b4110363eb60388ecf81ce6edd
     avifQuality: 60
     pixelWidth: 1440
-    pixelHeight: 1018
+    pixelHeight: 971
 - id: architecture-p027
   group: source-architecture-p027
   image: media/architecture-p027.avif
@@ -144,10 +144,10 @@ panels:
     heading: Online Services | Run result request and receipt
     pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
     renderedRgbSha256: 192f4232fdf2652da7c0c9ebe696d1cf9c6747d08e5f3e41fb49d81fba318846
-    mediaSha256: 1e597e79aaee80155676c14de036b5a52cdc371df50e1780e8b0e3306a2248bd
+    mediaSha256: 6a04941697c672c5c7aed2950cd96b581490a6baf41cbfa4e6346fa4526d5d6d
     avifQuality: 60
     pixelWidth: 1440
-    pixelHeight: 1018
+    pixelHeight: 971
 - id: architecture-p028
   group: source-architecture-p028
   image: media/architecture-p028.avif
@@ -207,7 +207,7 @@ panels:
     heading: Online Services | Offline queue and idempotent retry
     pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
     renderedRgbSha256: f2c01684df28d1be7da398280aa24407448a9fae2cda0b2646f7040aa3c333f5
-    mediaSha256: d6ad71986d5a91526ce68aa1918940ffcc9f4010e95249cf0d3aa72b22eea6be
+    mediaSha256: 1737b59cb700ad9adaa0416f1cdad7cea2207dbaf67cd7b5a4ea3fd4195cbeaf
     avifQuality: 60
     pixelWidth: 1440
-    pixelHeight: 1018
+    pixelHeight: 971

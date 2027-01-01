@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p112
   title: Hero ground animation sampling and compression
@@ -117,10 +117,10 @@ panels:
     heading: Hero ground animation sampling and compression
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: ed8273c7ceb4160f45acf07e7695e8e845b90234831ad14e8bc9823c5d32f6a8
-    mediaSha256: 7d3f3795d5d64c1971c3d8107ab8fb4aa38df77d77c3c4c332c31dfbff07e6f1
+    mediaSha256: a4c35160308c0c1ea6672a4bd13cc7a2e119d5f7ece5d5bd0cd39e71b5a62d24
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-112
     printedReference: P5 3–8,12–38,136; P4 90–91
     relatedSourcePanels:
@@ -244,10 +244,10 @@ panels:
     heading: Canopy animation and hand-contact preservation
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 6bd646ef3c343cec24fe95d3dc2af08fab3d9460902687d99d91afc6faef6404
-    mediaSha256: 75eaffbfa401c3adba02760b1214d4702b6401d1e4b94fa25be2d896d90997c3
+    mediaSha256: 8ca1fd90d42ccde01d362a33fd92b09e8afc3acf7d84bb2b86cd97bc0dfff586
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-113
     printedReference: P1 20–25; P4 92–95; P5 39–58
     relatedSourcePanels:

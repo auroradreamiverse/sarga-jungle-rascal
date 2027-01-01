@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p123
   title: Egg attachment animation
@@ -113,10 +113,10 @@ panels:
     heading: Egg attachment animation
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: d6d7b252ebd54da47fa6407884f41afe9454ae609f10b929d7b61317122065bb
-    mediaSha256: 33d4fa9b1a6cfe63effd524536e4402fd1187b0f06dd78de68ffd21fcc990d62
+    mediaSha256: 1d1e04468fabe8b17411696ee6eeafe8fd02389d5ac50d2e1d29d801d7111f0c
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-123
     printedReference: Asset 63; Rig 97
     relatedSourcePanels:

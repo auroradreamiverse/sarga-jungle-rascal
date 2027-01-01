@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-material-p049
   title: Exposed wood and end grain
@@ -126,10 +126,10 @@ panels:
     heading: Exposed wood and end grain
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: d2f4fa20011c6362f2428ead45c9cde59ca6906be4e4b7d9f16a700a65f3fb4a
-    mediaSha256: 94c5a4686fc4975b03efe2f8184a44c9545489897c519849677cce9772b13788
+    mediaSha256: f128dac8eb9edd0cdf8eb5fb3c56a111ae116b3583faef65f4c4bb2931d9d568
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-049
     printedReference: 'SOURCE: PDF 1, P. 48; PDF 2, P. 62'
     relatedSourcePanels:
@@ -216,10 +216,10 @@ panels:
     heading: Fallen log W01
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: ec0cd415adf884c5bc44123cb998af2f1e2c598cec14211e1e4de7aa30341396
-    mediaSha256: 1e81be6b761ca40a99283e134c7ff113a5891607d4983e334718ad8e3a1f883c
+    mediaSha256: 92ebafec31efeac94bd8a7bdced49593c7b93af417927cc3bd523907936d7b08
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-063
     printedReference: 'SOURCE: PDF 1, P. 48; PDF 2, P. 62'
     relatedSourcePanels:
@@ -306,10 +306,10 @@ panels:
     heading: Living branch W02A
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 882e07a5ca71f8b6091fa89d07b0556306e017712ec3faf3cb8147b2a7c15670
-    mediaSha256: 47daf5d6efc1e11d6185ece462056029cf24108370e30b48677081e469e91066
+    mediaSha256: 0519d9b817df3dce8c6657cb94ffafd09fefa65719d9ddf1fea6bb14f78ff30b
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-064
     printedReference: 'SOURCE: PDF 1, P. 48; PDF 2, P. 63'
     relatedSourcePanels:
@@ -396,10 +396,10 @@ panels:
     heading: Living branch W02B
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 5817dfca8fa8875230afdfcee94cb610e17f2e5c09ef20de28fa10e314d3a55c
-    mediaSha256: d775bdc04727f8bddc53179b61cf6bef5035062fc074c4f8f1922a0f7c3b32b5
+    mediaSha256: 752af049fdd2beffb362155c9c663c9a1c83b3796a1d83c282b5a45af15b4a00
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-065
     printedReference: 'SOURCE: PDF 1, P. 48; PDF 2, P. 64'
     relatedSourcePanels:
@@ -486,10 +486,10 @@ panels:
     heading: Decorative deadwood W03
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 541e302f99b2283ee6cfab505a71b46e8dfc8a3d75c6fd140cf2dea5a138a110
-    mediaSha256: ccdc97ca8eeca7b56633ca5e2ac524af64d9a30b1ec10c2c365227a5113e5f97
+    mediaSha256: 5098594b8090606611d526228eb9190fa82fb158d9112feb114044b8e3e0ceaf
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-066
     printedReference: 'SOURCE: PDF 1, P. 48; PDF 2, P. 65'
     relatedSourcePanels:

@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p016
   title: Running on curved paths
@@ -132,10 +132,10 @@ panels:
     heading: Running on curved paths
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: f562fa749fc885781ca1c228409db14b0701be8abe90a1e201b97eff6c605bdf
-    mediaSha256: edf4b83532d502b84c64c5f71fdd83a41e45bbde7b7c0cbb62c66b879643240b
+    mediaSha256: 588e4ba3b3ad36aa1a62ff351a8ace21ba40f9b39ae7eef70c6b31f0d3e8bbdf
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-016
     printedReference: Asset 5–9; Rig 90; Arch 9
     relatedSourcePanels:
@@ -229,10 +229,10 @@ panels:
     heading: Uphill running
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 946c145dafe03880fe8a5c47f92f707d177a30176e9714ff922ae5c8ecec259b
-    mediaSha256: 9a2982440cc43cfce6e4f6f1285b61db23a7e0cb167276351113053f9a8ccef2
+    mediaSha256: 5319c5467d6af0da040d4e63237718406bcee834b4bc54436d907cc9d8e7cffc
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-017
     printedReference: Asset 6; Rig 90
     relatedSourcePanels:
@@ -321,10 +321,10 @@ panels:
     heading: Downhill running
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 016a68c1f170b171ff3c662b1c42b16624e10970448272c498bc4dbd1495b394
-    mediaSha256: a9eab24d0b8f8665e943fa5b396f9050e57fb7bd7a627a0a5150ea65655acd30
+    mediaSha256: f1ab1939d888f0ba4178c86e370ee135393703092d5d98fccfdb929c41b267ea
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-018
     printedReference: Asset 6; Rig 90
     relatedSourcePanels:
@@ -415,10 +415,10 @@ panels:
     heading: Ground left-to-centre transition
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 360a7ed94c9c041562773c3040fb1aaf72ea6031fe54300ced4830fd5ee24527
-    mediaSha256: 352dd0d12ffed15677dfb4210ed0ca97d07c0a87f82d88291c915a469be104aa
+    mediaSha256: e91a71fb8ed15e0da442be68fb30a8ceb36cb969da977f36308c7d9215c85f1d
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-019
     printedReference: Asset 10; Rig 90; Arch 9
     relatedSourcePanels:
@@ -510,10 +510,10 @@ panels:
     heading: Ground centre-to-left transition
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 09486664aa8d33ab673df1c687bf0975fe424b4253c245792645cc827e82f715
-    mediaSha256: 7143b43acfd3bdce2029f4708f5ac6d8e002020166fc4dde9b120a3710682b1d
+    mediaSha256: b414dbcfc051bb3b8e42602c4f4b4384a6c259b21c940c09fee817bf6a5c932a
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-020
     printedReference: Asset 11; Rig 90; Arch 9
     relatedSourcePanels:
@@ -605,10 +605,10 @@ panels:
     heading: Ground centre-to-right transition
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 4e3b717be1eac4a8622c8adb3a383614e0111e676d8752bd6e3af33da5265d30
-    mediaSha256: b95dbb18ee87689849e2eb20881c34a8c28cf66083b5c8b0c4c8e4c4aa250d76
+    mediaSha256: 820c44005926be4305fa138dd7253e6394cebfd50ea3baf97ac9effb2f245b92
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-021
     printedReference: Asset 12; Rig 90; Arch 9
     relatedSourcePanels:

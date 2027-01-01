@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-rig-p099
   title: Honey Heist — Bear
@@ -111,10 +111,10 @@ panels:
     heading: Honey Heist — Bear
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: dae7f36f325a37803d3c5253b5b0e2ea0282f6473b2bbc2f5dde79c9250f65a1
-    mediaSha256: 0e3fb38534e62489387c6c01051078b5558fb575dc1a66f055d5688db4d58a70
+    mediaSha256: 7d7ebeba51a03753330343e3773753d266e63d81c6fe87c500ab5f99ba442111
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-099
     printedReference: 'SOURCE: PDF 1, P. 68; PDF 2, opening assets'
     relatedSourcePanels:

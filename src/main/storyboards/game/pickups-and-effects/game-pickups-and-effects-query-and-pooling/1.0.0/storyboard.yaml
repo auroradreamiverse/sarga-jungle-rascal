@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p067
   title: Pickup query and collision optimization
@@ -125,10 +125,10 @@ panels:
     heading: Pickup query and collision optimization
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: eece69a6a0ba402b4f049ab42e4b0d995f324e039e5ea053be9320dbcbb1c595
-    mediaSha256: 756733b10d2299a1cfa57d1fe7e13585686314f4d00afdce835a0f3bcbd507e5
+    mediaSha256: 816cbbd94d3ca1b2b46d65172e8fd63eb144cb72fb7e9ce78cd3e548460f0b15
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-067
     printedReference: P1 19,24,56–58; PA 10
     relatedSourcePanels:
@@ -221,10 +221,10 @@ panels:
     heading: Collectible pooling and instance reuse
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 16b037f2530689d8a9b896d347fa5c4ade453847d79a2a0b39ecafc7814f6b65
-    mediaSha256: 30b1cce374056d3ff7a55e2eeb1de94bde8319652de31485685d4a4edc83945b
+    mediaSha256: 697ce3d5b2285271ddaacb7746481ad4625a71f2e4450fab5d01043ee4f3e174
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-068
     printedReference: P1 19,24,56–58; PA 10
     relatedSourcePanels:
@@ -317,10 +317,10 @@ panels:
     heading: Pickup queries, collision and gameplay integration
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 5362cd0470955d3f83feb247427d6fbb6d7d5edb6b66ceaee3b31e1bf94467cf
-    mediaSha256: 146572ef84201ba937fe4ce2ed433eda99f5413fff9cbd3942f69edbaa51012c
+    mediaSha256: f995c92c249a56b51e745d1dd4c1cb524499430531f9730d87cf9351aa795723
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-071
     printedReference: P1 19,24,56–58; PA 10–14; P6 67
     relatedSourcePanels:
@@ -413,10 +413,10 @@ panels:
     heading: Collectible pooling and instance management
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: f57a6b4a614dde4e1125f9c0de670e7551989835c26375d290d74ac057ba0739
-    mediaSha256: 100d8899f1ae846cff0b9b895730bcc7144c63e862a0644f32585a271aacb8c1
+    mediaSha256: 6cfe7b16c87a279d2849b1d27845c9e98e5c3d2340c0b0656554cd0c1856ec34
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-072
     printedReference: P1 19,24,56–58; PA 10; P6 68
     relatedSourcePanels:

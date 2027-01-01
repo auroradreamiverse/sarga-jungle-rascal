@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-integration-p120
   title: Encounter animations, attachments and event synchronization
@@ -114,10 +114,10 @@ panels:
     heading: Encounter animations, attachments and event synchronization
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 33ed369a54029874a1ef1d507158ff0cda83e7c151fe7da9f3e8e71a3b096fdb
-    mediaSha256: 5c59aad00d540daa1ab67781494245afdd065e06cebe3248beb4044570633351
+    mediaSha256: ff7dba88fa87540217c40d441fe274ab4665978511b144cce4a81d5df3c04d6a
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-120
     printedReference: P1 66–70; P4 97–101; P5 72–81,123–125,140–141; P6 116
     externalLinks:

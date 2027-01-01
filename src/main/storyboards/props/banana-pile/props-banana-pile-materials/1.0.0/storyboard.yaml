@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-material-p095
   title: Banana bunch B01
@@ -114,10 +114,10 @@ panels:
     heading: Banana bunch B01
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 3d5d41346f4ee286e53707494193a3aff0e1bded7ddaef2fa2c844bfbfb50a64
-    mediaSha256: df7ae600aa71fde7eac667963814ca73cafde73a3ec63a6a98b0f177fc2fce45
+    mediaSha256: 5d7f1c4a81e58221ec840d4d9a06c89a2bf7b7bb767452bbf55f23fe2e22d72c
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-095
     printedReference: 'SOURCE: PDF 1, P. 65; PDF 2, P. 95'
     relatedSourcePanels:
@@ -204,10 +204,10 @@ panels:
     heading: Banana food pile P01
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: f10ad369088a79c45674c144579389f1c2ad36bfcda3ccdf25fd2d1d8689fc1f
-    mediaSha256: f043a01268a46b7c0cf56cb373570bdec37e7facc21a30db9b622967ac7697f5
+    mediaSha256: 608e1322ac1e559cc75c2f50a11a78beeaba8f7e1ad069ac6f9a74ab1f8fc61d
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-096
     printedReference: 'SOURCE: PDF 1, P. 65; PDF 2, P. 96'
     relatedSourcePanels:

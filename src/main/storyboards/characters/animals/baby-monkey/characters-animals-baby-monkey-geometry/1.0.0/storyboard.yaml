@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-asset-p044
   title: Baby monkey design
@@ -114,10 +114,10 @@ panels:
     heading: Baby monkey design
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 013263c53e331a0aacb25547266df22829a8668179c5744b645c69968be9069f
-    mediaSha256: a9d37555bc51d7bd02400adb7188a012f8b2e3e9e962759f5f0eac262f3a7744
+    mediaSha256: 3b7e01ed4300e3280d3c3b95b9af8afbd82f8d9f58ea7363bce4e41a70ae186c
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-ANI-MON-01
     printedReference: PROPOSED ANIMAL STANDARD
 - id: model-p046
@@ -207,10 +207,10 @@ panels:
     heading: Baby monkey seated torso and limbs
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 023721280eb67e1f914b08d45bef401735202a99096c8edea3b21761b57ae184
-    mediaSha256: b0a15a1906322c0839149e966f1adc6ba56511250ccbcedc9f82dad293f84201
+    mediaSha256: c2dedfa8569aa87dac61661b4d57893d1b199b424c3d96e8dba670e770f92e29
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-046
     printedReference: 'SOURCE: PDF 1, P. 44'
     relatedSourcePanels:
@@ -299,10 +299,10 @@ panels:
     heading: Baby monkey head, hands, feet and tail
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 0add86bae73ae550b5ad1d13b6e0994add2dae3ad35e95a9ba49682e95b9416a
-    mediaSha256: bc112a026737818973fb161a0c58d85d3bd3a94269a8c6166fb49c1e94b782a0
+    mediaSha256: 40cbf6832a2e45d6ee49a059a4c40a9c43b3109fad54e532d2494fb4d1d50ce7
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-047
     printedReference: 'SOURCE: PDF 1, P. 44'
     relatedSourcePanels:

@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-material-p111
   title: Ground collectible module
@@ -116,10 +116,10 @@ panels:
     heading: Ground collectible module
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 0a3de95319ae71c88d8b46c2b4ef27a750b213e281b286488217af180e625c0a
-    mediaSha256: 885e1d15ca04d724c99f53f489a0fc90510651c9b122ac2ffe96819edd7ad043
+    mediaSha256: 3c4092848b9d841e5b6113b971137c5d21c6f83c47fb1fed3216dae99abb7d3f
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-111
     printedReference: 'SOURCE: PDF 1, P. 19; PDF 2, P. 103'
     relatedSourcePanels:

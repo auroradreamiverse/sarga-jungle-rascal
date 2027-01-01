@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p133
   title: Hero obstacle collision animation
@@ -112,10 +112,10 @@ panels:
     heading: Hero obstacle collision animation
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 99287e311f43ed371fe346869d0295f8a624a8c661a913162cafeeffaeef0961
-    mediaSha256: 166c92f38237ed1dab7735510e53c7594e5cd579952f67fe7fd691c4016e0892
+    mediaSha256: 5872271b4c014177954064583166e9389d342311a6410856ef0733d72044ea3c
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-133
     printedReference: Concept 18; Arch 11–14; Rig 91
     relatedSourcePanels:

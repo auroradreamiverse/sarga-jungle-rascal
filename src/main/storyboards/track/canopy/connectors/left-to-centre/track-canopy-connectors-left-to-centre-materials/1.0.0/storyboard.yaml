@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-material-p114
   title: Left–centre canopy connections
@@ -116,10 +116,10 @@ panels:
     heading: Left–centre canopy connections
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: d55c557abcf10aaea868f5e41644e82892e48e377c78b4ab5deb7b05d0c4ca13
-    mediaSha256: 5631c121ae5a626abd6e0788ce2d6fd961c91473ae96c7106c36ff38bb69dabf
+    mediaSha256: 142146b67a7f67b34181e074a2f54ced9db4239a9a75b0b293c5cdfebd5e776d
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-114
     printedReference: 'SOURCE: PDF 1, P. 22; PDF 2, P. 106'
     relatedSourcePanels:

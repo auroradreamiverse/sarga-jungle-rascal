@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 944
+    aspect_ratio: 1984:944
 groups:
 - id: source-asset-p031
   title: Facial features and expressions
@@ -108,10 +108,10 @@ panels:
     heading: Facial features and expressions
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 50c49e03115317a278f7174e3f54f7dbe549d754a9e2ec7ce52ce6585dc160b6
-    mediaSha256: 2ccee64e77c42b2b6299d8ef44472b6b056d5138410e005958e5eed3ac52aa99
+    mediaSha256: 63d436bef7eccb0d1608274904d00c652689ca9899cc908c212d64324ccce69d
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 944
     designId: JR-CHR-HERO-FACE-01
     printedReference: PROPOSED FACIAL STANDARD
 - id: asset-p032
@@ -174,10 +174,10 @@ panels:
     heading: Hair and facial hair design
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 064ed0beffce29f8b6332800f62cc9963f9254009dc930c9a1ecd5d49045da20
-    mediaSha256: 3a8511f7e6738620aa58e329545f21454e35210a2b4bba07bcef9c4823fcd477
+    mediaSha256: bbd03e90fc54d7b60e7db1d2957ea565db1a2e5b9a6b7b44a736a8ffdafbad26
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 912
     designId: JR-CHR-HERO-HAIR-01
     printedReference: PROPOSED HAIR STANDARD
 - id: model-p020
@@ -264,10 +264,10 @@ panels:
     heading: Hero head and neutral face sculpt
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: cb04a68808b75f4033bcdccfee81107359ae6cde85c520a475f55905c5fb5371
-    mediaSha256: 6ff5f350b40b769da2040725045e6d58307acfdf8a1dedec17313ea9abbda8a9
+    mediaSha256: 0fcb90bfb6552c87f8e47646980376052b755a3dc5b4eca0249e9689bb398888
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-020
     printedReference: 'SOURCE: PDF 1, PP. 29–31'
     relatedSourcePanels:
@@ -363,10 +363,10 @@ panels:
     heading: Hero eyes and eyelid topology
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 07f00ad392dbacd188cc4fe9a9367b3a9e29e64bd9451d692179dc3f163dd08b
-    mediaSha256: ad7db3ee59d415581206be3451a7e0e9a403484bfb6095a6114340d69c6c4f10
+    mediaSha256: 68311badb27a1520c1d5ff1593c09cfd2cecb687a167f751af5f3f26d1d1a590
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-021
     printedReference: 'SOURCE: PDF 1, PP. 31, 35'
     relatedSourcePanels:
@@ -455,10 +455,10 @@ panels:
     heading: Hero mouth and facial topology
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 3a73f6715d24d7e5ba6f0fd185635626d968cf8d219fc2857bcbb9e7e139bd7a
-    mediaSha256: ebab82cb3ec0902f833e5ee0bc21e2ebfb2c1f7f26861aea8e73e511144ce2c6
+    mediaSha256: 5aa79830e744ebb92040b128cf96f46405d812b0d30195a3b85de8a36eece294
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-022
     printedReference: 'SOURCE: PDF 1, P. 31'
     relatedSourcePanels:
@@ -544,10 +544,10 @@ panels:
     heading: Hero swept-back curl hair mesh
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 7d66caf8696f90d3e1ac785c1aca029fd749f0dfad6a094fc2d2657af8637267
-    mediaSha256: a31e215ecff29fd01b091c3be4c91ceeaae2eaf6ff95266587a21873b4282de4
+    mediaSha256: e5b2e982204fa477299050ade802108a37014727013126a4cf17b8f9fc30e57e
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-023
     printedReference: 'SOURCE: PDF 1, PP. 29, 32'
     relatedSourcePanels:

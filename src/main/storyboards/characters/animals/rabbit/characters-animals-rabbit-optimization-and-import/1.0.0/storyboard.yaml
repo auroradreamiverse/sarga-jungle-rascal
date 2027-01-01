@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p038
   title: Rabbit - geometry, materials and LODs
@@ -127,10 +127,10 @@ panels:
     heading: Rabbit - geometry, materials and LODs
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 3a30c9d376113a47c464d022e1f3f3775dadfa55ce8530489cb19d1edde451e6
-    mediaSha256: b01ea6526163dcbf2c066031a842f47c137bc1a6b49733615c09336ac74ef999
+    mediaSha256: 380939943a951b82f1f5bb533afafa2911067973fa69db7de57fde8db0097d40
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-038
     printedReference: P1 43; P2–3 44–45; P4 71–75
     relatedSourcePanels:
@@ -224,10 +224,10 @@ panels:
     heading: Rabbit - rig, rescue and carry animation optimization
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 0a3dbe24871ec20d2864ca8421067ed7199592cec18ee7f849bd823c3abdafbb
-    mediaSha256: e6287693506deedb9afaaefdac1b83e07e7869353ac9d636c04d82b8f21320a1
+    mediaSha256: b099fed5f88d18b091e72246700df02fd4c871c6107217bcdc192db5f332bee6
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-039
     printedReference: P1 43; P4 71–75; P5 115–118
     relatedSourcePanels:
@@ -326,10 +326,10 @@ panels:
     heading: Rabbit - skeletal mesh, materials and LOD import
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: d32df60e217f8995dc6ec2a6834907e6a2649da2758a6bb9cc688c6b3dd956ab
-    mediaSha256: 2af51ffaa15d1c5eec30d67e55bba6781e7099c9d3f02be58afd9f4d68cfad4f
+    mediaSha256: d9a0386d60a7fece94691d2710f6f0c84d4378c74a8ac4877f46976ad73fb0a8
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-042
     printedReference: P1 43; P2–3 44–45; P4 71–75; P6 38
     externalLinks:
@@ -426,10 +426,10 @@ panels:
     heading: Rabbit - skeleton, rescue animations and attachment integration
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 21733574bbc2041b44bc4a3134bc918c5d8ba660b94963e79d01a9ad178f465b
-    mediaSha256: 85d6d8847dfb69eb84062636e313f9ec21dc7cd83915994b9812d26a04bfbe49
+    mediaSha256: f7952c0f5053cdd029d2fbcd50e37128d5d99549e9df214e0d55b8e560fd388b
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-043
     printedReference: P1 43; P4 71–75; P5 115–118; P6 39
     externalLinks:

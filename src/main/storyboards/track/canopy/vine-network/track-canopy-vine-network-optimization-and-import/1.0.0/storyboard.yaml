@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p049
   title: Connected canopy vine mesh
@@ -127,10 +127,10 @@ panels:
     heading: Connected canopy vine mesh
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: d33570b1a642ff4954cfa45d04f7447896fa5613576c9c83fa787dbf64413287
-    mediaSha256: bd2b50197bf127346b11a9cd695b1248b587e4e3b9670435445bad5e2a8b26f9
+    mediaSha256: 8640c6ed181daa2db5bf6b6f254ebece3af4cd9231c1da05618a11ff366a96a0
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-049
     printedReference: P1 21–23,50; P2 108; P3 116
     relatedSourcePanels:
@@ -226,10 +226,10 @@ panels:
     heading: Standard connected canopy section
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 27d4a2f5309013101bd1b2c3a5b5f884ec36fe4e857830ae65914998b9ca9943
-    mediaSha256: a15ea5d7eb4a2e8fc18da329dddd46324392fdaf395a1f68f4f82d37a2e13860
+    mediaSha256: 4067e4cbf72f6db5a5c1ca1084fad52e33c0b8b1f595f8e3bef0fb3b80337863
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-087
     printedReference: P1 21–23,50; P2 105,108; P3 113–116
     relatedSourcePanels:
@@ -328,10 +328,10 @@ panels:
     heading: Connected canopy vine mesh
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 001ea4a3d06440a4805aa4e35a6e454ca18008f2ba047e466991c9089ed8deae
-    mediaSha256: 3c7f0013f0c4bd668bc54867b5dac1ae64d15741022234962b778877c0b94439
+    mediaSha256: 277eb0139f86423cae97ea89b31c28729c81b6f507a7aa95ffa51dae169d6374
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-053
     printedReference: P1 21–23,50; P2 108; P3 116; P6 49
     externalLinks:
@@ -429,10 +429,10 @@ panels:
     heading: Standard connected canopy section
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: fe293a83050b25dc4f7ec0d9fbe8e037517c97fc74dba46ac426bb15b54f9833
-    mediaSha256: a9c893666434659fa7dc0e60e718382cfed1bdbd031221d981013358e0468df1
+    mediaSha256: 73e870f4106c92a28bbfb1c4a771b8bc1b654cfa8834d783b595e836a13911ea
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-091
     printedReference: P1 21–23,50; P2 105,108; P3 113–116; P6 87
     externalLinks:

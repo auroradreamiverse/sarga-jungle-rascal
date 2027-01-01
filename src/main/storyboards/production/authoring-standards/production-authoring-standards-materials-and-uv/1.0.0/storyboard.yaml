@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-material-p001
   title: Visual appearance standards
@@ -122,10 +122,10 @@ panels:
     heading: Visual appearance standards
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 83e9294839b7001affabab22afaf4bdaf4e032a100d2b9a9decc51b6afc9ab55
-    mediaSha256: 7ee386849a70f8c357ca35fec62602f061129055d5f56a8641744225c03bc88c
+    mediaSha256: 18214b4dfd1d335a901798d95987e8b116e8e27df8f2760585afb7c6bab7480c
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-TEX-001
     printedReference: 'SOURCE: PDF 1, P. 1; PDF 2, P. 3'
     relatedSourcePanels:
@@ -216,10 +216,10 @@ panels:
     heading: PBR material architecture
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 0bb71ae40044224a2395d84a053288b5da1523f084a981484ca9a1a5ef04ea6e
-    mediaSha256: c1632351a990c04c3b5e7251076e83ab859885ccce3e871e2514d35a402df200
+    mediaSha256: d96404810db661b3cba059d961785d89b1d5fd11a96fc220e5d8d5d665e9767e
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-002
     printedReference: 'SOURCE: PDF 1, PP. 35, 54; PDF 2, P. 4'
     relatedSourcePanels:
@@ -314,10 +314,10 @@ panels:
     heading: UV unwrapping standards
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 23871a47d5b2db87833b467244261d5c5859e83b355d3232857e150ac96fb5b2
-    mediaSha256: 6019bcb7035bab3c6b4e0d58a6bb9cf5ae381adb793de81742e47047a0cf5944
+    mediaSha256: de871110ac4c2a07017acf06e2e641603441138c7f6c443785ae54b740d2c2fa
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-003
     printedReference: 'SOURCE: PDF 1, PP. 29–55; PDF 2, PP. 4, 17–29'
     relatedSourcePanels:
@@ -448,10 +448,10 @@ panels:
     heading: Texture scale standards
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: c5ee5bb4994af17f7d830691be712cccf828b3d5c052c41dd1329275396b6314
-    mediaSha256: e4d1c31d9013d6cea9eac73c642c2887379028776750654f52c7d2565ac90766
+    mediaSha256: 1c3311a975b9bd9d77a19f51b31242e02d9058d481be22cf6f49b82697de643c
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-004
     printedReference: 'SOURCE: PDF 1, PP. 2, 35, 54; PDF 2, P. 1'
     relatedSourcePanels:
@@ -540,10 +540,10 @@ panels:
     heading: Texture map standards
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 362542f13803c34be3e2cb88aa45fcf50baa4e02e1da6c789336c7ee493ad8a9
-    mediaSha256: 4b40d84398ee4b775de24bc0969c32aa37f015e350443b4a165b98133778bb25
+    mediaSha256: 816562752661c1d02f857a10e686bdbaadc496bc90cee2aa3195b22b47c79955
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-005
     printedReference: 'SOURCE: PDF 1, P. 35; PDF 2, PP. 4, 121'
     relatedSourcePanels:
@@ -636,10 +636,10 @@ panels:
     heading: Material naming and organization
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 2c92ed65f630c959fd1b3e45079ca5b8ec1a2ba64f3f82749ed6b5ba36a3808f
-    mediaSha256: 8129332e440bb5cab596b988f2155542b9ddd76eb580b6b321e2da34faa12178
+    mediaSha256: 850c00b46e529fa785670a5c0194b3c9dcc6c61e5aac75cb01adc058792ad810
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-006
     printedReference: 'SOURCE: PDF 1, PP. 6, 35, 54, 73; PDF 2, P. 2'
     relatedSourcePanels:

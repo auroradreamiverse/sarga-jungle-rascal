@@ -21,8 +21,8 @@ metadata:
   format:
     resolution:
       width: 1440
-      height: 1018
-    aspect_ratio: 1440:1018
+      height: 971
+    aspect_ratio: 1440:971
 groups:
 - id: source-architecture-p023
   title: Online Services | Backend deployment topology
@@ -92,10 +92,10 @@ panels:
     heading: Online Services | Backend deployment topology
     pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
     renderedRgbSha256: 553877195cf278d69a4b3fe21f63da036290c3585d4e7ec7679ba96a00d780c0
-    mediaSha256: a868e2a44539d66452fe4341b910161b1d2366136182133c5a0076787d11253d
+    mediaSha256: 1195ab9f90c420d6da37c843c45ef7faecee75f3704988a71a97506057d8c657
     avifQuality: 60
     pixelWidth: 1440
-    pixelHeight: 1018
+    pixelHeight: 971
 - id: architecture-p024
   group: source-architecture-p024
   image: media/architecture-p024.avif
@@ -154,10 +154,10 @@ panels:
     heading: Online Services | API gateway and contracts
     pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
     renderedRgbSha256: d1b43b2f65bc6450f8233dc7f1ff4c89e27de28c36041428c76d1512388513c9
-    mediaSha256: f9c22a63fa881e39c77090f3dbacbc579bbeda7d1fa1a4fab26175b32f8e1609
+    mediaSha256: d37b525dbb4f6e43447f46c2af2c658ab6e5f605bcc24e4aeb5a76e456b4a180
     avifQuality: 60
     pixelWidth: 1440
-    pixelHeight: 1018
+    pixelHeight: 971
 - id: architecture-p025
   group: source-architecture-p025
   image: media/architecture-p025.avif
@@ -216,7 +216,7 @@ panels:
     heading: Online Services | Optional identity and profile ownership
     pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
     renderedRgbSha256: ad1d462776b61d0abeb6e51373d13b0d0d54c9a91198afe5745933a12380134f
-    mediaSha256: fab3b79283e669d66805158fe06ab146e769c1122a3ce76aedadbf49742e5d44
+    mediaSha256: 74daa7ad157af1175886eac58ad0b6283030faf079aabbcaf34c2d22055bf9f8
     avifQuality: 60
     pixelWidth: 1440
-    pixelHeight: 1018
+    pixelHeight: 971

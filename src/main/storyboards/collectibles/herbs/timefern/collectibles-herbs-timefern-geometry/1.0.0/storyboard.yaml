@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-asset-p060
   title: Timefern — slow motion
@@ -109,10 +109,10 @@ panels:
     heading: Timefern — slow motion
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: ce06f80a03f341ce558324859f6517fd5bbe4c1a78eee53c8e5d844ffc84e40e
-    mediaSha256: 1e42e37428d14c898c700aa42b94a7ea50e30614de5a1944c48d0c8f0686c1ab
+    mediaSha256: f91473110a903696a8e38c32e234546e75679ab582ed37c8134f7b00b3480945
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-COL-HRB-H03
     printedReference: CANDIDATE • EFFECT NOT APPROVED
 - id: model-p088
@@ -200,10 +200,10 @@ panels:
     heading: Timefern candidate herb geometry
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 91bcbad1095daa93709cd61aaad0cb8b70079a3ad9fa3103a21cff92643539df
-    mediaSha256: 19521941a78d4b56729f493ec0ce5a940cd535549537b7af7ed9ac59a4e7caf1
+    mediaSha256: 1659b9f770b774611f4ebc07bd119d328af4835a47cae445f9434e2d61883f15
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-088
     printedReference: 'SOURCE: PDF 1, P. 60'
     relatedSourcePanels:

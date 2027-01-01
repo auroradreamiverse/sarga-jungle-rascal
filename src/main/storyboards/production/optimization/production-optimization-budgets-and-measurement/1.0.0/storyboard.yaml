@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p001
   title: Master asset optimization architecture
@@ -133,10 +133,10 @@ panels:
     heading: Master asset optimization architecture
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 7d5985b7837136cd468cd9069aef7f14a2de9097d96f9e6d78b77afbca2654bf
-    mediaSha256: 1658002c1bda0431c7c0a0f1fd01ca32f4ddbbb1ecf1ffcbf37d5233fe0a308e
+    mediaSha256: 0b9401767daebdd17829687951d311bfd4a548da39d4ce1ebd07ef84e7851020
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-001
     printedReference: P1 73; P2 122; P3 135; P4 108; P5 144; Arch 19
     relatedSourcePanels:
@@ -230,10 +230,10 @@ panels:
     heading: Target hardware and performance requirements
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 2d6f990c9d52a33c5a3c8888d5cde04c0ae116d8c2634239f3aff84adf7d24c4
-    mediaSha256: 5deedf36c5d2b136a3f38e78883cf579f0295a1106da95d199f17e7ddc33a4f5
+    mediaSha256: e64344b1cb864cfc42d79b0740bde0786341e45a9e1e5470194f237f1c87bb38
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-002
     printedReference: Arch 18–19, 37; P5 144
     relatedSourcePanels:
@@ -325,10 +325,10 @@ panels:
     heading: Frame-time, CPU and GPU budgets
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 69e2c7990ccd9f80475dfef2f51c05f343b9f3ec99aa6fb93f80f1b3f4d46c32
-    mediaSha256: d2cecc3afc27f625d0dd7d977ee909fa72f8a8bf760a9f901cdf82667eba2cad
+    mediaSha256: 4f9587454f6ad03b8060e41437e0139bd660ba3c36feda79bde280711549823f
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-003
     printedReference: Arch 18, 36; P5 144
     relatedSourcePanels:
@@ -421,10 +421,10 @@ panels:
     heading: Triangle and vertex budget standards
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 2c894106518d550ef404eac5177403c61323d4230f306e16d00ff0dcf6f63831
-    mediaSha256: e3a1467a29a4d953afa67ec564ba19b8b4a915e427970c90b53eb3259973d80a
+    mediaSha256: 2cc139b86ce41b4ad0ede6edb322de9405af1793f8802caeda8cf7aa06c4e020
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-004
     printedReference: P2 4, 122; P5 144
     relatedSourcePanels:
@@ -515,10 +515,10 @@ panels:
     heading: Mesh topology and geometry reduction
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 98bbed716c2714ae5f0e1184f3d87142f689133f1fa335bb7ea0d4a4c7444416
-    mediaSha256: 083b56489972bee2a4511ba44c2ba09219bdd8d02af904b9b5ce4601f452bf8c
+    mediaSha256: 0e3ca172aacff345c3f0fd87336445507b21627999cee38593c94809077e1793
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-005
     printedReference: P2 4–5; P4 106; P5 139
     relatedSourcePanels:
@@ -612,10 +612,10 @@ panels:
     heading: LOD generation and switching standards
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 5a50833ce77900fe605dd31e3e50ace914a58b1cfdf58a991e2619b6f34947f9
-    mediaSha256: 84fbc16b07ed01726231680e8e856056409e18ab0d0a189bfa9963458959ba7d
+    mediaSha256: 9735d09dfd8ae8277f30d7489d5608113d2abc820528a437b3e9bc5541e24048
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-006
     printedReference: P2 122; Arch 18; P5 139–144
     relatedSourcePanels:

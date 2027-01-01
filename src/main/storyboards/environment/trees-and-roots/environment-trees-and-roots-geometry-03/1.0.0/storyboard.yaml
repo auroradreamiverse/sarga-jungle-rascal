@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-model-p061
   title: Small jungle sapling
@@ -114,10 +114,10 @@ panels:
     heading: Small jungle sapling
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 5804407ab0ce32f76e424d1124afc3ef114920d72bc34de332bdf982a8e2fbc5
-    mediaSha256: ba3983c2f6bf8b82710c256773b2a3601def3b293c4a9a71fab6c04e36d3fec9
+    mediaSha256: 42468a9070602388d480b2659e8b389f458ba5e6820c500897155ed768f0b32b
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-061
     printedReference: 'SOURCE: PDF 1, P. 46'
     relatedSourcePanels:

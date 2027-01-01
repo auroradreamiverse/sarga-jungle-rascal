@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p034
   title: Elephant - geometry, materials and LODs
@@ -127,10 +127,10 @@ panels:
     heading: Elephant - geometry, materials and LODs
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: cc9a13d6cbb8b1761a7c80fbd04234b5e8ae137ab51cb9ceac4b3cae14179a7b
-    mediaSha256: 182a7785adc6ae60b656ed1bb7b1e1c4e51225823d63c813aed9a75a2c26ef32
+    mediaSha256: 8473f12aff22a9b3ed3f023ed58331064a2dfd85701e69e214df9fb0554dfb99
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-034
     printedReference: P1 41; P2–3 40–41; P4 61–65
     relatedSourcePanels:
@@ -224,10 +224,10 @@ panels:
     heading: Elephant - rig, animation and collision optimization
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 2596a67d6236ed45fb4dd491a0460061decf75baacb34bc400b9a14227f1f19d
-    mediaSha256: a202cce68c685b9bb2c0b1ac6a3b7f227483de1ebee5a33bf217b7ef28692e77
+    mediaSha256: a438327e40179b60f1a0b4650f2ce1b1b6aff360c433e320ecfcc39b7984bac9
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-035
     printedReference: P1 41; P4 61–65; P5 107–110
     relatedSourcePanels:
@@ -326,10 +326,10 @@ panels:
     heading: Elephant - skeletal mesh, materials and LOD import
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: ad59ef6b11b260ef01f69f974db4e64ebbb08e466bea54443c66b3bde19a751a
-    mediaSha256: 2ba9d7e33e43263c1a450aeb1d37a840421419020ab21bf456389b74b4a114a9
+    mediaSha256: e890af5527be1b85a7992c32500d79c9c5e72f55e11cd17554ab889b9a97d26d
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-038
     printedReference: P1 41; P2–3 40–41; P4 61–65; P6 34
     externalLinks:
@@ -426,10 +426,10 @@ panels:
     heading: Elephant - skeleton, animations and moving-obstacle integration
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 47c77f3774b4b439f348721a122aa676f99aae94ab4b651d82609d503cc7dfda
-    mediaSha256: 7e4b3b6d92ea891475469b48e1097e8811c578afe9c2e9b40b824e0a5084a530
+    mediaSha256: f620dffc1f773f3d4aa04b1625b9941b820788a8cc47c7a8d307a3d2df9928f8
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-039
     printedReference: P1 41; P4 61–65; P5 107–110; P6 35
     externalLinks:

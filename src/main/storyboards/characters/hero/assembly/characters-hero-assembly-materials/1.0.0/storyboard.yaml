@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-asset-p035
   title: Skin, hair and clothing material references
@@ -111,10 +111,10 @@ panels:
     heading: Skin, hair and clothing material references
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 4473e979284f49cdeca4fea237c5158a035d1ecb4f910fa30884dc4646a2b867
-    mediaSha256: 7614d6c935f85288869b289e79fe7ce15e287c91356c79fb0c981f10dfa10a29
+    mediaSha256: 2c5d01436a392c6263aba963c7ea75809ab0c9ed39480ce4f1b0b7de9201b62f
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-CHR-HERO-MAT-01
     printedReference: PROPOSED MATERIAL STANDARD
 - id: material-p029
@@ -202,10 +202,10 @@ panels:
     heading: Complete hero material assembly
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: f171395d860b92efe851e8664ad99427d570465749db4ea9040c669dd905d99a
-    mediaSha256: bbaa98e0909f8dd159f34204b2cb672d1dfb55a797623a7e32998d841312115f
+    mediaSha256: 4ef4860d8e4fb790ad1b94fa63b20f018a132082a3fd85c22ab2c38a4c9241f2
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-029
     printedReference: 'SOURCE: PDF 1, PP. 29–35; PDF 2, P. 29'
     relatedSourcePanels:

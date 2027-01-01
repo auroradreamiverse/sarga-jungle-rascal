@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-asset-p071
   title: Environmental effects and lighting
@@ -110,10 +110,10 @@ panels:
     heading: Environmental effects and lighting
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: dde8a52548548a4eaf8b6642a436b8e3309863ca265b01d9667ea70b9a4eb7fd
-    mediaSha256: ad18b9685caa950cff5916bdaeec2e8ba74bf966c4b0c656c4d0c4d998ffec29
+    mediaSha256: 68951c6ed02bc90451166a080fd8cb28a5deefbc5034d8a5ac521bb23d64a0f0
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-FX-ENV
     printedReference: PROPOSED VISUAL STANDARD
 - id: material-p127
@@ -202,10 +202,10 @@ panels:
     heading: Jungle daylight L01
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 7f054bdbafa8ba8bea3307494e2c6c03b334363ef6c40081be85a0f9ffb34b20
-    mediaSha256: 68f8ad1cdbf353d528e2f025cc0e0628223be7d5c39eac9dd8a76f915da99efd
+    mediaSha256: a85fccc8ad816f6615dd3f55f6cf2da4471d73334c2b44179f8d307d9b7a333d
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-127
     printedReference: 'SOURCE: PDF 1, P. 71; PDF 2, P. 119'
     relatedSourcePanels:

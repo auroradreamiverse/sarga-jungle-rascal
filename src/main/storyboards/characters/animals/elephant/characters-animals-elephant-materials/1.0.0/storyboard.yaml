@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-material-p040
   title: Elephant body skin
@@ -114,10 +114,10 @@ panels:
     heading: Elephant body skin
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 970dd15769a9896d90699f307a5cb62656d0c7eb04a2df9602e273d1076540b9
-    mediaSha256: a178a31216de56ed6db924e836804852ead50b5cd89c8fc7c06202a3c72c93af
+    mediaSha256: 6e9e44ac779a418fd8e78c7799013773b4e713eb7f313ebe006d7d9ba4639871
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-040
     printedReference: 'SOURCE: PDF 1, P. 41; PDF 2, P. 40'
     relatedSourcePanels:
@@ -204,10 +204,10 @@ panels:
     heading: Elephant trunk, ears, tusks and feet
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 0337984344ec78e29d12d52832ded05f14ccdd3ee6cee22a364bd8e49d5d566e
-    mediaSha256: f5829b4b0efec567933b8c98bd38846c377b4a2e045fe78866a4acba8a5187d7
+    mediaSha256: 427854d5b10d890a92415c8dc0746744d6861a6cc62ea18aedcf33e462153a28
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-041
     printedReference: 'SOURCE: PDF 1, P. 41; PDF 2, P. 41'
     relatedSourcePanels:

@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-material-p025
   title: Leather shoulder strap
@@ -118,10 +118,10 @@ panels:
     heading: Leather shoulder strap
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 62ff19dc171caf684e77a589ef1c937d039532938a4c6c65893d7d2663034199
-    mediaSha256: 3c57b217ce79cd2d6ad734c01b67b2de2d927adbf10b6cd7de02c9f4a071fca6
+    mediaSha256: fc47349ff73977a0a91204a2c2d5786fbe7ef42275f36810c70e091dc95e039e
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-025
     printedReference: 'SOURCE: PDF 1, PP. 34–35; PDF 2, P. 27'
     relatedSourcePanels:
@@ -209,10 +209,10 @@ panels:
     heading: Leather satchel
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 12358204f7e58b872d058a2941ca3de7b23bad59836b3a0aa3ccce30e65aede4
-    mediaSha256: 4da42003db67fcb3b9c2cbe57e12f887d0f3cd8bdaf65019e52f9112566801f5
+    mediaSha256: 07d78540070578e59e5dbb19a14487e10ca5efc66b28c5a75cfc6fabd8df6716
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-026
     printedReference: 'SOURCE: PDF 1, PP. 34–35; PDF 2, P. 28'
     relatedSourcePanels:
@@ -300,10 +300,10 @@ panels:
     heading: Brass fasteners
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 44daf6b1dc95505feaa17f754f143f2f301d1f8de4b7835545c7b4f3873e1997
-    mediaSha256: f7234b5ba00f9a6e2f6c0faa4fadb22821387171e9798246db8ba81752e7030d
+    mediaSha256: 6c0a66cdc1e716c35b216d6306a2e65a4a2ae83bd70b86ba60d9d45b2fbf96e9
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-027
     printedReference: 'SOURCE: PDF 1, PP. 34–35; PDF 2, P. 28'
     relatedSourcePanels:

@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p120
   title: Collision and movement compatibility validation
@@ -129,10 +129,10 @@ panels:
     heading: Collision and movement compatibility validation
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 763547dad5126c8e7a476cacd966bacac6bfb82b8a6196db09973051e2d6a75c
-    mediaSha256: 097a4bd50dbaa7e0044ac40a73b9b71aa4d07b6c428391f36b4cb1193155715d
+    mediaSha256: 41a2714d15ddec90690550a4cb5ca85adf115945b735d12fb6924453ff75ba51
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-120
     printedReference: P1 4–28; P4 90–96; P5 139–141
     relatedSourcePanels:
@@ -255,10 +255,10 @@ panels:
     heading: Combined scene resource-budget validation
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: a5412740a2d0e49cf86a352bb8f8475ed361bb911f2bf087d24711103da5808a
-    mediaSha256: dd04e791229980fb16de772350e29e41d9198c9370beb26e98fbfac3f32c2376
+    mediaSha256: 62690db27281867678df1b4fa292aeeba680736cf2b04e2c7396bca29e0d685c
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-121
     printedReference: P1 73; PA 3,10; P5 143–144
     relatedSourcePanels:
@@ -349,10 +349,10 @@ panels:
     heading: Device performance, memory and thermal testing
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: d6127fd0188cd7962b9e3a2482ff8b33dc375b3169e286fa2d57f6b08126c4a4
-    mediaSha256: a7ce35a4df76516a87043077e8011da027e00c7ead5bfe8d483ba48e78d11872
+    mediaSha256: f317d1402ec72b4d85a31961012e75842b00f66eb2cfba053607e6ba9efb2a04
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-122
     printedReference: PA 3,5,10; P5 144
     relatedSourcePanels:
@@ -441,10 +441,10 @@ panels:
     heading: Long-duration endless gameplay stress testing
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: d74228210d2dbdf3382d164de1046482c8947d749c09a8f78367bca4329bf1c5
-    mediaSha256: 47735b6862082a3fe2ae625b33bb5708d2486d1a2ed1f5e692bfe94cc69e3d96
+    mediaSha256: 1db794658e5e6fadc9a84a68e868ea5f57f3f5bd624049e991058a0cad1195c7
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-123
     printedReference: PA 10–14; P1 28; P5 138,141
     relatedSourcePanels:
@@ -534,10 +534,10 @@ panels:
     heading: Complete optimized asset catalogue and design consistency
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: d4f2e5f8bf1da034efee4bcd32e5c7c2ae12c6c223b5ea387ee9be818caf59ef
-    mediaSha256: b102dbe94687eb59a79ff06748e5d7a75c11000a76bc5b33b90705aeb1d0bac2
+    mediaSha256: 2339ca0dc56e646bb064799cf7d904d7e3d0f424ddb5c7412d96fc950cf17d45
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-124
     printedReference: P1 73; P2 121–122; P3 133–135; P4 105–108; P5 142–144
     relatedSourcePanels:

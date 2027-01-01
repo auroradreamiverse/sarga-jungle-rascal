@@ -36,4 +36,4 @@ design/
 
 To browse the same catalogue in standalone Sarga Presentation, run `sarga-presentation -C . view` from the repository root.
 
-Each panel is an uncropped 1,440-pixel-long-edge AVIF with full 4:4:4 color. The compact images preserve the page layout and are paired with the exact source text and links in YAML. The image encoding and reduced resolution change pixels compared with the original 2,400-pixel render. The source PDFs remain the vector-resolution reference outside the repository. The AVIF files are stored directly in Git.
+Storyboard panels use landscape AVIF images with full 4:4:4 color. Portrait source pages use landscape layouts that retain the illustrations, captions, tables, and design callouts. The landscape architecture diagrams keep their original arrangement. The page images omit PDF footer furniture and folios. The original source text, links, and page references are recorded in YAML. The AVIF files are stored directly in Git.

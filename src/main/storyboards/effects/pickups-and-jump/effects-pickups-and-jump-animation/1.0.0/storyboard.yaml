@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p129
   title: Fruit pickup effect animation
@@ -119,10 +119,10 @@ panels:
     heading: Fruit pickup effect animation
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 7b1c1ea8b1a4bd927bb2dc13d2dcac79128626400e18fcf60ee58ec88913fd55
-    mediaSha256: e09c8bddf994bbb49ada6e04b8f587a8c3232fad74ac242e24fbed39dd230f8e
+    mediaSha256: 898400fd3375a5d2dde681ef5def9e6231d1bd74a404856bbcb85cfcd2a816f2
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-129
     printedReference: Asset 56, 72; Rig 88, 104
     relatedSourcePanels:
@@ -213,10 +213,10 @@ panels:
     heading: Leapleaf pickup effect animation
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: d8e25240952c536d26b374af1ccfbe3055af86f7ab9a3798878650b899fd9f93
-    mediaSha256: 10941cdc7f258636e1c10f7c29d556f6ce850aafe91fb6ca818d2f8a01619d52
+    mediaSha256: 6e4c58c9dade34cc1aba17e9eae4d210005940e21e6f5d137a207301d313aab9
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-130
     printedReference: Asset 58, 72; Rig 89, 104
     relatedSourcePanels:
@@ -307,10 +307,10 @@ panels:
     heading: Enhanced jump effect animation
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 60769bc880ba45c2ce6196d051e030e2c6d71f6f61b91ba7c7a964ea7350ec17
-    mediaSha256: 3815208e767d05b6f7500c1283ce1f3c1cf410b9e0057329ad84e3d40138e1a8
+    mediaSha256: 337ca5d47b8f0e9dfee3ba5abfa45a7f631c18765662c527cb8937e2901848fb
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-131
     printedReference: Asset 58, 72; Rig 103
     relatedSourcePanels:

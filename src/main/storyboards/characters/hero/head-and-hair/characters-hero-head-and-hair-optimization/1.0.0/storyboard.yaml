@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p015
   title: Face, eyes and facial geometry optimization
@@ -118,10 +118,10 @@ panels:
     heading: Face, eyes and facial geometry optimization
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: feb2621b45b1f6a8273d46a028e7d5c4ba28e7ff3bd19c7414f84e244eaa5039
-    mediaSha256: 322f3b6b313bbf77bd93c1af46d7c0c144196d3541c9b9cf605685150b5918de
+    mediaSha256: 284bbac688f65b11c0c26bf685902e8554419144be5fc9e9a786ebdc188d94a5
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-015
     printedReference: P1 31; P2 20–22; P3 19–20; P4 25–27
     relatedSourcePanels:
@@ -219,10 +219,10 @@ panels:
     heading: Hair and beard optimization
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 8c62f807f1169989d13093b11dc25e0a2b4bafa66ba0ee387a9b952d3a89dceb
-    mediaSha256: a46aab805e519b2aa9155d878fe520f771e2cd15218b6ddfe94d2e55d967f463
+    mediaSha256: 54a98a03a81caab9370cac60d58d890adbe4f9fb11b90e50b0bb65dc02a78b72
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-016
     printedReference: P1 32; P2 23–24; P3 21–22; P4 28
     relatedSourcePanels:

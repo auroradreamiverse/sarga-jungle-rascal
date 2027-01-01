@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-rig-p050
   title: Complete python skeleton
@@ -123,10 +123,10 @@ panels:
     heading: Complete python skeleton
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 2415b6929effcb97af1b85a5c57273206f152b4c8edce6ae9d9c70a22c5ef8a4
-    mediaSha256: 8a9feae67ee7d1ff6f2bb51901445f0d6263cc48abf1c81ae0e235f43b9d6d81
+    mediaSha256: 32b15fd9c9eaeb952ace0ff5cfd5bcc642a53c24f13410902722cecccfbe93b1
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-050
     printedReference: 'SOURCE: PDF 1, P. 39; PDF 2, PP. 36–37'
     relatedSourcePanels:
@@ -211,10 +211,10 @@ panels:
     heading: Head, jaw and tongue rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 2096a235aab6f94433f4c5c0d8d108c9847e555d5146cc3aaefdad34ac4068f3
-    mediaSha256: e9f25f55c2bc337ee81acdeb4ae1ec9ecd655e40fa6aa2c2c677ba6d8df7dd1f
+    mediaSha256: b69713834b5add788b3dd921efc0d9d428d08390d53bea2947f94b022ac016ab
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-051
     printedReference: 'SOURCE: PDF 1, P. 39; PDF 2, PP. 36–37'
     relatedSourcePanels:
@@ -299,10 +299,10 @@ panels:
     heading: Segmented body rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: e3fd976b3e455871cad0d7a5605e4d802ca32b22a2282a4ac1aff048953b309d
-    mediaSha256: 6bb71b9df44501e98a82d31ecd7f18d710d3c95662ee5bbf9ef4491403a5a43f
+    mediaSha256: 32bbcaf97966e69fbb6287a073d46fbf658bd498b8ae1cd755903ebe9458c113
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-052
     printedReference: 'SOURCE: PDF 1, P. 39; PDF 2, PP. 36–37'
     relatedSourcePanels:
@@ -392,10 +392,10 @@ panels:
     heading: Path-following and tail controls
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 779755b877cfca78bf3fe67fdc2d6284fa30154c1907a917557bfcd4396e6736
-    mediaSha256: 640501650211f0710ae1c501b0d14c7189a9015fee8dfbd9886bbc41fa3377b2
+    mediaSha256: 5c5b63309b85481e4b8f56eb4bb1ab4be009804f02c14efb2874489acb410413
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-053
     printedReference: 'SOURCE: PDF 1, P. 39; PDF 2, PP. 36–37'
     relatedSourcePanels:
@@ -483,10 +483,10 @@ panels:
     heading: Skinning and deformation (Python)
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 6dceff0effeb222fb66caedfb7538bad4b410ca91550a2542e4989438df9b8e2
-    mediaSha256: 377ecf554c30ab6019266d174fbd78de05ea3792d158df2d8b2c742a7ae91253
+    mediaSha256: 931a270252f9f864f8e4df62d89474041a841962694afaa5908517995638415b
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-054
     printedReference: 'SOURCE: PDF 1, P. 39; PDF 2, PP. 36–37'
     relatedSourcePanels:

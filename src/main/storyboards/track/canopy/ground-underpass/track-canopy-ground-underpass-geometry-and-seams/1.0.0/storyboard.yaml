@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-asset-p026
   title: Continuous ground route beneath the canopy
@@ -125,10 +125,10 @@ panels:
     heading: Continuous ground route beneath the canopy
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 05d42a0200be1dbcfd42ebbe55fd269640d67595db626b621d84d3c91565b79e
-    mediaSha256: b5fac414be9382c74c68ee3c3a37cbd69e51ca35edaa21e68684d4e617a86dc6
+    mediaSha256: 5dba913fa39d81c7cf4caf17f82a43a6bb13698a1cbb6b946c07fec8cfdc6b33
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TRK-CAN-GND-01
     printedReference: PROPOSED ASSET DESIGN
 - id: model-p111
@@ -217,10 +217,10 @@ panels:
     heading: Ground pursuit below canopy
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 02807401958db16e7a0bd3fc3c66261c6327b9b9492809935a4d34d7c98f4075
-    mediaSha256: 47ec557c4a3936095c6099b6b82e187dfc2e0e614b35ab11d37f4369384afdda
+    mediaSha256: acac4d17c38f4e79fe2d8d3239151c091cbeba2e93f23dc2976c2f249cc64d2c
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-111
     printedReference: 'SOURCE: PDF 1, P. 26'
     relatedSourcePanels:

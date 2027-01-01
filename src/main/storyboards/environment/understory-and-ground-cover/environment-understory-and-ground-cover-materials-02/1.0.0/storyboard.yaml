@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-material-p076
   title: Ground broadleaf G03
@@ -126,10 +126,10 @@ panels:
     heading: Ground broadleaf G03
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 1a9f68c7736248d883ac009cf0c0ef63fe44af693c82fe34ae4d9ab5737a4f5c
-    mediaSha256: bd11d2c73fa31d9686e8eae6123779ea75040c91da9cf1f035fa2d010e5b015f
+    mediaSha256: 8896f1920a212165ec2ae280384ceb6972eb4e534c8757f50469359c4b46c267
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-076
     printedReference: 'SOURCE: PDF 1, P. 52; PDF 2, P. 75'
     relatedSourcePanels:
@@ -216,10 +216,10 @@ panels:
     heading: Creeping groundcover G04
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 14abbbe49745a94d1dba90b656ed9132664419da8d3b917247063f4c51b13a3c
-    mediaSha256: 41dc93800f7367f8169beb6f5bcfbf432a485d9e03c7d0aacb9fdc14454d6db1
+    mediaSha256: 59e36ed2822113e19a91872094bc7de9cba502fd45a0a22e3dc3d1755c93ab98
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-077
     printedReference: 'SOURCE: PDF 1, P. 52; PDF 2, P. 76'
     relatedSourcePanels:
@@ -306,10 +306,10 @@ panels:
     heading: Grass D01
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 7482ee5eca0f653d135445fa5f505e3f4d6fd6a61a8db3a313d3b2a6deaa47f7
-    mediaSha256: 694d2fa42ff52b48cd2a87075e1895c8ae0b94c7263ad12dcbbabbebbeb9a056
+    mediaSha256: d15d61e1a5b79181b4737fbfc03bfba93bda6a6575ef9f2fbcebbf9a2d241c97
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-078
     printedReference: 'SOURCE: PDF 1, P. 53; PDF 2, P. 77'
     relatedSourcePanels:
@@ -396,10 +396,10 @@ panels:
     heading: Moss cushion D02
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: a976e4bcc94bb114dc4f78c2064e1ea1bf328517f049bab5edb4af3ee4042245
-    mediaSha256: 595e18964fddea304e1959a09c25467cfebf740e94916017a2ac41211c6d59e5
+    mediaSha256: 5759d7b9a32bb48948718ee6ae3302969912ce7ec3312e642961c13276edbf43
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-079
     printedReference: 'SOURCE: PDF 1, P. 53; PDF 2, P. 78'
     relatedSourcePanels:
@@ -486,10 +486,10 @@ panels:
     heading: Dry leaf litter D03
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 791a2eb08a4995c7f6aa32f09ae113ff870aa3c5fb12ff72c8c30461e267d280
-    mediaSha256: eb9d508a946443f7e2c2c4e2bb6db39d36b64c288121cb9ff4f11105dc2ba748
+    mediaSha256: 4e7baf315d9927bd40258b1ee93706ed2243771a5997b06d990f0635a444f534
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-080
     printedReference: 'SOURCE: PDF 1, P. 53; PDF 2, P. 79'
     relatedSourcePanels:

@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-integration-p112
   title: Fruit pickup burst F01
@@ -126,10 +126,10 @@ panels:
     heading: Fruit pickup burst F01
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 7d042cbb8fb542d1ffd529d7410e2e16d6ad83e57d30cd7679049b82faac2b92
-    mediaSha256: 4a1cb03110edaeacb5e10cb3f5c21ccb635061dc3cfe4fa4794cbab2a3d068b8
+    mediaSha256: 8dcf0d6d96cc1f46cfbf4e5c3b74a065642f8208805c646f62258a0c320b3efa
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-112
     printedReference: P1 72; P3 130; P4 104; P5 129; P6 108
     externalLinks:
@@ -225,10 +225,10 @@ panels:
     heading: Leapleaf pickup pulse H01
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: bf56572ce8f4f55333473fd451f593e6d65034fc6cf6b344fd3f72329903b8ee
-    mediaSha256: 4cb38a9eb126df4029b877f8c0a4769633a98070d5434a7d82be338c36d51d57
+    mediaSha256: b296dd9b1b4f77e594285fa031705c759fe55fab6264dc2123e20378f1b8a75f
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-113
     printedReference: P1 72; P3 131; P4 104; P5 130; P6 109
     externalLinks:
@@ -324,10 +324,10 @@ panels:
     heading: Enhanced jump accent J01
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 981c16cb97e5d6dc47ee1caee6068a885810a3914163884f57d6a7c7868a1748
-    mediaSha256: 9af3b8ac787d586f65f920bfac1c6fc6b1f829f750960834d63769b7cb3b1e91
+    mediaSha256: a07266c329cc5349020d9a6154ff6150b856246e7de57d7d9a525453c2310ce3
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-114
     printedReference: P1 72; P3 132; P4 103; P5 131; P6 110
     externalLinks:
@@ -423,10 +423,10 @@ panels:
     heading: Niagara effects, pooling and event integration
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 3824e7a252c081ded9feb1f454ae9712261e1f56ec02658efd17e46962c5ef43
-    mediaSha256: 748ea9ba86ae8bb768a0d1d415619207ed5fd031a9d055cfd6c6ef5c0260de46
+    mediaSha256: ed94889ec5edbd0c6a09e89b0db0536224d7008e3536e04b71df1e39768f7f00
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-115
     printedReference: P1 71–72; P5 129–132,141; P6 111
     externalLinks:

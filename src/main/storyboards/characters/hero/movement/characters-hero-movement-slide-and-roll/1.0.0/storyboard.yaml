@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p028
   title: Feet-first slide entry
@@ -132,10 +132,10 @@ panels:
     heading: Feet-first slide entry
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: f01ea86e49c8f1b1a182158293a0c6f77d10ea2b1906a17601bfa1e43a8426af
-    mediaSha256: 2b78f0609681eb789c622eb20ff7b29b532de6e630f1696510f3f75a775f271a
+    mediaSha256: 64071e87854a7db2c6a1a221fdc70d022d2a45178e01c79891b771d457fe6364
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-028
     printedReference: Concept 8–9; Asset 16; Rig 34, 91
     relatedSourcePanels:
@@ -227,10 +227,10 @@ panels:
     heading: Feet-first slide movement
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 15daef155312270acd381454ea72e13e243f48f6ef5e0ee05a96c2d3634ff97a
-    mediaSha256: 40ba9ad21bf20b2f14049e0f7fe933bfb60e09c1bf12d993c04d8ae09cf8e0df
+    mediaSha256: 63615853961709ed704184dec47664cacf15d6c3fd1a3c8108315a36d3dfb5a4
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-029
     printedReference: Concept 8–9; Asset 16; Rig 34, 91
     relatedSourcePanels:
@@ -322,10 +322,10 @@ panels:
     heading: Slide recovery
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: b7a86a14ef104cc9cd55009ffd37c26836846fb3d2122ccb23fe5e8416e2488c
-    mediaSha256: 28d310dc03f94b51fdae603356052f22bfb975b113abc64d4ebb7328431afd60
+    mediaSha256: bcbc94247344de68fb10546ed9f874a204cf6e064971f1cfdf9a77544e84e826
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-030
     printedReference: Concept 8–9; Asset 16; Rig 34, 91
     relatedSourcePanels:
@@ -416,10 +416,10 @@ panels:
     heading: Forward roll entry
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 764cdb7a1c35413a253d1d5c1564864020eb8102c4c4d49e2277624e91ebe057
-    mediaSha256: d8b6912a9822a53f897d455cfdfc870ed3c953bb20ac66ac825da6a950e8940f
+    mediaSha256: 809a06ca2a0297bfa3181fe8b10c1ba9343d4827d22715280e21654207ad1732
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-031
     printedReference: Concept 8–9; Asset 16; Rig 34, 91
     relatedSourcePanels:
@@ -511,10 +511,10 @@ panels:
     heading: Forward roll rotation
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: f5c5ec36516814ebd213d655b7e73d0c73e1cffd78fa8d3d961740e46b04af36
-    mediaSha256: c8c2e02d341d391f275a769110a53ae656b31a65078a345d7d8f8f9eb8f3a578
+    mediaSha256: fbfdb5107596ada66028656913a064957e43409a75db64c25a88e61f6fdd33ad
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-032
     printedReference: Concept 8–9; Asset 16; Rig 34, 91
     relatedSourcePanels:
@@ -605,10 +605,10 @@ panels:
     heading: Forward roll recovery
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 6dc6e062518e659dfa77a30ef64b193616db4d54a3eb0228877ce28c79bd81a2
-    mediaSha256: 3da205447a90a26a1ed9580fb2408c7178a49ff7101441abe3a0a61e1fbf9683
+    mediaSha256: 3820fc07bb55953c79ee59474d58c1662eeea417af8cc7e5c1f7da59ba40272f
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-033
     printedReference: Concept 8–9; Asset 16; Rig 34, 91
     relatedSourcePanels:

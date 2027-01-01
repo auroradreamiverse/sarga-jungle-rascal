@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-material-p034
   title: Bear body fur
@@ -114,10 +114,10 @@ panels:
     heading: Bear body fur
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 9a63ba20ba78a33cf5ccf1b6bc1adc198f7a0899578d5a1fc65abf6ac1845420
-    mediaSha256: 525d0343e09abd72c747408238e8163174e36a8063fbff77369f32a4ecce5f01
+    mediaSha256: 9d2dd233e5daf3e12a2d721b6916573e13e80fc49a49681c3794c7ab594bdd0d
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-034
     printedReference: 'SOURCE: PDF 1, P. 38; PDF 2, P. 34'
     relatedSourcePanels:
@@ -204,10 +204,10 @@ panels:
     heading: Bear facial and paw details
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: dd150c33f6e1122f298f2d862fdf31f07910473f144d8cf009dee942108d2700
-    mediaSha256: 644cc43df149bf7c0120533ed454fd97a3fc731b4c0aaf37fcff34a3604ab7c9
+    mediaSha256: e6b9680f8b214067374a798b7cfdeba1ae5c7af9469c8c08d79c02dbc4440cbf
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-035
     printedReference: 'SOURCE: PDF 1, P. 38; PDF 2, P. 35'
     relatedSourcePanels:

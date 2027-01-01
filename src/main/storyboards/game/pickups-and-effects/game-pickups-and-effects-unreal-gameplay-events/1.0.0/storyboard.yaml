@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-integration-p125
   title: Obstacles, collectibles and gameplay event integration
@@ -113,10 +113,10 @@ panels:
     heading: Obstacles, collectibles and gameplay event integration
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 19c2664eaa3721dd597a4cf845c53123e04694027e41ec961717c8084adbaba5
-    mediaSha256: 7934c215a2ae7f6fc3150a98a636f9da6ac73ad02201ef3b401d1ab03640caab
+    mediaSha256: 1dec340af94a6be99e46025c87911061fa9f7bbd1b0544550980236e171a0fd3
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-125
     printedReference: PA 14–17; P1 14–19,24; P6 67,120–123
     relatedSourcePanels:

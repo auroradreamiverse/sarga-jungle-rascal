@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-integration-p023
   title: Leather shoulder strap integration
@@ -118,10 +118,10 @@ panels:
     heading: Leather shoulder strap integration
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 13966899b17c538504d4c7f3e23e77933b624a61705b36aac64ca92df0994291
-    mediaSha256: c5139fd77cb2f8796d572f40b1bb4c0d0e4ea6c96c8833c905f8b9c6277b64e0
+    mediaSha256: 7210d785f28dae5ecba4539131e4fba7cc4414df91741384aeb8f5b9aae032b6
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-023
     printedReference: P1 34–35; P2 27; P3 25; P4 32; P6 19
     externalLinks:
@@ -218,10 +218,10 @@ panels:
     heading: Leather satchel integration
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 5f50bc320ec7604b90e23da4ff7199aed63f39243da0b917ed5e53b791dc01d5
-    mediaSha256: 0295e18393945a5db8765a31414e92d56378c5d2e72f08d46ee6fea33d4955cf
+    mediaSha256: 1e6ff2dc5499ecd97db7a96577ddb4b631dfcdbb2065da89d70c21973f7602fa
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-024
     printedReference: P1 34–35,63; P2 28; P3 26–27; P4 33; P6 20
     externalLinks:

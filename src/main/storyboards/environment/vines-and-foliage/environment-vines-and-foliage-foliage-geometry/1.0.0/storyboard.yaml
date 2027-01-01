@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-asset-p055
   title: Forest canopy and foliage
@@ -121,10 +121,10 @@ panels:
     heading: Forest canopy and foliage
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 5d5451640df0052cc694354fff648623c1022d3aed746b403e9810dac804a38e
-    mediaSha256: f77f127974bf62d028c67008aa2e3310bb793729e748fc9b8f50b660c73b2323
+    mediaSha256: 9c9d594f884d84666fb70ad1e3d5953f9181acaa678554f3710fcc177d60e57d
     avifQuality: 80
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-ENV-FOL
     printedReference: PROPOSED FOLIAGE STANDARD
 - id: model-p048
@@ -211,10 +211,10 @@ panels:
     heading: Single broadleaf modeling
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: cdcefda1973282d681cd949c16794c49a51c3d1661691978dae409b108e979e6
-    mediaSha256: f1f6bb509714a890d4df4ed1b3a6fb258d6a56b252f64466991fbf975a7ac983
+    mediaSha256: f6ed2912742df9fa038230b479224c9aa69eda993d899f9de30b430c2f508154
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-048
     printedReference: 'SOURCE: PDF 1, P. 55'
     relatedSourcePanels:
@@ -303,10 +303,10 @@ panels:
     heading: Sapling branch tip assembly
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: d234e8b8fd44659a0902ef663a2f6d416df94002d511e631d1ad32a56e8a102b
-    mediaSha256: 3f9af4c7acea09c9cd93815e5fdb8714be5f5ead1559d53978778b0cc69b4a73
+    mediaSha256: 547c89bb30d0ee18bb09c8d1ede56e32f0d81ee888d6c95489c93443c28f5ceb
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-049
     printedReference: 'SOURCE: PDF 1, P. 55'
     relatedSourcePanels:
@@ -395,10 +395,10 @@ panels:
     heading: Intermediate branch spray assembly
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 164b3de58f1e093780c3fffdede76fa001c985d7fba95f71cb5144c8f1056d4d
-    mediaSha256: 4505e8b41680aae225805b4f72d5886d9129e97f2b479c293201ed60d6ea2906
+    mediaSha256: 0ced94b7285be78a3cb1a49117c6dbb0f6bcdf069ae1f79f837a088f0e3a5752
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-050
     printedReference: 'SOURCE: PDF 1, P. 55'
     relatedSourcePanels:
@@ -487,10 +487,10 @@ panels:
     heading: Large crown cluster assembly
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: e834ac82626e704a4eeea08dca8e17743ff1e07af550bc3a07fa95e5c3f13120
-    mediaSha256: 439008a1d2c6710dd67fe6daf2146b6faf288e10ef2cef8412a3cd030e10db0d
+    mediaSha256: 0d4a9ac90b378bff8dc334c43df34471e801642411c23404d2df6bb7a1b21ba8
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-051
     printedReference: 'SOURCE: PDF 1, P. 55'
     relatedSourcePanels:

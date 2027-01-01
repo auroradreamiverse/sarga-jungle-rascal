@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-concept-p019
   title: A Continuous Gameplay Example
@@ -91,7 +91,7 @@ panels:
     heading: A Continuous Gameplay Example
     pdfSha256: fa519b7929ebbaaab15caa4d2dbcde32bbf4ff1c4fe4e96477e42d85729ed15e
     renderedRgbSha256: 5757491d791cd89191493e17c70981008622091b10c57ff2629d3ab1fd1ab1e1
-    mediaSha256: 14d2b233132935e23953c46a6790e41caf8b6c43bb7338e16d37c9b90feef52a
+    mediaSha256: 2df90a166c140e6b773d67a3c98bfa7f97a6b01d0fb0387803eeafd950ca0aaf
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800

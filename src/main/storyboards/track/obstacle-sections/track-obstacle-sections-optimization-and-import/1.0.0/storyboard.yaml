@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p079
   title: Standing tree obstacle section
@@ -135,10 +135,10 @@ panels:
     heading: Standing tree obstacle section
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: b68b30c67f1b8edd3de11bbd723a54dbf7096927ae8828a575d64ca4f9912214
-    mediaSha256: 59041dc5bb505ae6819f0e9829ec294ec70c3dbf86122882269c6ffedb7eec76
+    mediaSha256: c3d5fd2ca2f703efb3c1222076954e370c38c851aede7640c79a624f03ee4df6
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-079
     printedReference: P1 14,45; P2 56–58,97; P3 105
     relatedSourcePanels:
@@ -235,10 +235,10 @@ panels:
     heading: Fallen trunk obstacle section
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: dacf2fd92ee32681008b146d91d0b8d105a4a57c8f5b199a117da9f8688ba6de
-    mediaSha256: 2341eb8d42bc4465b39ec7595e3bf42e1eaee95eaacba94a8ac4ad81d8e6702e
+    mediaSha256: 6570cdabe57174e20ee127716695b4e0a8811741f243aec51d1d280556d3ca54
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-080
     printedReference: P1 15,48; P2 62,98; P3 106
     relatedSourcePanels:
@@ -333,10 +333,10 @@ panels:
     heading: Low branch slide section - Variant A
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 2ed098a16830172cf4f24def62579b48b2043fd5566bcc2525672b9306481d7b
-    mediaSha256: 7c25aef1141685ea540c6a8ce2fa3bc4215685fc486d6cfe488e8969b9d3752e
+    mediaSha256: 9381f13f8f74b5143469c45200ca7e054607e5a2cb211314fb6d2763a4b5aee9
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-081
     printedReference: P1 16,48; P2 63,99; P3 107
     relatedSourcePanels:
@@ -431,10 +431,10 @@ panels:
     heading: Low branch roll section - Variant B
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 1657b2c6282e681a8be9b8f1e85bfa168a4d458152fcd421846d42f74df8fc5c
-    mediaSha256: e779d08d8978f4c0fbfa5cb1e037d7b526ea0ccda1869ee54f81508abae842e5
+    mediaSha256: a3615cf10ff2ce023e2d92e80e8e5ed3fa6980246023b840f2018064c9867124
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-082
     printedReference: P1 16,48; P2 64,100; P3 108
     relatedSourcePanels:
@@ -529,10 +529,10 @@ panels:
     heading: Animal head-on approach section
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: d56e4519b597706e8d65806d2cafb2aac49846946fe08da38a59f804954eab92
-    mediaSha256: c9c5cca33ad03ad0f757e877677105ccd0333c283d7b63f21d17707f701058bd
+    mediaSha256: f840eb3ccda2911235441b6e715abcb1939aee21a65877fb09261cf724e61ae5
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-083
     printedReference: P1 17,41–42; P2 101; P5 107–114
     relatedSourcePanels:
@@ -634,10 +634,10 @@ panels:
     heading: Animal sideways crossing section
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 025237a88a500fe9a779571cc9b9a5213f04778608e546555e85fbdd767080b5
-    mediaSha256: d5c9ae78779fde2fa2a55f3e19d390bab3f1a64ad8ac535cb2331ebb63f9823d
+    mediaSha256: 207357337180d7af958f53a706f071025420ed69764ea53e6d68fc03fd5f757c
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-084
     printedReference: P1 18,41–42; P2 102; P5 107–114
     relatedSourcePanels:

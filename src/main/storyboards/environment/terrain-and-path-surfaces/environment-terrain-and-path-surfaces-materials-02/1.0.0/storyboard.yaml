@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-material-p016
   title: Trail-edge transitions
@@ -122,10 +122,10 @@ panels:
     heading: Trail-edge transitions
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 673eb658fe2327d2f7dcce4725a41bacc170616e380018a2f69141d763beab19
-    mediaSha256: 1f6fb7975be872326ed11c0a2c6c17b510d56d428141abfbfa7fd25e56c0b304
+    mediaSha256: a6e4f362581cc7f07dce2912d6132e8b4f4b26fe3ea18a48048b73a7901cb407
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-016
     printedReference: 'SOURCE: PDF 1, PP. 5–6, 53–54; PDF 2, PP. 7–14'
     relatedSourcePanels:
@@ -223,10 +223,10 @@ panels:
     heading: Terrain UV and seam continuity
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 362541da114efc2dd17680fd0c94b3bd94614d48b18356bb984343432e9e2a5f
-    mediaSha256: 44b2c5ea576e3f668b71587df4370e61345998404a1fc005e9b26ac67719a910
+    mediaSha256: 23e54aa46b8d3a69613baa0e79b0ec2bd32ed2eaea73db8d4bf6516305e0f54f
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-017
     printedReference: 'SOURCE: PDF 1, PP. 4–13, 28, 54; PDF 2, P. 15'
     relatedSourcePanels:
@@ -324,10 +324,10 @@ panels:
     heading: Moss-covered stone ST01
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: dc841e1088279515b46b83e5948ed18e8fe7039efb4425c8b423881be86f7c74
-    mediaSha256: b9410e0c4e5b7bd2b43eb6d9da1932b259c854986f6e6455163e357b60ee03d2
+    mediaSha256: 5e73d42c59ca2f86abbd0a6081f1a748878d0170d8761c79229c86d910357d08
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-081
     printedReference: 'SOURCE: PDF 1, P. 54; PDF 2, P. 81'
     relatedSourcePanels:

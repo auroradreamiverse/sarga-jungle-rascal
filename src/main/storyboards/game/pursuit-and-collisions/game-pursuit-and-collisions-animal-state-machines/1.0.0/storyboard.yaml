@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p137
   title: Complete animal animation state machines
@@ -115,10 +115,10 @@ panels:
     heading: Complete animal animation state machines
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 771373fe2386d7c9003dff58fc5d8ad5f665a54add4fc1011ae96640e1457f12
-    mediaSha256: 7add62dd1db67462647555975e16acdd0a95f8f491b2a514cd4ff667a4e9e0e5
+    mediaSha256: 8e83b0d2b969c43f436579fae09baaf69983fef4c5e34a69cb4e1e8a2b8fd9a0
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-137
     printedReference: Concept 3, 10, 18; Rig 35–81, 96
     relatedSourcePanels:

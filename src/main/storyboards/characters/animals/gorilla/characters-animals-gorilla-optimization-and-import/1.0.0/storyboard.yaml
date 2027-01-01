@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p032
   title: Gorilla - geometry, materials and LODs
@@ -127,10 +127,10 @@ panels:
     heading: Gorilla - geometry, materials and LODs
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 138aab09a62b77f21250fc1d0b518a275227222a9039ff4a01ac5506999d5c8d
-    mediaSha256: 50edfe98dc6c390c7f76096888b2822dc8902f3ecb617d87fb27f0937c5f1764
+    mediaSha256: ff653ece43b25efbd9db24875c98802b856c8a0376bfba4f862ebcf2cb704b83
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-032
     printedReference: P1 40; P2–3 38–39; P4 55–60
     relatedSourcePanels:
@@ -225,10 +225,10 @@ panels:
     heading: Gorilla - rig, animation and collision optimization
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 9ab341ab3f78d67aa6d222c6716d0f78d73503ea958ff18ff9d152001020aaa6
-    mediaSha256: 21bf16f54819a2f4c87b9a6f109f024758ea93ee536e8fe745e8b5d40f519e45
+    mediaSha256: e278ee6efa2a0219a3c27a10809d583cf153dd2c2248291b98ebe3d776e308a5
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-033
     printedReference: P1 40; P4 55–60; P5 102–106
     relatedSourcePanels:
@@ -329,10 +329,10 @@ panels:
     heading: Gorilla - skeletal mesh, materials and LOD import
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: f46ab98ea41335dec6e368074dd9be67e499809c69e040279861d26f77025ebb
-    mediaSha256: ee33d20183318c0ca154953680caa06866947aacdcc94905cc89cc30405668f3
+    mediaSha256: 730922598a3fc44e70cf9ab8330d508f3a6f3b13847f8f43e52ecfbdbd4c9ad2
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-036
     printedReference: P1 40; P2–3 38–39; P4 55–60; P6 32
     externalLinks:
@@ -431,10 +431,10 @@ panels:
     heading: Gorilla - skeleton, animations and collision integration
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: b40f57548ac84ce3389b1c6df811c48a6330188cfe6f37b7ed80d6e147fc57c8
-    mediaSha256: 1362dac359775e3563e365c971026d7408a3298f789220649f4ad08b2a4a62f5
+    mediaSha256: 67cbc0a69cff12f3ac1bd00252e8f7952409c1370d1c1e11fc948320c39b9146
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-037
     printedReference: P1 40; P4 55–60; P5 102–106; P6 33
     externalLinks:

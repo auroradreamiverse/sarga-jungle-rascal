@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-integration-p128
   title: Static and skeletal mesh import verification
@@ -134,10 +134,10 @@ panels:
     heading: Static and skeletal mesh import verification
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: a194818f07c1e770591563d27e99d3b7e13cd348d3502ed53b9776e30b0e4284
-    mediaSha256: 82667fff46ed5f88d4638b6abae0178f74349f7a304455bd3fe6f91ae1de7532
+    mediaSha256: 03ec9fc2687fb45a93e057546a50b313006cc2ec22c19db2230a108556f4d744
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-128
     printedReference: P1 4,29–72; P2 121–122; P4 105–108; P6 120–125
     externalLinks:
@@ -285,10 +285,10 @@ panels:
     heading: Material, texture and visual consistency verification
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 7b69cf16af1c81ff20ea4f09fbe6cdeda0e4f6093a770f7d70a4a2e405c3c69a
-    mediaSha256: dad449647a1798ca44175052381808a6fdb2b073c2a2e8beb22e2cb3119c2bed
+    mediaSha256: e70ecbad2a7a2837d533fafe056c7f6fa1bc2d73158ef7f6635efb5d25fe3f34
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-129
     printedReference: P3 1–8,133–135; P6 7–9,118,124
     externalLinks:
@@ -395,10 +395,10 @@ panels:
     heading: Skeleton, animation and attachment verification
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 617776ca3b93aaa93385d3926f83f8e41d28b7128ebd8cbe74ae7be97c8cd8ef
-    mediaSha256: 3be26cb1a0d44ba1a4ba739da0bbe550d20666596338117db18b10f6758f7eee
+    mediaSha256: 41fc97617a6aad50b4d001dda09b25a5e52afc197b146c0cc55240a595c80908
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-130
     printedReference: P4 105–108; P5 139–144; P6 112–116,120
     externalLinks:
@@ -505,10 +505,10 @@ panels:
     heading: Track seams, collision and movement verification
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 2ebdf8e6240a06c3b9a09c3244a963443619102274040cf4f6716a3acaa67990
-    mediaSha256: 24f9d5c751e3d5def9948db1328e36739c071c51c6d478794cf0d1352675dacc
+    mediaSha256: aa76c3e9e702ea036a6d26bb6dd283092cd63774702b1a83358f86b4a1f06c88
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-131
     printedReference: P1 4–28; PA 9–15; P6 95–96,120
     externalLinks:
@@ -627,10 +627,10 @@ panels:
     heading: Combined scene and device performance verification
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 2a45df6e811b561271942c2f6ddc29f1523f9b77f67ce950aeef51ec1f774e4c
-    mediaSha256: ea9a9d5c78fc609ec0a9f6ee259df57c96dac8b345ad33f6a0f0dea92dc48766
+    mediaSha256: 849b7efa5c671777f5e1396a255a4b26943ea7d9fa075670169c10697d2401bd
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-132
     printedReference: PA 18–19; P6 3–9,121–123
     externalLinks:
@@ -731,10 +731,10 @@ panels:
     heading: Complete Unreal asset catalogue and dependency verification
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 39fa3815d872b25b88a6d09b4d38fb9cd5c88d8942258d4f5a1f7781ebb8166e
-    mediaSha256: d0fdf7d3e512b620a3527eae5e8e998946d96049ab76b90f8a042125a3ac7c4a
+    mediaSha256: 4af124609691c654bf6f6f1b0fd4accfb6242331903afdea50f0c89f5072a23b
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-133
     printedReference: P1 73; P2 122; P3 135; P4 108; P5 142–144; P6 124–125
     externalLinks:

@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p093
   title: Automatic canopy descent section
@@ -119,10 +119,10 @@ panels:
     heading: Automatic canopy descent section
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 80833d712f52eac29fc4fa37dbfc01d6fe845be0e710d2675dbe4b5121222453
-    mediaSha256: f2f478f9e39ec2a05f07456d1412ab88518f81fd36a241fd5b750d1312c1289e
+    mediaSha256: 58e1a30da454e9d1797953750818507b8c7acbb1c7dfa23cefba4e858a5df095
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-093
     printedReference: P1 25,46,49; P2 110; P5 55–58
     relatedSourcePanels:
@@ -219,10 +219,10 @@ panels:
     heading: Automatic canopy descent section
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: d9d04886d805bb8d16aa39582f2bcb8a41197bad0b8960efd594157d2eeb3fe4
-    mediaSha256: dbc3c10a48ad2b6581afad04c46b2486ff1ee8b3ad66cdbe9801791cc8842f06
+    mediaSha256: ceed855ea3d63902a95c5dad8837ffdb1935881cd91353adef090846934aa493
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-097
     printedReference: P1 25,46,49; P2 110; P5 55–58; P6 93
     externalLinks:

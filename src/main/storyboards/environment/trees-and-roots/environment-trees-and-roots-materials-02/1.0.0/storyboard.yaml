@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-material-p059
   title: Standing obstacle tree L03
@@ -122,10 +122,10 @@ panels:
     heading: Standing obstacle tree L03
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 373f9133c64d06c64043fdb894c2fcf02264a2390abc8870f758d2873e22ddbd
-    mediaSha256: 321555a1e4ed6f5a1b3aa5dbcee2df804eb0776de7e5a2f440c1fb4a3eca7440
+    mediaSha256: cff03dc75bb399592100cee4a0466737b67dae7c9a10cebf6e190190f600aa51
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-059
     printedReference: 'SOURCE: PDF 1, P. 45; PDF 2, P. 58'
     relatedSourcePanels:
@@ -212,10 +212,10 @@ panels:
     heading: Canopy support tree M01
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 70279632346cb57db5590f23ed44066dfea3d7233d02458853da11d5a03ff2de
-    mediaSha256: 879f463198484b2e79f6c983ee4170d533a068849fab5884ede17fbcb99eb599
+    mediaSha256: 00e3b5c21fc6104b9c1a541d960813c17b30df8b80811224ca5513bcbbbdc77e
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-060
     printedReference: 'SOURCE: PDF 1, P. 46; PDF 2, P. 59'
     relatedSourcePanels:
@@ -302,10 +302,10 @@ panels:
     heading: Understory tree M02
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 417fac35bee626261393898184105e93ad1709707b6d549fe8ce5f379ffbc43d
-    mediaSha256: acba149924e65ea937299021b78a3344a9691663b1001517ea6cb907450f7cfa
+    mediaSha256: 4f135cc9996bfcfd6a7fcb9e967b676bbf0883af82f209cfe073e02bd6d68ff3
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-061
     printedReference: 'SOURCE: PDF 1, P. 46; PDF 2, P. 60'
     relatedSourcePanels:
@@ -392,10 +392,10 @@ panels:
     heading: Sapling M03
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: f2e3f1b6b61dbbc336fe61f3edce78dd478226efa616dc8f1ef01c46ebf2f08f
-    mediaSha256: 936ab5bba613132750eac6bd118a7317559f0bc578057fb3e58e59d3c4e57d51
+    mediaSha256: 00daa2f9f4ad84ac05277854e1005de5dcbedce29f568433b593f9263fca6e75
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-062
     printedReference: 'SOURCE: PDF 1, P. 46; PDF 2, P. 61'
     relatedSourcePanels:

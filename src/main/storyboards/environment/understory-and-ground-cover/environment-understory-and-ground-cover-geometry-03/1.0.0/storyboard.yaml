@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-model-p078
   title: Moss cushion surface mesh
@@ -117,10 +117,10 @@ panels:
     heading: Moss cushion surface mesh
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: c9a3b55d97b21acb8bb761b49522dfa4cf64c6ff846f7fbcda2b692db03adb7c
-    mediaSha256: fe68205db9c9bcb98c022730a26b1755877281045aac3809eb91f7edb2aa29d2
+    mediaSha256: a2b14cf069d3c5fe1e47be3e95085736b1e29df281c5b609d87e15e9e404c031
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-078
     printedReference: 'SOURCE: PDF 1, P. 53'
     relatedSourcePanels:
@@ -210,10 +210,10 @@ panels:
     heading: Dry leaf litter geometry
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 0af0417176e24d0c8f92a9a9a9d83106d588d76da753bab8489775d45ddb3132
-    mediaSha256: 425c21ab62080a6d1f4022f46fc6657bf02ae4a337480a769cc5c2d5dd1aa00d
+    mediaSha256: e15fd930516021c7059094626630f5450f0da5c4fa50dc5e7b3a8e5e1ff041d5
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-079
     printedReference: 'SOURCE: PDF 1, P. 53'
     relatedSourcePanels:

@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-concept-p007
   title: Jumping Over Obstacles
@@ -83,10 +83,10 @@ panels:
     heading: Jumping Over Obstacles
     pdfSha256: fa519b7929ebbaaab15caa4d2dbcde32bbf4ff1c4fe4e96477e42d85729ed15e
     renderedRgbSha256: f83008683e39b8dc7d3af308bc62dba9d0792c7f92de92f88ae4ede005aac584
-    mediaSha256: 457e7603017aff76649686da614b68922604f4acecf16eae3efb85ddfee32ad3
+    mediaSha256: 7aafd627d432f05c2cdfd85454ce497b3f970941f53609adecdae23cbd02fa06
     avifQuality: 80
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
 - id: concept-p008
   group: source-concept-p008
   image: media/concept-p008.avif
@@ -136,7 +136,7 @@ panels:
     heading: Sliding and Rolling
     pdfSha256: fa519b7929ebbaaab15caa4d2dbcde32bbf4ff1c4fe4e96477e42d85729ed15e
     renderedRgbSha256: b4002c28bf2fd1fb65871333ea0bf30cd6f6e14b6140a88c688e505e14f78daf
-    mediaSha256: 3a67afd799585902b702e868d086c1b70b050803f2ab520a6b641083989dc1ff
+    mediaSha256: 1f5a5e18f242be4301e7c2f891e025fc846971fd8a46ad4b24afa9e49bc573c1
     avifQuality: 80
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800

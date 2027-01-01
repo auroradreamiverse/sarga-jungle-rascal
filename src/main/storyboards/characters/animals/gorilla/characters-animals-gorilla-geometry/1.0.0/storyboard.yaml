@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-asset-p040
   title: Gorilla design
@@ -113,10 +113,10 @@ panels:
     heading: Gorilla design
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 116183c6e0f3984d17528aa9629072c9fffc019564603f077d867df7223e1218
-    mediaSha256: 3ad685729bc733a2065d93606cecc77568a13022ff6729aaf1f6893c761c4c3d
+    mediaSha256: 32cb2d6e1f0d0d47c88370094f099da2c99826070d98feb207d9e47df0a058ae
     avifQuality: 80
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-ANI-GOR-01
     printedReference: PROPOSED ANIMAL STANDARD
 - id: model-p038
@@ -208,10 +208,10 @@ panels:
     heading: Gorilla torso and limb blockout
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: f26606cd794f2821078cdd658c4720760cd9424a44f3adb2b27d2fc3fdcf2ef0
-    mediaSha256: 5666785492feb818ec2be75e33d993bcb069a849b2caa89ddcf80e158e8c74c7
+    mediaSha256: 600f8c7fb4c49b93da946c058a21222ccdf609b16d12ea760d314c27330b2d4c
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-038
     printedReference: 'SOURCE: PDF 1, P. 40'
     relatedSourcePanels:
@@ -300,10 +300,10 @@ panels:
     heading: Gorilla head, hands and feet
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 4dc30c05e93338114207fa1a01ee4d24ca3809061898dd412f1a57d8dd49bfff
-    mediaSha256: 607a4782649bc61b7a3f49c70d36738f0edd462ce142d4df5841e5763f9f8f99
+    mediaSha256: 29a2bc6a09ad1271280f585aecd516674a4f3e9f19093cce1dc17a98a01ebb59
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-039
     printedReference: 'SOURCE: PDF 1, P. 40'
     relatedSourcePanels:

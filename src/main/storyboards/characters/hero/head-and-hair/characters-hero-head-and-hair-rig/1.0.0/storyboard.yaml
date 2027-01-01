@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-rig-p015
   title: Neck and head rig
@@ -123,10 +123,10 @@ panels:
     heading: Neck and head rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 69405f293333535dbf1c8adbc562c06ee739a88cd61a4021e146be6caaad8801
-    mediaSha256: 9c0e1334ebfda44a6b8ed6e2fd4cc559d7d6d2200e31e728b3f4a6d7a1495080
+    mediaSha256: 0c026eade8e71dabca9cf383dc254346112623e119c946c9cd6d2499568f80e7
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-015
     printedReference: 'SOURCE: PDF 1, P. 32; PDF 2, PP. 23–24'
     relatedSourcePanels:
@@ -211,10 +211,10 @@ panels:
     heading: Eye rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 6e0c496f01bbc3f873984a9c7f8ee08c414cd87de9544faede08030f7bf9a636
-    mediaSha256: 8466a7857cbaf16451a582cd049edb50b717db2cccff0dc3e8f8d7ceae2f0834
+    mediaSha256: 2a435a41069109c45fea2c0f77cb291e20029ab655355302026025d414da74c2
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-025
     printedReference: 'SOURCE: PDF 1, P. 31; PDF 2, PP. 20–22'
     relatedSourcePanels:
@@ -306,10 +306,10 @@ panels:
     heading: Eyelid and eyebrow rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 422c507d00670ad48f0d71b82daa9d9f78dd4fca7fa67fb4aea31de6959614c4
-    mediaSha256: 1a437d5265e0b3a128d3922ce45c54c07a293aee4947255a6ecb44e79d86c557
+    mediaSha256: bde496fc7c567095a024a641b2aca88742b197ef6fc4dca35fcadc8b9be31b59
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-026
     printedReference: 'SOURCE: PDF 1, P. 31; PDF 2, PP. 20–22'
     relatedSourcePanels:
@@ -395,10 +395,10 @@ panels:
     heading: Jaw, lips and cheek rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 4d828d483002b8c4a3be9b99cb8c9227178f2dc3d372a3776b8e60c053b5c27b
-    mediaSha256: 0b170b6740a3adc0f56d4c273c681001e139b2073d8409b654d662f4bd9b3cb0
+    mediaSha256: 3dc68046b26895862edad360e9397aa027946faa6f0b40ddfd91faa9d3aa3ae2
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-027
     printedReference: 'SOURCE: PDF 1, P. 31; PDF 2, PP. 20–22'
     relatedSourcePanels:
@@ -484,10 +484,10 @@ panels:
     heading: Hair, beard and moustache attachments
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 1728c7d2aacdc8dae002dd9ba8343275f374ff71386fa3b697f5418d5ee7b41d
-    mediaSha256: 8563d6e674315f6e04ea2bff883197f0256ffe3c0cd3c15d4620cb07445fda7e
+    mediaSha256: 85441b0b200d4b2f8f7df4811713327cc5b5ad0a34a3f37425730bd54fd7e9d6
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-028
     printedReference: 'SOURCE: PDF 1, P. 32; PDF 2, PP. 23–24'
     relatedSourcePanels:

@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-rig-p091
   title: Obstacle clearance controls
@@ -111,10 +111,10 @@ panels:
     heading: Obstacle clearance controls
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 14df268c9ff938c613fdba63683a4af3a58677f9deff166426a579b6b035db0e
-    mediaSha256: ebd5b1f12443e3587356704cce9618a27c1f78d612613d806537ae70a9c75591
+    mediaSha256: 85a4d8e080c2eb72d97deb8d97855576a8368313c78e42623e4c9b006da252ce
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-091
     printedReference: 'SOURCE: PDF 1, P. 16; PDF 2 / PDF 3'
     relatedSourcePanels:

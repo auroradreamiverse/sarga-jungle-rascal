@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-asset-p063
   title: Ostrich nest and egg
@@ -113,10 +113,10 @@ panels:
     heading: Ostrich nest and egg
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 7117092718cd132383552404bcc6332797759b63e83f9057a539ec74aaa98d80
-    mediaSha256: 09e056cdeaa28e0fa676eaf53b2e8429b8079ddac8a2b68a6ae73d58f8327a7f
+    mediaSha256: b6d6977c46a64dc428421779b81ccb40e967411356573817c404a9bcedf66053
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-ENC-PRP-EGG
     printedReference: PROPOSED OPENING PROP STANDARD
 - id: model-p091
@@ -205,10 +205,10 @@ panels:
     heading: Ostrich egg mesh
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: a6b7b4e9cfa7917640a842e5c5624d5f10cff7b419e53b2c0ce169b3a2d822ba
-    mediaSha256: e7dacd776df9164d9105e79cffe84ccec46ea962e7bac12e5f88175f2170e0c3
+    mediaSha256: d494f5d86573eedd40c036d7221ea270c2dc7d6b3ed4f8afd4d6a4eda7017fb6
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-091
     printedReference: 'SOURCE: PDF 1, P. 63'
     relatedSourcePanels:
@@ -298,10 +298,10 @@ panels:
     heading: Ostrich nest mesh
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 3550e2ff47b5733668945b6b0325dcad9fcd2a9afb811b122720a74c388b6d5a
-    mediaSha256: 4b7c4e01ed11efa51a85c74990e7a8b85c724f1c2770eb748d7464acd654180b
+    mediaSha256: 36a53a98ca1f32cca8e974f67f1e8b17f6d7dc153822793fcfe78d83ffe9f10b
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-092
     printedReference: 'SOURCE: PDF 1, P. 63'
     relatedSourcePanels:

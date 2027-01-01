@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p100
   title: Egg Snatch - complete assembly
@@ -117,10 +117,10 @@ panels:
     heading: Egg Snatch - complete assembly
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 7b117e7b903b1387e309e6c8dfe7929ff62014b316d17378a438b8da123aeb7d
-    mediaSha256: d4d466f5e8af989ca10186b88b7b7b721c22cdff8e45e378e56a3de95bd95e81
+    mediaSha256: 3ed3739d598f47af0e2eb70f3dea386c1d09eb0d2640449a2315b07c04ddfd96
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-100
     printedReference: P1 66; P2 114; P3 122; P4 97; P5 72–73,123
     relatedSourcePanels:
@@ -216,10 +216,10 @@ panels:
     heading: Egg Snatch - complete Unreal assembly
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: c9f2aa258bfb813c5425c50cbd302ab878ff0b7ed7610880ec42fd7232a24a00
-    mediaSha256: 6eb1d601c035f0c6ba37a8565ec46b50d976eff3f31a495039f5933de8758da4
+    mediaSha256: 868c0d548fa19bcf31477e288bc1e900ed7d78702599ff360f15cad8548b5c0d
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-104
     printedReference: P1 66; P2 114; P3 122; P4 97; P5 72–73,123; P6 100
     externalLinks:

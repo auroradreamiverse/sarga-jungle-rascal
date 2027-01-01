@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-rig-p001
   title: Master rigging architecture
@@ -131,10 +131,10 @@ panels:
     heading: Master rigging architecture
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: dd0a2e3af9def8b3e25520061a6a23b5ed8252e3394392322a4251b30f5be51d
-    mediaSha256: acf42a25e2e4caaa3228e758832e397da85a3216b29113a1b4f8c6331efd102c
+    mediaSha256: 7b240bfd9328be503166b622faf8127defd638686a01988be375182d54cf7d23
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-001
     printedReference: 'SOURCE: PDF 1, PP. 2, 29–44; PDF 2, PP. 1–5'
     relatedSourcePanels:
@@ -244,10 +244,10 @@ panels:
     heading: Coordinate and scale standards
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: e70c1984aaa0d341b1016eee8169a5e9a8c76e8539ceed7dbb1291a1be65f828
-    mediaSha256: 041eeb71f29e45b335e08117ff104e0d74a4f121570edb1b3f208198156a56ed
+    mediaSha256: 4190b2ff78396671092ff43fd8f4025d0f62687c713eda173dddba03b1cd338a
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-002
     printedReference: 'SOURCE: PDF 1, PP. 2, 29–44; PDF 2, PP. 1–5'
     relatedSourcePanels:
@@ -355,10 +355,10 @@ panels:
     heading: Bone naming conventions
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: d716a89e8106e9c94170c9d98bad324577c5aad26dcc2db03bce2362b8474041
-    mediaSha256: b1e0d62b1080f403ea87122dcc4ca8ddc577fc2104bfdd1660dc5e019d66430b
+    mediaSha256: 3e6294d5614594368564aff048caa5c816fc288276da10c496d89fe82e714bfb
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-003
     printedReference: 'SOURCE: PDF 1, PP. 2, 29–44; PDF 2, PP. 1–5'
     relatedSourcePanels:
@@ -466,10 +466,10 @@ panels:
     heading: Bone hierarchy
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 0d47c840347483aedc0832c0e7afc544a01b9da68e871d9eb20a797a2c3ab64d
-    mediaSha256: cbbb12a91eae9a7c6b0c063818640dfa1dee0d0447b5443df0d6786289872fc8
+    mediaSha256: d813e8216f610c0f8bcb7e0b58e5a1ef3fa45205f4978749c100ff830217c42c
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-004
     printedReference: 'SOURCE: PDF 1, PP. 2, 29–44; PDF 2, PP. 1–5'
     relatedSourcePanels:
@@ -577,10 +577,10 @@ panels:
     heading: Rest and bind poses
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 0a10c99b357cd68bfb1c8cbbcb5339ee5789f99bd47cca829017b5e91156eedb
-    mediaSha256: 189bae53b5795c22b4df62286bce32bea11d58da1679d3040e9eb284d77633c6
+    mediaSha256: 478a458d68fbdb74d4fe7207fb7bb9d52ba7a78cc12f6199cdba59fbcbe7f416
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-005
     printedReference: 'SOURCE: PDF 1, PP. 2, 29–44; PDF 2, PP. 1–5'
     relatedSourcePanels:
@@ -688,10 +688,10 @@ panels:
     heading: Control and deformation bones
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 0299c21f43e172cb67c7981372f56e78318eb43adc69f65ed8bf14937a4febfe
-    mediaSha256: 1936a213b0cf2b58c4b34e6f41fb8c52e9d44584090388078ef152ebd51dea78
+    mediaSha256: 83c635049748c8764409337ce75bb3e4aceb449e9d5a43f67a0e0b3f62ff0f7b
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-006
     printedReference: 'SOURCE: PDF 1, PP. 2, 29–44; PDF 2, PP. 1–5'
     relatedSourcePanels:

@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-material-p070
   title: Low jungle bush S01
@@ -130,10 +130,10 @@ panels:
     heading: Low jungle bush S01
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: afea3ed867c0a575b21d8d24aad7ca90163e27b411ced820cccba80fd02dae68
-    mediaSha256: 9b055e63e4d8e6fe3980cf4442c2f1e4e8c6e58af5d4a71254330250dbdbbf2b
+    mediaSha256: 913bd8d4af4cf94538b0c6189afa502efb5ba5f5425833ce41d270df8cae2ae6
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-070
     printedReference: 'SOURCE: PDF 1, P. 51; PDF 2, P. 69'
     relatedSourcePanels:
@@ -220,10 +220,10 @@ panels:
     heading: Upright shrub S02
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: e2394a26f4f0e3d11fa71d015c72208ba5699aafea0d198e1bf9e8cd59cc279d
-    mediaSha256: 176ee7a927f858c0e079dd8a507e14acad79de4a9535c549a6f4b441e7defc97
+    mediaSha256: 06a7daabb7eec0e832fbf9a7c906c899eaa8ac80caba7fd91a7390e97429b10c
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-071
     printedReference: 'SOURCE: PDF 1, P. 51; PDF 2, P. 70'
     relatedSourcePanels:
@@ -310,10 +310,10 @@ panels:
     heading: Broadleaf bush S03
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 3f02657412186feadc6cbdc82ff72190de6b7d40af7db14cc76c20f7d88960fe
-    mediaSha256: e2c6c414b29c28d0757cf40181be0677df745f06259d2d762e46e9aa147fe64b
+    mediaSha256: 6c594ecb16d8163481bbb80a422685dd98656df94e6f81d50a2663b3d176a401
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-072
     printedReference: 'SOURCE: PDF 1, P. 51; PDF 2, P. 71'
     relatedSourcePanels:
@@ -400,10 +400,10 @@ panels:
     heading: Bronze accent shrub S04
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: b3f83598ffec8b132634fa4d95786cb402e101dbf8d2bc2d31e6eac3c4c1c99e
-    mediaSha256: d5ff6b2d7e5f939ee437de43e3209f8070cf7d60447aaddcb4b1d11af90df147
+    mediaSha256: 772f6f61f78907bef14d4ce89a9587a707c577e28f11a493937ff2e2e6aed232
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-073
     printedReference: 'SOURCE: PDF 1, P. 51; PDF 2, P. 72'
     relatedSourcePanels:
@@ -490,10 +490,10 @@ panels:
     heading: Feather fern G01
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 178f3f82f8c44c79f6b3dabb7e9dd480b90ca08b0ea2f2d5659a0354926b96be
-    mediaSha256: dcc4414647af0aede7435d021a961569aeaec073e13ceaf0e64f4e54ec31706f
+    mediaSha256: 63d790739c5711287cef459209f32d1a70052cfcecb29351e0635294a0d48030
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-074
     printedReference: 'SOURCE: PDF 1, P. 52; PDF 2, P. 73'
     relatedSourcePanels:
@@ -580,10 +580,10 @@ panels:
     heading: Sword fern G02
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 02ca45b6efb5f512c730735028adfb7d99a363c56df07c6b36c5d854323ca5a3
-    mediaSha256: 56e615384bfa2d79db20646141ad85dcd52d2c052d464867c4d16b3d90bc9d94
+    mediaSha256: 18cd324955a7fc2f0bf6d1c92af1582433a4ced6642543e0cf60a31471bf1d1a
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-075
     printedReference: 'SOURCE: PDF 1, P. 52; PDF 2, P. 74'
     relatedSourcePanels:

@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p066
   title: Hero eye and eyebrow animation
@@ -116,10 +116,10 @@ panels:
     heading: Hero eye and eyebrow animation
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 93db29706e872600e80ecab00e1780bf033c0469f7fb91312069f171fa1b29be
-    mediaSha256: 3d4c2f7a57a00e91f1cd2e9bdbf38edb255a6ad55ace7b4c0d5826f1ded4cb6e
+    mediaSha256: 2c736b52bf80f21dbbb6a4e77af564b54fc48257a0aa19dee9fe77e893efb3ea
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-066
     printedReference: Asset 31; Rig 25–26
     relatedSourcePanels:
@@ -209,10 +209,10 @@ panels:
     heading: Hero mouth and facial animation
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: ab9b2e4f6645c2a7e5c8aa68fd2b2bf12c968bc9268993d8024d74cf6b88f55e
-    mediaSha256: 9765ea19ba7414303ad817977073b4b52852d1731e2d671984599b4c4d2a5d60
+    mediaSha256: 98084eb514684bddaddda3f8227b368170067e9b8fd0c957298f6b201811d04d
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-067
     printedReference: Asset 31–32; Rig 27–28
     relatedSourcePanels:

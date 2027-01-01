@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-rig-p010
   title: Complete hero skeleton
@@ -123,10 +123,10 @@ panels:
     heading: Complete hero skeleton
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 25e89b43172b53ef822bebe7d6e09cb40e69b088f968bf97c558f2f69fd749fa
-    mediaSha256: dc5a9dc88ac29717af79b0d8f5f313190e78e88a02cf3b90c5053f592ac21911
+    mediaSha256: 5f7af35901a740b4830e63b0aa3affc96382c6567f19dc30b12cd3d8eae38a41
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-010
     printedReference: 'SOURCE: PDF 1, P. 29; PDF 2, PP. 29'
     relatedSourcePanels:
@@ -210,10 +210,10 @@ panels:
     heading: Root and master controls
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 43b6b57ca85b5c03170d4cdf809d86274c0e95a64252c8521aff3be75270c254
-    mediaSha256: 40f83afe6ce90f7ef1197cf4d981e61d9b22aa99c479624addd48eac86bdb6c3
+    mediaSha256: 2ad902f7167784420649e7196086fb4a1e52080df8f6480cad9c45fe2972e89c
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-011
     printedReference: 'SOURCE: PDF 1, P. 29; PDF 2, PP. 29'
     relatedSourcePanels:
@@ -297,10 +297,10 @@ panels:
     heading: Pelvis rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 86f30ebd262c1f303b655800ecc3f57cb04a16911606eae04072dfb0275d5731
-    mediaSha256: 9cc05e46a73345db6b32f152a172b8bbb478bf914aeaa1b34fea55f152fc6e5e
+    mediaSha256: ac30130cd2f5bd49185b71f0d6afc8c382a3561c3f08f017748ccd2765bd55ce
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-012
     printedReference: 'SOURCE: PDF 1, P. 30; PDF 2, PP. 16–19'
     relatedSourcePanels:
@@ -387,10 +387,10 @@ panels:
     heading: Spine rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 43809348ddba21e4c86c8bd54cc2f12bb725b6b131b83a1ed0aec002e19a50f3
-    mediaSha256: 5d15e04bec4101b0ca88201869544d65b7a3457658597c658c49a088fc9eafa9
+    mediaSha256: cf830181dbcdfc8d1356ba81db907cb12a56345ec9781a16531c66ba6e1cc272
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-013
     printedReference: 'SOURCE: PDF 1, P. 30; PDF 2, PP. 16–19'
     relatedSourcePanels:
@@ -477,10 +477,10 @@ panels:
     heading: Chest and clavicle rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 5cc9b4192c3bbe4bb818981442e5af2e3b34626866d8b950ffd51139126bb187
-    mediaSha256: 0e647ae07c642640efbcd376b1ba3992d3092700a3f31fc4957feb95c6ba3dc4
+    mediaSha256: 78924c9228d82e5d26499d33578c0bc68c9ca4d0d4d0c4d7030c95953b6219d2
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-014
     printedReference: 'SOURCE: PDF 1, P. 30; PDF 2, PP. 16–19'
     relatedSourcePanels:

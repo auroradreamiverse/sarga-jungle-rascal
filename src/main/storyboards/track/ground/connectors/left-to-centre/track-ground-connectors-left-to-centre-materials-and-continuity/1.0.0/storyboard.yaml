@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-material-p101
   title: Left-to-centre connector
@@ -114,10 +114,10 @@ panels:
     heading: Left-to-centre connector
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: e388a81713986c2e98e7a45dbbb387e33b4282cbcb016b215c505349b63ef0ad
-    mediaSha256: 05d9ce732f081c5571d70b773164e92b93c5d80b6b872eec49da4961c3d3fda0
+    mediaSha256: 6a83b69537bbb0398e2e7c6e2328316b46153839f82189a171bf165d1028705f
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-101
     printedReference: 'SOURCE: PDF 1, P. 10; PDF 2, P. 11'
     relatedSourcePanels:

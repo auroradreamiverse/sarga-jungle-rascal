@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p102
   title: Honey Heist - complete assembly
@@ -117,10 +117,10 @@ panels:
     heading: Honey Heist - complete assembly
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 9d2313b7e1d8ecbe3e0b23770fbe19094366822eb64109380eb268152f77c580
-    mediaSha256: bc46507f75bd336a683049e46c82f579acbd7259acdc0dc493d837f065068290
+    mediaSha256: 98f51957546d4bfb39601ed33c0f63599674ec64ca46b5b2513310f002a24763
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-102
     printedReference: P1 68; P2 116; P3 124; P4 99; P5 76–77,124
     relatedSourcePanels:
@@ -216,10 +216,10 @@ panels:
     heading: Honey Heist - complete Unreal assembly
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: d6e739578becd3fd73b4e4a65cfb7f7f785c345c6213da2c5abb91c80e980c9d
-    mediaSha256: 2df9981ce5b067dc708c60c025343a3aa336109bbf8c57df9000ba900dafe610
+    mediaSha256: e3aa52985fddfc299c804d09ffe5e023eee3db14690b0ec8b3c257be190e3b42
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-106
     printedReference: P1 68; P2 116; P3 124; P4 99; P5 76–77,124; P6 102
     externalLinks:

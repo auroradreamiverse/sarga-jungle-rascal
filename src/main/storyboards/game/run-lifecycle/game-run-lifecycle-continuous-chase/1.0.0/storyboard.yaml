@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1664
+      height: 992
+    aspect_ratio: 1664:992
 groups:
 - id: source-concept-p002
   title: One Continuous Chase
@@ -96,7 +96,7 @@ panels:
     heading: One Continuous Chase
     pdfSha256: fa519b7929ebbaaab15caa4d2dbcde32bbf4ff1c4fe4e96477e42d85729ed15e
     renderedRgbSha256: 0d50310864083fffdd25c5800a81ea14e5416dfc95bbd6628359c2c3a42c0d26
-    mediaSha256: ccfa0a2dd7be60acb30453d01c7ba4c9307c4eaa23ee0ad2e34ed1174ba8d124
+    mediaSha256: cadde1761bf918db0b7d5b3f75d56275a82fcc0fce4baf0f395280cf98a66607
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1664
+    pixelHeight: 992

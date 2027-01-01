@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-concept-p001
   title: Game Title and Core Idea
@@ -86,10 +86,10 @@ panels:
     heading: Game Title and Core Idea
     pdfSha256: fa519b7929ebbaaab15caa4d2dbcde32bbf4ff1c4fe4e96477e42d85729ed15e
     renderedRgbSha256: 4fbadad6b9ae95b2722da9e361114c9affcdcf18dee534138433ef0ac0d71471
-    mediaSha256: 34254a25267bd48085fa63a1a26d00e08d66a9331f5d7ef557fb455270af7efb
+    mediaSha256: 55291007be491385fc7bbea85423f762c0a3adfc6aa3f7fcad44efe411c09c13
     avifQuality: 80
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
 - id: concept-p020
   group: source-concept-p020
   image: media/concept-p020.avif
@@ -151,10 +151,10 @@ panels:
     heading: The Game's Visual Identity
     pdfSha256: fa519b7929ebbaaab15caa4d2dbcde32bbf4ff1c4fe4e96477e42d85729ed15e
     renderedRgbSha256: 36f46a5cb8e1d51a1b8ae77a7d7dc80d2cae1881c14687e2cd08c41cae9feab7
-    mediaSha256: 9afb016c38fd588fef055e1b8a6414abcf95b182f0c221646c3a2bbe0dd47a79
+    mediaSha256: 08d20504dcdf1a7018f3e1ec7157c690225b9a8089afb6c82fce721841892cb6
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
 - id: asset-p001
   group: source-asset-p001
   image: media/asset-p001.avif
@@ -229,9 +229,9 @@ panels:
     heading: Visual identity & reference style
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: adad7dbd4e414e467f4c3b7d3d6038d9849a00db79693e1660ebb40d06c7b048
-    mediaSha256: 058bbb7e7d018dcc05359ec6675cd4b2a49dd267a2afd1a245c43622e9acd3db
+    mediaSha256: 51b1be371177503eff21103f0006e9a2a53a375cc6bf2db07d2e85426cbe087d
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-STD-001
     printedReference: STYLE BASELINE

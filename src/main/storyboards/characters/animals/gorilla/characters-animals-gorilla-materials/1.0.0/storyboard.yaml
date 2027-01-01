@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-material-p038
   title: Gorilla body fur
@@ -114,10 +114,10 @@ panels:
     heading: Gorilla body fur
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 41988aabdbb49fe16e00a8f6f0222f253ab5e22e4fbed5f71ef349c09a309a5a
-    mediaSha256: c3eba891a022eb0137fcef151794e3939f559d937ae10a33a8dae3bb7f515ee2
+    mediaSha256: 566c32d5f1b922e1c654e2855bc115948ecae788376c69bbf4963707934adb42
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-038
     printedReference: 'SOURCE: PDF 1, P. 40; PDF 2, P. 38'
     relatedSourcePanels:
@@ -204,10 +204,10 @@ panels:
     heading: Gorilla exposed skin
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: c205b2264e4515cc74c6bbab50a3399173e72d7ccfceff5d737b4eb9829b3a6f
-    mediaSha256: 161f73c78d2fb1c3ba13c7595ec8a9ecc753c5b01a9cbbc8e842ee3136e2e613
+    mediaSha256: 456013a4cc3e42b602eecb80e7304abda5cfcc1bf168d875e7153229d63535e1
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-039
     printedReference: 'SOURCE: PDF 1, P. 40; PDF 2, P. 39'
     relatedSourcePanels:

@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-material-p119
   title: Ground pursuit beneath canopy
@@ -114,10 +114,10 @@ panels:
     heading: Ground pursuit beneath canopy
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: ab0cd64dc1a8d93d5156bc3340448bcbeb55f172f79bf80e9442b784077ad4b4
-    mediaSha256: feb249923cb68a88a8ed0f54d902703626e6b770578b65993a1cab99ab58afbe
+    mediaSha256: d2c9d2f03909c32363049243a3ff9abc74638bc58b97958f55e2e8646c4edec9
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-119
     printedReference: 'SOURCE: PDF 1, P. 26; PDF 2, P. 111'
     relatedSourcePanels:

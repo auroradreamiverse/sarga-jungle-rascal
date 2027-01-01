@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-concept-p016
   title: Moving Between Ground and Canopy
@@ -78,7 +78,7 @@ panels:
     heading: Moving Between Ground and Canopy
     pdfSha256: fa519b7929ebbaaab15caa4d2dbcde32bbf4ff1c4fe4e96477e42d85729ed15e
     renderedRgbSha256: 0a25c4162a91b9e17ee14b14d6a1eacd63c11bd69275456eb76fd1e209b03b88
-    mediaSha256: d4091f658484c5d36d60cfc478f8e77601290348704af6ecca2a7d375a33c291
+    mediaSha256: 1f7ece98abd312ec282a0d311440fa58c802914f015472c5a39f1b8e6ef23111
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800

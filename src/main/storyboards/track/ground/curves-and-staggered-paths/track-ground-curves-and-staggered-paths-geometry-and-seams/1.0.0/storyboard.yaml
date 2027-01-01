@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 864
+    aspect_ratio: 1984:864
 groups:
 - id: source-asset-p007
   title: Left-curving ground section
@@ -130,10 +130,10 @@ panels:
     heading: Left-curving ground section
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 5c8a3d57f52a28734d9020f1d0a26515c66fa67d1e56bdf7c1b9c6788954bae8
-    mediaSha256: 2b78f13cbb61fa91f11e83a6124e29308a57c22fc16db15ed2f1f06313ecc225
+    mediaSha256: 7e1b8a6ac65006e772caa6320261acdd82ded299845bd79cde7947ed48ad7171
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 864
     designId: JR-TRK-GND-CURVE-L-01
     printedReference: PROPOSED ASSET DESIGN
 - id: asset-p008
@@ -219,10 +219,10 @@ panels:
     heading: Right-curving ground section
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: b73f534a2fa8ac37ba5afd53bd047414d07458c72ac0fa9820ff89e4dd004b6d
-    mediaSha256: a8ffa0e3c474589ebe6d6cca2e1c1d4d1d352a42b487b03d013ae7805bf8e1c8
+    mediaSha256: bac9b1b3b687ffc74b20a8c56d73065c9fbb1fce7abe868c3c6fb05fbe72ca80
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 864
     designId: JR-TRK-GND-CURVE-R-01
     printedReference: PROPOSED ASSET DESIGN
 - id: asset-p009
@@ -305,10 +305,10 @@ panels:
     heading: Independently curved and staggered paths
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: ae0630505c6e175fbe2fe321ce185eacc47b408b770699a601effef4b43db1cd
-    mediaSha256: 98a4b0c3d6a3f705536ba7763d79d484703d6c2868775c8ff290b375bc9c8162
+    mediaSha256: 80ba8a98b7c530bd9c855ff6527efdabd798f54d8eb934eb42c9fd42398a2f77
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 864
     designId: JR-TRK-GND-STG-01
     printedReference: PROPOSED ASSET DESIGN
 - id: model-p008
@@ -395,10 +395,10 @@ panels:
     heading: Left-curving ground section
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 0a7a270a3983c6ca3847b92d07369bc1a696fb37e1f37ca5d711a314fffb6353
-    mediaSha256: 55e7f243701da747f59cb2c68ed96dd7195c0dc730dd6c08671d405911ba73cd
+    mediaSha256: ad4200c149625b5930020b9864faccbb97a583826b5b58065285da90bd2a8147
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-008
     printedReference: 'SOURCE: PDF 1, P. 7'
     relatedSourcePanels:
@@ -487,10 +487,10 @@ panels:
     heading: Right-curving ground section
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 6e8bc99c3bea466a0f7cce7fb03e6edcf3fbd8adc524797ea9f52b736e8f64cf
-    mediaSha256: f8f23356d2df9b1815de3c2eae4ac1c7302bb3c315f9d4e084b9887df6c27d1e
+    mediaSha256: 31555e39cadf0b753b43002a2ee378252eb87fca7e45e96366e33246e743e77b
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-009
     printedReference: 'SOURCE: PDF 1, P. 8'
     relatedSourcePanels:
@@ -581,10 +581,10 @@ panels:
     heading: Staggered independent ground paths
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 2aac6674005e6a76fa3abcfccc4f6095d96c75d663a4dd85f6d8880f229d2e21
-    mediaSha256: 87155a7f7cc19c2fce1acd4edb7ecc305eff60e6f195372cbf92f904502a62a9
+    mediaSha256: 5d0a4cd36781f94d33188a14a3442747ae475da4afe3d38c92611800986b8f95
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-010
     printedReference: 'SOURCE: PDF 1, P. 9'
     relatedSourcePanels:

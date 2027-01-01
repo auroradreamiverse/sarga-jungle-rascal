@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-rig-p035
   title: Complete ostrich skeleton
@@ -123,10 +123,10 @@ panels:
     heading: Complete ostrich skeleton
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: d425724bea74806ef652dfe0cacae4c11c82761f46a0f4ef5ed30d86c93bc26d
-    mediaSha256: 0fc46eb763f437bbad494f639fefc42f944b66f9ed92ad9adfbae3a36b019b3d
+    mediaSha256: 355d1c2cb66216a120762ff1cb6ca140c054f4314233e8bef409cf2b9a60739c
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-035
     printedReference: 'SOURCE: PDF 1, P. 36; PDF 2, PP. 30–31'
     relatedSourcePanels:
@@ -211,10 +211,10 @@ panels:
     heading: Head, beak and neck rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: bc1b1c598732bdd1f2b3a9e4a974862b9c1572b3f23910d6aa66592606475d74
-    mediaSha256: 507cbeb61afcb76f5ce902d896cdfff3c843b499eec1e603e37fa250c913e58b
+    mediaSha256: a439d934e93ac6a75696bf6aca88a82324ba0709c91918a3b291c3a5f3de35a7
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-036
     printedReference: 'SOURCE: PDF 1, P. 36; PDF 2, PP. 30–31'
     relatedSourcePanels:
@@ -299,10 +299,10 @@ panels:
     heading: Torso, wings and tail rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 6bc0233a18255445e0872e42d8050de56a1c268b917a7ba4c67ecf94552045a2
-    mediaSha256: 53e4c993baf49434ef41ebe350a8ccd1603cd2438f0efe156f170e1a1c63c315
+    mediaSha256: cabf4b590867b2919803e2b39a1081956628692c66b01ac2e37eb1d80030aaf8
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-037
     printedReference: 'SOURCE: PDF 1, P. 36; PDF 2, PP. 30–31'
     relatedSourcePanels:
@@ -387,10 +387,10 @@ panels:
     heading: Leg and toe rig
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 3ecb8d6ec4cae70b476808135d12c7f56bbb207f7dc2b4642e6ad80b48b1698e
-    mediaSha256: 8d57ea2074d27dc6f2f08580ed3019e42f4d79d79aa4ca8465ae4ef6aa00c45a
+    mediaSha256: 7a6a392b3fdfb05bbf829ec3f344a04e11e9d9e73538193fdd2be4f79f7265e7
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-038
     printedReference: 'SOURCE: PDF 1, P. 36; PDF 2, PP. 30–31'
     relatedSourcePanels:
@@ -478,10 +478,10 @@ panels:
     heading: Skinning and deformation (Ostrich)
     pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
     renderedRgbSha256: 66ee93d75b48673c5d37abfd26877ff5d7811b58f94e9c9c5a003f98a1c1d703
-    mediaSha256: ce7f7d7c0a5cb201b5d46e3215d81487a4b2aad882f315bc202ae0be58b1a25a
+    mediaSha256: 8e36049f7f70b40facc934b0cf0822389a54b295c4018783759ebd3990887c31
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-RIG-039
     printedReference: 'SOURCE: PDF 1, P. 36; PDF 2, PP. 30–31'
     relatedSourcePanels:

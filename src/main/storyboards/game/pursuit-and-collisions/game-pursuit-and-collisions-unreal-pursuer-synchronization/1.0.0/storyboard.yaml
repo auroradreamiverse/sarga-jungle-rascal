@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-integration-p124
   title: Pursuing animal movement and route synchronization
@@ -113,10 +113,10 @@ panels:
     heading: Pursuing animal movement and route synchronization
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 6ce4e2681808ad733a8c08fc471d1c123dfc65fcd67b8a340d820f9664c452fd
-    mediaSha256: 829e1855e3a53a4e0580204e1ac2efd34de4055d44b5ef2c38a2faf8bed0cd80
+    mediaSha256: 6bb5668146f218a6c9e1c096a023cd4b840f4954d618ef4db24f25a8ae7349d5
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-124
     printedReference: PA 8,13–15; P1 26,66–70; P5 137; P6 94,114
     relatedSourcePanels:

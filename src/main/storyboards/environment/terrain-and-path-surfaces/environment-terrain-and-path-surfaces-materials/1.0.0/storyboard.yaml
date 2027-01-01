@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-material-p010
   title: Packed-earth trail
@@ -130,10 +130,10 @@ panels:
     heading: Packed-earth trail
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 26a2172702e299c8c41f7c0b33f6ea7ddec061db3d717ebf970f7675fdcd9e2c
-    mediaSha256: f0106138a571a19d57a2a45eff7d563251675d2f0e22c92f66f0aa24dfc8966f
+    mediaSha256: 70f85fbe331ac2ff284299704973f59b21480258916b57afc726df86592b3986
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-010
     printedReference: 'SOURCE: PDF 1, PP. 6, 54; PDF 2, PP. 6–7'
     relatedSourcePanels:
@@ -222,10 +222,10 @@ panels:
     heading: Forest moss surface
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 8f96384241558a4f271f398ab79d1a8ccd00606f3af7b0328020bf918f557e8d
-    mediaSha256: 00594d2a1c371a0b6addacef85894269677edf0eb9501f659b837507bc6cc445
+    mediaSha256: 95827cad198ec6b5256857f57039cada09130e2c1bdcce037b3791c46af3f6d2
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-011
     printedReference: 'SOURCE: PDF 1, PP. 45, 47, 53–54; PDF 2, P. 78'
     relatedSourcePanels:
@@ -315,10 +315,10 @@ panels:
     heading: Exposed earth substrate
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: cb0d2a2db3f3209a68539183ba3324d68fc7fb48fb3f3f1367132a81edb49c38
-    mediaSha256: 2519d40892118c644f3572180935ed81dd43b35cea5f9753d64e6c2204085db8
+    mediaSha256: ecce254f8988e6e85554e7793a41e68ad936dd12fdbf49fe7924c2d08d6302c0
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-012
     printedReference: 'SOURCE: PDF 1, PP. 6, 54; PDF 2, P. 6'
     relatedSourcePanels:
@@ -406,10 +406,10 @@ panels:
     heading: Embedded root surface
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 449de4a84344a7b7c6e4caaa05fa5168fab8e4fc96b06a6706dc97a09f9c6379
-    mediaSha256: 53790ed37b9791c2f7253fe3e1d09d5fdc1ac159479bdf30a842f49abd0444f9
+    mediaSha256: d7c943c97fd927d87d5f0c85f8302cdf4514db9d7e41867bcf011ca3c6c91f85
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-013
     printedReference: 'SOURCE: PDF 1, P. 47; PDF 2, P. 55'
     relatedSourcePanels:
@@ -496,10 +496,10 @@ panels:
     heading: Embedded leaf litter
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 88c5f005c835dfd85fd82d6766d9c48dfe05ce4f26f1de541a3804b0206fc3c2
-    mediaSha256: b4b7b985919a36e30dd1dc217f4cac5c6c5cb3e39e473289c566f383d5b01fa1
+    mediaSha256: 93b89ad5298edebc82a89014597d42e7b59b4301914afde447f0ea88327bd1bd
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-014
     printedReference: 'SOURCE: PDF 1, P. 53; PDF 2, P. 80'
     relatedSourcePanels:
@@ -591,10 +591,10 @@ panels:
     heading: Terrain material blending
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 3a69b78f69b17696e79e94d1c8dd4776665dac836598a6ddc345aed04b1574c9
-    mediaSha256: f75bd537db57d01c182d431c3683b4b3eb451d63220627abd63908178ba07bc1
+    mediaSha256: c76e66fa6cb9ff479acb43a43b2b907d18801e94429b8313295a1c2439f29e97
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-015
     printedReference: 'SOURCE: PDF 1, PP. 5–6, 54; PDF 2, PP. 6–7'
     relatedSourcePanels:

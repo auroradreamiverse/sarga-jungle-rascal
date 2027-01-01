@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1664
+      height: 992
+    aspect_ratio: 1664:992
 groups:
 - id: source-concept-p011
   title: Fruits to Collect
@@ -102,10 +102,10 @@ panels:
     heading: Fruits to Collect
     pdfSha256: fa519b7929ebbaaab15caa4d2dbcde32bbf4ff1c4fe4e96477e42d85729ed15e
     renderedRgbSha256: d2e0c10c6b169a450f2878e76b55d98558a47fff44305a752256916decb1c732
-    mediaSha256: d22931db9d58c4330307f04f4422bc8979b0cc5c8bb6889a23625d5814a023c4
+    mediaSha256: 8870e99c17c8a48fc5853d26d40a45ca80491b4b0e060351cb009924d3a2aa7c
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1664
+    pixelHeight: 992
 - id: concept-p012
   group: source-concept-p012
   image: media/concept-p012.avif
@@ -181,7 +181,7 @@ panels:
     heading: Herbs and Special Abilities
     pdfSha256: fa519b7929ebbaaab15caa4d2dbcde32bbf4ff1c4fe4e96477e42d85729ed15e
     renderedRgbSha256: 8cd8437e816254c9c17ae23db41d985f31aaf72b542b014dd9e8497fd6e2065f
-    mediaSha256: ccd1f66c182905cfd640467de3a7cb48056813909c17083b7ae8fc9df85a074b
+    mediaSha256: 0981e450f6300534a7bf220f801d0d67350250b79c59b0b8e61ee436c4692d67
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832

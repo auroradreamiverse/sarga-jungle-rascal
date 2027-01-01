@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-material-p088
   title: Timefern H03 — candidate
@@ -110,10 +110,10 @@ panels:
     heading: Timefern H03 — candidate
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: effa0c0d8cc58ff3169f5c2689b705bfd2f9946b39b08d48f8b74d7270107840
-    mediaSha256: ed2a92e5fb0d3d67629e35a6c9fd61ba09bd70d8a34f178a535180c447c0bb4c
+    mediaSha256: 537942f1399f80946d855b0fbbccf7a0c4925a82b12b40c390ea1a45a42c9f02
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-088
     printedReference: 'SOURCE: PDF 1, P. 60; PDF 2, P. 88'
     relatedSourcePanels:

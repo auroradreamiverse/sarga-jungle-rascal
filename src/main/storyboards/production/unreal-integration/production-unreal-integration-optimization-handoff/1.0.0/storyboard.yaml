@@ -21,9 +21,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p125
   title: Final verification and Blender-to-Unreal integration handoff
@@ -113,10 +113,10 @@ panels:
     heading: Final verification and Blender-to-Unreal integration handoff
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 547ba698e6ea11f025da8bc24b10d9ef1f85bd536f2f25ed33788f1f13649c9c
-    mediaSha256: ff10b191e24d94eec851aacbf0e75121a172af5ea77ae4140aa80e4461fb54b4
+    mediaSha256: ebafc259bd26ef706890e99a99ce64f6c8af37688e065bf6de8b8b72e9393132
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-125
     printedReference: P1 73; P2 122; P3 135; P4 108; P5 144; PA 10
     relatedSourcePanels:

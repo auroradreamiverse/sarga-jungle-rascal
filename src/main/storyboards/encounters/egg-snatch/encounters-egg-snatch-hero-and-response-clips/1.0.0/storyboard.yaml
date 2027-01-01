@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p072
   title: Egg Snatch — hero sequence
@@ -116,10 +116,10 @@ panels:
     heading: Egg Snatch — hero sequence
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 49bda3227378e4548bc672f831c55c189b65aaffabe88a3a6ea2d8357dcff1bb
-    mediaSha256: 1b81ae4e69b42793750af2a9eaea7cb949f47d258380a49cbe1b7b403a7c60cb
+    mediaSha256: 77b52ebb0bf7ebb28c4f281f3fb6e31d41f6ab8938aa4f5efe449adb36498dcf
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-072
     printedReference: Asset 66; Rig 97
     relatedSourcePanels:
@@ -208,10 +208,10 @@ panels:
     heading: Egg Snatch — ostrich reaction
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 2a8e4a997aecbea79dd34883a0112211deaf92ee8b59a040b67dc3768c06a2af
-    mediaSha256: c202f8f56c56b99f92502b6bbc91cc60d2c4fd6da51246fce328adc6b6a4ce02
+    mediaSha256: 1272a9462f73d9703bad9bdea13b68db0f3135b1b3b90656f0fcc3fed7a9810f
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-073
     printedReference: Asset 66; Rig 97
     relatedSourcePanels:

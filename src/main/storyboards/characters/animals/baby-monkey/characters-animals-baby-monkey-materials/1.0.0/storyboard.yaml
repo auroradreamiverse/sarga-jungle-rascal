@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-material-p046
   title: Baby monkey body fur
@@ -114,10 +114,10 @@ panels:
     heading: Baby monkey body fur
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: db2aab6f401fc5a310f83c7025326c8f6b096c7f054eb9608b5e67a512b382a2
-    mediaSha256: 6d8ad63769445d737a83822907b4274eb9588c1f2150d1d79e2dc66d10970363
+    mediaSha256: b5fad4ff51a99cc50de15b91ccf80ab2700c68e272ca63d8ce24d3e4320a354e
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-046
     printedReference: 'SOURCE: PDF 1, P. 44; PDF 2, P. 46'
     relatedSourcePanels:
@@ -204,10 +204,10 @@ panels:
     heading: Baby monkey exposed skin
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: a2b26c2b7d7d9fb3268947c3532614d1eae064f05ca6fd4f83d92a528d147889
-    mediaSha256: bb230ff99bc7e677bb24ba231568e5e9d668e2ae106926a72d46d0383e371833
+    mediaSha256: 0b5e9bfdf01e5a705e6897af1a0853c042a8aa94984e0c65d4e8c8950d0855b9
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-047
     printedReference: 'SOURCE: PDF 1, P. 44; PDF 2, P. 47'
     relatedSourcePanels:

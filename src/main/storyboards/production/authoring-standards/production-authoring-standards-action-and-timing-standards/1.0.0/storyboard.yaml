@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p001
   title: Master animation architecture
@@ -133,10 +133,10 @@ panels:
     heading: Master animation architecture
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 20594275a23582774de59e0813b6fc414de35ec86b47565164d48059eae6288b
-    mediaSha256: c82e9647483fdc64463395dc75ae72a7037f85d8c11625b0b836b62bb2f7db8f
+    mediaSha256: 280f9f409b194957680e06b758a9d1d97fcbb45cc9b6872e065bfc285cb55506
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-001
     printedReference: Concept 1–3; Arch 3, 11; Rig 1–9
     relatedSourcePanels:
@@ -238,10 +238,10 @@ panels:
     heading: Animation naming conventions
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 09da686ff8bc10836390cabc1989f08ced6f4a70dd4577fee235479def3e7a31
-    mediaSha256: 11639f987f472f66a417f1f454636fe17ee65647f16ba6f6ca1398b5d3f5b8bd
+    mediaSha256: de5e21411e267e7447ba50ac1428b55300e8c23c3dc71b6a17e0375ce23a20ef
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-002
     printedReference: Concept 1–3; Arch 3, 11; Rig 1–9
     relatedSourcePanels:
@@ -343,10 +343,10 @@ panels:
     heading: Frame rate and timeline standards
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 55cd6ee1f56dceba66b607da88e11d147c74576a13914ababcc0f87b3b13e1ef
-    mediaSha256: 5a331e324c24e171214ced3d7a10d046794faa6c35366eb42215b6797ef9ffa3
+    mediaSha256: 54e941ee9673b50b1ac731c19d6f5f46a17c591a71148c446f523b32c1769143
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-003
     printedReference: Concept 1–3; Arch 3, 11; Rig 1–9
     relatedSourcePanels:
@@ -448,10 +448,10 @@ panels:
     heading: Root motion standards
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: f2838b102a5f11356fac8975163cb509f654517d523846365587b3081aef7742
-    mediaSha256: e2e3398f254337cb17a870b4dc2d597ab8a619aeff0e08069a24c9ec1a12c582
+    mediaSha256: 7c6517b4e70c2970efcf66c836bf1f858de80f38624ba64316019cc9db8e9799
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-004
     printedReference: Concept 1–3; Arch 3, 11; Rig 1–9
     relatedSourcePanels:
@@ -553,10 +553,10 @@ panels:
     heading: Animation loop standards
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 9616b4c6526c3e43b720a4b28ba1e8f6b08c2460fb2e97952f807234d2bbe8ec
-    mediaSha256: 62179e7d5db444d5f9ecd625bc15abec4374971f571bee81fdc36f3e72a3e29b
+    mediaSha256: b19dd6ab46b86573f22b8bf647e3519411d2b9d078bf9538486b3aab6ff3f405
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-005
     printedReference: Concept 1–3; Arch 3, 11; Rig 1–9
     relatedSourcePanels:
@@ -658,10 +658,10 @@ panels:
     heading: Animation transition standards
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 8115446a1d536c2b3457dd5a1eb5a5db9d5b22656ee16b58fa39f0c7a0a6401a
-    mediaSha256: c3e835b5699059153107d10555dcbc240d6053290ff9025f7b8dd83ae73e9724
+    mediaSha256: f1b366961eeb5ba546a4e071b491386b96dc293d7a6d3ac3a8a74a1028f7d620
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-006
     printedReference: Concept 1–3; Arch 3, 11; Rig 1–9
     relatedSourcePanels:

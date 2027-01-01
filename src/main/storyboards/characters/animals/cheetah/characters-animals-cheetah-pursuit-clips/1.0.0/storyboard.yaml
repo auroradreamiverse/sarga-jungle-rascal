@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p087
   title: Cheetah galloping cycle
@@ -128,10 +128,10 @@ panels:
     heading: Cheetah galloping cycle
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 97f99cac837d935e9c1ca43d8ea8a582110c6553b0f8a31fc05a35be03f6a19f
-    mediaSha256: 0fdf82873e612d8e1a8c21517b53b3336f57a759d11625d1880893fe6be1b0df
+    mediaSha256: a10d8d87f062fbd296a890811ef006a6ef3cfdef8bee330501cccce365c9300a
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-087
     printedReference: Asset 37; Rig 40–44
     relatedSourcePanels:
@@ -224,10 +224,10 @@ panels:
     heading: Cheetah spine and tail movement
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 68dbf91fe7f23da03675ad77e3a7c52dc4dc7e268f91290d79b8089f18b9910e
-    mediaSha256: 76273fe5fab86f9e9e8fbe499f13cf7dbebd913d6bcd21e20ea952e5ecfb375f
+    mediaSha256: 8a472f69fd55df6c209072beb94d30130bb0b0bf9ff254c25410552aac01dcc9
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-088
     printedReference: Asset 37; Rig 40–44
     relatedSourcePanels:
@@ -322,10 +322,10 @@ panels:
     heading: Cheetah turning and path changes
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: bcacfa23e969aece2f01f4fcb4d86332554e03497223629123fa158ee3790472
-    mediaSha256: 2b6c01a9cbe72f8cde6d17ed5f7eb048a8e808d5dd58435944f9f86f17246e72
+    mediaSha256: 1ea5bc55ec02599a89ea325f26fb117c3b7cba22b3a315a49d7af18c9789553a
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-089
     printedReference: Asset 37; Rig 40–44; Asset 10–13
     relatedSourcePanels:
@@ -422,10 +422,10 @@ panels:
     heading: Cheetah canopy-underpass pursuit
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: f85903316a93834aeb9d66f57fc55d521ed30ae9df2e0f46d63bd5286b469754
-    mediaSha256: 275e02878102774ca0e6b95b200135365889648b954706fc93f91aad0986e97b
+    mediaSha256: 3381f6705a02ea6cc2cb4466eacc1b460f0fa3cd8545077c8d03b04ddcefa017
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-090
     printedReference: Asset 37; Rig 40–44; Asset 26
     relatedSourcePanels:
@@ -519,10 +519,10 @@ panels:
     heading: Cheetah capture sequence
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 64be26045cd95398ceb0387ff6a1d26ee69718ef9ab4dd20ef0a5b0c856b5b2c
-    mediaSha256: c30056458912f6fe7ac536a9f1e7b398d595b66c73ab1c2780300995e6a26a28
+    mediaSha256: 0bc65ee8b6798eaad3a032c6b86adda9a46557c810b83762a92d53ad4b797cb4
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-091
     printedReference: Concept 18; Asset 37; Rig 40–44
     relatedSourcePanels:

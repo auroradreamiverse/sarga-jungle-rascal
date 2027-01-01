@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-asset-p054
   title: Forest terrain and path surfaces
@@ -113,10 +113,10 @@ panels:
     heading: Forest terrain and path surfaces
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 8d43bf883b404e8833d5bb8276d6fc887c9cfd11472c0943f7f47e7d9e860357
-    mediaSha256: 229e479712e1b34eeb4e292439872273f9b88a894a2755de7d673e140bdcd281
+    mediaSha256: 995f83c97212b93714d472850c4d3b0ec5753e1ba36f975234c2a4e36f795e3c
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-ENV-TRN
     printedReference: PROPOSED TERRAIN STANDARD
 - id: model-p006
@@ -207,10 +207,10 @@ panels:
     heading: Base terrain shell construction
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 7dcb7eb02021b0a607af7b349c593504e47f48482388887db5eaeb9854ed6d40
-    mediaSha256: 67fbfef2031eb3becf834f98054022df54f0811f790ca02eb3103f48fc01165c
+    mediaSha256: c333aedd7762a8ee6c62fef2ba8a2cc079b5fda7722d09fa0d1aabadcf4998fa
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-006
     printedReference: 'SOURCE: PDF 1, PP. 4–6, 54'
     relatedSourcePanels:
@@ -303,10 +303,10 @@ panels:
     heading: Flush trail surface detail
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 602f87dff9cf91ff967eda964902e1c301950a54b4804bbdeeae139c713ec94c
-    mediaSha256: c082142589eb9f6985b3c9faa75d49954e5ed846d9d6eaea38586a99a9267c37
+    mediaSha256: 2104d65233f4ea3a531a41303f70c8f10fb704f75eda7affed81762d42826ff0
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-080
     printedReference: 'SOURCE: PDF 1, P. 53'
     relatedSourcePanels:
@@ -395,10 +395,10 @@ panels:
     heading: Moss-covered scenic stone
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 7c9c373759cbf55dd594b1a00a2dc029d70c6c606ffaef11bbc97bd36f7dac7b
-    mediaSha256: 6409acc451a96ba1b6ab4e821f231beb4a71ae521e9f2841f33e2e632bba71b3
+    mediaSha256: 61b023cfc6f798bc8bee98dfe9b8895bd04a5a20de429b57197fdf0f63a1aff2
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-081
     printedReference: 'SOURCE: PDF 1, P. 54'
     relatedSourcePanels:

@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p026
   title: Cheetah - geometry, materials and LODs
@@ -127,10 +127,10 @@ panels:
     heading: Cheetah - geometry, materials and LODs
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 4086a5d6ca18785130d5813adb75a961275e260ba16bb62c0507f06120970774
-    mediaSha256: 9209f7a047f0d3b52146d0436a1d004cdde389f424ad2891b8cef01a74fc8175
+    mediaSha256: 595ac7a565236e8990a2c7852024a75084285ff48f48dda4824eec1dc4971ea4
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-026
     printedReference: P1 37; P2–3 32–33; P4 40–44
     relatedSourcePanels:
@@ -224,10 +224,10 @@ panels:
     heading: Cheetah - rig, animation and collision optimization
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: a99f8127af2c7f124ece35e0062ef8cb6a275fab51ec9e3edeed52c1ee32631e
-    mediaSha256: 96218ec0793fc4490e205696e95e491e352cd89ab6de26e12f238f5b90c6276d
+    mediaSha256: 7a458c4fbd8bfc24cbd7a7a03a82b25721f20640a1be071d77b590fdc5b570bf
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-027
     printedReference: P1 37; P4 40–44; P5 87–91
     relatedSourcePanels:
@@ -327,10 +327,10 @@ panels:
     heading: Cheetah - skeletal mesh, materials and LOD import
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 53437fea0a00e5626b4d2eb51ed287ed7a0d6c4df9a92613bee35e03f7366055
-    mediaSha256: f14a55b4f8de81e81f6d5db3fa40d2fc62b80e22005a1f1c18c2f151351b0887
+    mediaSha256: a2998fe0b5fd4cbf3c543823f28047007cecdaa3e3d072b561e69ea536bac471
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-030
     printedReference: P1 37; P2–3 32–33; P4 40–44; P6 26
     externalLinks:
@@ -428,10 +428,10 @@ panels:
     heading: Cheetah - skeleton, animations and collision integration
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: ae7ee67489dde42c97ee074c3338942089d5c1518bc65d839a8c157e91041821
-    mediaSha256: 2df900ce674066cf5477352db2d923ad49149d30d27a2f545954818f57c45acd
+    mediaSha256: 9420f7cc4b1e73b964907e8039278caa953a6e0387e2e6ff419a2bf26925db82
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-031
     printedReference: P1 37; P4 40–44; P5 87–91; P6 27
     externalLinks:

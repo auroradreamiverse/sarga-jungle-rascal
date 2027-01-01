@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-integration-p021
   title: Olive shorts integration
@@ -118,10 +118,10 @@ panels:
     heading: Olive shorts integration
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 3a862889f2fbda655511aacd33b66ddea645f6fa3a5e030ecb79d762ecfa2a01
-    mediaSha256: 9a62dd7dfb4c7cc84a70b2805973ef10ace119f9c884777d6bb342dca4a584c2
+    mediaSha256: 1ac7676ee2b2624bd68a77079dda7b8fa462d4b96e303f974013a8ee2bdeee87
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-021
     printedReference: P1 33,35; P2 25; P3 23,28; P4 30; P6 17
     externalLinks:
@@ -219,10 +219,10 @@ panels:
     heading: Orange sash integration
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 8fdb6e953f9012c60bf41f0f7d5817c38d76814c0add44803322432f16e50914
-    mediaSha256: 87b826362b83f0412d6c35972d923997f683b3cabcce3ef5194408ff27027065
+    mediaSha256: 5471523bb83c502b36abed9b379500e386bf0bdb6d8144ecb902ff1ab4b092c6
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-022
     printedReference: P1 34–35; P2 26; P3 24; P4 31; P6 18
     externalLinks:

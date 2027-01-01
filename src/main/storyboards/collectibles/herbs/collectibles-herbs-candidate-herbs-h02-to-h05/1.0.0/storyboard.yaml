@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p066
   title: Reserved herb assets H02–H05
@@ -117,10 +117,10 @@ panels:
     heading: Reserved herb assets H02–H05
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 50163cfcade6edcfb6d4439f6fa6d1065b224ea3641772b2918cf3304eb690a1
-    mediaSha256: a4ecc8eaac2e44f4d5713553bf9f660fe097fcc1f6209f16ffeaa942ed760392
+    mediaSha256: 5db81d2845ad766df7c61274daa465282f92ea37a8d174975ef7f361eb588087
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-066
     printedReference: P1 59–62; P2 87–90; P3 87–90
     relatedSourcePanels:
@@ -220,10 +220,10 @@ panels:
     heading: Reserved herb assets H02–H05
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: c5773e39b272dcb573cfe0313c119bad54bbc29ea40315a6b03f583985b3d4da
-    mediaSha256: 36ba7296d822f853dcd23da38518ffcf5fe727a12a7edbea9d6928473e851663
+    mediaSha256: bbacb8e3d4283b7ef0d0daf0e4fa4977c4a904e876b913cdd69b116b37508e72
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-070
     printedReference: P1 59–62; P2 87–90; P3 87–90; P6 66
     relatedSourcePanels:

@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p105
   title: Environmental daylight, shadows and lighting
@@ -113,10 +113,10 @@ panels:
     heading: Environmental daylight, shadows and lighting
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 56b7796f91c452b602718be906e6e878cced7ec762bb81f5290ac8b0c3a959b4
-    mediaSha256: 6812f16c05956ff3b44367cffce802549ece55919ae316d37dcdc6d124115d12
+    mediaSha256: 1e923503eea060d2ba11461e322f25c7ceb547309fb905b25cd636894e851c75
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-105
     printedReference: P1 71; P2 119; P3 127
     relatedSourcePanels:

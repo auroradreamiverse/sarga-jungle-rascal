@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p107
   title: Elephant walking cycle
@@ -124,10 +124,10 @@ panels:
     heading: Elephant walking cycle
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: b01c5363c367f263f01f9bb6aedcb60b3ad3b6e0443ce31f9e286d984ab00d24
-    mediaSha256: 165f8823f7acc12648afba0155290c1bbc8aa87a5880d2b8798d6c2aa9fa8374
+    mediaSha256: 4e351186672794608886491b1d50ac8b182693f2053e3d756e8be8a790089abc
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-107
     printedReference: Asset 41; Rig 61–65
     relatedSourcePanels:
@@ -222,10 +222,10 @@ panels:
     heading: Elephant head-on movement
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 641de95e96450ec65293f1dee7e6e89b7ac2a1a0b43b9995ec5a65849a814b1a
-    mediaSha256: 3b63866d943e8a148412767d5142ac5a41fe06babe45a63910514bee9cfa9829
+    mediaSha256: 4b45212c84eb73ed921fec1683dce026db6fa53b9a500e92e92872dac60321b3
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-108
     printedReference: Asset 41; Rig 61–65; Asset 17
     relatedSourcePanels:
@@ -321,10 +321,10 @@ panels:
     heading: Elephant sideways crossing
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 09b816ad7ec5eb4385f60c164a786698e970f2240595ff0530f2848277df49c0
-    mediaSha256: fef8914a24095a1cabf9f8e6bebe1ecb9d2aeb92a7e70493fe07955dbc37f8e8
+    mediaSha256: b4cca42c5b86e822b68c7cf81d2691d4830ea385b57ffd1a9410977c27ecfbb3
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-109
     printedReference: Asset 41; Rig 61–65; Asset 18
     relatedSourcePanels:
@@ -418,10 +418,10 @@ panels:
     heading: Elephant trunk, ears and tail movement
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 255c7cf52a2331923c8b3752291dc946803c7619bf2608dbfbdce2c50cf0a56f
-    mediaSha256: feacf62f9fb1c15e5887fda8059eb5f17800158474660a018f14fab22de8c543
+    mediaSha256: 1af10a24110366819ee333046fe6a228fd05bfa90cd3ffde44f2a477dc39196d
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-110
     printedReference: Asset 41; Rig 61–65
     relatedSourcePanels:

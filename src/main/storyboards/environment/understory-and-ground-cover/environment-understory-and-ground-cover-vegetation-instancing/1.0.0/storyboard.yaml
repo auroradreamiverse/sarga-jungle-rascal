@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p061
   title: Vegetation instancing, visibility and foliage budgets
@@ -117,10 +117,10 @@ panels:
     heading: Vegetation instancing, visibility and foliage budgets
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 9ce73ae5414b3f00914243833edb8f1e13b9f34eb76acdf39aaf56b3b20a977b
-    mediaSha256: 316e006ee8853d24510662a6dbeca9435ed2385a9c15b4bd43d5b150c2db59e3
+    mediaSha256: 3b32b2d4e37a79fe95aac22eb9685a3fade2ffb3530dc4a60b37faca3479f4ce
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-061
     printedReference: P1 45–55; P2 48–81; P3 48–81
     relatedSourcePanels:
@@ -288,10 +288,10 @@ panels:
     heading: Vegetation instancing and foliage configuration
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 2994ad14409dc31582de9ec2583253c8f9f011b7e5b9b2adae00e4a805e87b0e
-    mediaSha256: da7c0a6f5ecb6eec65fe83076e0ad28802c0ee8b970c98b46a50fd66cb0a2c1a
+    mediaSha256: cdc8cbec4dbb8093609e944f2cc65151a0a0264a5fe5bcdad9259031730fbd1d
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-065
     printedReference: P1 45–55; P2 48–81; P6 61,119
     externalLinks:

@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-material-p084
   title: Ground fruit host G01
@@ -114,10 +114,10 @@ panels:
     heading: Ground fruit host G01
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: f5b77489e3237b18da116a95af075d24134aef7f3eee2cfaa0f279a113722bd6
-    mediaSha256: f222bbe7227276fe6542ee086def2519859b4f971e5be76ef130d14c2a2fa5d1
+    mediaSha256: 317e157d841781e08bcf2f9235c2d13bf508085b5222a59b04d49e5a42bc32aa
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-084
     printedReference: 'SOURCE: PDF 1, P. 57; PDF 2, P. 84'
     relatedSourcePanels:
@@ -204,10 +204,10 @@ panels:
     heading: Canopy fruit host C01
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 0799be18226bba5cf4e913748342d097894886d8a0c198f961667fdedee3eff5
-    mediaSha256: 288c6749fc89dee66254d5b5e5b604d827f2dd1339687df33ec26224a54e82a8
+    mediaSha256: c6af4bdf57e8a8cf206090d502c252e13a8db855c2022c1eb41a825b5af376fe
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-085
     printedReference: 'SOURCE: PDF 1, P. 57; PDF 2, P. 85'
     relatedSourcePanels:

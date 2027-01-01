@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 848
+    aspect_ratio: 1984:848
 groups:
 - id: source-animation-p078
   title: Monkey Rescue — hero sequence
@@ -116,10 +116,10 @@ panels:
     heading: Monkey Rescue — hero sequence
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 84367b2f1b4e9464485755735c98fb123bbc242cd16efc3e9957b30de68c0a9c
-    mediaSha256: 5a1e1162eafd8ed947c276109525a62304afa8619b60c25251a078ea734e3182
+    mediaSha256: 0c4c212b6c842005f767282fcbd5a498d6ea5e20d3044bd5d9fba48b46c917c8
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-078
     printedReference: Asset 69; Rig 100
     relatedSourcePanels:
@@ -208,10 +208,10 @@ panels:
     heading: Monkey Rescue — python reaction
     pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
     renderedRgbSha256: 17feaf3a90187fad53aa077c53dd6f7953f50d3d47400476a20686753a256153
-    mediaSha256: 6f5fee878842af5a5f4622c46cc73f38becb393d2ec85a5ccbf1ea192b7b5912
+    mediaSha256: 0878ab841acd31f7f16cf9d90fe2b8591f522d20f41def7da5479e5f2d6f457e
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 848
     designId: JR-ANM-079
     printedReference: Asset 69; Rig 100
     relatedSourcePanels:

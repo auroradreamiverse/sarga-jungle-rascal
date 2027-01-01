@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 912
+    aspect_ratio: 1984:912
 groups:
 - id: source-asset-p038
   title: Bear design
@@ -97,10 +97,10 @@ panels:
     heading: Bear design
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 2393c88e7999de65782bf90f6be7a7728a74ef97440ec5c3491138f90ae75369
-    mediaSha256: 8f7630ad659427172aa91ea0e6ae9ff770caafdcb1071fe6adc484023fcbf80b
+    mediaSha256: 28188ee710f464ed2c384cf293ddbf5097f8a5d9f42ed4ee1697d7358325c6f7
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 912
     designId: JR-ANI-BEA-01
     printedReference: PROPOSED ANIMAL STANDARD
 - id: model-p034
@@ -190,10 +190,10 @@ panels:
     heading: Bear torso, shoulder hump and limbs
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: a0ea91133a7b5c4c113b9eb5643ecb22f0c6872be760f7636fb6339c5b9c3608
-    mediaSha256: e38ed9e7d9d5ecfad58a59bcaea15872102a9dcc28356bb6dc58d279b137ac9c
+    mediaSha256: 1346f2021d705a6042b9a2c6da879327230ae44b9cf252894700a1ccc13333d1
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-034
     printedReference: 'SOURCE: PDF 1, P. 38'
     relatedSourcePanels:
@@ -283,10 +283,10 @@ panels:
     heading: Bear head, shaggy fur, paws and tail
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: 14f7a6cecd6d00f71c8e33e59b43d73cc9c14cd6a5e226b7f82a0067613783d9
-    mediaSha256: da772293ea0161a73c0c45084d71dc0d96c0d966a9347e4bf81331849a160e2d
+    mediaSha256: 76005103c29d0a0140e33f204a767092f3a12ded415b276a8a526052fd327d0c
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-035
     printedReference: 'SOURCE: PDF 1, P. 38'
     relatedSourcePanels:

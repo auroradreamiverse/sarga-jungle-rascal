@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p045
   title: Fallen trunks
@@ -127,10 +127,10 @@ panels:
     heading: Fallen trunks
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: a4721a70381f267610ae78fa3f117da70afc2ef8dc12a89ad150cad1b3681225
-    mediaSha256: fbb79c2f8cfb17d7e189b5f510d28943288abd5176daab2aacf1ae33a077cc8a
+    mediaSha256: 28a24bc036c049824cae6f7f788bdae167f60fc044f1010e4b7de7273597d3e6
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-045
     printedReference: P1 15,48; P2 62; P3 63
     relatedSourcePanels:
@@ -224,10 +224,10 @@ panels:
     heading: Low branches and branch variants
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 787c1267defd835aa33d18502218da419469b9df89cd7f7f85226071439070f6
-    mediaSha256: 7a5da5a5763ee46b666625375be5bcb70202b3edc769d510d1687f10af625fa1
+    mediaSha256: 02e24eeac6c02353172a02d274d45be8c4bf71e02bc0c17c290b8c0d6ed28798
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-046
     printedReference: P1 16,48; P2 63–65; P3 64–66
     relatedSourcePanels:
@@ -324,10 +324,10 @@ panels:
     heading: Fallen trunks
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: 7ceade1993d083ff5d0d1a75f548117a3e624b15a78205ab482abe0f71a85e4e
-    mediaSha256: 8bf36878039228d7959775565ed38cffefed0712dd21c611ca95fe480f0a7335
+    mediaSha256: 61fb5f001489b71b11a9142a936c3c79211ff89f1d38743ba9697d9ddc972850
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-049
     printedReference: P1 15,48; P2 62; P3 63; P6 45
     externalLinks:
@@ -424,10 +424,10 @@ panels:
     heading: Low branches and branch variants
     pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
     renderedRgbSha256: c410d4d64eb3a8fa3155e872265c016d04e156ff9e9004ff73327a9ff409009d
-    mediaSha256: bfabfa104f45b7f78be18f6464b8e9db67c09dac0bdf6a0da61f6cb361fb2d4c
+    mediaSha256: 2af3bb819f903310449655f1f42289ac6e02c5c9bcf9c3c089b2e26902367615
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-INT-050
     printedReference: P1 16,48; P2 63–65; P3 64–66; P6 46
     externalLinks:

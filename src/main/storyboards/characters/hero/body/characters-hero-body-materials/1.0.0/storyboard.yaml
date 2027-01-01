@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-material-p018
   title: Hero body skin
@@ -110,10 +110,10 @@ panels:
     heading: Hero body skin
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 55e8455c44c49f939c1a56e690a7c74867b300977f180be3cd6a2848d1c271a8
-    mediaSha256: 582b7551770a4b188510fe921dd50ba67e174f3b2b934c0cd9f505635ade00c6
+    mediaSha256: 87dc953d7311b2e7106f224eb74f66dd9cab25fcf5e2887888ed69261395fd5d
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-018
     printedReference: 'SOURCE: PDF 1, PP. 29–30, 35; PDF 2, PP. 16–19'
     relatedSourcePanels:

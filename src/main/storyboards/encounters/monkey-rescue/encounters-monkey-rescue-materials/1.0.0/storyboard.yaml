@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 832
+    aspect_ratio: 1984:832
 groups:
 - id: source-material-p125
   title: Monkey Rescue — Python
@@ -117,10 +117,10 @@ panels:
     heading: Monkey Rescue — Python
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 4e3196c9783deac0673a55c71287c9552a05bca6f6b5c03e3958cb5bcb772d12
-    mediaSha256: fc66721f042b868b6bba0d9e1cc61ca3113d62ed8a0acde646e24b1308733119
+    mediaSha256: cf9b4c37c4b7a6fd4918eb553efed779413b2499351b9d73d881a09183498c53
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 832
     designId: JR-TEX-125
     printedReference: 'SOURCE: PDF 1, P. 69; PDF 2, P. 117'
     relatedSourcePanels:

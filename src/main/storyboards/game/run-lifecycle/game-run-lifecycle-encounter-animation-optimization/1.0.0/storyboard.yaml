@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p116
   title: Encounter animation and attachment optimization
@@ -113,10 +113,10 @@ panels:
     heading: Encounter animation and attachment optimization
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: c3fc2c0525cbf3b9a7163906aad071801bb75c6624dba59cd4e691ab61ec070f
-    mediaSha256: 05b88dfdbd05751f631e8b5efd02ad0e5f27d43d7fecdcc1bf4ea0b679e37918
+    mediaSha256: a49367e154a83c218d03385ae329ec97c3ad99f7af4eb9bb2cc159b3fe56d20f
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-116
     printedReference: P1 66–70; P4 97–101; P5 72–81,123–125,140–141
     relatedSourcePanels:

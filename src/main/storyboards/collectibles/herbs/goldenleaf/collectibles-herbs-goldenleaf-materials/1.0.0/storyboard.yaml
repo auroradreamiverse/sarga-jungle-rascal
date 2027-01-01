@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-material-p090
   title: Goldenleaf H05 — candidate
@@ -110,10 +110,10 @@ panels:
     heading: Goldenleaf H05 — candidate
     pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
     renderedRgbSha256: 531b37f6718b7dc2a0df58c5b7398c3c6209b65debce90ac2bd0ab676dd71806
-    mediaSha256: 8d75ae9de1ea72e475a30d2f70d5c8732ef5319e4a581eca888fa14313949c53
+    mediaSha256: de2df93279d16368e9cfa5d0733e07a9423d23c19e8af261999118f24a92fac1
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-TEX-090
     printedReference: 'SOURCE: PDF 1, P. 62; PDF 2, P. 90'
     relatedSourcePanels:

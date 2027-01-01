@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 800
+    aspect_ratio: 1984:800
 groups:
 - id: source-asset-p064
   title: Honeycomb and tree-root stash
@@ -113,10 +113,10 @@ panels:
     heading: Honeycomb and tree-root stash
     pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
     renderedRgbSha256: 879ba9f1a7155881ce2840e85a2553957f7c8c2d3ec863ec8fbc707d31dbc2bd
-    mediaSha256: e65b49b765e924b056568a74d73cf47aa4cd39c84f1e9800cc36fa5ff94cce65
+    mediaSha256: 740cfa23d65d3466011a1e71225b213a5b125f8cbec9f087ee50c1a944747648
     avifQuality: 63
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-ENC-PRP-HNY
     printedReference: PROPOSED OPENING PROP STANDARD
 - id: model-p093
@@ -205,10 +205,10 @@ panels:
     heading: Honeycomb mesh
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: fa9178befc245e15cdcabd31311add1cbf388018112055d66129f5075ba0aceb
-    mediaSha256: 055757c65378d68d007301c20ade48fee7c97020764c60ca46b41cccb1d9fe1a
+    mediaSha256: c14531d3a28a062546423e735c88b0e1e714577bc31013712be00d2a70f61856
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-093
     printedReference: 'SOURCE: PDF 1, P. 64'
     relatedSourcePanels:
@@ -298,10 +298,10 @@ panels:
     heading: Honey stash root hollow
     pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
     renderedRgbSha256: e353a3e396b0f9c2f9131190349876ad7f4041140cfa5d85b3c4c358ac38a8c7
-    mediaSha256: 30b507f11661b00d2e04a7be763df475a5cdf423c24e65953bc713829816223f
+    mediaSha256: dca949fc63ebea3d9c6b111b23d6a5cf07807b8bc357e9e20d72dda5cead4a8f
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 800
     designId: JR-MDL-094
     printedReference: 'SOURCE: PDF 1, P. 64'
     relatedSourcePanels:

@@ -20,9 +20,9 @@ metadata:
   phase: visual_development
   format:
     resolution:
-      width: 1018
-      height: 1440
-    aspect_ratio: 1018:1440
+      width: 1984
+      height: 816
+    aspect_ratio: 1984:816
 groups:
 - id: source-optimization-p017
   title: Olive shorts optimization
@@ -118,10 +118,10 @@ panels:
     heading: Olive shorts optimization
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 3a15584fb0c70295cbf635824bded71ff94c84a7fdf66aed59bcc1f7256d689c
-    mediaSha256: 2822bb3f6e0fd201574a82fb4c8a59d35ba6e583d41818a82c1fc2fb98915d62
+    mediaSha256: 582530c71be662f995d95b8821497f3b6bc777ae0c3e8a47141183dd11614b61
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-017
     printedReference: P1 33; P2 25; P3 23, 28; P4 30; P5 68
     relatedSourcePanels:
@@ -216,10 +216,10 @@ panels:
     heading: Orange sash optimization
     pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
     renderedRgbSha256: 3192aee2cc481b934885ec2a3ee23952ef2177700f45bbdedabb7dbee6e7f333
-    mediaSha256: d145bd12a286008704807c10a1b2132acc57cb6581e9e8c2f5407f7979a51db2
+    mediaSha256: 8ce5b500b8c49db748ce74a26826812d4ee958d1e069167d7ddda2ff2fcf9854
     avifQuality: 60
-    pixelWidth: 1018
-    pixelHeight: 1440
+    pixelWidth: 1984
+    pixelHeight: 816
     designId: JR-OPT-018
     printedReference: P1 33–34; P2 26; P3 24; P4 31; P5 69
     relatedSourcePanels:

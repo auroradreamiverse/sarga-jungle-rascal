@@ -1,0 +1,719 @@
+---
+schemaVersion: 3
+metadata:
+  id: production-authoring-standards-rig-and-socket-standards
+  title: Authoring Standards — Rig And Socket Standards · Part 1
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.production
+    id: authoring-standards
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: rig-and-socket-standards
+  description: Jungle Rascal design reference for Authoring Standards — Rig And Socket Standards · Part 1.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Authoring Standards — Rig And Socket Standards · Part 1.
+  tags:
+  - jungle-rascal
+  - rig-and-socket-standards
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p001
+  title: Master rigging architecture
+  parent: null
+  description: Rigging and Skinning · page 1
+- id: source-rig-p002
+  title: Coordinate and scale standards
+  parent: null
+  description: Rigging and Skinning · page 2
+- id: source-rig-p003
+  title: Bone naming conventions
+  parent: null
+  description: Rigging and Skinning · page 3
+- id: source-rig-p004
+  title: Bone hierarchy
+  parent: null
+  description: Rigging and Skinning · page 4
+- id: source-rig-p005
+  title: Rest and bind poses
+  parent: null
+  description: Rigging and Skinning · page 5
+- id: source-rig-p006
+  title: Control and deformation bones
+  parent: null
+  description: Rigging and Skinning · page 6
+panels:
+- id: rig-p001
+  group: source-rig-p001
+  image: media/rig-p001.avif
+  caption: Master rigging architecture
+  notes:
+    action: Rigging and Skinning · page 1
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      RIGGING STANDARDS | JR-RIG-001                                            SOURCE: PDF 1, PP. 2, 29–44; PDF 2, PP. 1–5
+
+
+                                   Master rigging architecture
+
+      Create a reusable armature contract for the hero, seven ground animals and two rescue animals.
+      Static track/environment components remain independent meshes and typed anchors.
+
+
+                   Existing source design                                   Rig construction schematic
+
+                                                                                Asset root / rest geometry
+
+                                                                               CTRL controls + MCH solvers
+
+                                                                            DEF skeleton → armature weights
+
+                                                                              Export candidate: DEF + root
+
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                        Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Actor rigs                       HERO; OST, CHE, BEA, PYT, GOR, ELE, DEE, RAB, MON
+
+        Armature split                   CTRL user input; MCH mechanisms; DEF mesh deformation
+
+        Root ownership                   One actor root; no scale inherited from module
+
+        Static assets                    Rigid meshes with typed Empty anchors; no artificial skeleton
+
+        Authority                        PDF 1 (73 pages), PDF 2 (122), PDF 3 (135)
+
+
+
+                                           Blender construction workflow
+
+        01 Prepare                       Use immutable metric model and material slots. Keep an editable source armature
+                                         and linked meshes; separate runtime deform skeleton from authoring controls.
+
+        02 Build                         Parent master to actor origin. Set DEF bones to evaluated pose driven by
+                                         constrained CTRL/MCH hierarchy. Mesh modifier references its actor rig.
+
+        03 Release                       Record rest matrices, parent map, sockets and authored constraint list.
+                                         Rigging tests use representative pose fixtures, not gameplay animations.
+
+
+       Source boundary                                              Acceptance gate
+       Existing silhouettes, dimensions, materials and              Verify parent graph acyclic, rest transforms
+       roles remain unchanged. Exact technical rig                  consistent, bone roles unique; no extra
+       choices are proposed, subject to measured mesh               armature for static scenery.
+       fit.
+
+
+           JR-RIG-001 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                          001 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 1
+    heading: Master rigging architecture
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: dd0a2e3af9def8b3e25520061a6a23b5ed8252e3394392322a4251b30f5be51d
+    mediaSha256: acf42a25e2e4caaa3228e758832e397da85a3216b29113a1b4f8c6331efd102c
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-001
+    printedReference: 'SOURCE: PDF 1, PP. 2, 29–44; PDF 2, PP. 1–5'
+    relatedSourcePanels:
+    - asset-p002
+    - asset-p029
+    - asset-p030
+    - asset-p031
+    - asset-p032
+    - asset-p033
+    - asset-p034
+    - asset-p035
+    - asset-p036
+    - asset-p037
+    - asset-p038
+    - asset-p039
+    - asset-p040
+    - asset-p041
+    - asset-p042
+    - asset-p043
+    - asset-p044
+    - model-p001
+    - model-p002
+    - model-p003
+    - model-p004
+    - model-p005
+- id: rig-p002
+  group: source-rig-p002
+  image: media/rig-p002.avif
+  caption: Coordinate and scale standards
+  notes:
+    action: Rigging and Skinning · page 2
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      RIGGING STANDARDS | JR-RIG-002                                             SOURCE: PDF 1, PP. 2, 29–44; PDF 2, PP. 1–5
+
+
+                               Coordinate and scale standards
+
+      Preserve project metric convention and anatomical orientation. Establish each rig in local
+      coordinates; root world placement is separate from deformation.
+
+
+                    Existing source design                                    Rig construction schematic
+
+                                                                                             +Z up
+
+
+                                                                            +Y forward
+
+
+
+                                                                                                                +X right
+                                                                                     Floor / origin (0,0,0)
+
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                         Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+         Scene scale                     1 BU = 1 m; applied scale (1,1,1)
+
+         Axes                            +X anatomical right; +Y forward; +Z up
+
+         Hero root                       (0,0,0) floor centre; skull Z=1.80 m
+
+         Animal root                     Source pivot: floor centre, python nose, rescue pelvis socket
+
+         Module fit                      30 × 18 m; 2.40 m paths; grip seams at Z=6.00 m
+
+
+
+                                           Blender construction workflow
+
+         01 Align                        Set metre units; align actor mesh and armature without moving source
+                                         pivots. Resolve transforms before binding.
+
+         02 Orient                       Bone local Y follows head→tail. Choose consistent local X hinge axis and calculate
+                                         roll from anatomical plane; reflect joint geometry, not negative object scale.
+
+         03 Validate                     Record object and armature rest matrices. Verify mirrored limbs and
+                                         rightward +X attachment convention independently of front-view display.
+
+
+       Source boundary                                               Acceptance gate
+       PDF 1 pp.2, 30 and PDF 2 p.16 numeric                         Measure skull, root and exact left/right costume
+       landmarks govern. Neutral A pose width differs                orientation. Reject scale drift, reversed axes
+       from used runtime width.                                      and negative determinant.
+
+
+
+           JR-RIG-002 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                           002 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 2
+    heading: Coordinate and scale standards
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: e70c1984aaa0d341b1016eee8169a5e9a8c76e8539ceed7dbb1291a1be65f828
+    mediaSha256: 041eeb71f29e45b335e08117ff104e0d74a4f121570edb1b3f208198156a56ed
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-002
+    printedReference: 'SOURCE: PDF 1, PP. 2, 29–44; PDF 2, PP. 1–5'
+    relatedSourcePanels:
+    - asset-p002
+    - asset-p029
+    - asset-p030
+    - asset-p031
+    - asset-p032
+    - asset-p033
+    - asset-p034
+    - asset-p035
+    - asset-p036
+    - asset-p037
+    - asset-p038
+    - asset-p039
+    - asset-p040
+    - asset-p041
+    - asset-p042
+    - asset-p043
+    - asset-p044
+    - model-p001
+    - model-p002
+    - model-p003
+    - model-p004
+    - model-p005
+- id: rig-p003
+  group: source-rig-p003
+  image: media/rig-p003.avif
+  caption: Bone naming conventions
+  notes:
+    action: Rigging and Skinning · page 3
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      RIGGING STANDARDS | JR-RIG-003                                           SOURCE: PDF 1, PP. 2, 29–44; PDF 2, PP. 1–5
+
+
+                                     Bone naming conventions
+
+      Use stable names for every proposed bone role and attachment. The existing JR asset IDs remain
+      the identity authority.
+
+
+                   Existing source design                                  Rig construction schematic
+
+                                                                                     JR-CHR-HERO-01
+
+                                                                                  DEF-upper_arm.R / .L
+
+                                                                                    CTRL-hand_ik.R / .L
+
+                                                                                MCH-arm_ik.R / SOCKET_*
+
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                       Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Prefixes                         DEF-, CTRL-, MCH-, ROOT-, SOCKET-
+
+        Sides                            anatomical .L = −X; .R = +X
+
+        Segments                         Zero-padded chains e.g. DEF-body.01 … .40
+
+        Root                             ROOT-motion; non-deforming actor root
+
+        Vertex groups                    Exact DEF name; no CTRL / MCH / SOCKET weight
+
+
+
+                                           Blender construction workflow
+
+        01 Register                      Author per-asset bone list with name, parent, role, head/tail, local roll and
+                                         deform flag. Keep original mesh/asset IDs.
+
+        02 Mirror                        Generate limbs from mirrored rest coordinates, with names .R and .L and
+                                         correct hinge orientation. Preserve asymmetric sash and bag.
+
+        03 Lint                          Reject duplicates, implicit .001 suffixes or missing parent names. Socket
+                                         IDs remain independent of material names.
+
+
+       Source boundary                                             Acceptance gate
+       Naming is a new rig-authoring convention, not a             Check 1:1 vertex group to deform bone name;
+       renaming of existing track modules, animal                  controlled sockets resolve; no mirrored costume
+       assets or materials.                                        orientation.
+
+
+
+           JR-RIG-003 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                         003 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 3
+    heading: Bone naming conventions
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: d716a89e8106e9c94170c9d98bad324577c5aad26dcc2db03bce2362b8474041
+    mediaSha256: b1e0d62b1080f403ea87122dcc4ca8ddc577fc2104bfdd1660dc5e019d66430b
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-003
+    printedReference: 'SOURCE: PDF 1, PP. 2, 29–44; PDF 2, PP. 1–5'
+    relatedSourcePanels:
+    - asset-p002
+    - asset-p029
+    - asset-p030
+    - asset-p031
+    - asset-p032
+    - asset-p033
+    - asset-p034
+    - asset-p035
+    - asset-p036
+    - asset-p037
+    - asset-p038
+    - asset-p039
+    - asset-p040
+    - asset-p041
+    - asset-p042
+    - asset-p043
+    - asset-p044
+    - model-p001
+    - model-p002
+    - model-p003
+    - model-p004
+    - model-p005
+- id: rig-p004
+  group: source-rig-p004
+  image: media/rig-p004.avif
+  caption: Bone hierarchy
+  notes:
+    action: Rigging and Skinning · page 4
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      RIGGING STANDARDS | JR-RIG-004                                          SOURCE: PDF 1, PP. 2, 29–44; PDF 2, PP. 1–5
+
+
+                                                 Bone hierarchy
+
+      Establish a single rooted, acyclic bone tree. Use physically connected joints only where the head
+      equals its parent tail; otherwise keep offset parenting.
+
+
+                   Existing source design                                 Rig construction schematic
+
+                                                                                      ROOT-motion
+
+                                                                                 DEF-pelvis / body root
+
+                                                                               DEF-spine → limbs / head
+
+                                                                          SOCKET references on final pose
+
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Parent graph                     One ROOT-motion per actor; no cyclic dependencies
+
+        Connected bones                  Head equals parent tail within 0.0001 m proposal
+
+        Offset bones                     Preserve bind offsets for clavicles, hips, eyes and props
+
+        Constraint graph                 CTRL → MCH → DEF; no downstream feedback
+
+        Scale                            Inherit uniform scale only; stretch disabled by default
+
+
+
+                                           Blender construction workflow
+
+        01 Build                         Create Edit Bones in recorded parent order. Use connected flag only for
+                                         genuine adjacent joints; offset parent for branch origins.
+
+        02 Drive                         Controls drive mechanism and deform transforms in consistent local
+                                         space. A control may parent to master, not to the DEF it drives.
+
+        03 Inspect                       Evaluate neutral pose; record local rest matrices and detect graph cycles,
+                                         unwanted parent scale and joint discontinuity.
+
+
+       Source boundary                                            Acceptance gate
+       The hierarchy structure is a production                    Verify every parent exists, no loops and no
+       proposal; source joint positions and dimensions            transform jump when constraints enabled.
+       govern the rig shape.
+
+
+
+           JR-RIG-004 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        004 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 4
+    heading: Bone hierarchy
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 0d47c840347483aedc0832c0e7afc544a01b9da68e871d9eb20a797a2c3ab64d
+    mediaSha256: cbbb12a91eae9a7c6b0c063818640dfa1dee0d0447b5443df0d6786289872fc8
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-004
+    printedReference: 'SOURCE: PDF 1, PP. 2, 29–44; PDF 2, PP. 1–5'
+    relatedSourcePanels:
+    - asset-p002
+    - asset-p029
+    - asset-p030
+    - asset-p031
+    - asset-p032
+    - asset-p033
+    - asset-p034
+    - asset-p035
+    - asset-p036
+    - asset-p037
+    - asset-p038
+    - asset-p039
+    - asset-p040
+    - asset-p041
+    - asset-p042
+    - asset-p043
+    - asset-p044
+    - model-p001
+    - model-p002
+    - model-p003
+    - model-p004
+    - model-p005
+- id: rig-p005
+  group: source-rig-p005
+  image: media/rig-p005.avif
+  caption: Rest and bind poses
+  notes:
+    action: Rigging and Skinning · page 5
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      RIGGING STANDARDS | JR-RIG-005                                           SOURCE: PDF 1, PP. 2, 29–44; PDF 2, PP. 1–5
+
+
+                                            Rest and bind poses
+
+      Bind each source asset in its documented neutral pose. Preserve distinct fitted meshes and
+      maintain the original rest silhouette.
+
+
+                   Existing source design                                  Rig construction schematic
+
+                                                                                   Source neutral pose
+
+                                                                                  Armature in Edit Mode
+
+                                                                                Bind mesh + inverse rest
+
+                                                                                 Pose reset restores rest
+
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                       Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Hero                             20° A pose from vertical; floor root; five digits
+
+        Ostrich / gorilla                Neutral upright; chase pose checked separately
+
+        Quadrupeds                       Four ground contacts; source limb joint Z
+
+        Python                           Continuous 4.00 m reference chain; nose pivot
+
+        Rescue actors                    Source seated neutral; carry is a constrained pose
+
+
+
+                                           Blender construction workflow
+
+        01 Fit                           Set source mesh and guide positions in the same armature object space.
+                                         Match bone axes to anatomical hinges; avoid pose-as-rest shortcuts.
+
+        02 Bind                          Assign Armature modifier and vertex groups in rest; rigid pieces parent
+                                         with preserved inverse transform. Save rest matrix registry.
+
+        03 Reset                         Clear all pose transforms and constraint offsets to verify neutral fit. Carry
+                                         sockets are not permanently baked into rest geometry.
+
+
+       Source boundary                                             Acceptance gate
+       Rest pose may be wider than runtime envelope.               Check reset returns source vertices; no jumps
+       Existing source dimensions and costume fit are              on constraint enable, no permanently attached
+       not modified.                                               encounter objects.
+
+
+
+           JR-RIG-005 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                         005 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 5
+    heading: Rest and bind poses
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 0a10c99b357cd68bfb1c8cbbcb5339ee5789f99bd47cca829017b5e91156eedb
+    mediaSha256: 189bae53b5795c22b4df62286bce32bea11d58da1679d3040e9eb284d77633c6
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-005
+    printedReference: 'SOURCE: PDF 1, PP. 2, 29–44; PDF 2, PP. 1–5'
+    relatedSourcePanels:
+    - asset-p002
+    - asset-p029
+    - asset-p030
+    - asset-p031
+    - asset-p032
+    - asset-p033
+    - asset-p034
+    - asset-p035
+    - asset-p036
+    - asset-p037
+    - asset-p038
+    - asset-p039
+    - asset-p040
+    - asset-p041
+    - asset-p042
+    - asset-p043
+    - asset-p044
+    - model-p001
+    - model-p002
+    - model-p003
+    - model-p004
+    - model-p005
+- id: rig-p006
+  group: source-rig-p006
+  image: media/rig-p006.avif
+  caption: Control and deformation bones
+  notes:
+    action: Rigging and Skinning · page 6
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      RIGGING STANDARDS | JR-RIG-006                                         SOURCE: PDF 1, PP. 2, 29–44; PDF 2, PP. 1–5
+
+
+                               Control and deformation bones
+
+      Keep the animator-facing controls independent of the actual weighted skeleton. Mechanisms solve
+      constraints; only DEF bones carry deform weights.
+
+
+                   Existing source design                                Rig construction schematic
+
+                                                                           CTRL custom shape / animator
+
+                                                                               MCH solver, no weights
+
+                                                                              DEF skeletal deformation
+
+                                                                             Mesh vertex group weights
+
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                     Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        CTRL                             Non-deforming; intuitive selectable custom shapes
+
+        MCH                              Non-deforming; hidden solver and switch chains
+
+        DEF                              Deform enabled; stable names; skin weight targets
+
+        ROOT / SOCKET                    Non-deforming; motion and attachment frames
+
+        Proposal                         Only deform bones + required root/socket data exported later
+
+
+
+                                           Blender construction workflow
+
+        01 Collections                   Organize CTRL, MCH, DEF and SOCKET separately for posing and audit.
+                                         Keep original asset meshes editable.
+
+        02 Constraints                   Use explicit spaces and influence properties. Set DEF chain from selected
+                                         solved pose; no accidental direct control weights.
+
+        03 Audit                         Inspect evaluated pose in rest and representative rotations. Final export
+                                         filter is decided in PDF 7.
+
+
+       Source boundary                                            Acceptance gate
+       No actual production armature or Unreal export             Inspect DEF transforms and vertex groups;
+       is claimed by this document. Roles are                     disable nondeforming bones for weighting;
+       proposed technical design.                                 reset CTRL and confirm rest.
+
+
+
+           JR-RIG-006 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                       006 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 6
+    heading: Control and deformation bones
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 0299c21f43e172cb67c7981372f56e78318eb43adc69f65ed8bf14937a4febfe
+    mediaSha256: 1936a213b0cf2b58c4b34e6f41fb8c52e9d44584090388078ef152ebd51dea78
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-006
+    printedReference: 'SOURCE: PDF 1, PP. 2, 29–44; PDF 2, PP. 1–5'
+    relatedSourcePanels:
+    - asset-p002
+    - asset-p029
+    - asset-p030
+    - asset-p031
+    - asset-p032
+    - asset-p033
+    - asset-p034
+    - asset-p035
+    - asset-p036
+    - asset-p037
+    - asset-p038
+    - asset-p039
+    - asset-p040
+    - asset-p041
+    - asset-p042
+    - asset-p043
+    - asset-p044
+    - model-p001
+    - model-p002
+    - model-p003
+    - model-p004
+    - model-p005

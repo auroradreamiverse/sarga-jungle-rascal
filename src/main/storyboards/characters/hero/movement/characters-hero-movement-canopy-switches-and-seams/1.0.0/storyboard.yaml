@@ -1,0 +1,517 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-movement-canopy-switches-and-seams
+  title: Hero Movement — Canopy Switches And Seams
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: movement
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: canopy-switches-and-seams
+  description: Jungle Rascal design reference for Hero Movement — Canopy Switches And Seams.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Movement — Canopy Switches And Seams.
+  tags:
+  - jungle-rascal
+  - canopy-switches-and-seams
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p050
+  title: Canopy left-to-centre transition
+  parent: null
+  description: Animation · page 50
+- id: source-animation-p051
+  title: Canopy centre-to-left transition
+  parent: null
+  description: Animation · page 51
+- id: source-animation-p052
+  title: Canopy centre-to-right transition
+  parent: null
+  description: Animation · page 52
+- id: source-animation-p053
+  title: Canopy right-to-centre transition
+  parent: null
+  description: Animation · page 53
+- id: source-animation-p054
+  title: Canopy module seam transition
+  parent: null
+  description: Animation · page 54
+panels:
+- id: animation-p050
+  group: source-animation-p050
+  image: media/animation-p050.avif
+  caption: Canopy left-to-centre transition
+  notes:
+    action: Animation · page 50
+    caption: |2
+                                          3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                          JUNGLE RASCAL
+      CANOPY MOVEMENT | JR-ANM-050                                                                           Asset 22; Rig 94
+
+
+                                   Canopy left-to-centre transition
+
+      Transfer from L to C only via the authored canopy connector. Preserve the active support hand
+      and continuous body trajectory.
+
+                   Existing design reference                                    Timing & control intent
+
+                                                                      Approved connector Y4–14; motor
+                                                                      controls entry and progress.
+
+
+
+
+                                                                      Create a dedicated Action or transition strip; key
+                                                                      evaluated contact IK and body pose. Preview
+                                                                      against the exact route and costume.
+                   Source artwork • design identity only
+
+
+                                Key poses and event sequence | normalized phase
+
+                        Entry                                 Curve                                   Exit
+
+
+      L                                           L                                    L
+      C                                           C                                    C
+      R                                           R                                    R
+
+                       L lane                               Connector                                C lane
+
+                    Current grip                           Arc sampling                             Next grip
+
+
+
+                                                       Animation contract
+
+           Connector                      L→C, Y4–14; X/H Hermite plus grade
+
+
+           Contacts                       .45 m step; lateral ±.15 m; actual vine surfaces
+
+
+           Hand roles                     Alternate support, lock before release
+
+
+           Exit                           Merge to lane tangent; preserve animation phase
+
+
+
+
+          Acceptance gate                                          Design boundary
+          Verify each target within reach, no empty-space          Existing source route and rig dimensions govern;
+          transfer or discontinuity at merge.                      phase guides are proposed. Motor owns
+                                                                   progress, eligibility and collisions.
+
+
+
+       JR-ANM-050 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+          Aurora Dreamiverse • Blender animation specification                                                  050 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 50
+    heading: Canopy left-to-centre transition
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 892a3781923d11d68be13f19fe157c00d4ebdd6f89f148b8d40b3e298e80d695
+    mediaSha256: ac890e4501adb622ececc904960505d0666b142b2dc6acc53819156b665fe95e
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-050
+    printedReference: Asset 22; Rig 94
+    relatedSourcePanels:
+    - asset-p022
+    - rig-p094
+- id: animation-p051
+  group: source-animation-p051
+  image: media/animation-p051.avif
+  caption: Canopy centre-to-left transition
+  notes:
+    action: Animation · page 51
+    caption: |2
+                                          3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                          JUNGLE RASCAL
+      CANOPY MOVEMENT | JR-ANM-051                                                                           Asset 22; Rig 94
+
+
+                                   Canopy centre-to-left transition
+
+      Transfer from C to L only via the authored canopy connector. Preserve the active support hand
+      and continuous body trajectory.
+
+                   Existing design reference                                    Timing & control intent
+
+                                                                      Approved connector Y16–26; motor
+                                                                      controls entry and progress.
+
+
+
+
+                                                                      Create a dedicated Action or transition strip; key
+                                                                      evaluated contact IK and body pose. Preview
+                                                                      against the exact route and costume.
+                   Source artwork • design identity only
+
+
+                                Key poses and event sequence | normalized phase
+
+                        Entry                                 Curve                                   Exit
+
+
+      L                                           L                                    L
+      C                                           C                                    C
+      R                                           R                                    R
+
+                       C lane                               Connector                                L lane
+
+                    Current grip                           Arc sampling                             Next grip
+
+
+
+                                                       Animation contract
+
+           Connector                      C→L, Y16–26; X/H Hermite plus grade
+
+
+           Contacts                       .45 m step; lateral ±.15 m; actual vine surfaces
+
+
+           Hand roles                     Alternate support, lock before release
+
+
+           Exit                           Merge to lane tangent; preserve animation phase
+
+
+
+
+          Acceptance gate                                          Design boundary
+          Verify each target within reach, no empty-space          Existing source route and rig dimensions govern;
+          transfer or discontinuity at merge.                      phase guides are proposed. Motor owns
+                                                                   progress, eligibility and collisions.
+
+
+
+       JR-ANM-051 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+          Aurora Dreamiverse • Blender animation specification                                                  051 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 51
+    heading: Canopy centre-to-left transition
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: dd362d0379354f3aa25c48f54bfbe96bbcdb0b13b8d35fdb89935fccc7c21f09
+    mediaSha256: c3bddb5c97335ebdcba635f527a6c6f7cbba8f62bfb20a4bf0c02591f659520b
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-051
+    printedReference: Asset 22; Rig 94
+    relatedSourcePanels:
+    - asset-p022
+    - rig-p094
+- id: animation-p052
+  group: source-animation-p052
+  image: media/animation-p052.avif
+  caption: Canopy centre-to-right transition
+  notes:
+    action: Animation · page 52
+    caption: |2
+                                          3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                          JUNGLE RASCAL
+      CANOPY MOVEMENT | JR-ANM-052                                                                           Asset 23; Rig 94
+
+
+                                Canopy centre-to-right transition
+
+      Transfer from C to R only via the authored canopy connector. Preserve the active support hand
+      and continuous body trajectory.
+
+                   Existing design reference                                    Timing & control intent
+
+                                                                      Approved connector Y7–17; motor
+                                                                      controls entry and progress.
+
+
+
+
+                                                                      Create a dedicated Action or transition strip; key
+                                                                      evaluated contact IK and body pose. Preview
+                                                                      against the exact route and costume.
+                   Source artwork • design identity only
+
+
+                                Key poses and event sequence | normalized phase
+
+                        Entry                                 Curve                                   Exit
+
+
+      L                                           L                                    L
+      C                                           C                                    C
+      R                                           R                                    R
+
+                       C lane                               Connector                                R lane
+
+                    Current grip                           Arc sampling                             Next grip
+
+
+
+                                                       Animation contract
+
+           Connector                      C→R, Y7–17; X/H Hermite plus grade
+
+
+           Contacts                       .45 m step; lateral ±.15 m; actual vine surfaces
+
+
+           Hand roles                     Alternate support, lock before release
+
+
+           Exit                           Merge to lane tangent; preserve animation phase
+
+
+
+
+          Acceptance gate                                          Design boundary
+          Verify each target within reach, no empty-space          Existing source route and rig dimensions govern;
+          transfer or discontinuity at merge.                      phase guides are proposed. Motor owns
+                                                                   progress, eligibility and collisions.
+
+
+
+       JR-ANM-052 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+          Aurora Dreamiverse • Blender animation specification                                                  052 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 52
+    heading: Canopy centre-to-right transition
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: be34fedf26922eafe56bc8926d4c949b9f32584b4317ee1981f45cdb5c067917
+    mediaSha256: d9cd579381157e2b018d23a25f872c63849b4e90d2d038300efe75770d842d0c
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-052
+    printedReference: Asset 23; Rig 94
+    relatedSourcePanels:
+    - asset-p023
+    - rig-p094
+- id: animation-p053
+  group: source-animation-p053
+  image: media/animation-p053.avif
+  caption: Canopy right-to-centre transition
+  notes:
+    action: Animation · page 53
+    caption: |2
+                                          3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                          JUNGLE RASCAL
+      CANOPY MOVEMENT | JR-ANM-053                                                                           Asset 23; Rig 94
+
+
+                                Canopy right-to-centre transition
+
+      Transfer from R to C only via the authored canopy connector. Preserve the active support hand
+      and continuous body trajectory.
+
+                   Existing design reference                                    Timing & control intent
+
+                                                                      Approved connector Y18–27; motor
+                                                                      controls entry and progress.
+
+
+
+
+                                                                      Create a dedicated Action or transition strip; key
+                                                                      evaluated contact IK and body pose. Preview
+                                                                      against the exact route and costume.
+                   Source artwork • design identity only
+
+
+                                Key poses and event sequence | normalized phase
+
+                        Entry                                 Curve                                   Exit
+
+
+      L                                           L                                    L
+      C                                           C                                    C
+      R                                           R                                    R
+
+                       R lane                               Connector                                C lane
+
+                    Current grip                           Arc sampling                             Next grip
+
+
+
+                                                       Animation contract
+
+           Connector                      R→C, Y18–27; X/H Hermite plus grade
+
+
+           Contacts                       .45 m step; lateral ±.15 m; actual vine surfaces
+
+
+           Hand roles                     Alternate support, lock before release
+
+
+           Exit                           Merge to lane tangent; preserve animation phase
+
+
+
+
+          Acceptance gate                                          Design boundary
+          Verify each target within reach, no empty-space          Existing source route and rig dimensions govern;
+          transfer or discontinuity at merge.                      phase guides are proposed. Motor owns
+                                                                   progress, eligibility and collisions.
+
+
+
+       JR-ANM-053 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+          Aurora Dreamiverse • Blender animation specification                                                  053 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 53
+    heading: Canopy right-to-centre transition
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: cbb9d52fcdd8c5bdfaae6ae20e8bd3eff118d148e21d1c275c2cd9304a4fbef7
+    mediaSha256: fa20481cb5346e35301fd8ef58a3c8f772da16a7730d5f7c45694629642109dd
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-053
+    printedReference: Asset 23; Rig 94
+    relatedSourcePanels:
+    - asset-p023
+    - rig-p094
+- id: animation-p054
+  group: source-animation-p054
+  image: media/animation-p054.avif
+  caption: Canopy module seam transition
+  notes:
+    action: Animation · page 54
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      CANOPY MOVEMENT | JR-ANM-054                                                                 Asset 21, 28; Rig 93–94
+
+
+                               Canopy module seam transition
+
+      Continue hanging locomotion across adjacent 30 m canopy modules without a phase or grip
+      interruption.
+
+                 Existing design reference                                    Timing & control intent
+
+                                                                    Cross CAN_OUT→CAN_IN; preserve grip
+                                                                    and route progress.
+
+
+
+
+                                                                    Create a dedicated Action or transition strip; key
+                                                                    evaluated contact IK and body pose. Preview
+                                                                    against the exact route and costume.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                    Before                                   Seam                                   After
+
+
+
+
+                    Old grip                              Next grip                              New grip
+
+                  End module                             Both supported                          Next module
+
+
+
+                                                     Animation contract
+
+        Seam                            Y30→Y0, H6.00, X−5/0/+5; tangent continuous
+
+
+        Handle                          Generate next grip before crossing; actual contact positions
+
+
+        Phase                           Carry hand role and stride index, not module index
+
+
+        Stream                          Retain old support object until released
+
+
+
+
+       Acceptance gate                                           Design boundary
+       Cross at both hand phases; no visible gap,                Existing source route and rig dimensions govern;
+       teleport, lost grip or mesh pop.                          phase guides are proposed. Motor owns
+                                                                 progress, eligibility and collisions.
+
+
+
+       JR-ANM-054 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                 054 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 54
+    heading: Canopy module seam transition
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 4b47041d037969223ee5c780459f8b9ac3c8d191399a746026a359794c0a81f2
+    mediaSha256: 1299072ef627107371ffc3b17ee30e6188a30a3ae53fe1d95e459c07a585cd66
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-054
+    printedReference: Asset 21, 28; Rig 93–94
+    relatedSourcePanels:
+    - asset-p021
+    - asset-p028
+    - rig-p093
+    - rig-p094

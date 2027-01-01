@@ -1,0 +1,213 @@
+---
+schemaVersion: 3
+metadata:
+  id: effects-jungle-lighting-forest-light-and-atmosphere
+  title: Jungle Lighting — Forest Light And Atmosphere
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.effects
+    id: jungle-lighting
+    version: 1.0.0
+  type: sarga.storyboard.visual-effects-design
+  aspect: forest-light-and-atmosphere
+  description: Jungle Rascal design reference for Jungle Lighting — Forest Light And Atmosphere.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Jungle Lighting — Forest Light And Atmosphere.
+  tags:
+  - jungle-rascal
+  - forest-light-and-atmosphere
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p071
+  title: Environmental effects and lighting
+  parent: null
+  description: Asset Design and Specification · page 71
+- id: source-material-p127
+  title: Jungle daylight L01
+  parent: null
+  description: Materials and Texturing · page 127
+panels:
+- id: asset-p071
+  group: source-asset-p071
+  image: media/asset-p071.avif
+  caption: Environmental effects and lighting
+  notes:
+    action: Asset Design and Specification · page 71
+    caption: |2
+                                         3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                       JUNGLE RASCAL
+      VISUAL EFFECTS | JR-FX-ENV                                                             PROPOSED VISUAL STANDARD
+
+
+                           Environmental effects and lighting
+
+      Match the warm daylight and naturally shaded forest in the original track reference (Game Concept
+      pp. 4–5). Use restrained ambient effects; keep every usable trail, hazard and canopy grip readable.
+
+
+                            Lighting, foot contact dust and airborne leaf detail
+
+
+
+
+                     L01 • DAYLIGHT                          D01 • FOOT CONTACT              A01 • DRIFTING LEAVES
+
+
+
+              Proposed look-development targets • scene scale, not runtime tuning
+
+                     Feature                       Target                    Feature                      Target
+
+             L01 direct light colour               5200 K                 Sun elevation                     50°
+
+              Sun source direction                 +X / +Y             Ambient tint (sRGB)               #A8C6A7
+
+               D01 dust L/W/H (m)               .80 / .60 / .25          Dust lifetime (s)                .35–.60
+
+                Dust base colour                  #B18A61              Burst particle target               6–10
+
+               A01 leaf length (m)                 .06–.10               Drift speed (m/s)                .40–.80
+
+                 Leaf lifetime (s)                   2–4              Active leaves / module                ≤6
+
+               Emitted FX collision                 None             Ambient light continuity           World-space
+
+
+
+
+       Lighting and readability                                    Effects asset contract
+       Warm filtered sun, soft leaf shadows and pale               L01 is the scene look preset. D01 spawns at
+       green ambient fill. Preserve a clear route                  ground foot contact, low and short-lived. A01
+       silhouette and grip locations. Use sparse light             uses individual leaf meshes with mild flutter
+       shafts only where they do not obscure the                   outside usable sweeps. Reuse shared
+       path. Do not vary the sun by module yaw.                    instances; no collision or gameplay effect.
+
+
+
+       Palette and brightness targets require in-engine            Check visibility, seams and mobile performance in
+       review.                                                     engine.
+
+
+            JR-FX-ENV-L01 / D01 / A01 • Appearance targets only; no new gameplay rules
+
+
+       Aurora Dreamiverse • Blender production reference                                                          71 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 71
+    heading: Environmental effects and lighting
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: dde8a52548548a4eaf8b6642a436b8e3309863ca265b01d9667ea70b9a4eb7fd
+    mediaSha256: ad18b9685caa950cff5916bdaeec2e8ba74bf966c4b0c656c4d0c4d998ffec29
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-FX-ENV
+    printedReference: PROPOSED VISUAL STANDARD
+- id: material-p127
+  group: source-material-p127
+  image: media/material-p127.avif
+  caption: Jungle daylight L01
+  notes:
+    action: Materials and Texturing · page 127
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                      JUNGLE RASCAL
+      LIGHTING AND VISUAL EFFECTS | JR-TEX-127                                       SOURCE: PDF 1, P. 71; PDF 2, P. 119
+
+
+                                            Jungle daylight L01
+
+      Use the original warm filtered daylight with pale green ambient fill. Establish a scene-wide
+      preview preset that preserves readable ground paths and visible canopy grips.
+
+
+             Source appearance reference                                     Construction schematic
+
+                                                                                           5200 K
+                                                                                           +X / +Y world
+
+
+
+                                                                               50°
+
+
+
+                                                                          Ambient #A8C6A7
+              Inherited illustration / model schematic
+                                                                               Diagram • proposed workflow
+
+
+
+                                                   Technical settings
+        Direct light               5200 K
+
+        Elevation                  50° above horizon
+
+        Sun direction              Source +X / +Y, world space
+
+        Ambient tint               #A8C6A7 sRGB
+
+        Preview setup              Neutral reference vs L01; exposure not yet tuned
+
+
+
+                                          Blender construction workflow
+
+         01 Scene lighting             Create world-space Sun at 50° elevation, source +X/+Y. Set 5200 K colour;
+                                       add diffuse ambient tint in preview world. Record exposure separately.
+
+
+         02 Surface review             Use existing base-colour inputs and PBR graphs. Keep filtered leaf shadows,
+                                       readable route edges and reachable vine bark; no baked sunlight in base
+                                       colour.
+
+         03 Repeat test                Rotate adjacent modules, keep source sun fixed. Compare highlights on hero
+                                       and animals at ground and canopy height; avoid obscuring light shafts.
+
+
+
+       Source requirement                                         Acceptance
+       L01 is a world-space look preset, not                      Compare neutral and L01 views; test same
+       geometry. Source colour/elevation targets                  seam from both sides with fixed world lighting
+       require in-engine review.                                  and unchanged material assignments.
+
+
+
+               JR-TEX-127 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                                127 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 127
+    heading: Jungle daylight L01
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 7f054bdbafa8ba8bea3307494e2c6c03b334363ef6c40081be85a0f9ffb34b20
+    mediaSha256: 68f8ad1cdbf353d528e2f025cc0e0628223be7d5c39eac9dd8a76f915da99efd
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-127
+    printedReference: 'SOURCE: PDF 1, P. 71; PDF 2, P. 119'
+    relatedSourcePanels:
+    - asset-p071
+    - model-p119

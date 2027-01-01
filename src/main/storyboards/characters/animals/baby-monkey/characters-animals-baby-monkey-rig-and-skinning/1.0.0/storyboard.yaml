@@ -1,0 +1,582 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-baby-monkey-rig-and-skinning
+  title: Baby Monkey — Rig And Skinning
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: baby-monkey
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: rig-and-skinning
+  description: Jungle Rascal design reference for Baby Monkey — Rig And Skinning.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Baby Monkey — Rig And Skinning.
+  tags:
+  - jungle-rascal
+  - rig-and-skinning
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p076
+  title: Complete baby monkey skeleton
+  parent: null
+  description: Rigging and Skinning · page 76
+- id: source-rig-p077
+  title: Spine, arms and legs rig
+  parent: null
+  description: Rigging and Skinning · page 77
+- id: source-rig-p078
+  title: Hand, finger, foot and toe rig
+  parent: null
+  description: Rigging and Skinning · page 78
+- id: source-rig-p079
+  title: Head and facial rig
+  parent: null
+  description: Rigging and Skinning · page 79
+- id: source-rig-p080
+  title: Flexible tail rig
+  parent: null
+  description: Rigging and Skinning · page 80
+- id: source-rig-p081
+  title: Skinning and perch validation
+  parent: null
+  description: Rigging and Skinning · page 81
+panels:
+- id: rig-p076
+  group: source-rig-p076
+  image: media/rig-p076.avif
+  caption: Complete baby monkey skeleton
+  notes:
+    action: Rigging and Skinning · page 76
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      BABY MONKEY | JR-RIG-076                                                      SOURCE: PDF 1, P. 44; PDF 2, PP. 46–47
+
+
+                              Complete baby monkey skeleton
+
+      Rig original baby monkey in seated neutral, with five-digit hands/feet, flexible non-load-bearing tail
+      and shoulder-perch support.
+
+
+                    Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                             FRONT • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                       Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+         Neutral                         H.45; torso L.27/W.25, seated .40/.34/.45
+
+         Hierarchy                       Pelvis/spine/chest/head; hands and feet; tail 8 segments
+
+         Support                         Perch .38/.28/.45; hero socket (−.27,.02,1.45), yaw0
+
+         Named blueprint                 70 DEF / 4 root + control/socket markers
+
+         Runtime L/W/H                   .38 / .28 / .45 m
+
+
+
+                                           Blender construction workflow
+
+         01 Align                        Preserve source rest pose and pivot. Create ROOT-motion with applied
+                                         object transforms.
+
+         02 Build                        Create Edit Bones in parent order from next-page guides; mirror X.
+                                         Controls and solver bones never deform.
+
+         03 Bind                         Fit to source joint loops and rigid parts; record rest matrices. Validate
+                                         representative poses against the role envelope.
+
+
+       Source boundary                                             Acceptance gate
+       Source geometry and rescue animal role locked.              No tail load bearing, new chase role or ongoing
+       New guide coordinates and controls are                      carry rule.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-076 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                         076 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 76
+    heading: Complete baby monkey skeleton
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: b708294ed422337ea58a09a48aa62ecc2df4d025fe4bbb50247e351c412b24ac
+    mediaSha256: dbbfafa347ab258e9615b71069dd2eefb5339c01c8f45aecbe41bec09f6d4d68
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-076
+    printedReference: 'SOURCE: PDF 1, P. 44; PDF 2, PP. 46–47'
+    relatedSourcePanels:
+    - asset-p044
+    - model-p046
+    - model-p047
+- id: rig-p077
+  group: source-rig-p077
+  image: media/rig-p077.avif
+  caption: Spine, arms and legs rig
+  notes:
+    action: Rigging and Skinning · page 77
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      BABY MONKEY | JR-RIG-077                                                     SOURCE: PDF 1, P. 44; PDF 2, PP. 46–47
+
+
+                                       Spine, arms and legs rig
+
+      Keep exact arm/leg lengths and seated shoulder/hip heights, with a folded independent rescue
+      pose.
+
+
+                   Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                             SIDE • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Shoulder/hip                     Z .27/.12; X±.095/.073 proposed
+
+        Upper/fore arm                   .13/.12 exact; pitch 25/120° from −Z guide
+
+        Thigh/shank                      .14/.12 exact; pitch 105/−18° from −Z guide
+
+        Hand/foot                        L .065/.085; terminal digits included
+
+        Perch                            Support pelvis, hand grasp IK without stretching
+
+
+
+                                           Blender construction workflow
+
+        01 Fit                           Mirror rest guide and verify distances. Fit actual folded pose and support
+                                         locations.
+
+        02 Solve                         FK limbs, optional hand target/IK for shoulder support; no thigh stretch or
+                                         tail load.
+
+        03 Test                          Neutral seated, tuck/perch and head turn; toes and hands clear costume.
+
+
+
+       Source boundary                                            Acceptance gate
+       Source geometry and rescue animal role locked.             Exact .13/.12/.14/.12 bone lengths; no scaled
+       New guide coordinates and controls are                     limb.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-077 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        077 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 77
+    heading: Spine, arms and legs rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 86826999c8e3f55415aece163b72ac7e78d9f18a11342a89dfb90ed4473e55ea
+    mediaSha256: ef6974b2b3eb9ab66d84155822e985d1fbb177c9691055752971ba623294ed3d
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-077
+    printedReference: 'SOURCE: PDF 1, P. 44; PDF 2, PP. 46–47'
+    relatedSourcePanels:
+    - asset-p044
+    - model-p046
+    - model-p047
+- id: rig-p078
+  group: source-rig-p078
+  image: media/rig-p078.avif
+  caption: Hand, finger, foot and toe rig
+  notes:
+    action: Rigging and Skinning · page 78
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      BABY MONKEY | JR-RIG-078                                                     SOURCE: PDF 1, P. 44; PDF 2, PP. 46–47
+
+
+                                 Hand, finger, foot and toe rig
+
+      Use five digits on each of four extremities, allowing grasping without changing mesh proportions.
+
+
+
+                   Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                            FRONT • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Hands                            .065 total: palm .034 + digits .031 proposal
+
+        Feet                             .085 total: foot .045 + digits .040 proposal
+
+        Digit guides                     5 each hand/foot; 2 segments each; separate thumb/toe
+
+        Controls                         FK curl/spread/opposition; hand targets for perch
+
+        Contact                          Grip while perched; no tail load; preserve actual support
+
+
+
+                                           Blender construction workflow
+
+        01 Fit                           Place thumb and opposing toe bases from actual model; avoid palm
+                                         cross-weight.
+
+        02 Bind                          Two segments per guide; separate digit groups and normalized knuckle
+                                         loops.
+
+        03 Test                          Open and grip shoulder/strap-safe contacts; no finger through skin or
+                                         strap.
+
+
+       Source boundary                                            Acceptance gate
+       Source geometry and rescue animal role locked.             Exactly 20 articulated digits; source hand/foot
+       New guide coordinates and controls are                     lengths unchanged.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-078 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        078 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 78
+    heading: Hand, finger, foot and toe rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: e1f96845a3cceda14d4e72bb61332f808e1571a91c45fe90df3929cc81ab9a9e
+    mediaSha256: 9707ac084f1f6d327781f2b3811f38a4905eff66143ce1cb35ca41ad115196ef
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-078
+    printedReference: 'SOURCE: PDF 1, P. 44; PDF 2, PP. 46–47'
+    relatedSourcePanels:
+    - asset-p044
+    - model-p046
+    - model-p047
+- id: rig-p079
+  group: source-rig-p079
+  image: media/rig-p079.avif
+  caption: Head and facial rig
+  notes:
+    action: Rigging and Skinning · page 79
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      BABY MONKEY | JR-RIG-079                                                     SOURCE: PDF 1, P. 44; PDF 2, PP. 46–47
+
+
+                                             Head and facial rig
+
+      Keep juvenile peach face, round ears and crown tuft; independent head, jaw and eye pivots.
+
+
+
+                   Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                             SIDE • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Head                             H/W/L .18/.16/.18; overall crown Z.45
+
+        Eyes                             Ø .030; rigid globe, lids follow head shape keys
+
+        Ears                             Span .23; independent ears root angle
+
+        Face                             Jaw hinge at mesh; upper/lower lips and brow shapes
+
+        Tuft                             Head-weighted; no new strand dynamics
+
+
+
+                                           Blender construction workflow
+
+        01 Place                         Fit globe, ear and jaw origins to neutral actual juvenile mesh.
+
+
+        02 Rig                           Head FK, target gaze, independent lid shapes and jaw control; ear FK
+                                         small.
+
+        03 Test                          Neutral and perch head turn; check tuft, face, ears against hero hair and
+                                         strap.
+
+
+       Source boundary                                            Acceptance gate
+       Source geometry and rescue animal role locked.             Preserve proportions, skin/fur zones and original
+       New guide coordinates and controls are                     expression.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-079 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        079 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 79
+    heading: Head and facial rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 06a519914fec13ac7c62839ca45d9aa496b25c4657e64d24571ed25a2f1ef629
+    mediaSha256: 29c0f57d8c8d6e290cf033be97dca8115928b348eff851a9913f029c51c24722
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-079
+    printedReference: 'SOURCE: PDF 1, P. 44; PDF 2, PP. 46–47'
+    relatedSourcePanels:
+    - asset-p044
+    - model-p046
+    - model-p047
+- id: rig-p080
+  group: source-rig-p080
+  image: media/rig-p080.avif
+  caption: Flexible tail rig
+  notes:
+    action: Rigging and Skinning · page 80
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      BABY MONKEY | JR-RIG-080                                                      SOURCE: PDF 1, P. 44; PDF 2, PP. 46–47
+
+
+                                                 Flexible tail rig
+
+      Preserve .52 m curled tail as a flexible non-load-bearing branch; never use it as a support or
+      locomotion mechanic.
+
+
+                   Existing source design                                  Rig construction schematic
+
+
+
+
+                                                                              TOP • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                       Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+         Chain                           8 × .065 m = .52 arc
+
+         Taper                           Base Ø .040; tip Ø .012
+
+         Rest guide                      XY curl, 35° angular step; fit true seated curl
+
+         Control                         FK and optional spline IK fixed arc; tail not load-bearing
+
+         Envelope                        Seated .40/.34/.45; perched .38/.28/.45
+
+
+
+                                           Blender construction workflow
+
+         01 Fit                          Create centreline inside existing tapered tail; preserve length and full
+                                         seated bounds.
+
+         02 Bind                         Interpolate normalized adjacent weights; isolate tip and root blend to
+                                         pelvis.
+
+         03 Test                         Tail curl during perch; avoid strap, hair, hero arm and facial contact.
+
+
+
+       Source boundary                                             Acceptance gate
+       Source geometry and rescue animal role locked.              Length .52 m exact; no load transfer to tail; fit
+       New guide coordinates and controls are                      curl within source bounds.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-080 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                         080 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 80
+    heading: Flexible tail rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: ed29b3cc3ce2c5405813fd3589e825848ddc424fdfa2bbbdad32e197370a8f22
+    mediaSha256: 612fecd5e1266b5677ff88c466b29ea962daf57a2cff047e6af388e21e6deac2
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-080
+    printedReference: 'SOURCE: PDF 1, P. 44; PDF 2, PP. 46–47'
+    relatedSourcePanels:
+    - asset-p044
+    - model-p046
+    - model-p047
+- id: rig-p081
+  group: source-rig-p081
+  image: media/rig-p081.avif
+  caption: Skinning and perch validation
+  notes:
+    action: Rigging and Skinning · page 81
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      BABY MONKEY | JR-RIG-081                                                         SOURCE: PDF 1, P. 44; PDF 2, PP. 46–47
+
+
+                                Skinning and perch validation
+
+      Skin the complete monkey, verify seated and shoulder perch pose with original hero, clothing and
+      hair.
+
+
+                   Existing source design                                      Rig construction schematic
+                                                                                    A / B normalized blend
+
+
+
+
+                                                                   1.0 / 0.0                  0.5 / 0.5                    0.0 / 1.0
+
+                                                                               Illustrative weight ramp; fit actual mesh
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                        Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Body                             Normalized pelvis/chest/head; preserve juvenile shape
+
+        Digits                           20 independently articulated; no cross-digit bleed
+
+        Tail                             Arc .52, tapered root blend, no weight bearing
+
+        Socket                           Hero (−.27,.02,1.45) yaw0; support pelvis
+
+        Perch                            L/W/H .38/.28/.45; no hair/strap intersection
+
+
+
+                                           Blender construction workflow
+
+        01 Bind                          Paint core, limbs, fingers, toes and tail. Retain all original material slots.
+
+
+        02 Attach                        Align evaluated support marker to source hero socket; hand IK grasps
+                                         actual surface.
+
+        03 Validate                      Check seated reset, perch stability and two-actor envelope. Keep carry
+                                         duration undecided.
+
+
+       Source boundary                                              Acceptance gate
+       Source geometry and rescue animal role locked.               Perch is tested later on actual hero/monkey
+       New guide coordinates and controls are                       meshes; no persistent behaviour implied.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-081 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                             081 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 81
+    heading: Skinning and perch validation
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 3a7f76feec3e897cf9316e98f97bca5d8bd435370b3f5bd9131cac48c9186e40
+    mediaSha256: d781da24d201210b5abf56a16ba08d971cc5c4df55abca7f98fcc801b5d380f4
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-081
+    printedReference: 'SOURCE: PDF 1, P. 44; PDF 2, PP. 46–47'
+    relatedSourcePanels:
+    - asset-p044
+    - model-p046
+    - model-p047

@@ -1,0 +1,125 @@
+---
+schemaVersion: 3
+metadata:
+  id: effects-ambient-motion-geometry
+  title: Ambient Motion — Environmental effects geometry
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.effects
+    id: ambient-motion
+    version: 1.0.0
+  type: sarga.storyboard.visual-effects-design
+  aspect: geometry
+  description: Jungle Rascal design reference for Ambient Motion — Environmental effects geometry.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Ambient Motion — Environmental effects geometry.
+  tags:
+  - jungle-rascal
+  - geometry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-model-p119
+  title: Environmental effects geometry
+  parent: null
+  description: 3D-Modeling · page 119
+panels:
+- id: model-p119
+  group: source-model-p119
+  image: media/model-p119.avif
+  caption: Environmental effects geometry
+  notes:
+    action: 3D-Modeling · page 119
+    caption: |2
+                                     3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                      JUNGLE RASCAL
+      VISUAL EFFECTS GEOMETRY | JR-MDL-119                                                            SOURCE: PDF 1, P. 71
+
+
+                              Environmental effects geometry
+
+      Specify only the Blender geometry and attachment references required for restrained forest dust
+      and drifting leaves. Lighting stays a world-space look preset, not a modeled asset.
+
+
+                            Original lighting/dust/leaf look • geometry guides
+                                                                       Metric construction targets
+
+                                                                        Feature                            Source target
+
+                                                                        D01 dust L/W/H                     .80 / .60 / .25 m
+
+                                                                        D01 particles target                          6–10
+
+                                                                        A01 leaf length                          .06–.10 m
+
+                                                                        A01 active cap                      ≤6 per module
+
+        D01 dust envelope                              A01 leaves       D01 origin                     Ground foot contact
+
+                                                                        A01 placement                Outside usable sweeps
+
+                                                                        L01 light / elevation                 5200 K / 50°
+
+                      No emitted FX has collision                       Emission collision                            None
+                 Appearance only; no new gameplay rules.
+
+
+
+                        Blender modeling workflow • mesh construction and fit
+
+         01 Dust geometry            Make reusable low count billboard/soft dust geometry reference and
+                                     nonexported .80×.60×.25 envelope. Set origin to exact foot contact socket.
+
+         02 Airborne leaves          Reuse tapered individual dry leaf meshes, length .06–.10 m; pivot near centre
+                                     for flutter. Keep separate mesh, not a solid cluster.
+
+         03 Placement                Record A01 allowed scenic region outside player, animal and grip sweeps. Cap
+                                     active leaves≤6 per module; no collider or interaction.
+
+         04 Later look stage         D01 .35–.60 s, A01 drift .40–.80 m/s life 2–4 s are source cosmetic targets, not
+                                     modeled motion. L01 sun stays world-space +X/+Y.
+
+
+
+
+       Modeling contract                                            Verification performed
+       Dust #B18A61, ambient #A8C6A7. Warm                          Blender dust envelope and eight simple
+       daylight L01; no mesh light shafts that obscure              geometry references, min/max leaf blade
+       tracks. Confirm visual clarity, shader design,               lengths .06/.10, six linked leaf instances with
+       timing and performance later.                                no physics checked.
+
+
+       Do not change lighting or emit effects by module yaw.        Geometry fixtures only; no emitter, shader or lighting
+                                                                    setup.
+
+
+                   JR-MDL-119 • JR-FX-ENV-L01/D01/A01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                   119 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 119
+    heading: Environmental effects geometry
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 67ebd50dfe94bbdbc147abaf848d3bb33825f8565868321c9db50de347ccabea
+    mediaSha256: 604098a3ce864687977e42a5ff674c7c8940701a29d675a2ac5c5c320caa7402
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-119
+    printedReference: 'SOURCE: PDF 1, P. 71'
+    relatedSourcePanels:
+    - asset-p071

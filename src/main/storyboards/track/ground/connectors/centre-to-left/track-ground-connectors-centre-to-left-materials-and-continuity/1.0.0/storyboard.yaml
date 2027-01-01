@@ -1,0 +1,125 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-ground-connectors-centre-to-left-materials-and-continuity
+  title: Ground Connector Centre To Left — Centre-to-left connector
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track.ground.connectors
+    id: centre-to-left
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials-and-continuity
+  description: Jungle Rascal design reference for Ground Connector Centre To Left — Centre-to-left connector.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Ground Connector Centre To Left — Centre-to-left connector.
+  tags:
+  - jungle-rascal
+  - materials-and-continuity
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p102
+  title: Centre-to-left connector
+  parent: null
+  description: Materials and Texturing · page 102
+panels:
+- id: material-p102
+  group: source-material-p102
+  image: media/material-p102.avif
+  caption: Centre-to-left connector
+  notes:
+    action: Materials and Texturing · page 102
+    caption: |2
+                              3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      TRACK MATERIAL ASSEMBLY | JR-TEX-102                                         SOURCE: PDF 1, P. 11; PDF 2, P. 12
+
+
+                                       Centre-to-left connector
+
+      Texture the real C to L connector opening, using the same natural packed-earth surface as both
+      main paths. No coloured direction arrows in the game.
+
+
+               Source appearance reference                                 Construction schematic
+
+                                                                                           Soil mask
+
+                                                                                           Plant zones
+
+
+
+
+                                                                                       Plan / +Y up
+                                                                                       Diagram only
+               Inherited illustration / model schematic
+                                                                             Diagram • proposed workflow
+
+
+
+                                                    Technical settings
+        Connector                   C→L; branch Y5 m, merge Y25 m
+
+        X(t), t=(Y−5)/20            +0.40 − 5.90(3t²−2t³)
+
+        Clear opening               2.40 m wide; 2.20 m headroom
+
+        Soil                        Same JR-MAT-SOIL-01; union mask
+
+        Interface                   G→G; original ground sockets unchanged
+
+
+
+                                           Blender construction workflow
+
+        01 Union mask                   Derive the connector mask along its exact smoothstep curve from C to L.
+                                        Union with main path masks; preserve 2.40 m physical opening.
+
+
+        02 Fork and merge               Blend edges into moss only beyond union of clear corridors. At Y5/Y25,
+                                        use matching soil weight and metric tile; no doubled top faces.
+
+
+        03 Readability                  Maintain visible fork/merge and no root or foliage inside sweep. The
+                                        amber mark in source is documentation only; do not paint turn cues.
+
+
+
+       Source requirement                                        Acceptance
+       p.11 exact directed link; max heading                     Inspect fork, midpoint and merge at running
+       deflection ~23.9°. Geometry/route graph                   view; no mask pinch, painted shortcut,
+       unchanged.                                                backwards branch or seam discontinuity.
+
+
+
+               JR-TEX-102 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                              102 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 102
+    heading: Centre-to-left connector
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: a8c8aeeb7d47326513e4d567509b1d3308a3b01514d74fd155098fce73a2d908
+    mediaSha256: 43547dae945b1c131e98e9f0bd22270d1d3079885618e057368516a40599d83d
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-102
+    printedReference: 'SOURCE: PDF 1, P. 11; PDF 2, P. 12'
+    relatedSourcePanels:
+    - asset-p011
+    - model-p012

@@ -1,0 +1,308 @@
+---
+schemaVersion: 3
+metadata:
+  id: collectibles-host-plants-geometry
+  title: Host Plants — Geometry
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.collectibles
+    id: host-plants
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: geometry
+  description: Jungle Rascal design reference for Host Plants — Geometry.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Host Plants — Geometry.
+  tags:
+  - jungle-rascal
+  - geometry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p057
+  title: Fruit-bearing trees and plants
+  parent: null
+  description: Asset Design and Specification · page 57
+- id: source-model-p084
+  title: Ground fruit host plant
+  parent: null
+  description: 3D-Modeling · page 84
+- id: source-model-p085
+  title: Canopy fruit branch host
+  parent: null
+  description: 3D-Modeling · page 85
+panels:
+- id: asset-p057
+  group: source-asset-p057
+  image: media/asset-p057.avif
+  caption: Fruit-bearing trees and plants
+  notes:
+    action: Asset Design and Specification · page 57
+    caption: |2
+                                       3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                       JUNGLE RASCAL
+      COLLECTIBLES | JR-COL-HST                                                PROPOSED PLANT HOST STANDARD
+
+
+                                Fruit-bearing trees and plants
+
+      Fruit remains attached to living plants until collection (Game Concept p. 11). Build a ground
+      shrub/small tree host and a canopy branch host, each accepting either fruit variant from p. 56.
+
+
+                  Two interchangeable fruit varieties on ground and canopy hosts
+
+
+
+
+             G01 • RED                  G01 • GOLD               C01 • RED                    C01 • GOLD
+
+
+
+                    Metric host envelope • metres; offset relative to path or grip
+
+                    Feature                    Target                 Feature                      Target
+
+              G01 plant H / stem Ø            1.40 / 0.08       G01 root radius max                 0.50
+
+            G01 rigid foliage Ø max              1.00           Root / fruit X offsets           1.85 / 0.75
+
+           G01 horizontal shoot span             1.10              Fruit centre H                   1.10
+
+              G01 R01 / Y01 tip H             1.19 / 1.20       Ground shoot Ø max                 0.025
+
+             C01 rigid branch L / Ø           0.80 / 0.16        Anchor offset X / Z            1.15 / +0.35
+
+              C01 fruit offset X / Z         0.70 / −0.55     R01 / Y01 tip Z rel. grip         −0.46 / −0.45
+
+              C01 hanging shoot L             0.95–1.10          C01 shoot Ø max                   0.025
+
+
+
+
+       Ground plant G01 (p. 19)                             Canopy branch C01 (p. 24)
+       Place root 1.85 m from path centre, hold solid       Place supporting branch at the assigned side
+       root/stem outside 2.40 m corridor. Aim soft          anchor, tie to actual tree or vine. Soft peduncle
+       1.10 m lateral shoot toward fruit centre at 0.75     spans 0.45 m horizontally and 0.80–0.81 m
+       m offset. Join stalk-tip socket using p. 56 fruit    down to the stem tip (nominal straight stem).
+       dimensions; leave fruit clearly visible.             Solve attachment exactly. Remove individual
+                                                            fruit on pickup, keep host.
+
+       Root clearance: 1.85 − 0.50 − 1.20 = 0.15 m.         One fruit instance per unique validated anchor.
+
+
+
+                   JR-COL-HST-G01 / JR-COL-HST-C01 • Attach JR-COL-FRT-R01 or Y01
+
+
+       Aurora Dreamiverse • Blender production reference                                                   57 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 57
+    heading: Fruit-bearing trees and plants
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: ef7facdfc126a3a8c080bde5979a3b31f711eb8008eacc4be4af4350ef963a5a
+    mediaSha256: 234d6c2c8d8278be38b569ec2090ce1db80d17c4eccef3c7d75ca2bda8c7ab99
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-COL-HST
+    printedReference: PROPOSED PLANT HOST STANDARD
+- id: model-p084
+  group: source-model-p084
+  image: media/model-p084.avif
+  caption: Ground fruit host plant
+  notes:
+    action: 3D-Modeling · page 84
+    caption: |2
+                                          3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                           JUNGLE RASCAL
+      FRUIT AND HERB MODELING | JR-MDL-084                                                                     SOURCE: PDF 1, P. 57
+
+
+                                            Ground fruit host plant
+
+      Construct the rooted ground fruit plant outside the true 2.40 m trail. A soft lateral shoot connects
+      either regular fruit directly to its actual stem tip.
+
+
+                                           Ground host • root and fruit offsets
+                                                                                Metric construction targets
+
+                                                                                 Feature                            Source target
+
+                                                                                 Plant H / stem Ø                      1.40 / .08 m
+
+                                                                                 Root radius max                             .50 m
+
+                                                                                 Rigid foliage Ø                       1.00 m max
+
+                                                                                 Root / fruit X                        1.85 / .75 m
+        Fruit H1.10
+                                                                                 Shoot span / Ø                      1.10 / ≤.025 m
+
+                                                                Root X1.85       Fruit centre H                             1.10 m
+        Fruit X.75
+                                                                                 R01 / Y01 tip H                      1.19 / 1.20 m
+                       One fruit per validated anchor
+                      Firm stem/root outside usable corridor.
+
+
+
+                           Blender modeling workflow • mesh construction and fit
+
+         01 Build root                    Model rooted stem and living foliage within H1.40/Ø1.00; base pivot on grade.
+                                          Root disk radius≤.50 leaves .15 m to trail boundary.
+
+         02 Soft shoot                    Extend an editable tapered shoot toward route over 1.10 m horizontal span;
+                                          diameter≤.025. End precisely at assigned fruit stem-tip socket.
+
+         03 Interchange                   Create variant-specific tip Empty H1.19/R01 and 1.20/Y01; keep body centre at
+                                          H1.10. Link one fruit per unique anchor, not both.
+
+         04 Fit corridor                  Mirror to assigned side without changing offsets. Keep rigid parts out of corridor
+                                          and pursuit sweeps; soft host/fruit nonblocking.
+
+
+
+
+       Modeling contract                                                     Verification performed
+       Source p.19 ground F01–04 are placement IDs.                          Blender host gauges: root X1.85/r.50, body
+       Actual fruit remains attached to living shoot.                        X.75/Z1.10, shoot span1.10, root clearance .15
+       On pickup remove selected instance only, no                           and stem-tip positions 1.19/1.20 verified.
+       host removal or remaining floating fruit.
+
+
+       No change to the trail shell.                                         Static fixture; final plant bending and sweeps pending.
+
+
+
+                           JR-MDL-084 • JR-COL-HST-G01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                            084 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 84
+    heading: Ground fruit host plant
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 7ede947d2439fe1b47f19c33f44a4f83a8c6e4f1bc21568670e957739927d05a
+    mediaSha256: 63aa877290a05fbb4528db9439dcc77e4597f42bda8aa1d781d28ef808e929cd
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-084
+    printedReference: 'SOURCE: PDF 1, P. 57'
+    relatedSourcePanels:
+    - asset-p057
+- id: model-p085
+  group: source-model-p085
+  image: media/model-p085.avif
+  caption: Canopy fruit branch host
+  notes:
+    action: 3D-Modeling · page 85
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                         JUNGLE RASCAL
+      FRUIT AND HERB MODELING | JR-MDL-085                                                                   SOURCE: PDF 1, P. 57
+
+
+                                        Canopy fruit branch host
+
+      Build the branch and hanging soft shoot that attach fruit to the occupied canopy route. All
+      elevations are relative to the local vine grip datum, not world grade.
+
+
+                                            Canopy host • anchor to stem tip
+                                                                               Metric construction targets
+
+                                                                                Feature                           Source target
+
+                                                                                Rigid branch L / Ø                    .80 / .16 m
+
+                                                                                Anchor X / Z                       1.15 / +.35 m
+
+                                                                                Fruit X / Z                         .70 / −.55 m
+
+                                                                                Tip R01 / Y01 Z                    −.46 / −.45 m
+                                                              Anchor +.35
+        Grip Z0
+                                                                                Hanging shoot L                       .95–1.10 m
+
+                                                                                Shoot Ø max                               .025 m
+        Fruit X.70 / Z−.55
+                                                                                Horizontal span                            .45 m
+                   Attach branch to the living parent
+                    Keep actual fruit joined to soft shoot.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+         01 Branch base                 Model tapered wood branch L.80/Ø.16; assign parent attachment at side X1.15
+                                        and grip-relative Z+.35. Fit to existing tree or vine.
+
+         02 Hanging shoot               Curve soft shoot L.95–1.10 m and Ø≤.025 across .45 m horizontal and .80–.81 m
+                                        vertical drop; no rigid obstruction.
+
+         03 Fruit sockets               Set R01 tip Z−.46 or Y01 −.45. Align the fruit body centre to X.70/Z−.55; one
+                                        instance per validated anchor, not duplicates.
+
+         04 Route fit                   Evaluate branch geometry outside player grip, body and animal sweeps.
+                                        Maintain grip path; on pickup remove just fruit and keep living host.
+
+
+
+
+       Modeling contract                                                    Verification performed
+       Source p.24 placement F01–04. Branch must                            Blender endpoint fixtures: anchor and both
+       attach to actual tree or vine, never float.                          tips, horizontal span .45 and vertical drop
+       Maintain compatible ground and canopy pickup                         .81/.80; chord .927/.918 m fits a curved
+       behaviour.                                                           .95–1.10 shoot.
+
+
+       No added swing/obstacle mechanism.                                   Endpoint fixture; final host sweep pending.
+
+
+
+                         JR-MDL-085 • JR-COL-HST-C01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                         085 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 85
+    heading: Canopy fruit branch host
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: c26dc8b92785160c42834d2c056ddc5be532d3bf48e6790e827163ea5ca834ad
+    mediaSha256: aee4dd6496f27dfe2a0908847bc2d2cb20489e791d5a1bf9d178c478de667d6d
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-085
+    printedReference: 'SOURCE: PDF 1, P. 57'
+    relatedSourcePanels:
+    - asset-p057

@@ -1,0 +1,307 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-rabbit-geometry
+  title: Rabbit — Geometry
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: rabbit
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: geometry
+  description: Jungle Rascal design reference for Rabbit — Geometry.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Rabbit — Geometry.
+  tags:
+  - jungle-rascal
+  - geometry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p043
+  title: Rabbit design
+  parent: null
+  description: Asset Design and Specification · page 43
+- id: source-model-p044
+  title: Rabbit seated body and limb blockout
+  parent: null
+  description: 3D-Modeling · page 44
+- id: source-model-p045
+  title: Rabbit head, ears, eyes and fluffy tail
+  parent: null
+  description: 3D-Modeling · page 45
+panels:
+- id: asset-p043
+  group: source-asset-p043
+  image: media/asset-p043.avif
+  caption: Rabbit design
+  notes:
+    action: Asset Design and Specification · page 43
+    caption: |2
+                                       3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                       JUNGLE RASCAL
+      ANIMALS | JR-ANI-RAB-01                                                          PROPOSED ANIMAL STANDARD
+
+
+                                               Rabbit design
+
+      Rabbit Rescue encounter character (Game Concept p. 3). Match the original small ivory-white rabbit
+      with upright pink ears, round cheeks, dark eyes and fluffy tail. It is not a moving route hazard.
+
+
+                         Neutral seated turnaround and compact tucked pose
+
+
+
+
+               FRONT                   RIGHT PROFILE                 REAR                     TUCKED POSE
+
+
+
+                              Proposed metric blockout • metres, +Y forward
+
+                    Feature                    Target                   Feature                      Target
+
+            Seated height incl. ears             0.30                Seated L × W                  0.20 × 0.13
+
+             Crown without ears Z                0.21               Head L × W × H             0.096 × 0.09 × 0.09
+
+             Ear length / max width          0.10 / 0.035            Tail diameter                    0.045
+
+                Forepaw L × W               0.048 × 0.027           Hindpaw L × W                 0.075 × 0.035
+
+              Eye visible diameter              0.017                 Nose width                      0.014
+
+                Chest W / hip W               0.09 / 0.12          Tucked L × W × H             0.22 × 0.14 × 0.28
+
+                  Floor origin            Between hind paws        Carry pose origin           Pelvis support point
+
+
+
+
+       Anatomy and appearance                                 Encounter asset contract
+       Soft short fur, two tall independently mobile          Articulate spine, head, ears, eyes and limbs for
+       ears, rounded muzzle, whiskers, small                  ground idle, hop and tucked rescue pose. In
+       forepaws, stronger folded hind limbs and               the opening, cradle against the hero’s left
+       spherical fluffy tail. Use separate eyes, nose,        forearm/chest as in concept art; support pelvis
+       inner-ear and fur material zones.                      and torso without mesh intersections.
+
+
+
+       Fur #EADDC7; ear/nose #D6A094; iris #513525.           Page 67 defines assembly; ongoing carry is undecided.
+
+
+
+         JR-ANI-RAB-01 • 0.30 m seated including ears • Encounter character, not a hazard
+
+
+       Aurora Dreamiverse • Blender production reference                                                      43 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 43
+    heading: Rabbit design
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 8c3753486e3e8c8c81471a6befbfcc43a6f82cbf5f62ffbbe1ab475fa30c8848
+    mediaSha256: 3fc53d7de7ee1908a1f7392f15b4158ed5df84762652150cd40d231da10d1d72
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANI-RAB-01
+    printedReference: PROPOSED ANIMAL STANDARD
+- id: model-p044
+  group: source-model-p044
+  image: media/model-p044.avif
+  caption: Rabbit seated body and limb blockout
+  notes:
+    action: 3D-Modeling · page 44
+    caption: |2
+                                      3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                       JUNGLE RASCAL
+      ANIMAL MODELING | JR-MDL-044                                                                 SOURCE: PDF 1, P. 43
+
+
+                       Rabbit seated body and limb blockout
+
+      Build the ivory-white Rabbit Rescue character as a small seated body with folded hind limbs and
+      upright ears. Retain the compact tucked rescue shape, not a moving route hazard.
+
+
+                     Original rabbit turnaround • seated and tucked rescue pose
+                                                                     Metric construction targets
+
+                                                                      Feature                           Source target
+
+                                                                      Seated H incl. ears                       0.30 m
+
+                                                                      Seated L × W                       0.20 × 0.13 m
+
+                                                                      Crown no ears Z                           0.21 m
+
+                                                                      Chest / hip W                       0.09 / 0.12 m
+
+                                                                      Forepaw L × W                    0.048 × 0.027 m
+
+                                                                      Hindpaw L × W                    0.075 × 0.035 m
+
+                                                                      Tucked L/W/H                     0.22/0.14/0.28 m
+                   Front / side / rear / tucked pose
+                  Neutral floor origin between hind paws.
+
+
+
+                        Blender modeling workflow • mesh construction and fit
+
+         01 Seated cage               Model rounded chest W0.09 and hips W0.12 m. Keep seated L0.20/W0.13 m,
+                                      skull crown Z0.21, full ear top Z0.30. Set floor origin between hind paws.
+
+         02 Forelimbs                 Model slender forearms from shoulders to the 0.048×0.027 m paws; use rings at
+                                      elbow and wrist for hop and folded rescue posture.
+
+         03 Hind limbs                Sculpt heavier folded haunches and 0.075×0.035 m hindpaws. Preserve squat
+                                      silhouette; sole pads at Z0 and enough loops to unfold for hop.
+
+         04 Tucked guide              Create separate pose-gauge collection L0.22/W0.14/H0.28. Use pelvis support
+                                      point for carry; ensure torso and hips can be supported by left forearm.
+
+
+
+
+       Modeling contract                                          Verification performed
+       Encounter character only. Opening cradled at               Blender seated gauge L0.20/W0.13/H0.30,
+       hero left forearm/chest, pelvis and torso                  chest/hip W0.09/0.12, crown Z0.21 and
+       supported without intersections. Preserve                  fore/hind paw L/W confirmed. Tucked gauge
+       source p. 67 assembly; continued carrying                  0.22×0.14×0.28 m.
+       after opening remains undecided.
+
+       Do not invent a persistent carry mechanic.                 Pose gauges only; actual hero fit not yet tested.
+
+
+
+                                  JR-MDL-044 • JR-ANI-RAB-01 • Body geometry
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                044 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 44
+    heading: Rabbit seated body and limb blockout
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 82e35dcf96d0273f115bb0c2505cf6609607f2e73eda65c1d6b655597badf170
+    mediaSha256: b4951de946073c2319d47483988c020a02b7ab8c5c15278f171a126587b26204
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-044
+    printedReference: 'SOURCE: PDF 1, P. 43'
+    relatedSourcePanels:
+    - asset-p043
+- id: model-p045
+  group: source-model-p045
+  image: media/model-p045.avif
+  caption: Rabbit head, ears, eyes and fluffy tail
+  notes:
+    action: 3D-Modeling · page 45
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                        JUNGLE RASCAL
+      ANIMAL MODELING | JR-MDL-045                                                                    SOURCE: PDF 1, P. 43
+
+
+                          Rabbit head, ears, eyes and fluffy tail
+
+      Match the original rounded cheeks, ivory fur, tall pink ears, large dark eyes and small fluffy tail.
+      Keep the ear roots and face ready for independent deformation.
+
+
+                            Original rabbit facial and ear detail • front and rear
+                                                                       Metric construction targets
+
+                                                                        Feature                            Source target
+
+                                                                        Head L × W × H                  .096 × .09 × .09 m
+
+                                                                        Ear L / max W                       0.10 / 0.035 m
+
+                                                                        Visible eye Ø                             0.017 m
+
+                                                                        Nose W                                    0.014 m
+
+                                                                        Tail Ø                                    0.045 m
+
+                                                                        Crown / ear tip Z                    0.21 / 0.30 m
+           Face / ear           Ear profile               Tail
+                        Face, ear and tail reference
+              Two independently mobile ears; round fluffy tail.
+
+
+
+                          Blender modeling workflow • mesh construction and fit
+
+         01 Face cage                  Sculpt rounded head L0.096/W0.09/H0.09 m. Shape cheek pads and rounded
+                                       muzzle. Retopologize around mouth and nose W0.014 m; add sparse whiskers.
+
+         02 Eyes                       Seat two eye globes in orbital rims; visible eye diameter 0.017 m. Keep limbal
+                                       and lid loops, tear corner and bilateral gaze geometry distinct.
+
+         03 Ear cage                   Model two tapered ear meshes L0.10/W0.035 m, with inner concave surface,
+                                       thickened rim and flexion loops. Set top Z0.30 m in seated pose.
+
+         04 Tail and fur               Build Ø0.045 m rounded tail cage; silhouette clumps only where needed. Keep
+                                       ears, face and body coherent; check ear fold inside tucked pose gauge.
+
+
+
+
+       Modeling contract                                            Verification performed
+       Fur #EADDC7, ears/nose #D6A094, iris                         Blender head envelope, two ear L/W gauges,
+       #513525. Keep separate inner-ear, nose, eye                  visible eye diameter and nose width verified;
+       and fur material zones. Ear arc length may                   spherical tail mesh Ø0.045 m. Crown/ear-tip
+       exceed vertical projection; preserve both                    markers Z0.21/0.30.
+       source targets.
+
+       Fur texture and whisker material follow PDF 3.               Static samples; actual folds and blink fit untested.
+
+
+
+                                  JR-MDL-045 • JR-ANI-RAB-01 • Detail geometry
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                   045 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 45
+    heading: Rabbit head, ears, eyes and fluffy tail
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 606174b76d82282cde565679f3f2700652deb9527f9ca882f83c1ece94998d3b
+    mediaSha256: 29f9b9b912e723377c8a309e72006258f3010f329550ea7355954a91246f7cd2
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-045
+    printedReference: 'SOURCE: PDF 1, P. 43'
+    relatedSourcePanels:
+    - asset-p043

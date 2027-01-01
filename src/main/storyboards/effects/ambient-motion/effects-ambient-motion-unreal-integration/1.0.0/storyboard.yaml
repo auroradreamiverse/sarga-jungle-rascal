@@ -1,0 +1,232 @@
+---
+schemaVersion: 3
+metadata:
+  id: effects-ambient-motion-unreal-integration
+  title: Ambient Motion — Unreal Integration
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.effects
+    id: ambient-motion
+    version: 1.0.0
+  type: sarga.storyboard.visual-effects-design
+  aspect: unreal-integration
+  description: Jungle Rascal design reference for Ambient Motion — Unreal Integration.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Ambient Motion — Unreal Integration.
+  tags:
+  - jungle-rascal
+  - unreal-integration
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-integration-p110
+  title: Foot-contact dust D01
+  parent: null
+  description: Game Asset Export and Integration · page 110
+- id: source-integration-p111
+  title: Airborne drifting leaves A01
+  parent: null
+  description: Game Asset Export and Integration · page 111
+panels:
+- id: integration-p110
+  group: source-integration-p110
+  image: media/integration-p110.avif
+  caption: Foot-contact dust D01
+  notes:
+    action: Game Asset Export and Integration · page 110
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      LIGHTING AND EFFECTS | JR-INT-110                                                            P1 71; P3 128; P4 102; P5 132; P6 106
+
+
+
+                                                  Foot-contact dust D01
+
+      Integrate the established cosmetic effect as a reusable Unreal Niagara system or equivalent
+      validated presentation component. Its origin and trigger come from authoritative events, not
+      collision or new gameplay logic.
+
+                    Existing design reference                                                  Integration flow
+
+                                                                                  SOURCE
+                                                                                  JR-FX-ENV-D01
+
+
+                                                                                  NIAGARA
+                                                                                  Parameterised visual system
+
+
+                                                                                  EVENT
+                                                                                  Confirmed origin + lifetime
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock                         80×60×25 cm envelope; 6–10 particles; life .35–.60 s; #B18A61.
+
+
+         Trigger / origin                    Actual grounded foot socket after confirmed contact; no airborne dust.
+
+
+         UE asset                            NS_JR_FX_ENV_D01; shared 256² soft atlas trial, ≤20 triangles/burst; world
+                                             position from actual foot.
+
+         Reset / budget                      No physics collision or query. Use source lifetime and pooled instances; clear
+                                             old event ID, origin, age and material state.
+
+
+
+                                                    Build and integration workflow
+
+        01 Build                                             02 Bind                              03 Replay
+        Set source colour, count/size and                    Use actual event and converted       Check repeated events, seams,
+        duration as Niagara parameters.                      local/world origin; no gameplay      reset, alpha coverage and count.
+                                                             authority.
+
+
+
+
+        Acceptance gate                                                        Design boundary
+        One low burst per eligible actual contact; no                          Proposed implementation; actual asset export,
+        floating or duplicate dust.                                            import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-110 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • Niagara overview (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                                  110 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 110
+    heading: Foot-contact dust D01
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: b96967b3ea5115757d797e63d94b2e76afbed046283c71146fdedcdf7de1bfaa
+    mediaSha256: 168a298f6d072f2d94dd20811ddb94c291e876a31fc389603fe97a38a1c7651d
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-110
+    printedReference: P1 71; P3 128; P4 102; P5 132; P6 106
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/overview-of-niagara-effects-for-unreal-engine
+    relatedSourcePanels:
+    - animation-p132
+    - asset-p071
+    - material-p128
+    - optimization-p106
+    - rig-p102
+- id: integration-p111
+  group: source-integration-p111
+  image: media/integration-p111.avif
+  caption: Airborne drifting leaves A01
+  notes:
+    action: Game Asset Export and Integration · page 111
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      LIGHTING AND EFFECTS | JR-INT-111                                                                   P1 71; P3 129; P5 128; P6 107
+
+
+
+                                          Airborne drifting leaves A01
+
+      Integrate the established cosmetic effect as a reusable Unreal Niagara system or equivalent
+      validated presentation component. Its origin and trigger come from authoritative events, not
+      collision or new gameplay logic.
+
+                    Existing design reference                                                  Integration flow
+
+                                                                                  SOURCE
+                                                                                  JR-FX-ENV-A01
+
+
+                                                                                  NIAGARA
+                                                                                  Parameterised visual system
+
+
+                                                                                  EVENT
+                                                                                  Confirmed origin + lifetime
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock                         Leaf length6–10 cm, drift40–80 cm/s, life2–4s; ≤6 active leaves/module.
+
+
+         Trigger / origin                    Ambient visual stream outside usable sweeps; same world presentation
+                                             across seam.
+
+         UE asset                            NS_JR_FX_ENV_A01 or mesh instance presentation; shared C04 leaf texture,
+                                             ≤12 triangles/leaf; no collision.
+
+         Reset / budget                      No physics collision or query. Use source lifetime and pooled instances; clear
+                                             old event ID, origin, age and material state.
+
+
+
+                                                    Build and integration workflow
+
+        01 Build                                             02 Bind                              03 Replay
+        Set source colour, count/size and                    Use actual event and converted       Check repeated events, seams,
+        duration as Niagara parameters.                      local/world origin; no gameplay      reset, alpha coverage and count.
+                                                             authority.
+
+
+
+
+        Acceptance gate                                                        Design boundary
+        No new blocker or visible reset; ≤6 active/module.                     Proposed implementation; actual asset export,
+                                                                               import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-111 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • Niagara overview (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                                 111 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 111
+    heading: Airborne drifting leaves A01
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: d3c3fab89245f293dd01e02c9aa72c8e9efd5181f6709e952eafe6eb84e224a0
+    mediaSha256: e18a476fd4deeca5b422c36a9e87e66a0251db16b7d3cd5aa6a95ef39f6200e2
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-111
+    printedReference: P1 71; P3 129; P5 128; P6 107
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/overview-of-niagara-effects-for-unreal-engine
+    relatedSourcePanels:
+    - animation-p128
+    - asset-p071
+    - material-p129
+    - optimization-p107

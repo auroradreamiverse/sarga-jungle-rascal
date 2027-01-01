@@ -1,0 +1,431 @@
+---
+schemaVersion: 3
+metadata:
+  id: effects-pickups-and-jump-optimization
+  title: Pickups And Jump — Optimization
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.effects
+    id: pickups-and-jump
+    version: 1.0.0
+  type: sarga.storyboard.visual-effects-design
+  aspect: optimization
+  description: Jungle Rascal design reference for Pickups And Jump — Optimization.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Pickups And Jump — Optimization.
+  tags:
+  - jungle-rascal
+  - optimization
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p108
+  title: Fruit pickup burst F01
+  parent: null
+  description: Game Asset Optimization · page 108
+- id: source-optimization-p109
+  title: Leapleaf pickup pulse H01
+  parent: null
+  description: Game Asset Optimization · page 109
+- id: source-optimization-p110
+  title: Enhanced jump accent J01
+  parent: null
+  description: Game Asset Optimization · page 110
+- id: source-optimization-p111
+  title: Particle pooling, transparency and overdraw
+  parent: null
+  description: Game Asset Optimization · page 111
+panels:
+- id: optimization-p108
+  group: source-optimization-p108
+  image: media/optimization-p108.avif
+  caption: Fruit pickup burst F01
+  notes:
+    action: Game Asset Optimization · page 108
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      EFFECTS AND LIGHTING | JR-OPT-108                                                          P1 72; P3 130; P4 104; P5 129
+
+
+
+                                          Fruit pickup burst F01
+
+      Optimize the brief source visual effect without introducing a query, collision, gameplay event or
+      additional permanent marker. Keep timing and origin separate from presentation frame rate.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                      EVENT
+                                                                      Confirmed source event
+
+
+                                                                      RENDER
+                                                                      Shared lightweight instance
+
+
+                                                                      RECYCLE
+                                                                      Expire, clear and return
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source dimensions             Radius .30 m, six dots Ø.020, tint #F5CE6B.
+
+
+        Trigger / origin              Once at former fruit centre after confirmed R01/Y01 pickup; not before event.
+
+
+        Render budget                 ≤12 render triangles (6 quads) per burst; shared 128–256² sprite trial.
+
+
+        Lifetime / scope              Life .25 s; no permanent icon, collider or extra query; shared effect for both
+                                      fruits.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Author                                02 Profile                          03 Stress
+        Use exact effect ID, shared              Measure visible vertices, alpha     Replay repeated and
+        atlas/mesh and source colour; no         coverage, lifetime and event/pool   simultaneous effects across
+        physics shape.                           counts.                             seams and frame rates.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       Exactly one fade per valid pickup; no repeated              Proposed production budgets; actual meshes,
+       effect after pool reuse.                                    device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-108 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                  108 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 108
+    heading: Fruit pickup burst F01
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: ae32232c52c9c4b80a44baae8ed1deba777cc444766fced7fd897453d9661ceb
+    mediaSha256: 918e526bcbdf0dc2fd017e52708859bd25e58e171e0052592bd163fd6606e549
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-108
+    printedReference: P1 72; P3 130; P4 104; P5 129
+    relatedSourcePanels:
+    - animation-p129
+    - asset-p072
+    - material-p130
+    - rig-p104
+- id: optimization-p109
+  group: source-optimization-p109
+  image: media/optimization-p109.avif
+  caption: Leapleaf pickup pulse H01
+  notes:
+    action: Game Asset Optimization · page 109
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      EFFECTS AND LIGHTING | JR-OPT-109                                                          P1 72; P3 131; P4 104; P5 130
+
+
+
+                                     Leapleaf pickup pulse H01
+
+      Optimize the brief source visual effect without introducing a query, collision, gameplay event or
+      additional permanent marker. Keep timing and origin separate from presentation frame rate.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                      EVENT
+                                                                      Confirmed source event
+
+
+                                                                      RENDER
+                                                                      Shared lightweight instance
+
+
+                                                                      RECYCLE
+                                                                      Expire, clear and return
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source dimensions             Radius .45 m, tint #D6E34B.
+
+
+        Trigger / origin              At collected H01 plant base, once after confirmed pickup.
+
+
+        Render budget                 Trial 32 triangles in ring/quad mesh plus shared 256² atlas; avoid stacked
+                                      translucency.
+
+        Lifetime / scope              Life .40 s cosmetic only; H02–H05 disabled; no effect duration inferred.
+
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Author                                02 Profile                          03 Stress
+        Use exact effect ID, shared              Measure visible vertices, alpha     Replay repeated and
+        atlas/mesh and source colour; no         coverage, lifetime and event/pool   simultaneous effects across
+        physics shape.                           counts.                             seams and frame rates.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       Pulse origin and colour preserved; no permanent             Proposed production budgets; actual meshes,
+       glow or altered ability logic.                              device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-109 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                  109 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 109
+    heading: Leapleaf pickup pulse H01
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 910f109efddb1175a6b3ff2188c21a5f2ecf14d2ec99f71b0d0281f35a99d033
+    mediaSha256: 348c5a401224bd78e5e212858bf7b739ddf4f5827f80878e9136cda545e9141d
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-109
+    printedReference: P1 72; P3 131; P4 104; P5 130
+    relatedSourcePanels:
+    - animation-p130
+    - asset-p072
+    - material-p131
+    - rig-p104
+- id: optimization-p110
+  group: source-optimization-p110
+  image: media/optimization-p110.avif
+  caption: Enhanced jump accent J01
+  notes:
+    action: Game Asset Optimization · page 110
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      EFFECTS AND LIGHTING | JR-OPT-110                                                          P1 72; P3 132; P4 103; P5 131
+
+
+
+                                     Enhanced jump accent J01
+
+      Optimize the brief source visual effect without introducing a query, collision, gameplay event or
+      additional permanent marker. Keep timing and origin separate from presentation frame rate.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                      EVENT
+                                                                      Confirmed source event
+
+
+                                                                      RENDER
+                                                                      Shared lightweight instance
+
+
+                                                                      RECYCLE
+                                                                      Expire, clear and return
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source dimensions             Arc length max .50 m, tint #D6E34B.
+
+
+        Trigger / origin              Actual enhanced launch at foot sockets; no ordinary jump accent.
+
+
+        Render budget                 Trial ≤32 triangles/arc; share pulse texture; maintain actual foot origin, no
+                                      physical arc collider.
+
+        Lifetime / scope              Life .30 s cosmetic only; boost amount and duration not inferred.
+
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Author                                02 Profile                          03 Stress
+        Use exact effect ID, shared              Measure visible vertices, alpha     Replay repeated and
+        atlas/mesh and source colour; no         coverage, lifetime and event/pool   simultaneous effects across
+        physics shape.                           counts.                             seams and frame rates.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       Exactly one accent at confirmed enhanced launch;            Proposed production budgets; actual meshes,
+       no ordinary jump trigger.                                   device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-110 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                  110 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 110
+    heading: Enhanced jump accent J01
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: cdf56453435649e4121b066652088fc767bc7eee02922e275b8c27cf829e60fd
+    mediaSha256: d9d02ceef10802aa8c58d5fa4be2c119e8665a1c004d7bc9c8e9f892e01aef90
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-110
+    printedReference: P1 72; P3 132; P4 103; P5 131
+    relatedSourcePanels:
+    - animation-p131
+    - asset-p072
+    - material-p132
+    - rig-p103
+- id: optimization-p111
+  group: source-optimization-p111
+  image: media/optimization-p111.avif
+  caption: Particle pooling, transparency and overdraw
+  notes:
+    action: Game Asset Optimization · page 111
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      EFFECTS AND LIGHTING | JR-OPT-111                                                    P1 71–72; P3 127–132; P5 129–132
+
+
+
+                 Particle pooling, transparency and overdraw
+
+      Share lightweight render resources among existing ambient and triggered FX. Measure
+      transparency and active-particle overlap under maximum valid events, without modifying events
+      or gameplay state.
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                      POOL
+                                                                      Prewarm measured peak
+
+
+                                                                      BATCH
+                                                                      Shared atlas / sort correctly
+
+
+                                                                      EXPIRE
+                                                                      Reset all instance state
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Pool keys                     D01/A01/F01/H01/J01 separate source IDs and lifetime; shared
+                                      geometry/material only where equivalent.
+
+        Budget trial                  ≤2 ms p95 GPU for all FX combined within whole-scene target; cap A01 at
+                                      source ≤6/module; no unsupported event suppression.
+
+        Transparency                  Measure alpha coverage, overdraw and sorting; use tight cards/mesh and
+                                      conservative bounds; preserve colours.
+
+        Reset                         Age, emission ID, origin, parent, tint, visibility and callbacks reset; no physics
+                                      or query objects.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Count                                 02 Reuse                             03 Replay
+        Measure burst concurrence,               Prewarm peak+20% trial, release      Check confirmed event IDs and
+        active leaves and pixel coverage         expired effects, share verified      lifetime under seams, resets and
+        on actual camera sequence.               material batches.                    worst-case presentation.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       No false or missing feedback; stable active count           Proposed production budgets; actual meshes,
+       and GPU cost only after measured validation.                device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-111 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                111 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 111
+    heading: Particle pooling, transparency and overdraw
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 2161b929b0715dafb543097a2c90c1ebcb4501ccd41b9e4cfd173b29d1b826ca
+    mediaSha256: 03880f773cc5856693b4d16778fbb483f5026d47f7e941536fba12d80b74f16f
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-111
+    printedReference: P1 71–72; P3 127–132; P5 129–132
+    relatedSourcePanels:
+    - animation-p129
+    - animation-p130
+    - animation-p131
+    - animation-p132
+    - asset-p071
+    - asset-p072
+    - material-p127
+    - material-p128
+    - material-p129
+    - material-p130
+    - material-p131
+    - material-p132

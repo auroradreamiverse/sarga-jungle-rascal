@@ -1,0 +1,127 @@
+---
+schemaVersion: 3
+metadata:
+  id: game-pursuit-and-collisions-collision-animation
+  title: Pursuit And Collisions — Hero obstacle collision animation
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.game
+    id: pursuit-and-collisions
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: collision-animation
+  description: Jungle Rascal design reference for Pursuit And Collisions — Hero obstacle collision animation.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Pursuit And Collisions — Hero obstacle collision animation.
+  tags:
+  - jungle-rascal
+  - collision-animation
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p133
+  title: Hero obstacle collision animation
+  parent: null
+  description: Animation · page 133
+panels:
+- id: animation-p133
+  group: source-animation-p133
+  image: media/animation-p133.avif
+  caption: Hero obstacle collision animation
+  notes:
+    action: Animation · page 133
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      INTEGRATION & VALIDATION | JR-ANM-133                                                Concept 18; Arch 11–14; Rig 91
+
+
+                             Hero obstacle collision animation
+
+      Show the terminal response when actual obstacle collision is confirmed, then present the same
+      selected animal’s playful capture. Do not invent injury, lives or immunity.
+
+                 Existing design reference                                   Timing & control intent
+
+                                                                   Terminal collision once; presentation
+                                                                   matches confirmed cause.
+
+
+
+
+                                                                   Author separate nonviolent reactive pose
+                                                                   variants for run/jump/slide/roll; synchronize to
+                                                                   motor stop.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+               Before                          Contact                     React                         End
+
+
+
+
+               Motion                            Stop                     Settle                        Hold
+
+            Motor active                       Collision                 Nonviolent                    Terminal
+
+
+
+                                                     Animation contract
+
+        Authority                       Actual obstacle collision, not animation overlap alone
+
+
+        Pose                            Grounded stop/reaction; match incoming pose where possible
+
+
+        Collision                       No continued gameplay during terminal presentation
+
+
+        Result                          One terminal event → same selected pursuer capture → existing result
+
+
+
+
+       Acceptance gate                                           Design boundary
+       Obstacle collision cannot change outcome with             Proposed pose only; exact obstacle-collision
+       pose blend; capture by selected pursuer once;             presentation needs approval.
+       no second collision.
+
+
+
+       JR-ANM-133 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                 133 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 133
+    heading: Hero obstacle collision animation
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 99287e311f43ed371fe346869d0295f8a624a8c661a913162cafeeffaeef0961
+    mediaSha256: 166c92f38237ed1dab7735510e53c7594e5cd579952f67fe7fd691c4016e0892
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-133
+    printedReference: Concept 18; Arch 11–14; Rig 91
+    relatedSourcePanels:
+    - architecture-p011
+    - architecture-p012
+    - architecture-p013
+    - architecture-p014
+    - concept-p018
+    - rig-p091

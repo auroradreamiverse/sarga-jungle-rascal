@@ -1,0 +1,224 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-canopy-connectors-centre-to-right-geometry-and-seams
+  title: Canopy Connector Centre To Right — Geometry And Seams
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track.canopy.connectors
+    id: centre-to-right
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: geometry-and-seams
+  description: Jungle Rascal design reference for Canopy Connector Centre To Right — Geometry And Seams.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Canopy Connector Centre To Right — Geometry And Seams.
+  tags:
+  - jungle-rascal
+  - geometry-and-seams
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p023
+  title: Centre-to-right canopy connection
+  parent: null
+  description: Asset Design and Specification · page 23
+- id: source-model-p107
+  title: Centre–right canopy connections
+  parent: null
+  description: 3D-Modeling · page 107
+panels:
+- id: asset-p023
+  group: source-asset-p023
+  image: media/asset-p023.avif
+  caption: Centre-to-right canopy connection
+  notes:
+    action: Asset Design and Specification · page 23
+    caption: |2
+                                                3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                                JUNGLE RASCAL
+      TRACK | JR-TRK-CAN-CON-CR-01                                                                 PROPOSED ASSET DESIGN
+
+
+                              Centre-to-right canopy connection
+
+      Join the centre and right travel areas with two real diagonal vine links. Each link advances in +Y;
+      opposite lateral directions use separate forward branches, not reversal or a teleport.
+
+
+                            Connected grip graph and handhold construction detail
+                                                                          DETAIL • branch A → B, top view
+                        L      C            R
+
+                                   D                A → B and                                B
+                                                    C → D:                                            White dots:
+                                                    blue                                              alternating hand
+                                                    selected                                          contacts.
+                                                    links
+                                                C
+                                        B                                                             Proposed 0.45 m arc
+
+
+           30.00 m
+                                                                                                      spacing; ±0.15 m
+                                                                                                      offset. Build grippable
+                                                                                                      organic branches.
+
+
+                                    A
+
+                                                                            A
+
+
+
+                        L       C           R                   Actual anchor reach and sway require animation validation.
+                             18.00 m
+
+
+
+                       Construction endpoints • X, height H, and tangent derivatives
+
+                Link            Y                     X          H                Z              dX/dY            dH/dY
+
+                C→R            7.00                 +0.113      6.003           6.169            -0.317           +0.043
+
+                C→R            17.00                +4.949      6.067           6.097            +0.245           -0.043
+
+                R→C            18.00                +5.201      6.023           5.993            +0.245           -0.043
+
+                R→C            27.00                +0.097      5.968           6.000            -0.043           +0.014
+
+        For V = X or H, t=(Y−a)/(b−a), L=b−a: V=(2t³−3t²+1)V₀+(t³−2t²+t)Ld₀+(−2t³+3t²)V₁+(t³−t²)Ld₁. Z=H+page-6
+        Z(Y). Exact endpoint values derive from page 21.
+
+
+
+       Directional movement                                             Clearance validation
+       Accept lateral intent only before the branch                     Use page-22 final support placement. All
+       entry (A or C); follow the continuous branch                     guides ≥1.43 m from pivots (sampled);
+       and rejoin at B or D. Parent grip tangents                       proposed trunk radius ≤0.45 m and hanging
+       match; no dropped hand contact or teleport.                      sweep radius 0.625 m leave ≥0.35 m
+                                                                        reserve.
+
+
+        JR-TRK-CAN-CON-CR-01 • G+C → G+C • Two directed canopy links • C sockets unchanged
+
+
+       Aurora Dreamiverse • Blender production reference                                                             23 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 23
+    heading: Centre-to-right canopy connection
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 8cccdc6d9d13f3e9878bd485cd76dd5ebb4e242f355cefc035f7f2a377766a50
+    mediaSha256: f3fdf2bb56cfcc3ec276c4599da74293776ca66e1969aa1e1e4f154e756dd5bc
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TRK-CAN-CON-CR-01
+    printedReference: PROPOSED ASSET DESIGN
+- id: model-p107
+  group: source-model-p107
+  image: media/model-p107.avif
+  caption: Centre–right canopy connections
+  notes:
+    action: 3D-Modeling · page 107
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                       JUNGLE RASCAL
+      ADVANCED TRACK ASSEMBLY | JR-MDL-107                                                            SOURCE: PDF 1, P. 23
+
+
+                             Centre–right canopy connections
+
+      Build both lateral directions as separate forward-moving, physically grippable links. Each joins its
+      parent guide at the exact endpoint and tangent, never by teleport.
+
+
+                                Directed links • true joins and grip contacts
+                                                                       Metric construction targets
+
+                                                                        Feature                             Source target
+
+                                                                        C→R in (X/Y/Z)                     +0.113/7/6.169
+
+                                                                        C→R out (X/Y/Z)                   +4.949/17/6.097
+
+                                                                        R→C in (X/Y/Z)                    +5.201/18/5.993
+
+                                                                        R→C out (X/Y/Z)                   +0.097/27/6.000
+
+        +Y                                            Grip guides       Grip arc step                         .45 m target
+
+                                                                        Offset                                     ±.15 m
+
+                                                                        Grip vine Ø                              .06–.10 m
+                         L         C          R
+                   C→R + R→C • both advance in +Y                       Support reserve                     ≥.355 m target
+                       C sockets remain unchanged.
+
+
+
+                        Blender modeling workflow • mesh construction and fit
+
+         01 Endpoint data            Evaluate each endpoint X,H and dX/dY,dH/dY from exact p.21 smoothstep
+                                     parent curves; source p.23 rounded table for checks.
+
+         02 Hermite link             Construct cubic Hermite X and H separately with endpoint tangents (p.22
+                                     equation); add grade. Sweep grippable volume along continuous link.
+
+         03 Physical joins           Split parent guide at entry/exit stations; weld matching branch vertices/union
+                                     vine junctions. Keep X,H and slope continuous; actual grip on geometry.
+
+         04 Grip and fit             Place alternating contacts .45 m arc spacing and ±.15 lateral offsets on
+                                     reachable support. Check against final support trees, body sweep and C seams.
+
+
+
+
+       Modeling contract                                            Verification performed
+       Source direction intervals: C→R Y7–17, R→C                   Blender both Hermite guide curves and exact
+       Y18–27. Accept lateral intent before entry;                  parent endpoints/tangents tested. Sampled
+       both links progress +Y. No reverse travel or                 hand-step guide and support clearance
+       extra route.                                                 checked; no seam crossing.
+
+
+       Actual grip reach and sway require animation                 Guide fixtures; finished branch junctions and IK
+       validation.                                                  pending.
+
+
+                   JR-MDL-107 • JR-TRK-CAN-CON-CR-01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                   107 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 107
+    heading: Centre–right canopy connections
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 31814d6bab135f27627f91e6f47b1d5d97e165413dd28e61f55188c31861e50e
+    mediaSha256: 76f07e6ae9da7854d9f7084d8a97b979558c69cb48e5e8ae14e6224abce56342
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-107
+    printedReference: 'SOURCE: PDF 1, P. 23'
+    relatedSourcePanels:
+    - asset-p023

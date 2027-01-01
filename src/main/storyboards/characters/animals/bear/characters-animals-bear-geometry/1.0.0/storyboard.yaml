@@ -1,0 +1,293 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-bear-geometry
+  title: Bear — Geometry
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: bear
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: geometry
+  description: Jungle Rascal design reference for Bear — Geometry.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Bear — Geometry.
+  tags:
+  - jungle-rascal
+  - geometry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p038
+  title: Bear design
+  parent: null
+  description: Asset Design and Specification · page 38
+- id: source-model-p034
+  title: Bear torso, shoulder hump and limbs
+  parent: null
+  description: 3D-Modeling · page 34
+- id: source-model-p035
+  title: Bear head, shaggy fur, paws and tail
+  parent: null
+  description: 3D-Modeling · page 35
+panels:
+- id: asset-p038
+  group: source-asset-p038
+  image: media/asset-p038.avif
+  caption: Bear design
+  notes:
+    action: Asset Design and Specification · page 38
+    caption: |2
+                                         3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                         JUNGLE RASCAL
+      ANIMALS | JR-ANI-BEA-01                                                             PROPOSED ANIMAL STANDARD
+
+
+                                                   Bear design
+
+      Honey Heist pursuer (Game Concept p. 3). Preserve the stocky brown-bear silhouette, shaggy
+      shoulders, rounded ears, warm muzzle, strong paws and expressive face of the original concept.
+
+
+                       Neutral standing turnaround • front, right side and rear
+
+
+
+
+                 FRONT                                     RIGHT PROFILE                              REAR
+
+
+                              Proposed metric blockout • metres, +Y forward
+                    Feature                       Target                    Feature                     Target
+              Shoulder / ear-top Z              1.10 / 1.00          Neutral overall L × W            1.75 × 0.83
+            Torso length / stub tail L          1.25 / 0.12          Chest W × vertical D             0.68 × 0.65
+           Shoulder / elbow / wrist Z        0.89 / 0.50 / 0.17       Hip / stifle / hock Z        0.88 / 0.55 / 0.21
+                  Head W × L                   0.35 × 0.38               Ear diameter                    0.10
+                 Forepaw L × W                 0.26 × 0.18              Hindpaw L × W                 0.28 × 0.17
+          Proposed chase sweep L/W/H         2.45 / 1.35 / 1.45   Path / canopy feet clearance      2.40 / 3.65 min.
+
+
+
+       Anatomy and appearance                                     Pursuit asset contract
+       Heavy shoulder hump, five digits per paw, short            Ground-only quadruped. Articulate spine,
+       tail. Brown fur #72492E, muzzle #A4784B,                   shoulders, hips, limbs, digits, ears, jaw and eyes.
+       darker legs #4D3022, nose #30251F.                         Validate charge and turns within the sweep; no
+                                                                  rearing under canopy.
+
+
+        JR-ANI-BEA-01 • 1.10 m shoulder height • Generated visual reference; metric targets
+
+
+       Aurora Dreamiverse • Blender production reference                                                        38 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 38
+    heading: Bear design
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 2393c88e7999de65782bf90f6be7a7728a74ef97440ec5c3491138f90ae75369
+    mediaSha256: 8f7630ad659427172aa91ea0e6ae9ff770caafdcb1071fe6adc484023fcbf80b
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANI-BEA-01
+    printedReference: PROPOSED ANIMAL STANDARD
+- id: model-p034
+  group: source-model-p034
+  image: media/model-p034.avif
+  caption: Bear torso, shoulder hump and limbs
+  notes:
+    action: 3D-Modeling · page 34
+    caption: |2
+                                     3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                       JUNGLE RASCAL
+      ANIMAL MODELING | JR-MDL-034                                                                 SOURCE: PDF 1, P. 38
+
+
+                        Bear torso, shoulder hump and limbs
+
+      Build the Honey Heist ground pursuer around the stocky brown-bear silhouette. Preserve the
+      heavy shoulder hump, deep barrel chest, powerful limbs and 1.10 m shoulder height.
+
+
+                   Original bear turnaround • body and joint-control dimensions
+                                                                     Metric construction targets
+
+                                                                      Feature                           Source target
+
+                                                                      Overall L × W                      1.75 × 0.83 m
+
+                                                                      Shoulder / ear-top Z                1.10 / 1.00 m
+
+                                                                      Torso length / stub tail            1.25 / 0.12 m
+
+                                                                      Chest W / vertical D                0.68 / 0.65 m
+
+                                                                      Fore shoulder/elbow Z               0.89 / 0.50 m
+
+                                                                      Fore wrist Z                              0.17 m
+
+                                                                      Hip/stifle/hock Z             0.88 / 0.55 / 0.21 m
+
+                                                                      Chase max L/W/H               2.45 / 1.35 / 1.45 m
+                      Front • right profile • rear
+                  Source p. 38; metric landmarks govern.
+
+
+
+                        Blender modeling workflow • mesh construction and fit
+
+         01 Torso cage               Construct 1.25 m stocky core, 0.68×0.65 m chest and heavy raised shoulder
+                                     hump to Z1.10. Keep overall 1.75×0.83 m neutral.
+
+         02 Forelimbs                Place shoulder/elbow/wrist guides at source Z. Sculpt robust forequarters, broad
+                                     wrist and smooth shoulder transitions through heavy chest.
+
+         03 Hindlimbs                Build compact haunches and heavier lower legs around hip/stifle/hock guides.
+                                     Retain continuous quad loops around spine and limb joints.
+
+         04 Fur silhouette           Shape short tail root and shaggy shoulder masses; reserve articulated paw and
+                                     head geometry for row 35. Keep low head/ear silhouette.
+
+
+
+
+       Modeling contract                                          Verification performed
+       Ground-only quadruped; charge/turn envelope                Blender gauges: neutral 1.75×0.83×1.10 m,
+       2.45×1.35×1.45 m. Heavy shoulder hump                      torso length 1.25, chest 0.68×0.65 m, shoulder
+       rises above ear-top (Z1.00). Keep body                     and ear-top levels and all fore/hind limb Z
+       grounded, no rearing under occupied canopy;                markers. Width and canopy reserves
+       static vertical reserve 2.20 m.                            calculated.
+
+       Preserve original brown-bear body identity.                Temporary fixture; no final fur or charge tested.
+
+
+
+                                 JR-MDL-034 • JR-ANI-BEA-01 • Body geometry
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                034 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 34
+    heading: Bear torso, shoulder hump and limbs
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: a0ea91133a7b5c4c113b9eb5643ecb22f0c6872be760f7636fb6339c5b9c3608
+    mediaSha256: e38ed9e7d9d5ecfad58a59bcaea15872102a9dcc28356bb6dc58d279b137ac9c
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-034
+    printedReference: 'SOURCE: PDF 1, P. 38'
+    relatedSourcePanels:
+    - asset-p038
+- id: model-p035
+  group: source-model-p035
+  image: media/model-p035.avif
+  caption: Bear head, shaggy fur, paws and tail
+  notes:
+    action: 3D-Modeling · page 35
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                         JUNGLE RASCAL
+      ANIMAL MODELING | JR-MDL-035                                                                  SOURCE: PDF 1, P. 38
+
+
+                          Bear head, shaggy fur, paws and tail
+
+      Create the original warm-muzzled, round-eared bear face, shaggy shoulder outline, strong
+      five-digit paws and short stub tail. Preserve the exact head and paw sizes.
+
+
+                    Original bear detail views • head, paw and short-tail anatomy
+                                                                       Metric construction targets
+
+                                                                        Feature                          Source target
+
+                                                                        Head W × L                        0.35 × 0.38 m
+
+                                                                        Ear diameter                                0.10 m
+
+                                                                        Forepaw L × W                     0.26 × 0.18 m
+
+                                                                        Hindpaw L × W                     0.28 × 0.17 m
+
+                                                                        Digits                                 5 per paw
+
+                                                                        Stub tail length                            0.12 m
+           Head / ear            Forepaw                Stub tail
+                                                                        Chase max W / H                    1.35 / 1.45 m
+                           Original detail crops
+              Five digits per paw; source metric targets govern.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+         01 Head mesh                  Sculpt warm rounded muzzle, expressive brow, jaw hinges and nose. Head W/L
+                                       0.35/0.38 m; separate eyes and Ø0.10 m rounded ears.
+
+         02 Paws                       Make forepaws 0.26×0.18 and hindpaws 0.28×0.17 m; five distinct digits, claw
+                                       caps and pads. Add flexion loops; ground contact at Z0.
+
+         03 Fur and tail               Build 0.12 m stub-tail cage. Use limited tapered shaggy fur clumps on
+                                       shoulder/hump outline; smooth base skin under fur; preserve sweep.
+
+         04 Face / fit                 Check jaw opening, lid fit and ear shape, digits and claw attachment. Keep
+                                       brown fur, muzzle, legs and nose material regions separate.
+
+
+
+
+       Modeling contract                                            Verification performed
+       Brown fur #72492E, muzzle #A4784B, darker                    Blender gauge: head W/L 0.35/0.38 m, Ø0.10
+       leg zones #4D3022, nose #30251F. Original                    m ear, fore/hind paw extents 0.26×0.18 and
+       source expression governs; visible sculpted fur              0.28×0.17 m, 0.12 m stub tail; 20 digit guide
+       silhouette, no excessive independent hair                    markers across four paws. Final claws and fur
+       strands. Preserve five digits each.                          fit not tested.
+
+       Surface fur texture and shading follow PDF 3.                Geometry reference checks only.
+
+
+
+                                   JR-MDL-035 • JR-ANI-BEA-01 • Detail geometry
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                  035 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 35
+    heading: Bear head, shaggy fur, paws and tail
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 14f7a6cecd6d00f71c8e33e59b43d73cc9c14cd6a5e226b7f82a0067613783d9
+    mediaSha256: da772293ea0161a73c0c45084d71dc0d96c0d966a9347e4bf81331849a160e2d
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-035
+    printedReference: 'SOURCE: PDF 1, P. 38'
+    relatedSourcePanels:
+    - asset-p038

@@ -1,0 +1,121 @@
+---
+schemaVersion: 3
+metadata:
+  id: effects-ambient-motion-attachments
+  title: Ambient Motion — Foot-contact sockets
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.effects
+    id: ambient-motion
+    version: 1.0.0
+  type: sarga.storyboard.visual-effects-design
+  aspect: attachments
+  description: Jungle Rascal design reference for Ambient Motion — Foot-contact sockets.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Ambient Motion — Foot-contact sockets.
+  tags:
+  - jungle-rascal
+  - attachments
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p102
+  title: Foot-contact sockets
+  parent: null
+  description: Rigging and Skinning · page 102
+panels:
+- id: rig-p102
+  group: source-rig-p102
+  image: media/rig-p102.avif
+  caption: Foot-contact sockets
+  notes:
+    action: Rigging and Skinning · page 102
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      EFFECT ATTACHMENTS | JR-RIG-102                                                  SOURCE: PDF 1, P. 71; PDF 3, effects
+
+
+                                           Foot-contact sockets
+
+      Use source contact points to spawn low ground dust only when foot is actually supported on
+      terrain.
+
+
+                    Existing source design                                 Rig construction schematic
+
+                                                                                        DEF-foot L/R
+
+                                                                                   SOCKET-foot at sole
+
+                                                                               Confirmed ground contact
+
+                                                                                  D01 dust world-space
+
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                       Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Hero sockets                     X±.15, Y.115, Z0 rest; parent DEF-foot.L/R
+
+        D01                              L/W/H .80/.60/.25; life .35–.60; 6–10 particles
+
+        Trigger                          Actual ground-contact event; no airborne or hanging dust
+
+        Frame                            Evaluated sole local → world, align normal to terrain
+
+        Collision                        None; ambient leaf FX/world lighting independent
+
+
+
+                                           Blender construction workflow
+
+        01 Place                         Create nondeforming socket bone or typed Empty following evaluated
+                                         foot; fit sole centre.
+
+        02 Emit                          On verified contact, capture world transform and emit once; effect not
+                                         parented to moving foot.
+
+        03 Test                          Contact on grade, seam, jump and canopy; no duplicated or floating
+                                         emission.
+
+
+       Source boundary                                             Acceptance gate
+       Source visual effect triggers only. Cosmetic                No contact dust during hang, no physical
+       timing does not define gameplay durations,                  volume or route effect.
+       collision, strength or stacking.
+
+
+
+           JR-RIG-102 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                         102 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 102
+    heading: Foot-contact sockets
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 9094a9c0440941618d14162bc11fe55568fcddcd66b6b21e441d6bd830667439
+    mediaSha256: 0502f4db317d5f539d07342bf3819350738aa9032d47689cf6deb947d5ea8759
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-102
+    printedReference: 'SOURCE: PDF 1, P. 71; PDF 3, effects'
+    relatedSourcePanels:
+    - asset-p071

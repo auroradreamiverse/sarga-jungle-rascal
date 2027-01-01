@@ -1,0 +1,451 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-ostrich-optimization-and-import
+  title: Ostrich — Optimization And Import
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: ostrich
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: optimization-and-import
+  description: Jungle Rascal design reference for Ostrich — Optimization And Import.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Ostrich — Optimization And Import.
+  tags:
+  - jungle-rascal
+  - optimization-and-import
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p024
+  title: Ostrich - geometry, materials and LODs
+  parent: null
+  description: Game Asset Optimization · page 24
+- id: source-optimization-p025
+  title: Ostrich - rig, animation and collision optimization
+  parent: null
+  description: Game Asset Optimization · page 25
+- id: source-integration-p028
+  title: Ostrich - skeletal mesh, materials and LOD import
+  parent: null
+  description: Game Asset Export and Integration · page 28
+- id: source-integration-p029
+  title: Ostrich - skeleton, animations and collision integration
+  parent: null
+  description: Game Asset Export and Integration · page 29
+panels:
+- id: optimization-p024
+  group: source-optimization-p024
+  image: media/optimization-p024.avif
+  caption: Ostrich - geometry, materials and LODs
+  notes:
+    action: Game Asset Optimization · page 24
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      OSTRICH | JR-OPT-024                                                                      P1 36; P2–3 30–31; P4 35–39
+
+
+
+                      Ostrich - geometry, materials and LODs
+
+      Optimize the original ostrich (OST) as a ground pursuer. Preserve its source profile, scale,
+      materials and role, especially silhouette at the actual opening/chase camera.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                              Proposed triangle ceilings
+                                                                     LOD0                                       16,000
+
+
+                                                                     LOD1                                        8,000
+
+
+                                                                     LOD2                                        4,000
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                      triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Identity / bounds             Neutral H2.40; body L1.30/W1.05; chase sweep L2.40/W1.65/H2.50.
+
+
+        Mesh reduction                Preserve neck, feather silhouette, folded wings and two-toed feet; bake
+                                      minor feather detail.
+
+        Texture / sections            2048² body + 1024² head/legs → 1024² + 512² runtime trial; ≤3 sections.
+
+
+        LOD gate                      Proposed triangle ceilings per rendered animal, not measured. Keep near
+                                      LOD if visibility, silhouette or critical markings degrade.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Measure                               02 Derive                           03 Compare
+        Record actual evaluated source           Create role-specific lower meshes   Inspect source views, all moving
+        triangles, sections and bound;           and mapped surface detail; keep     poses and full visible silhouette.
+        retain high-detail master.               material IDs.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       OST: Test running contacts and underpass.                   Proposed production budgets; actual meshes,
+       Minimum canopy foot H3.65 minus chase H2.50 =               device profile and runtime validation pending.
+       1.15 m nominal reserve.
+
+
+
+        JR-OPT-024 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                               024 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 24
+    heading: Ostrich - geometry, materials and LODs
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 3d741d855b88e07cf3b53c760747721ae077203b2fe81fd881a3ba8b7ddaf89f
+    mediaSha256: 748063456687a8bb63a6cd8da17ea4ed8e0a13c223b07ccc833475d7a3b6e031
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-024
+    printedReference: P1 36; P2–3 30–31; P4 35–39
+    relatedSourcePanels:
+    - asset-p036
+    - rig-p035
+    - rig-p036
+    - rig-p037
+    - rig-p038
+    - rig-p039
+- id: optimization-p025
+  group: source-optimization-p025
+  image: media/optimization-p025.avif
+  caption: Ostrich - rig, animation and collision optimization
+  notes:
+    action: Game Asset Optimization · page 25
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      OSTRICH | JR-OPT-025                                                                      P1 36; P4 35–39; P5 82–86
+
+
+
+           Ostrich - rig, animation and collision optimization
+
+      Optimize the evaluated motion and separate collision/attachment representation for ostrich,
+      without changing the existing ground pursuer role, actual support, opening sequence or terminal
+      outcomes.
+
+                 Existing design reference                                Budget / measurement plan
+
+                                                                     PRESERVE
+                                                                     Bind, chain and source socket
+
+
+                                                                     DERIVE
+                                                                     Baked evaluated motion
+
+
+                                                                     COMPARE
+                                                                     Contact, envelope and phase
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source rig                    Six .155 m neck links, hip/knee/hock/toe Z1.26/.98/.63/.06; foot length .23 m.
+
+
+        Motion / support              Use grounded support and actual chase contacts; preserve every toe and
+                                      neck sweep.
+
+        Optimization                  Proposed max 4 normalized influences/vertex; remove redundant keys only
+                                      after actual fitted rig tests. Preserve required joints and evaluated bounds.
+
+        Collision / stage             Neutral H2.40; body L1.30/W1.05; chase sweep L2.40/W1.65/H2.50.
+
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Fit                                   02 Reduce                          03 Sweep
+        Check skeleton lengths,                  Bake derived movement, test key    Compare real paths, actual
+        constraints, source pose/profile         reduction; keep necessary          contact frames, actor role and
+        and attachment anchors.                  support and query geometry.        collision outcome.
+
+
+
+
+       Acceptance gate                                            Design boundary
+       Test running contacts and underpass. Minimum               No actual rig or clips available. Numerical bounds
+       canopy foot H3.65 minus chase H2.50 = 1.15 m               inherited; optimization targets await measured
+       nominal reserve.                                           validation.
+
+
+
+        JR-OPT-025 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                             025 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 25
+    heading: Ostrich - rig, animation and collision optimization
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 9b5668443da8a203b59e36f69f4ee84077a79f071afc79b4706d446e0973603c
+    mediaSha256: 512e8634b3f5c673a7bf6fc5e5afc8d38e1f5cc100c89ddbb3840a4483056c06
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-025
+    printedReference: P1 36; P4 35–39; P5 82–86
+    relatedSourcePanels:
+    - animation-p082
+    - animation-p083
+    - animation-p084
+    - animation-p085
+    - animation-p086
+    - asset-p036
+    - rig-p035
+    - rig-p036
+    - rig-p037
+    - rig-p038
+    - rig-p039
+- id: integration-p028
+  group: source-integration-p028
+  image: media/integration-p028.avif
+  caption: Ostrich - skeletal mesh, materials and LOD import
+  notes:
+    action: Game Asset Export and Integration · page 28
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      OSTRICH | JR-INT-028                                                                         P1 36; P2–3 30–31; P4 35–39; P6 24
+
+
+
+            Ostrich - skeletal mesh, materials and LOD import
+
+      Import the original ostrich as a species-specific canonical Skeletal Mesh. Its source role is ground
+      pursuer; keep its silhouette, anatomy, material identities and skeleton distinct.
+
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-ANI-OST-01
+
+
+                                                                               EXPORT
+                                                                               JR_ANI_OST_01.fbx
+
+
+                                                                               UE SKELETAL
+                                                                               SK_JR_ANI_OST_01
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock                         Neutral H2.40; body L1.30/W1.05; chase sweep L2.40/W1.65/H2.50.
+
+
+         Mesh and LOD                        SK_JR_ANI_OST_01; explicit LOD0/1/2 proposed 16,000/8,000/4,000 triangles;
+                                             exact bind, original UVs, no mirrored scale.
+
+         Material / maps                     2048² body + 1024² head/legs → 1024² + 512² runtime trial; ≤3 sections.
+
+
+         Import                              Create canonical species SKEL once; preserve source reference pose, slot
+                                             names and weight map. Use separate physics and gameplay proxy.
+
+
+
+                                                    Build and integration workflow
+
+        01 Stage                                          02 Import                            03 Compare
+        Select species render + required                  Bind canonical SKEL, assign          Inspect source turnaround and
+        rig, verify source proportions.                   source MIs and exact LOD files.      deformed silhouettes at each
+                                                                                               LOD.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Test running contacts and underpass. Minimum                        Proposed implementation; actual asset export,
+        canopy foot H3.65 minus chase H2.50 = 1.15 m                        import and engine-side validation pending.
+        nominal reserve.
+
+
+
+                                   JR-INT-028 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX skeletal mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               028 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 28
+    heading: Ostrich - skeletal mesh, materials and LOD import
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: cb8253f8979d0faa531d4f7ba482b2162d22f2fdce824c521cc83114fd1ff57b
+    mediaSha256: 1d2e0a8b2905cb95c7662aae55d791b166b9975974c48e32e5beb5fea3327a52
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-028
+    printedReference: P1 36; P2–3 30–31; P4 35–39; P6 24
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-skeletal-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p036
+    - optimization-p024
+    - rig-p035
+    - rig-p036
+    - rig-p037
+    - rig-p038
+    - rig-p039
+- id: integration-p029
+  group: source-integration-p029
+  image: media/integration-p029.avif
+  caption: Ostrich - skeleton, animations and collision integration
+  notes:
+    action: Game Asset Export and Integration · page 29
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      OSTRICH | JR-INT-029                                                                           P1 36; P4 35–39; P5 82–86; P6 25
+
+
+
+        Ostrich - skeleton, animations and collision integration
+
+      Connect the existing ostrich deform skeleton and animation clips to a species-specific UE
+      animation and contact adapter. Import animation-only files on the canonical SKEL; preserve
+      actual gameplay support.
+
+                    Existing design reference                                                 Integration flow
+
+                                                                               SKELETON
+                                                                               SKEL_JR_ANI_OST_01
+
+
+                                                                               CLIPS
+                                                                               Species actions and event map
+
+
+                                                                               RUNTIME
+                                                                               Actual contacts / proxy / role
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Rig lock                            Six .155 m neck links, hip/knee/hock/toe Z1.26/.98/.63/.06; foot length .23 m.
+
+
+         Clip package                        Run, neck/head, turns, canopy underpass, capture; one evaluated clip/file;
+                                             normalized phase, motor owns route displacement.
+
+         Runtime role                        Same pursuer; ground contact only, no replacement.
+
+
+         Physics / attachment                Use grounded support and actual chase contacts; preserve every toe and
+                                             neck sweep.
+
+
+
+                                                    Build and integration workflow
+
+        01 Import                                         02 Connect                           03 Replay
+        Use compatible species skeleton;                  Apply approved ABP states, fitted    Run source role and every
+        compare bind and clip frame                       proxy and required                   support/contact case, verify
+        range.                                            contact/attachment targets.          event and pose.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Test running contacts and underpass. Minimum                        Proposed implementation; actual asset export,
+        canopy foot H3.65 minus chase H2.50 = 1.15 m                        import and engine-side validation pending.
+        nominal reserve.
+
+
+
+                                   JR-INT-029 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX animation pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               029 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 29
+    heading: Ostrich - skeleton, animations and collision integration
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 5d04b6fae32bb25afbbab3af7ed6bed1b2b6c7b0c5e818dcf1821b46b6651373
+    mediaSha256: 43b1e18eb135d8634b3044d0a493eed45bf2c034e4877f093c5f4ad75664afa6
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-029
+    printedReference: P1 36; P4 35–39; P5 82–86; P6 25
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-animation-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - animation-p082
+    - animation-p083
+    - animation-p084
+    - animation-p085
+    - animation-p086
+    - asset-p036
+    - optimization-p025
+    - rig-p035
+    - rig-p036
+    - rig-p037
+    - rig-p038
+    - rig-p039

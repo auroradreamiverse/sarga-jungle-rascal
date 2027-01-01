@@ -1,0 +1,709 @@
+---
+schemaVersion: 3
+metadata:
+  id: production-verification-animation-acceptance
+  title: Verification — Animation Acceptance
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.production
+    id: verification
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: animation-acceptance
+  description: Jungle Rascal design reference for Verification — Animation Acceptance.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Verification — Animation Acceptance.
+  tags:
+  - jungle-rascal
+  - animation-acceptance
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p139
+  title: Animation clearance validation
+  parent: null
+  description: Animation · page 139
+- id: source-animation-p140
+  title: Animation and attachment validation
+  parent: null
+  description: Animation · page 140
+- id: source-animation-p141
+  title: Animation event synchronization
+  parent: null
+  description: Animation · page 141
+- id: source-animation-p142
+  title: Complete animation asset catalogue
+  parent: null
+  description: Animation · page 142
+- id: source-animation-p143
+  title: Final animation verification
+  parent: null
+  description: Animation · page 143
+- id: source-animation-p144
+  title: Optimization handoff
+  parent: null
+  description: Animation · page 144
+panels:
+- id: animation-p139
+  group: source-animation-p139
+  image: media/animation-p139.avif
+  caption: Animation clearance validation
+  notes:
+    action: Animation · page 139
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      INTEGRATION & VALIDATION | JR-ANM-139                                                 Asset 14–18, 20–26; Rig 90–96
+
+
+                                Animation clearance validation
+
+      Validate continuous evaluated swept envelopes over each action against authored obstacle and
+      vegetation geometry. Endpoints alone are insufficient.
+
+                Existing design reference                                    Timing & control intent
+
+                                                                   Sample throughout pose blend and
+                                                                   actual route, including seams.
+
+
+
+
+                                                                   Create measured sweep test fixtures in Blender;
+                                                                   evaluate mesh, costume, props, route and motor
+                                                                   collision proxies.
+                 Source artwork • design identity only
+
+
+                             Key poses and event sequence | normalized phase
+
+                 Run                            Slide                       Roll                        Hang
+
+
+
+
+               Standing                       Low pose                     Tuck                     Suspended
+
+           H2.20 clearance                       H.65                      H1.05                   2.25 grip-to-feet
+
+
+
+                                                     Animation contract
+
+        Hero                            W.85; run clearance2.20; slide min .80; roll min1.20
+
+
+        Branches                        A underside .85; B1.25; log peak .65; ordinary test .75
+
+
+        Canopy                          Sweep r.625; nominal foot H≥3.65; ELE excluded beneath
+
+
+        Animals                         Use full species-specific chase/obstacle envelope in rows82–114
+
+
+
+
+       Acceptance gate                                           Design boundary
+       Check every sampled frame and contact; record             These are source targets; no claim that fitted
+       actual minimum clearance, failure and fix.                assets or runtime have passed.
+
+
+
+
+       JR-ANM-139 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                 139 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 139
+    heading: Animation clearance validation
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: c2c4d949cec081d865c59d6c64a563504abecef2f0e4f3ea45346305e3faf6c1
+    mediaSha256: 5702e3644b41f3c9036bc752861b25b01aa1b0bd5b4e419c0274cc5b2b4cf8ea
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-139
+    printedReference: Asset 14–18, 20–26; Rig 90–96
+    relatedSourcePanels:
+    - asset-p014
+    - asset-p015
+    - asset-p016
+    - asset-p017
+    - asset-p018
+    - asset-p020
+    - asset-p021
+    - asset-p022
+    - asset-p023
+    - asset-p024
+    - asset-p025
+    - asset-p026
+    - rig-p090
+    - rig-p091
+    - rig-p092
+    - rig-p093
+    - rig-p094
+    - rig-p095
+    - rig-p096
+- id: animation-p140
+  group: source-animation-p140
+  image: media/animation-p140.avif
+  caption: Animation and attachment validation
+  notes:
+    action: Animation · page 140
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      INTEGRATION & VALIDATION | JR-ANM-140                                             Asset 29–44, 63–70; Rig 9, 97–107
+
+
+                         Animation and attachment validation
+
+      Validate exact rest rig, normalized skinning, IK/FK matching and prop transfers for source
+      character and encounter roles.
+
+                 Existing design reference                                   Timing & control intent
+
+                                                                   Bind → evaluate → transfer → verify
+                                                                   world transforms.
+
+
+
+
+                                                                   Run per-clip rest reset, weight checks, joint solve
+                                                                   and collision visualization; log attachment deltas.
+
+                 Source artwork • design identity only
+
+
+                             Key poses and event sequence | normalized phase
+
+                 Bind                            Pose                     Attach                       Verify
+
+
+                   1                              2                          3                           4
+
+
+                 Rest                         Evaluate                   Transfer                      Sweep
+
+              Source match                     Controls                 World match                    No clip
+
+
+
+                                                      Animation contract
+
+        Rig                             Source limb dimensions; no unintended non-unit scale or double transforms
+
+
+        Props                           Egg, rabbit, honey, monkey, bananas exact staged anchors
+
+
+        Costume                         Left sash/strap and right satchel; check all extremes
+
+
+        Transfer                        Before/after world matrix compared; no duplicate instance
+
+
+
+
+       Acceptance gate                                           Design boundary
+       All five openings and full run/canopy clips               Actual rig/mesh tests pending; this page defines
+       measured on fitted rigs before production                 acceptance requirements.
+       approval.
+
+
+
+       JR-ANM-140 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                  140 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 140
+    heading: Animation and attachment validation
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: ca32f30300035703865ea94dc7617e51cad8436944ff8c273a1c77dedb66dfda
+    mediaSha256: c455c335adc56c0b1683df615bdd3f3102288c3d5b11a48327e3f926ea5f703f
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-140
+    printedReference: Asset 29–44, 63–70; Rig 9, 97–107
+    relatedSourcePanels:
+    - asset-p029
+    - asset-p030
+    - asset-p031
+    - asset-p032
+    - asset-p033
+    - asset-p034
+    - asset-p035
+    - asset-p036
+    - asset-p037
+    - asset-p038
+    - asset-p039
+    - asset-p040
+    - asset-p041
+    - asset-p042
+    - asset-p043
+    - asset-p044
+    - asset-p063
+    - asset-p064
+    - asset-p065
+    - asset-p066
+    - asset-p067
+    - asset-p068
+    - asset-p069
+    - asset-p070
+    - rig-p009
+    - rig-p097
+    - rig-p098
+    - rig-p099
+    - rig-p100
+    - rig-p101
+    - rig-p102
+    - rig-p103
+    - rig-p104
+    - rig-p105
+    - rig-p106
+    - rig-p107
+- id: animation-p141
+  group: source-animation-p141
+  image: media/animation-p141.avif
+  caption: Animation event synchronization
+  notes:
+    action: Animation · page 141
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      INTEGRATION & VALIDATION | JR-ANM-141                                                        Arch 11–14; Rig 102–104
+
+
+                              Animation event synchronization
+
+      Synchronize event markers to evaluated support and authoritative motor confirmation. Keep
+      cosmetic events distinct from simulation.
+
+                Existing design reference                                     Timing & control intent
+
+                                                                    Evaluate → confirm → emit →
+                                                                    deduplicate by run/actor/occurrence.
+
+
+
+
+                                                                    Log actor ID, Action ID, phase, actual event, world
+                                                                    transform and occurrence key. Test low/high
+                                                                    presentation FPS.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                Pose                             Gate                        Emit                          Log
+
+
+                  1                               2                            3                            4
+
+
+               Evaluate                        Confirm                       One                         Verify
+
+                Socket                       Motor event                 Correct origin                No duplicate
+
+
+
+                                                      Animation contract
+
+        Support                         FOOT and GRIP contacts from actual evaluated support
+
+
+        FX                              F01 fruit centre, H01 base, J01 confirmed enhanced foot sockets, D01 supported
+                                        foot
+
+        Prop                            PROP_ATTACH/TRANSFER preserves world matrix after contact
+
+
+        Terminal                        Capture and result once; reset clears old run event identities
+
+
+
+
+       Acceptance gate                                            Design boundary
+       No duplicate loop-closing event or missed                  Event names are proposed; Unreal binding and
+       collision; FX cannot change score or motor.                export settings belong to PDF 7.
+
+
+
+
+       JR-ANM-141 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                     141 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 141
+    heading: Animation event synchronization
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: b603a1186d7b448b90465f517e10c73d13c7dfca7451e9d9202e8f53b167b2fb
+    mediaSha256: a4841c8e085e62d704822417cd1882cacd339620507f401bb9f994ac92157dec
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-141
+    printedReference: Arch 11–14; Rig 102–104
+    relatedSourcePanels:
+    - architecture-p011
+    - architecture-p012
+    - architecture-p013
+    - architecture-p014
+    - rig-p102
+    - rig-p103
+    - rig-p104
+- id: animation-p142
+  group: source-animation-p142
+  image: media/animation-p142.avif
+  caption: Complete animation asset catalogue
+  notes:
+    action: Animation · page 142
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      INTEGRATION & VALIDATION | JR-ANM-142                                                    Asset 29–72; Rig 105, 108
+
+
+                          Complete animation asset catalogue
+
+      Register all animation specifications in this 144-row document against original source identities.
+      One indexed page per tracker row; clip variants may share source rig.
+
+                 Existing design reference                                  Timing & control intent
+
+                                                                  Catalogue by actor + Action + variant
+                                                                  + version + event, not by runtime
+                                                                  module.
+
+
+
+                                                                  Maintain one registry of clip name, actor, rig
+                                                                  revision, frame interval, loop flag, contacts and
+                                                                  dependency; PDF bookmarks index all rows.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                 Hero                        Encounters                  Animals                     Props/FX
+
+
+                  1                               2                         3                            4
+
+
+           JR-CHR-HERO                     Five openings                Nine rigs                 Attachments
+
+             Rows 9–71                       Rows 72–81                Rows 82–122                 Rows 123–132
+
+
+
+                                                      Animation contract
+
+        HERO                            RUN, JUMP, SLIDE, ROLL, ASC, CAN, DSC, face and clothing Actions
+
+
+        Pursuers                        OST RUN; CHE GALLOP; BEA RUN; PYT SLITHER; GOR KNUCKLE; turns/capture
+
+
+        Others                          ELE/DEE WALK and crossing; RAB/MON seated/lift/carry; EGG/HNY/BAN transfers
+
+
+        FX and checks                   C01–04/S/G/D/A01/F01/H01/J01; rows 133–144 integration/QA
+
+
+
+
+       Acceptance gate                                           Design boundary
+       No missing tracker row, unresolved duplicate              Catalogue specifies required Actions; actual
+       clip identity, swapped role or undocumented               Blender Action inventory does not yet exist.
+       reserved herb.
+
+
+
+       JR-ANM-142 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                  142 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 142
+    heading: Complete animation asset catalogue
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: f20f17e84da2422ae99ca0f278b3e5df417cae6703d0177bccc4f83e793e8d7f
+    mediaSha256: 43176da76aa7e9c86f9179237e623731c5db0f89861cd16d4d5a7231c4d9b788
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-142
+    printedReference: Asset 29–72; Rig 105, 108
+    relatedSourcePanels:
+    - asset-p029
+    - asset-p030
+    - asset-p031
+    - asset-p032
+    - asset-p033
+    - asset-p034
+    - asset-p035
+    - asset-p036
+    - asset-p037
+    - asset-p038
+    - asset-p039
+    - asset-p040
+    - asset-p041
+    - asset-p042
+    - asset-p043
+    - asset-p044
+    - asset-p045
+    - asset-p046
+    - asset-p047
+    - asset-p048
+    - asset-p049
+    - asset-p050
+    - asset-p051
+    - asset-p052
+    - asset-p053
+    - asset-p054
+    - asset-p055
+    - asset-p056
+    - asset-p057
+    - asset-p058
+    - asset-p059
+    - asset-p060
+    - asset-p061
+    - asset-p062
+    - asset-p063
+    - asset-p064
+    - asset-p065
+    - asset-p066
+    - asset-p067
+    - asset-p068
+    - asset-p069
+    - asset-p070
+    - asset-p071
+    - asset-p072
+    - rig-p105
+    - rig-p108
+- id: animation-p143
+  group: source-animation-p143
+  image: media/animation-p143.avif
+  caption: Final animation verification
+  notes:
+    action: Animation · page 143
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      INTEGRATION & VALIDATION | JR-ANM-143                                            Asset 73; Rig 106–108; PDF 5 rows 1–142
+
+
+                                    Final animation verification
+
+      Close the animation specification tracker only after page order, source design, intended movement
+      and acceptance requirements are checked. Actual fitted animation remains a later production task.
+
+                 Existing design reference                                      Timing & control intent
+
+                                                                     Document validation + future asset
+                                                                     test gates; keep them separate.
+
+
+
+
+                                                                     Use PDF text/page validation, visual inspection,
+                                                                     source comparison and acceptance logs; build
+                                                                     assets later from this specification.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                 Index                         Review                          Test                         Release
+
+
+                   1                              2                             3                               4
+
+
+                 Rows                          Source                     Fitted assets                     Handoff
+
+               144 unique                      Identity                      Pending                          PDF 6
+
+
+
+                                                      Animation contract
+
+        Document                        144 pages, one row each; exact row title, unique JR-ANM-ID, bookmark
+
+
+        Design                          Existing hero, nine animals, geometry, props, role and contact anchors retained
+
+
+        Open                            Gorilla .43/.44 discrepancy; roll gesture; carry duration; herb tuning and exact
+                                        timings
+
+        Test                            Actual rigs, mesh deformation, collisions and runtime execution still pending
+
+
+
+
+       Acceptance gate                                              Design boundary
+       Complete document tracker does not mean                      No gameplay redesign or claim of
+       Blender Actions, runtime or collision checks                 production-ready animation; open decisions
+       have been executed.                                          remain explicitly recorded.
+
+
+
+       JR-ANM-143 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                         143 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 143
+    heading: Final animation verification
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 1154a8188200a2a90e7cf6f510344d7700db59dfed2d86d7080a5e88c9a2fe3a
+    mediaSha256: f9a1859f5d1b47fbbf0574e4efe6158c0190947ff1befa723534b3f0044a95a3
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-143
+    printedReference: Asset 73; Rig 106–108; PDF 5 rows 1–142
+    relatedSourcePanels:
+    - asset-p073
+    - rig-p106
+    - rig-p107
+    - rig-p108
+- id: animation-p144
+  group: source-animation-p144
+  image: media/animation-p144.avif
+  caption: Optimization handoff
+  notes:
+    action: Animation · page 144
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      INTEGRATION & VALIDATION | JR-ANM-144                                                        Rig 108; PDF 5 rows 1–143
+
+
+                                           Optimization handoff
+
+      Hand the animation specifications to PDF 6 Game Asset Optimization with stable asset and Action
+      identity, contact and envelope constraints.
+
+                 Existing design reference                                     Timing & control intent
+
+                                                                     Freeze source references and
+                                                                     Animation PDF; optimize measured
+                                                                     assets in next stage.
+
+
+
+                                                                     Do not bake irreversible reductions before
+                                                                     contact and deformation validation. Track exact
+                                                                     revision and regression evidence.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                 Input                        Measure                      Optimize                        Export
+
+
+                   1                              2                             3                             4
+
+
+             Catalogue                      Asset tests                      PDF 6                          PDF 7
+
+               Source IDs                  Actual execution              Budgets / LOD                      Later
+
+
+
+                                                      Animation contract
+
+        Handoff                         Complete 144-row motion specification and references; create actual Actions later
+
+
+        Preserve                        Ground and grip contact, rig and socket identity, attachment transfer, terminal
+                                        gates
+
+        Measure                         Animation sampling/compression, deformation cost and secondary FX on target
+                                        device
+
+        Next                            Optimization budgets, LODs, textures, collision meshes; export integration
+                                        separately
+
+
+
+       Acceptance gate                                             Design boundary
+       Next PDF must preserve source designs and                   No optimization budgets or export settings
+       measured contacts; optimize without changing                invented in the Animation PDF.
+       gameplay.
+
+
+
+       JR-ANM-144 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                       144 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 144
+    heading: Optimization handoff
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: c750665c84c2009ecb1306e0dfe47062b791c900e5058b7ab3fa6a74fc62d00d
+    mediaSha256: 1c661193ed89f857e3def8803f0f4b46cf840747ef6da047ed554a838e43368f
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-144
+    printedReference: Rig 108; PDF 5 rows 1–143
+    relatedSourcePanels:
+    - rig-p108

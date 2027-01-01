@@ -1,0 +1,448 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-deer-optimization-and-import
+  title: Deer — Optimization And Import
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: deer
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: optimization-and-import
+  description: Jungle Rascal design reference for Deer — Optimization And Import.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Deer — Optimization And Import.
+  tags:
+  - jungle-rascal
+  - optimization-and-import
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p036
+  title: Deer - geometry, materials and LODs
+  parent: null
+  description: Game Asset Optimization · page 36
+- id: source-optimization-p037
+  title: Deer - rig, animation and collision optimization
+  parent: null
+  description: Game Asset Optimization · page 37
+- id: source-integration-p040
+  title: Deer - skeletal mesh, materials and LOD import
+  parent: null
+  description: Game Asset Export and Integration · page 40
+- id: source-integration-p041
+  title: Deer - skeleton, animations and moving-obstacle integration
+  parent: null
+  description: Game Asset Export and Integration · page 41
+panels:
+- id: optimization-p036
+  group: source-optimization-p036
+  image: media/optimization-p036.avif
+  caption: Deer - geometry, materials and LODs
+  notes:
+    action: Game Asset Optimization · page 36
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      DEER | JR-OPT-036                                                                         P1 42; P2–3 42–43; P4 66–70
+
+
+
+                         Deer - geometry, materials and LODs
+
+      Optimize the original deer (DEE) as a moving obstacle. Preserve its source profile, scale, materials
+      and role, especially silhouette at the actual opening/chase camera.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                              Proposed triangle ceilings
+                                                                     LOD0                                       14,000
+
+
+                                                                     LOD1                                        7,000
+
+
+                                                                     LOD2                                        3,500
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                      triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Identity / bounds             Shoulder1.10, antler tips1.72; neutral L1.65/W.65; sweep 2.00/1.00/1.80 m.
+
+
+        Mesh reduction                Retain cloven hooves, coat profile and six antler tips; bake small fur texture.
+
+
+        Texture / sections            2048² body + 1024² head/antlers → 1024² + 512² trial; ≤3 sections.
+
+
+        LOD gate                      Proposed triangle ceilings per rendered animal, not measured. Keep near
+                                      LOD if visibility, silhouette or critical markings degrade.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Measure                               02 Derive                           03 Compare
+        Record actual evaluated source           Create role-specific lower meshes   Inspect source views, all moving
+        triangles, sections and bound;           and mapped surface detail; keep     poses and full visible silhouette.
+        retain high-detail master.               material IDs.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       DEE: Head-on and sideways crossing R3.10                    Proposed production budgets; actual meshes,
+       preserve occupied route and clearance; no pursuit           device profile and runtime validation pending.
+       state.
+
+
+
+        JR-OPT-036 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                               036 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 36
+    heading: Deer - geometry, materials and LODs
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: d2ed0cf4d330dca231513ccb08c8c97e2d4409373211fb74f0cc4e114a09507a
+    mediaSha256: d641a4d90d81a15d4db3c14098fc746a8f1201784c293f738b361ea485aa1f7e
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-036
+    printedReference: P1 42; P2–3 42–43; P4 66–70
+    relatedSourcePanels:
+    - asset-p042
+    - rig-p066
+    - rig-p067
+    - rig-p068
+    - rig-p069
+    - rig-p070
+- id: optimization-p037
+  group: source-optimization-p037
+  image: media/optimization-p037.avif
+  caption: Deer - rig, animation and collision optimization
+  notes:
+    action: Game Asset Optimization · page 37
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      DEER | JR-OPT-037                                                                          P1 42; P4 66–70; P5 111–114
+
+
+
+             Deer - rig, animation and collision optimization
+
+      Optimize the evaluated motion and separate collision/attachment representation for deer,
+      without changing the existing moving obstacle role, actual support, opening sequence or terminal
+      outcomes.
+
+                 Existing design reference                                  Budget / measurement plan
+
+                                                                      PRESERVE
+                                                                      Bind, chain and source socket
+
+
+                                                                      DERIVE
+                                                                      Baked evaluated motion
+
+
+                                                                      COMPARE
+                                                                      Contact, envelope and phase
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source rig                    Antlers span .60 rise .28 (3 tips each); tail .18; fore 1/.67/.33, hind
+                                      .97/.65/.33; hoof .11/.075.
+
+        Motion / support              Keep horn shape rigid, hoof support and obstacle trajectory; collision includes
+                                      true source antler sweep.
+
+        Optimization                  Proposed max 4 normalized influences/vertex; remove redundant keys only
+                                      after actual fitted rig tests. Preserve required joints and evaluated bounds.
+
+        Collision / stage             Shoulder1.10, antler tips1.72; neutral L1.65/W.65; sweep 2.00/1.00/1.80 m.
+
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Fit                                   02 Reduce                            03 Sweep
+        Check skeleton lengths,                  Bake derived movement, test key      Compare real paths, actual
+        constraints, source pose/profile         reduction; keep necessary            contact frames, actor role and
+        and attachment anchors.                  support and query geometry.          collision outcome.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       Head-on and sideways crossing R3.10 preserve                No actual rig or clips available. Numerical bounds
+       occupied route and clearance; no pursuit state.             inherited; optimization targets await measured
+                                                                   validation.
+
+
+
+        JR-OPT-037 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                  037 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 37
+    heading: Deer - rig, animation and collision optimization
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: df6a2a52b34d1d227100fc83038d4c150ae1c1579b5b449fde042fa109de421b
+    mediaSha256: 405a43f87087883376bf9f5bef078cd271523f47a8e3752586c89fabcab9e9cd
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-037
+    printedReference: P1 42; P4 66–70; P5 111–114
+    relatedSourcePanels:
+    - animation-p111
+    - animation-p112
+    - animation-p113
+    - animation-p114
+    - asset-p042
+    - rig-p066
+    - rig-p067
+    - rig-p068
+    - rig-p069
+    - rig-p070
+- id: integration-p040
+  group: source-integration-p040
+  image: media/integration-p040.avif
+  caption: Deer - skeletal mesh, materials and LOD import
+  notes:
+    action: Game Asset Export and Integration · page 40
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      DEER | JR-INT-040                                                                            P1 42; P2–3 42–43; P4 66–70; P6 36
+
+
+
+                Deer - skeletal mesh, materials and LOD import
+
+      Import the original deer as a species-specific canonical Skeletal Mesh. Its source role is moving
+      obstacle; keep its silhouette, anatomy, material identities and skeleton distinct.
+
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-ANI-DEE-01
+
+
+                                                                               EXPORT
+                                                                               JR_ANI_DEE_01.fbx
+
+
+                                                                               UE SKELETAL
+                                                                               SK_JR_ANI_DEE_01
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock                         Shoulder1.10, antler tips1.72; neutral L1.65/W.65; sweep 2.00/1.00/1.80 m.
+
+
+         Mesh and LOD                        SK_JR_ANI_DEE_01; explicit LOD0/1/2 proposed 14,000/7,000/3,500 triangles;
+                                             exact bind, original UVs, no mirrored scale.
+
+         Material / maps                     2048² body + 1024² head/antlers → 1024² + 512² trial; ≤3 sections.
+
+
+         Import                              Create canonical species SKEL once; preserve source reference pose, slot
+                                             names and weight map. Use separate physics and gameplay proxy.
+
+
+
+                                                    Build and integration workflow
+
+        01 Stage                                          02 Import                            03 Compare
+        Select species render + required                  Bind canonical SKEL, assign          Inspect source turnaround and
+        rig, verify source proportions.                   source MIs and exact LOD files.      deformed silhouettes at each
+                                                                                               LOD.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Head-on and sideways crossing R3.10 preserve                        Proposed implementation; actual asset export,
+        occupied route and clearance; no pursuit state.                     import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-040 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX skeletal mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               040 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 40
+    heading: Deer - skeletal mesh, materials and LOD import
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: cd2d42e507c08d6ecaf2a4524916e0b29272e3f8ad72179cf5ea8fa2166359e2
+    mediaSha256: 124a74933ac4660eebc20e87faaf6f4e1e1db564a3e8a3ca6ea50bc27ba00588
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-040
+    printedReference: P1 42; P2–3 42–43; P4 66–70; P6 36
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-skeletal-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p042
+    - optimization-p036
+    - rig-p066
+    - rig-p067
+    - rig-p068
+    - rig-p069
+    - rig-p070
+- id: integration-p041
+  group: source-integration-p041
+  image: media/integration-p041.avif
+  caption: Deer - skeleton, animations and moving-obstacle integration
+  notes:
+    action: Game Asset Export and Integration · page 41
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      DEER | JR-INT-041                                                                            P1 42; P4 66–70; P5 111–114; P6 37
+
+
+        Deer - skeleton, animations and moving-obstacle integration
+
+      Connect the existing deer deform skeleton and animation clips to a species-specific UE animation
+      and contact adapter. Import animation-only files on the canonical SKEL; preserve actual
+      gameplay support.
+
+                    Existing design reference                                                 Integration flow
+
+                                                                               SKELETON
+                                                                               SKEL_JR_ANI_DEE_01
+
+
+                                                                               CLIPS
+                                                                               Species actions and event map
+
+
+                                                                               RUNTIME
+                                                                               Actual contacts / proxy / role
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Rig lock                            Antlers span .60 rise .28 (3 tips each); tail .18; fore 1/.67/.33, hind
+                                             .97/.65/.33; hoof .11/.075.
+
+         Clip package                        Walk, head-on, crossing, head/ears/tail; one evaluated clip/file; normalized
+                                             phase, motor owns route displacement.
+
+         Runtime role                        Moving obstacle only; preserve hoof and antler sweep.
+
+
+         Physics / attachment                Keep horn shape rigid, hoof support and obstacle trajectory; collision includes
+                                             true source antler sweep.
+
+
+
+                                                    Build and integration workflow
+
+        01 Import                                         02 Connect                           03 Replay
+        Use compatible species skeleton;                  Apply approved ABP states, fitted    Run source role and every
+        compare bind and clip frame                       proxy and required                   support/contact case, verify
+        range.                                            contact/attachment targets.          event and pose.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Head-on and sideways crossing R3.10 preserve                        Proposed implementation; actual asset export,
+        occupied route and clearance; no pursuit state.                     import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-041 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX animation pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               041 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 41
+    heading: Deer - skeleton, animations and moving-obstacle integration
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 9df8859f8ec6321af448c7ef551d0ce39de1566b40519cba0691dcb3bcb27c8c
+    mediaSha256: f4a2575e89ea5753365e46334aecadba4ca07c07931b309be34870d551f5fa3a
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-041
+    printedReference: P1 42; P4 66–70; P5 111–114; P6 37
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-animation-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - animation-p111
+    - animation-p112
+    - animation-p113
+    - animation-p114
+    - asset-p042
+    - optimization-p037
+    - rig-p066
+    - rig-p067
+    - rig-p068
+    - rig-p069
+    - rig-p070

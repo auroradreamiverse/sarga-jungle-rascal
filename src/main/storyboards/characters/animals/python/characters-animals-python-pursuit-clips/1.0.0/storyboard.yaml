@@ -1,0 +1,535 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-python-pursuit-clips
+  title: Python — Pursuit Clips
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: python
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: pursuit-clips
+  description: Jungle Rascal design reference for Python — Pursuit Clips.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Python — Pursuit Clips.
+  tags:
+  - jungle-rascal
+  - pursuit-clips
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p097
+  title: Python slithering cycle
+  parent: null
+  description: Animation · page 97
+- id: source-animation-p098
+  title: Python head and tail coordination
+  parent: null
+  description: Animation · page 98
+- id: source-animation-p099
+  title: Python curved-path movement
+  parent: null
+  description: Animation · page 99
+- id: source-animation-p100
+  title: Python canopy-underpass pursuit
+  parent: null
+  description: Animation · page 100
+- id: source-animation-p101
+  title: Python capture sequence
+  parent: null
+  description: Animation · page 101
+panels:
+- id: animation-p097
+  group: source-animation-p097
+  image: media/animation-p097.avif
+  caption: Python slithering cycle
+  notes:
+    action: Animation · page 97
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      PYTHON PURSUIT | JR-ANM-097                                                                     Asset 39; Rig 50–54
+
+
+                                        Python slithering cycle
+
+      Generate a phase-continuous ground slither with a lateral wave and a nose-led path history.
+      Preserve the full body arc.
+
+                Existing design reference                                    Timing & control intent
+
+                                                                    Normalized cycle; fit preview period to
+                                                                    measured motor travel.
+
+
+
+
+                                                                    Author an individual Action with the source rig.
+                                                                    Preview contact targets, evaluated meshes and
+                                                                    envelope at the actual motor trajectory.
+                Source artwork • design identity only
+
+
+                           Key poses and event sequence | normalized phase
+
+               0%                     25%                     50%                    75%                  100%
+
+
+
+
+           Wave A                   Wave B                Wave C                   Wave D             Cycle repeat
+
+         Head forward             Body follows           Curve shift              Tail follows          Match pose
+
+
+
+                                                    Animation contract
+
+        Rig landmarks                  39 body guides; sample step ≤.10 m; total arc 4.00 m
+
+
+        Support                        Lateral centreline ±.56 m; body diameter profile retained
+
+
+        Body                           Nose owns route; tail follows earlier samples with arclength spacing
+
+
+        Sweep                          4 m arc / W1.40 / H.65; ground motor, no double displacement
+
+
+
+
+       Acceptance gate                                          Design boundary
+       Run at least three repeats; retain full PYT              Proposed animation keys only; existing source
+       envelope, stable contact and continuous route.           actor, dimensions and gameplay roles remain
+                                                                unchanged.
+
+
+
+       JR-ANM-097 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                097 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 97
+    heading: Python slithering cycle
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 9c9f00d50e950243841a4f32965974c9e4349af77ae2d7f5cb84531d6d23ddf5
+    mediaSha256: a22b312967d5a8d512bb477718eb70f2bea2955358941c0878c48206f8a776e3
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-097
+    printedReference: Asset 39; Rig 50–54
+    relatedSourcePanels:
+    - asset-p039
+    - rig-p050
+    - rig-p051
+    - rig-p052
+    - rig-p053
+    - rig-p054
+- id: animation-p098
+  group: source-animation-p098
+  image: media/animation-p098.avif
+  caption: Python head and tail coordination
+  notes:
+    action: Animation · page 98
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      PYTHON PURSUIT | JR-ANM-098                                                                    Asset 39; Rig 50–54
+
+
+                            Python head and tail coordination
+
+      Use the nose-led path with continuous body history, preserving the tapered tail and head scale
+      through all waves.
+
+                Existing design reference                                    Timing & control intent
+
+                                                                   Key local controls relative to evaluated
+                                                                   support phases.
+
+
+
+
+                                                                   Author an individual Action with the source rig.
+                                                                   Preview contact targets, evaluated meshes and
+                                                                   envelope at the actual motor trajectory.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                 0%                              33%                        67%                       100%
+
+
+
+
+               Nose aim                       Midbody                       Tail                      Repeat
+
+            Route tangent                      Arc wave                    History                  Continuous
+
+
+
+                                                     Animation contract
+
+        Head                            .26 × .19 × .12 m; nose tangent
+
+
+        Arc stations                    s=.27/.75/1.50/2.50/3.35/4.0 m
+
+
+        Diameters                       .14/.22/.28/.26/.12/.015 m respectively
+
+
+        Tail                            Last arc sample follows history; no teleport or cut
+
+
+
+
+       Acceptance gate                                            Design boundary
+       No mesh stretch, joint flips, contact drift or             Proposed animation keys only; existing source
+       silhouette change.                                         actor, dimensions and gameplay roles remain
+                                                                  unchanged.
+
+
+
+       JR-ANM-098 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                               098 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 98
+    heading: Python head and tail coordination
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 3ed254cfc78b838bc22690efd14aa156a7a8913f2a91191444e47653de38f3a7
+    mediaSha256: 2aba9ef03ee3458851944ccb4f46e6cedb303457df98d43fd1807b4d2763ed45
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-098
+    printedReference: Asset 39; Rig 50–54
+    relatedSourcePanels:
+    - asset-p039
+    - rig-p050
+    - rig-p051
+    - rig-p052
+    - rig-p053
+    - rig-p054
+- id: animation-p099
+  group: source-animation-p099
+  image: media/animation-p099.avif
+  caption: Python curved-path movement
+  notes:
+    action: Animation · page 99
+    caption: |2
+                                          3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                          JUNGLE RASCAL
+      PYTHON PURSUIT | JR-ANM-099                                                            Asset 39; Rig 50–54; Asset 10–13
+
+
+                                  Python curved-path movement
+
+      Python follows the reachable ground route and existing connectors. Rotate continuously with the
+      tangent; preserve source anatomy and contact order.
+
+                   Existing design reference                                    Timing & control intent
+
+                                                                       Motor chooses valid ground link; keep
+                                                                       phase/history on merge.
+
+
+
+
+                                                                       Author an individual Action with the source rig.
+                                                                       Preview contact targets, evaluated meshes and
+                                                                       envelope at the actual motor trajectory.
+                   Source artwork • design identity only
+
+
+                               Key poses and event sequence | normalized phase
+
+                       Entry                                   Curve                                   Exit
+
+
+      L                                           L                                     L
+      C                                           C                                     C
+      R                                           R                                     R
+
+                   Current lane                             Connector                               New lane
+
+                      Approach                             Tangent follows                           Continue
+
+
+
+                                                       Animation contract
+
+           Sweep                          4 m arc / W1.40 / H.65; validate actual curved swept volume
+
+
+           Contact                        Lateral centreline ±.56 m; body diameter profile retained
+
+
+           Body                           Nose owns route; tail follows earlier samples with arclength spacing
+
+
+           Route                          No jumping across paths or shortcuts; actual grade
+
+
+
+
+          Acceptance gate                                           Design boundary
+          PYT negotiates left/right connectors without              Proposed animation keys only; existing source
+          teleport, foot slide or clipping.                         actor, dimensions and gameplay roles remain
+                                                                    unchanged.
+
+
+
+       JR-ANM-099 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+          Aurora Dreamiverse • Blender animation specification                                                  099 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 99
+    heading: Python curved-path movement
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 2b56ab506814d97b5d3312da48e913220dc1d49e0332ca2e183be8a71c6cf12a
+    mediaSha256: 643da0ed6c9ae020b0e6a9c6dacfcdacf611fc1cae9797e1e5817cb7ce0f3a17
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-099
+    printedReference: Asset 39; Rig 50–54; Asset 10–13
+    relatedSourcePanels:
+    - asset-p010
+    - asset-p011
+    - asset-p012
+    - asset-p013
+    - asset-p039
+    - rig-p050
+    - rig-p051
+    - rig-p052
+    - rig-p053
+    - rig-p054
+- id: animation-p100
+  group: source-animation-p100
+  image: media/animation-p100.avif
+  caption: Python canopy-underpass pursuit
+  notes:
+    action: Animation · page 100
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      PYTHON PURSUIT | JR-ANM-100                                                         Asset 39; Rig 50–54; Asset 26
+
+
+                            Python canopy-underpass pursuit
+
+      While the hero traverses canopy grips, python continues only on the connected ground graph
+      below. No climbing or chaser switching.
+
+                Existing design reference                                  Timing & control intent
+
+                                                                 Preserve same actor and route
+                                                                 progress across ASC/CAN/DSC.
+
+
+
+
+                                                                 Author an individual Action with the source rig.
+                                                                 Preview contact targets, evaluated meshes and
+                                                                 envelope at the actual motor trajectory.
+                Source artwork • design identity only
+
+
+                           Key poses and event sequence | normalized phase
+
+                 ASC                            CAN                       DSC                         GND
+
+
+
+
+           Ground chase                     Underpass                   Follow                     Continue
+
+             Hero climbs                    Ground route             Hero descends                 Same actor
+
+
+
+                                                    Animation contract
+
+        Chase sweep                    4 m arc / W1.40 / H.65
+
+
+        Canopy                         Main grip H5.90–6.15; nominal foot H≥3.65
+
+
+        Route                          Reachable ground projection; ground graph remains continuous
+
+
+        Collision                      No catch from distance or height projection
+
+
+
+
+       Acceptance gate                                          Design boundary
+       PYT remains grounded; no foliage/branch                  Proposed animation keys only; existing source
+       penetration, false catch or actor switch.                actor, dimensions and gameplay roles remain
+                                                                unchanged.
+
+
+
+       JR-ANM-100 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                              100 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 100
+    heading: Python canopy-underpass pursuit
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 3c0516d6314546f92ea8bb3f3f660da8fdeff0d91203273168fb7e7655ad8a33
+    mediaSha256: c820484b18c395c0de99ec4a2814788e70184ab330d1d8affb4aa4f74977e303
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-100
+    printedReference: Asset 39; Rig 50–54; Asset 26
+    relatedSourcePanels:
+    - asset-p026
+    - asset-p039
+    - rig-p050
+    - rig-p051
+    - rig-p052
+    - rig-p053
+    - rig-p054
+- id: animation-p101
+  group: source-animation-p101
+  image: media/animation-p101.avif
+  caption: Python capture sequence
+  notes:
+    action: Animation · page 101
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      PYTHON PURSUIT | JR-ANM-101                                                        Concept 18; Asset 39; Rig 50–54
+
+
+                                       Python capture sequence
+
+      Present a playful nonviolent terminal reaction by the same python once actual collision between
+      the runner and pursuer is confirmed.
+
+                 Existing design reference                                   Timing & control intent
+
+                                                                  Confirmed terminal event → pose →
+                                                                  result. Duration not fixed.
+
+
+
+
+                                                                  Author an individual Action with the source rig.
+                                                                  Preview contact targets, evaluated meshes and
+                                                                  envelope at the actual motor trajectory.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+               Collision                        React                       Hold                      Result
+
+
+
+
+            Confirmed                           Settle                Capture pose                  Transition
+
+               Motor ends                      No harm                    One event                  Terminal
+
+
+
+                                                     Animation contract
+
+        Actor                           PYT only; same selected pursuer
+
+
+        Contact                         Actual collision; no distance-based capture
+
+
+        Pose                            Stop locomotion, orient, hold expressive pose; no attacks
+
+
+        Result                          Freeze simulation; transition exactly once
+
+
+
+
+       Acceptance gate                                           Design boundary
+       No biting, striking, second collision, health rule        Capture outcome is confirmed; pose/staging is a
+       or change of pursuer.                                     nonviolent proposal, not an approved scripted
+                                                                 gesture.
+
+
+
+       JR-ANM-101 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                               101 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 101
+    heading: Python capture sequence
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: da9b69cec0243fb8d4f6a92461c842a2fb26795ad9fd78eae8f9387c29c8acbd
+    mediaSha256: bb466dcb5a428364538409c51448415a800828c42444047938876105feb2d151
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-101
+    printedReference: Concept 18; Asset 39; Rig 50–54
+    relatedSourcePanels:
+    - asset-p039
+    - concept-p018
+    - rig-p050
+    - rig-p051
+    - rig-p052
+    - rig-p053
+    - rig-p054

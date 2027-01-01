@@ -1,0 +1,591 @@
+---
+schemaVersion: 3
+metadata:
+  id: environment-trees-and-roots-materials
+  title: Trees And Roots — Materials · Part 1
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.environment
+    id: trees-and-roots
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials
+  description: Jungle Rascal design reference for Trees And Roots — Materials · Part 1.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Trees And Roots — Materials · Part 1.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p048
+  title: Shared jungle bark
+  parent: null
+  description: Materials and Texturing · page 48
+- id: source-material-p054
+  title: Buttress roots R01
+  parent: null
+  description: Materials and Texturing · page 54
+- id: source-material-p055
+  title: Compact roots R02
+  parent: null
+  description: Materials and Texturing · page 55
+- id: source-material-p056
+  title: Loose roots R03
+  parent: null
+  description: Materials and Texturing · page 56
+- id: source-material-p057
+  title: Giant tree L01
+  parent: null
+  description: Materials and Texturing · page 57
+- id: source-material-p058
+  title: Broadleaf tree L02
+  parent: null
+  description: Materials and Texturing · page 58
+panels:
+- id: material-p048
+  group: source-material-p048
+  image: media/material-p048.avif
+  caption: Shared jungle bark
+  notes:
+    action: Materials and Texturing · page 48
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT MATERIALS | JR-TEX-048                                                  SOURCE: PDF 1, P. 45; PDF 2, P. 56
+
+
+                                            Shared jungle bark
+
+      One reusable jungle-bark surface serves the tropical tree family and woody obstacles. Preserve
+      fissured brown bark and localized moss; keep all trunks within modeled bounds.
+
+
+               Original asset appearance                                    Proposed texture-map study
+
+
+
+                                                                                Bark                           Moss
+                                                                              #603A2A                        #456548
+
+
+
+
+                                                                      Base colour           Roughness              Normal
+                Source art • not final texture pixels
+                                                                         Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              JR-MAT-BARK-01; moss overlay (row 11)
+        Roughness / metallic        0.83 proposed / 0 proposed
+        UV / map size               2 m metric tile / 2048² (proposal)
+        Maps and channels           BC, R, N; linear moss mask
+        Shader proposal             Principled rough bark; normal only
+
+
+
+                                           Blender construction workflow
+
+        01 Fissures                    Use #603A2A bark with irregular longitudinal ridges and branching fine
+                                       fissures. Keep ridge scale consistent at 2 m tile; avoid repeating painted
+                                       shadows.
+
+        02 Coordinate                  Align V along trunk or branch axis in metres; hide cylindrical seam on less
+                                       visible side. Match grain direction across roots and living branch joins.
+
+
+        03 Moss mask                   Use #456548 moss from row 11 selectively on sheltered lower bark. Normalize
+                                       weights; mask moss at hand contacts and clearance-critical surfaces.
+
+
+
+       Source requirement                                          Acceptance
+       p.45/46 shared bark #603A2A, moss #456548.                  Check actual metre scale on L01–M03 and
+       Fissures are surface treatment, no added                    W02. No visible UV cut, artificial stripes,
+       physical extent.                                            excessive gloss or raised bark.
+
+
+
+                JR-TEX-048 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                       048 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 48
+    heading: Shared jungle bark
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 2f24942ecebac37f6977348b7d9579a43093a74015496cf30cd92c572245ada1
+    mediaSha256: fd2da2bba4e21060e3c9b548b7de3f38c08376e5cacdf66c367a7f37054c7b70
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-048
+    printedReference: 'SOURCE: PDF 1, P. 45; PDF 2, P. 56'
+    relatedSourcePanels:
+    - asset-p045
+    - model-p056
+- id: material-p054
+  group: source-material-p054
+  image: media/material-p054.avif
+  caption: Buttress roots R01
+  notes:
+    action: Materials and Texturing · page 54
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT MATERIALS | JR-TEX-054                                                SOURCE: PDF 1, P. 47; PDF 2, P. 52
+
+
+                                             Buttress roots R01
+
+      R01 uses shared bark and moss with a soil blend at buried tips. Preserve giant and broadleaf
+      buttress footprint variants and clean trunk joins.
+
+
+               Original asset appearance                                   Proposed texture-map study
+
+
+
+                                                                          Bark                Moss                Earth
+                                                                        #603A2A             #456548             #8B6645
+
+
+
+
+                                                                       Base colour        Roughness              Normal
+                Source art • not final texture pixels
+                                                                       Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Bark row 48; moss row 11; earth row 10
+        Roughness / metallic        0.82 proposed / 0 proposed
+        UV / map size               Shared 2 m tile; root flow UV (proposal)
+        Maps and channels           BC, R, N; root moss / soil masks
+        Shader proposal             Layered Principled; no displacement
+
+
+
+                                           Blender construction workflow
+
+        01 Grain                       Orient bark longitudinally from trunk down each buttress and around
+                                       forks; match bark phase at the closed trunk join.
+
+
+        02 Moss                        Apply #456548 on damp creases and sheltered root surfaces, blending
+                                       into #8B6645 at soil contact with a restrained mask.
+
+
+        03 Footprint                   Keep all tips buried to intended grade and root variant within its
+                                       measured diameter and height; no raised geometry in trails.
+
+
+
+       Source requirement                                         Acceptance
+       p.47 R01 L01 Ø8.00/H1.80 m; L02 Ø4.20/H0.85                Check grain continuity and no moss thickness
+       m. Tip burial 0.10 m.                                      beyond authored roots; reserve complete
+                                                                  footprint outside routes.
+
+
+
+                JR-TEX-054 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                     054 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 54
+    heading: Buttress roots R01
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: c24ee9a12834966a9decbb4dd80f0942d67f0880d73f179becedaa4afe824646
+    mediaSha256: b91829d7cc6dd69162b02d1ff61d76e7e36049c2cb4145510e7e0bea7a76b3c2
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-054
+    printedReference: 'SOURCE: PDF 1, P. 47; PDF 2, P. 52'
+    relatedSourcePanels:
+    - asset-p047
+    - model-p052
+- id: material-p055
+  group: source-material-p055
+  image: media/material-p055.avif
+  caption: Compact roots R02
+  notes:
+    action: Materials and Texturing · page 55
+    caption: |2
+                              3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                        JUNGLE RASCAL
+      ENVIRONMENT MATERIALS | JR-TEX-055                                               SOURCE: PDF 1, P. 47; PDF 2, P. 53
+
+
+                                             Compact roots R02
+
+      Compact root flares share bark/moss/soil material family. Each obstacle, canopy support and
+      smaller tree keeps its own measured footprint.
+
+
+                 Original asset appearance                                Proposed texture-map study
+
+
+
+                                                                         Bark                Moss                Earth
+                                                                       #603A2A             #456548             #8B6645
+
+
+
+
+                                                                      Base colour        Roughness              Normal
+                 Source art • not final texture pixels
+                                                                      Procedural study only; author final maps separately.
+
+
+
+                                          Surface construction parameters
+        Material slots               Bark row 48, moss row 11, soil row 10
+        Roughness / metallic         0.82 proposed / 0 proposed
+        UV / map size                Shared metric bark tile; compact UV (proposal)
+        Maps and channels            BC, R, N; contact masks
+        Shader proposal              Shared layered bark; no height
+
+
+
+                                            Blender construction workflow
+
+        01 Root variants                Reuse R01 material stack with UV scaled in metres. Adjust mask
+                                        placement rather than scaling grain with the whole mesh.
+
+
+        02 Joins                        Match trunk material along closed join; use filtered moss toward lower
+                                        crease and earth near buried tips, never add physical relief.
+
+
+        03 Fit                          Preserve L03/M01 measured H and max diameter, M02/M03 stated
+                                        diameter; keep root/soil blend outside travel footprints.
+
+
+
+       Source requirement                                         Acceptance
+       p.47 R02 L03 Ø2.40/H.35; M01 Ø1.30/H.25;                   Inspect root seam on all four variants; no
+       M02 Ø1.00; M03 Ø.48 m.                                     shaded ridge beyond modeled bounds or
+                                                                  disguised extra obstacle.
+
+
+
+                 JR-TEX-055 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                    055 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 55
+    heading: Compact roots R02
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 8bde0c089e4b07b8e68d4e30a867b78988263ba8eb5a8a2438c9332f8ddc5b2a
+    mediaSha256: 8e12730919b2e1edd079c69881a073132842fca01ec1ff70e1bfd61cf5bd29dd
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-055
+    printedReference: 'SOURCE: PDF 1, P. 47; PDF 2, P. 53'
+    relatedSourcePanels:
+    - asset-p047
+    - model-p053
+- id: material-p056
+  group: source-material-p056
+  image: media/material-p056.avif
+  caption: Loose roots R03
+  notes:
+    action: Materials and Texturing · page 56
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT MATERIALS | JR-TEX-056                                                 SOURCE: PDF 1, P. 47; PDF 2, P. 54
+
+
+                                                Loose roots R03
+
+      R03 irregular root forks remain outside every travel and pursuit envelope. Match the root family
+      surface and keep the separate flush R04 material treatment.
+
+
+               Original asset appearance                                   Proposed texture-map study
+
+
+
+                                                                          Bark                 Moss                Earth
+                                                                        #603A2A              #456548             #8B6645
+
+
+
+
+                                                                    Base colour            Roughness              Normal
+                Source art • not final texture pixels
+                                                                        Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Bark row 48, moss row 11, soil row 10
+        Roughness / metallic        0.83 proposed / 0 proposed
+        UV / map size               Shared bark tile / unique moss mask (proposal)
+        Maps and channels           BC, R, N; along-root / earth mask
+        Shader proposal             Principled bark; contact blend only
+
+
+
+                                           Blender construction workflow
+
+        01 Root UV                     Align texture along +Y from thick end to tip, including forks; maintain
+                                       grain width in metres as root tapers.
+
+
+        02 Surface                     Use brown fissures, restrained moss patches and earth at buried contact.
+                                       Do not add raised bark or extra forks via material.
+
+
+        03 Placement                   Apply only to R03 physical mesh outside all swept routes. For visible
+                                       roots inside trail, use flush R04 from row 13 instead.
+
+
+
+       Source requirement                                        Acceptance
+       p.47 R03 1.80×.65×.22 m; base/tip Ø.22/.035               Verify fork joins, tapered texture and contact
+       m; R04 raised H=0.                                        mask; no new hazard in usable paths or
+                                                                 approaches.
+
+
+
+                JR-TEX-056 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                      056 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 56
+    heading: Loose roots R03
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: d2a434798550aef65f21d3dd9144b3ee9710dc9a84173a7a6ab1d4f3950c671c
+    mediaSha256: 108bfadb8570dcd2e28c344c5e1ceeab06444f968922727e6992015c3a2499d7
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-056
+    printedReference: 'SOURCE: PDF 1, P. 47; PDF 2, P. 54'
+    relatedSourcePanels:
+    - asset-p047
+    - model-p054
+- id: material-p057
+  group: source-material-p057
+  image: media/material-p057.avif
+  caption: Giant tree L01
+  notes:
+    action: Materials and Texturing · page 57
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT MATERIALS | JR-TEX-057                                               SOURCE: PDF 1, P. 45; PDF 2, P. 56
+
+
+                                                  Giant tree L01
+
+      L01 is the monumental scenic jungle tree with massive buttress roots, spreading crown and
+      fissured bark. It never becomes a path obstacle.
+
+
+               Original asset appearance                                  Proposed texture-map study
+
+
+
+                                                                       Bark          Moss        Leaf upper      Underside
+                                                                     #603A2A       #456548        #355B28         #65763D
+
+
+
+
+                                                                     Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                      Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Bark 48; moss 11; foliage 50–53; R01 (54)
+        Roughness / metallic        0.83 bark / 0.55 leaf proposed / 0 proposed
+        UV / map size               Reuse bark metre tile + C04 leaf UV (proposal)
+        Maps and channels           BC, R, N; bark/moss and foliage masks
+        Shader proposal             Shared bark/leaf shaders; no displacement
+
+
+
+                                           Blender construction workflow
+
+        01 Trunk and roots             Map bark along vertical trunk, following limbs at forks. Assign R01 (54)
+                                       with continuous bark and moss at lower shelter.
+
+
+        02 Foliage                     Reuse the C01–C04 foliage hierarchy as appropriate to the modeled
+                                       crown. Preserve upper and underside tints; do not bake canopy shadows.
+
+
+        03 Asset assignment            Use metric bark repetition across the 18 m tree; place moss by authored
+                                       creases and ground contact. Retain the whole scenic footprint outside all
+                                       routes.
+
+
+       Source requirement                                          Acceptance
+       p.45 L01 H18.00, trunk Ø2.60, root Ø8.00,                   Check metre grain scale at trunk and crown,
+       crown Ø13.50, lowest major limb Z5.00 m.                    R01 match and unobscured routes. No bark
+                                                                   displacement or modified roots.
+
+
+
+                JR-TEX-057 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                    057 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 57
+    heading: Giant tree L01
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 1adf6040112a56d7df6019bdadb7dae48c5b26faf4b7fa244e227ba3afcced26
+    mediaSha256: 5cd3689f92062ef334104935b9db26c59b713f4e774b21fdd7aa3f0ccef40b85
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-057
+    printedReference: 'SOURCE: PDF 1, P. 45; PDF 2, P. 56'
+    relatedSourcePanels:
+    - asset-p045
+    - model-p056
+- id: material-p058
+  group: source-material-p058
+  image: media/material-p058.avif
+  caption: Broadleaf tree L02
+  notes:
+    action: Materials and Texturing · page 58
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT MATERIALS | JR-TEX-058                                               SOURCE: PDF 1, P. 45; PDF 2, P. 57
+
+
+                                             Broadleaf tree L02
+
+      L02 is a large scenic broadleaf with spreading leafy crown and smaller buttress footprint than
+      L01. Use the same family palette without resizing textures.
+
+
+               Original asset appearance                                 Proposed texture-map study
+
+
+
+                                                                      Bark           Moss        Leaf upper      Underside
+                                                                    #603A2A        #456548        #355B28         #65763D
+
+
+
+
+                                                                     Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                      Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Bark 48; moss 11; foliage 50–53; R01 (54)
+        Roughness / metallic        0.83 bark / 0.55 leaf proposed / 0 proposed
+        UV / map size               Reuse bark metre tile + C04 leaf UV (proposal)
+        Maps and channels           BC, R, N; bark/moss and foliage masks
+        Shader proposal             Shared bark/leaf shaders; no displacement
+
+
+
+                                           Blender construction workflow
+
+        01 Trunk and roots             Map bark along vertical trunk, following limbs at forks. Assign R01 (54)
+                                       with continuous bark and moss at lower shelter.
+
+
+        02 Foliage                     Reuse the C01–C04 foliage hierarchy as appropriate to the modeled
+                                       crown. Preserve upper and underside tints; do not bake canopy shadows.
+
+
+        03 Asset assignment            Vary moss mask and UV phase only along existing bark surface. Preserve L02
+                                       scenic placement and full crown diameter; use same leaf material per cluster.
+
+
+
+       Source requirement                                         Acceptance
+       p.45 L02 H14.00, trunk Ø1.70, root Ø4.20,                  Compare L02 and L01 side by side for consistent
+       crown Ø10.00, lowest major limb Z4.50 m.                   texture scale and natural colour. Keep scenic
+                                                                  silhouette separate from L03 obstacle.
+
+
+
+                JR-TEX-058 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                    058 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 58
+    heading: Broadleaf tree L02
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: cbb3fd1c15c40877a829e8814a89daaf4c554dc30190aed1a0e9421b28fb4b69
+    mediaSha256: 455697e17838b3f6e32ca9c2d28e6dafe5b6497566b00a52cc403304e193e743
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-058
+    printedReference: 'SOURCE: PDF 1, P. 45; PDF 2, P. 57'
+    relatedSourcePanels:
+    - asset-p045
+    - model-p057

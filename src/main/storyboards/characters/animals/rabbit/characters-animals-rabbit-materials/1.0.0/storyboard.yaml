@@ -1,0 +1,215 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-rabbit-materials
+  title: Rabbit — Materials
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: rabbit
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: materials
+  description: Jungle Rascal design reference for Rabbit — Materials.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Rabbit — Materials.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p044
+  title: Rabbit body fur
+  parent: null
+  description: Materials and Texturing · page 44
+- id: source-material-p045
+  title: Rabbit facial details
+  parent: null
+  description: Materials and Texturing · page 45
+panels:
+- id: material-p044
+  group: source-material-p044
+  image: media/material-p044.avif
+  caption: Rabbit body fur
+  notes:
+    action: Materials and Texturing · page 44
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ANIMAL MATERIALS | JR-TEX-044                                                     SOURCE: PDF 1, P. 43; PDF 2, P. 44
+
+
+                                                Rabbit body fur
+
+      JR-ANI-RAB-01 retains the small ivory-white rabbit and fluffy tail, with no route-hazard role. Keep
+      short fur on the body and soft variation.
+
+
+               Original asset appearance                                  Proposed texture-map study
+
+
+
+                                                                                            Ivory fur
+                                                                                            #EADDC7
+
+
+
+
+                                                                      Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                       Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Body fur, limbs, fluffy tail
+        Roughness / metallic        0.74 proposed / 0 proposed
+        UV / map size               Unique body UV / 1024² (proposal)
+        Maps and channels           BC, R, N; fine directional fur/tail masks
+        Shader proposal             Principled soft rough fur; subtle sheen proposal
+
+
+
+                                           Blender construction workflow
+
+         01 Palette                    Use #EADDC7 with gentle cream variation. Keep tail slightly fluffier in
+                                       texture detail without arbitrary markings or extra geometry.
+
+
+         02 Grain direction            Use short fur normal following torso and limbs; more radial direction
+                                       around spherical tail. Keep mesh independent from hero.
+
+
+         03 UV fit                     Hide seams underneath torso/inner limbs; preserve cream continuity
+                                       through compact tucked pose. Do not bake hero cloth/skin into rabbit.
+
+
+
+       Source requirement                                          Acceptance
+       p.43 original ivory rabbit, H0.30 m seated                  Check cream fur under shade/warm light;
+       including ears; fluffy tail Ø0.045 m. Encounter             distinguish body from bright pickup effects and
+       character only.                                             maintain original pose geometry.
+
+
+
+                JR-TEX-044 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                     044 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 44
+    heading: Rabbit body fur
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: e67cf1361f06280914a757435a54099bb3f6638f38be0162d21128723639c756
+    mediaSha256: 7c62fcc4ab8808fc20bdbbf0e9b0f859e040dffc89b04dacaca296338ae78768
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-044
+    printedReference: 'SOURCE: PDF 1, P. 43; PDF 2, P. 44'
+    relatedSourcePanels:
+    - asset-p043
+    - model-p044
+- id: material-p045
+  group: source-material-p045
+  image: media/material-p045.avif
+  caption: Rabbit facial details
+  notes:
+    action: Materials and Texturing · page 45
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ANIMAL MATERIALS | JR-TEX-045                                                    SOURCE: PDF 1, P. 43; PDF 2, P. 45
+
+
+                                           Rabbit facial details
+
+      Keep upright pink ears, rounded cheeks, dark eyes and small nose. Assign separate inner-ear,
+      nose and iris materials with inherited source colours.
+
+
+               Original asset appearance                                 Proposed texture-map study
+
+
+
+                                                                         Fur             Ears / nose              Iris
+                                                                      #EADDC7             #D6A094               #513525
+
+
+
+
+                                                                     Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                      Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Face fur, inner ears/nose, eyes, whiskers
+        Roughness / metallic        0.55 proposed / 0 proposed
+        UV / map size               Unique head/ear UV / 512² (proposal)
+        Maps and channels           BC, R, N; ear/nose mask, iris; clear eye
+        Shader proposal             Principled fur and skin; separate clear eye
+
+
+
+                                           Blender construction workflow
+
+        01 Face palette                Use #EADDC7 fur, #D6A094 inner ear and nose, #513525 iris. Preserve
+                                       expressive dark eyes and rounded muzzle.
+
+
+        02 Ear surface                 Keep outer fur and inner pink region separate; subtle vein/skin roughness
+                                       only. Match feathering of ear edges with modeled shape.
+
+
+        03 UV fit                      Hide seams behind ears and beneath muzzle; keep iris UV unbroken.
+                                       Preserve whisker geometry and independent rabbit pose.
+
+
+
+       Source requirement                                         Acceptance
+       p.43 eye visible Ø0.017 m, nose W0.014 m,                  Check eye material, ear interiors and nose.
+       ears .10×.035 m; source palette unchanged.                 Reject pink washed into main fur or extra
+                                                                  pickup highlighting.
+
+
+
+                JR-TEX-045 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                    045 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 45
+    heading: Rabbit facial details
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: c8e1a8266b1ede5436d08c35b903ce66fbe7e2d0a3a61a58949d136ad368276e
+    mediaSha256: 77eb539ba98cb281a60b1d9e18a0a7d58422327688ff502b8c3622e878defcf0
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-045
+    printedReference: 'SOURCE: PDF 1, P. 43; PDF 2, P. 45'
+    relatedSourcePanels:
+    - asset-p043
+    - model-p045

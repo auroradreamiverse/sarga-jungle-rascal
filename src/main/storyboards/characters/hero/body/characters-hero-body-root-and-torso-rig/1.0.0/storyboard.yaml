@@ -1,0 +1,491 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-body-root-and-torso-rig
+  title: Hero Body — Root And Torso Rig
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: body
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: root-and-torso-rig
+  description: Jungle Rascal design reference for Hero Body — Root And Torso Rig.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Body — Root And Torso Rig.
+  tags:
+  - jungle-rascal
+  - root-and-torso-rig
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p010
+  title: Complete hero skeleton
+  parent: null
+  description: Rigging and Skinning · page 10
+- id: source-rig-p011
+  title: Root and master controls
+  parent: null
+  description: Rigging and Skinning · page 11
+- id: source-rig-p012
+  title: Pelvis rig
+  parent: null
+  description: Rigging and Skinning · page 12
+- id: source-rig-p013
+  title: Spine rig
+  parent: null
+  description: Rigging and Skinning · page 13
+- id: source-rig-p014
+  title: Chest and clavicle rig
+  parent: null
+  description: Rigging and Skinning · page 14
+panels:
+- id: rig-p010
+  group: source-rig-p010
+  image: media/rig-p010.avif
+  caption: Complete hero skeleton
+  notes:
+    action: Rigging and Skinning · page 10
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      PLAYER | JR-RIG-010                                                             SOURCE: PDF 1, P. 29; PDF 2, PP. 29
+
+
+                                        Complete hero skeleton
+
+      Bind JR-CHR-HERO-01 at its 20° neutral A pose and 1.80 m anatomical height. Use one
+      independently controlled root and a bilateral deform skeleton; preserve the bare torso and feet.
+
+
+                   Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                            FRONT • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Hierarchy                        ROOT-motion → pelvis → spine.01 → spine.02 → chest → neck → head
+
+        Upper body                       Chest → clavicle → upper arm → forearm → hand → digits
+
+        Lower body                       Pelvis → thigh → shank → foot → toes
+
+        Face / costume                   Eyes, jaw; separate shapes, sash, strap, bag
+
+        Named blueprint                  86 DEF / 17 root/control/socket markers; solver copies not included
+
+
+
+                                           Blender construction workflow
+
+        01 Align                         Set root floor centre with applied transforms; mark exact skull, shoulder,
+                                         hip, elbow, wrist, knee and ankle guides.
+
+        02 Build                         Use given edit-bone coordinates on following pages. Mirror the body at
+                                         X=0 only; keep left sash and right bag asymmetric.
+
+        03 Bind                          Use source mesh groups and retain slots. CTRL/MCH drive DEF, sockets
+                                         follow evaluated pose. Validate body and costume separately.
+
+
+       Source boundary                                            Acceptance gate
+       20° A pose from PDF 1 p.30. Height=1.80 m;                 Verify 0.31/0.28 m arm lengths and 0.45/0.43 m
+       hair crown=1.865 m. All non-source bone                    leg lengths; frame and parent map match
+       coordinates are proposed.                                  source.
+
+
+
+           JR-RIG-010 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        010 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 10
+    heading: Complete hero skeleton
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 25e89b43172b53ef822bebe7d6e09cb40e69b088f968bf97c558f2f69fd749fa
+    mediaSha256: dc5a9dc88ac29717af79b0d8f5f313190e78e88a02cf3b90c5053f592ac21911
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-010
+    printedReference: 'SOURCE: PDF 1, P. 29; PDF 2, PP. 29'
+    relatedSourcePanels:
+    - asset-p029
+    - model-p029
+- id: rig-p011
+  group: source-rig-p011
+  image: media/rig-p011.avif
+  caption: Root and master controls
+  notes:
+    action: Rigging and Skinning · page 11
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      PLAYER | JR-RIG-011                                                              SOURCE: PDF 1, P. 29; PDF 2, PP. 29
+
+
+                                      Root and master controls
+
+      Separate actor trajectory from body motion. Root motion follows the authored track in metres;
+      master handles animator-friendly pose placement without double-transforming skin.
+
+
+                   Existing source design                                  Rig construction schematic
+
+
+
+
+                                                                              SIDE • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                       Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        ROOT-motion                      — | (0,0,0) → (0,0,0.12)
+
+        CTRL-master                      ROOT-motion | (0,-0.24,0) → (0,-0.1,0)
+
+        CTRL-pelvis                      ROOT-motion | (0,0,0.97) → (0,0,1.1)
+
+        Translation                      Master XYZ; yaw around +Z; pitch/roll for pose only as needed
+
+        Root scale                       Lock (1,1,1); actor motion remains separate from bone skin
+
+
+
+                                           Blender construction workflow
+
+        01 Author                        Place ROOT-motion at origin, CTRL-master with rear-offset shape. Root is
+                                         nondeforming and independent from module transform.
+
+        02 Configure                     Use one motion owner; master manipulates actor rig, pelvis offsets
+                                         posture. Keep global controls outside DEF mesh weights.
+
+        03 Verify                        Translate and yaw actor on a curved module. Reset transforms; compare
+                                         world pose and unchanged mesh dimensions.
+
+
+       Source boundary                                              Acceptance gate
+       No running speed, distance tuning or movement                Reset yields same rest pose and floor origin; no
+       implementation introduced. Root coordinates                  double transforms when module placement
+       follow PDF 1 p.2.                                            changes.
+
+
+
+           JR-RIG-011 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                         011 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 11
+    heading: Root and master controls
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 43b6b57ca85b5c03170d4cdf809d86274c0e95a64252c8521aff3be75270c254
+    mediaSha256: 40f83afe6ce90f7ef1197cf4d981e61d9b22aa99c479624addd48eac86bdb6c3
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-011
+    printedReference: 'SOURCE: PDF 1, P. 29; PDF 2, PP. 29'
+    relatedSourcePanels:
+    - asset-p029
+    - model-p029
+- id: rig-p012
+  group: source-rig-p012
+  image: media/rig-p012.avif
+  caption: Pelvis rig
+  notes:
+    action: Rigging and Skinning · page 12
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      PLAYER | JR-RIG-012                                                          SOURCE: PDF 1, P. 30; PDF 2, PP. 16–19
+
+
+                                                       Pelvis rig
+
+      Use a central pelvis root at Z=.97 and spine base at Z=1.10. Offset hips are mirrored at X±.15 and
+      carry the leg chains.
+
+
+                   Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                            FRONT • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        DEF-pelvis                       ROOT-motion | (0,0,0.97) → (0,0,1.1)
+
+        CTRL-pelvis                      ROOT-motion | (0,0,0.97) → (0,0,1.1)
+
+        Hip joints                       X ±.15; Y 0; Z .97; source stance spread .30
+
+        Control test                     Pitch/roll ±20°, yaw ±25° proposed start; translation pose only
+
+        Skin region                      Pelvic ring root weights; blend into abdomen and thigh heads
+
+
+
+                                           Blender construction workflow
+
+        01 Create                        Add DEF-pelvis beneath ROOT-motion; CTRL-pelvis drives in actor-local
+                                         space. Connect spine at Z1.10; offset hip chains.
+
+        02 Paint                         Weight bony pelvis core to pelvis; blend at groin and iliac crest into
+                                         thigh/spine. Transfer to waistband without changing clearance.
+
+        03 Pose                          Test squat, extension and asymmetric step in guide. Adjust correctives
+                                         only after full mesh fit.
+
+
+       Source boundary                                             Acceptance gate
+       Keep pelvis W/D .40/.25 and hip spread .30; no              Both legs follow pelvis consistently; groin/shorts
+       reshaping source to meet rig.                               remain closed in deep crouch.
+
+
+
+
+           JR-RIG-012 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        012 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 12
+    heading: Pelvis rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 86f30ebd262c1f303b655800ecc3f57cb04a16911606eae04072dfb0275d5731
+    mediaSha256: 9cc05e46a73345db6b32f152a172b8bbb478bf914aeaa1b34fea55f152fc6e5e
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-012
+    printedReference: 'SOURCE: PDF 1, P. 30; PDF 2, PP. 16–19'
+    relatedSourcePanels:
+    - asset-p030
+    - model-p016
+    - model-p017
+    - model-p018
+    - model-p019
+- id: rig-p013
+  group: source-rig-p013
+  image: media/rig-p013.avif
+  caption: Spine rig
+  notes:
+    action: Rigging and Skinning · page 13
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      PLAYER | JR-RIG-013                                                           SOURCE: PDF 1, P. 30; PDF 2, PP. 16–19
+
+
+                                                        Spine rig
+
+      Use two segmented lumbar/thoracic spine bones and chest above the pelvis. The segmentation
+      permits bending, compression and twisting without shortening the metric skeleton.
+
+
+                   Existing source design                                     Rig construction schematic
+
+
+
+
+                                                                              SIDE • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                       Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        DEF-spine.01                     DEF-pelvis | (0,0,1.1) → (0,0,1.2)
+
+        DEF-spine.02                     DEF-spine.01 | (0,0,1.2) → (0,0,1.32)
+
+        DEF-chest                        DEF-spine.02 | (0,0,1.32) → (0,0,1.45)
+
+        Rotation proposal                Local bend ±20°; twist ±15° each; tune jointly for roll
+
+        Constraint                       No bone stretch; distribute orientation via FK or controlled spline
+
+
+
+                                           Blender construction workflow
+
+        01 Connect                       Build contiguous segments Z1.10→1.20→1.32→1.45. Set common roll so
+                                         local hinge axes agree.
+
+        02 Weight                        Blend skin over abdominal/rib loops; avoid sharp ring transitions.
+                                         Preserve chest and waist silhouette and texture detail.
+
+        03 Test                          Pose thoracic twist, forward compression and backward reach. Check
+                                         joint arcs, torso volume and strap follow.
+
+
+       Source boundary                                             Acceptance gate
+       Source torso W/D: waist .34/.21; chest .50/.28.             Verify smooth torso bending, no waist collapse
+       Intermediate levels are rig proposals.                      or strap penetration.
+
+
+
+
+           JR-RIG-013 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                         013 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 13
+    heading: Spine rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 43809348ddba21e4c86c8bd54cc2f12bb725b6b131b83a1ed0aec002e19a50f3
+    mediaSha256: 5d15e04bec4101b0ca88201869544d65b7a3457658597c658c49a088fc9eafa9
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-013
+    printedReference: 'SOURCE: PDF 1, P. 30; PDF 2, PP. 16–19'
+    relatedSourcePanels:
+    - asset-p030
+    - model-p016
+    - model-p017
+    - model-p018
+    - model-p019
+- id: rig-p014
+  group: source-rig-p014
+  image: media/rig-p014.avif
+  caption: Chest and clavicle rig
+  notes:
+    action: Rigging and Skinning · page 14
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      PLAYER | JR-RIG-014                                                           SOURCE: PDF 1, P. 30; PDF 2, PP. 16–19
+
+
+                                          Chest and clavicle rig
+
+      Place chest and paired clavicles at source shoulder joint level Z1.45. Permit shoulder elevation
+      needed for the established overhead reach.
+
+
+                    Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                             FRONT • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                       Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+         DEF-chest                       DEF-spine.02 | (0,0,1.32) → (0,0,1.45)
+
+         DEF-clavicle.R                  DEF-chest | (0,0,1.43) → (0.215,0,1.45)
+
+         Shoulder pair                   X ±.215, Z1.45; source outer width .56
+
+         Elevation                       Nominal 2.23 m reach + .02 m shoulder lift = 2.25 m
+
+         Rotation proposal               Clavicle elevation ±15°, forward/back ±20°; fit actual scapula
+
+
+
+                                           Blender construction workflow
+
+         01 Parent                       Offset clavicle heads at Z1.43 from chest; connect arm heads at source
+                                         shoulder positions.
+
+         02 Control                      Drive paired FK shoulder controls; optionally distribute clavicle lift by
+                                         hand IK with explicit weights. Retain independent override.
+
+         03 Paint                        Blend deltoids/pecs and scapula loops across chest/clavicle/upper arm.
+                                         Test full arm reach with strap in place.
+
+
+       Source boundary                                             Acceptance gate
+       Do not lengthen limbs to reach 2.25 m. Source               Test overhead reach gauge, no armpit collapse
+       20° A pose and .43 m joint spread govern.                   or shoulder strap clipping.
+
+
+
+
+           JR-RIG-014 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                         014 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 14
+    heading: Chest and clavicle rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 5cc9b4192c3bbe4bb818981442e5af2e3b34626866d8b950ffd51139126bb187
+    mediaSha256: 0e647ae07c642640efbcd376b1ba3992d3092700a3f31fc4957feb95c6ba3dc4
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-014
+    printedReference: 'SOURCE: PDF 1, P. 30; PDF 2, PP. 16–19'
+    relatedSourcePanels:
+    - asset-p030
+    - model-p016
+    - model-p017
+    - model-p018
+    - model-p019

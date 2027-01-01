@@ -1,0 +1,525 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-movement-ordinary-jump
+  title: Hero Movement — Ordinary Jump
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: movement
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: ordinary-jump
+  description: Jungle Rascal design reference for Hero Movement — Ordinary Jump.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Movement — Ordinary Jump.
+  tags:
+  - jungle-rascal
+  - ordinary-jump
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p023
+  title: Ordinary jump preparation
+  parent: null
+  description: Animation · page 23
+- id: source-animation-p024
+  title: Ordinary jump takeoff
+  parent: null
+  description: Animation · page 24
+- id: source-animation-p025
+  title: Ordinary jump airborne pose
+  parent: null
+  description: Animation · page 25
+- id: source-animation-p026
+  title: Ordinary jump landing
+  parent: null
+  description: Animation · page 26
+- id: source-animation-p027
+  title: Jump-to-run transition
+  parent: null
+  description: Animation · page 27
+panels:
+- id: animation-p023
+  group: source-animation-p023
+  image: media/animation-p023.avif
+  caption: Ordinary jump preparation
+  notes:
+    action: Animation · page 23
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      HERO GROUND MOVEMENT | JR-ANM-023                                              Concept 7; Asset 2, 15; Rig 24, 34, 91
+
+
+                                    Ordinary jump preparation
+
+      Compress the body from the running cycle before ordinary jump takeoff. Maintain forward
+      progression and the same hero root.
+
+                Existing design reference                                    Timing & control intent
+
+                                                                    Proposed sub-phase 0–20% of jump
+                                                                    reference
+
+
+
+
+                                                                    Create the named Action or pose strip. Key
+                                                                    ROOT-motion reference, CTRL targets and matching
+                                                                    FK; evaluate DEF chains and full costume.
+                Source artwork • design identity only
+
+
+                           Key poses and event sequence | normalized phase
+
+                      0%                                      10%                                   20%
+
+
+
+
+                     Run                                Compression                                 Load
+
+                Current stance                            Knee flex                            Prepare release
+
+
+
+                                                    Animation contract
+
+        Root                           Motor owns approved trajectory; no added travel
+
+
+        Feet                           Keep stance sole until takeoff contact ends
+
+
+        Hips                           Pelvis lowers, torso inclines; arms begin upward swing
+
+
+        Clearance                      Ordinary foot-rise target .90 m; obstacle test max .75 m
+
+
+
+
+       Acceptance gate                                          Design boundary
+       No artificial stop, pose snap or toe penetration;        Existing design and rig dimensions govern;
+       prepare valid takeoff only.                              phases are proposed normalized authoring
+                                                                guides. No gameplay timing or speed is fixed.
+
+
+
+       JR-ANM-023 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                  023 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 23
+    heading: Ordinary jump preparation
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: d91a4af881783899677ab24893d1d85b7bdef127a64c8fa7670b25a3c152aae4
+    mediaSha256: 06609f3fd7d022cf7955ec31d36eb32d36fa7bc8435fa19e6aa6a12d14847706
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-023
+    printedReference: Concept 7; Asset 2, 15; Rig 24, 34, 91
+    relatedSourcePanels:
+    - asset-p002
+    - asset-p015
+    - concept-p007
+    - rig-p024
+    - rig-p034
+    - rig-p091
+- id: animation-p024
+  group: source-animation-p024
+  image: media/animation-p024.avif
+  caption: Ordinary jump takeoff
+  notes:
+    action: Animation · page 24
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      HERO GROUND MOVEMENT | JR-ANM-024                                              Concept 7; Asset 2, 15; Rig 24, 34, 91
+
+
+                                         Ordinary jump takeoff
+
+      Extend loaded leg, raise arms and lift from ground. Leave support when actual motor state
+      becomes airborne.
+
+                Existing design reference                                    Timing & control intent
+
+                                                                    Proposed 20–35% of jump reference
+
+
+
+
+                                                                    Create the named Action or pose strip. Key
+                                                                    ROOT-motion reference, CTRL targets and matching
+                                                                    FK; evaluate DEF chains and full costume.
+                Source artwork • design identity only
+
+
+                           Key poses and event sequence | normalized phase
+
+                     20%                                      28%                                   35%
+
+
+
+
+                   Loaded                                  Extend                                Airborne
+
+                   Support                                  Toe-off                             Both feet free
+
+
+
+                                                    Animation contract
+
+        Support                        Foot IK weight reduces at verified toe-off
+
+
+        Legs                           Extend thigh/shank; ankle/toes push, no scale stretch
+
+
+        Arms                           Swing forward/up, elbows flex naturally
+
+
+        Motor                          Jump trajectory independent; no extra launch impulse from clip
+
+
+
+
+       Acceptance gate                                           Design boundary
+       Both feet truly clear ground before airborne              Existing design and rig dimensions govern;
+       pose; no foot dust after release.                         phases are proposed normalized authoring
+                                                                 guides. No gameplay timing or speed is fixed.
+
+
+
+       JR-ANM-024 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                  024 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 24
+    heading: Ordinary jump takeoff
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 8931b652224718df72cc26aba79f12f71312d0e5c25ed21d0098d9b178ba3c04
+    mediaSha256: 1ca9b94788f86ea1449022bc4d374346e0d28a8f08e2b4e3a5ecc4022d087e3e
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-024
+    printedReference: Concept 7; Asset 2, 15; Rig 24, 34, 91
+    relatedSourcePanels:
+    - asset-p002
+    - asset-p015
+    - concept-p007
+    - rig-p024
+    - rig-p034
+    - rig-p091
+- id: animation-p025
+  group: source-animation-p025
+  image: media/animation-p025.avif
+  caption: Ordinary jump airborne pose
+  notes:
+    action: Animation · page 25
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      HERO GROUND MOVEMENT | JR-ANM-025                                               Concept 7; Asset 2, 15; Rig 24, 34, 91
+
+
+                                 Ordinary jump airborne pose
+
+      Shape the hero above a low log with knees flexed and feet clear. Body and costume fit the true
+      swept obstruction envelope.
+
+                Existing design reference                                     Timing & control intent
+
+                                                                     Proposed 35–70% of jump reference;
+                                                                     apex is measured from motor
+                                                                     trajectory
+
+
+
+                                                                     Create the named Action or pose strip. Key
+                                                                     ROOT-motion reference, CTRL targets and matching
+                                                                     FK; evaluate DEF chains and full costume.
+                Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                     35%                                      52%                                    70%
+
+
+
+
+                     Rise                                     Apex                                 Descent
+
+                   Free limbs                             Feet lifted                           Prepare landing
+
+
+
+                                                    Animation contract
+
+        Trajectory                     Target ordinary feet rise .90 m; log peak .65 m
+
+
+        Legs                           FK knees flex for clearance, feet ahead of landing target
+
+
+        Arms                           Balanced, no uncontrolled torso roll
+
+
+        Collider                       Use continuous swept motor volume; source test obstacle max .75
+
+
+
+
+       Acceptance gate                                           Design boundary
+       Clear entire log depth and costume path; no               Existing design and rig dimensions govern;
+       assumed clearance from one apex pose.                     phases are proposed normalized authoring
+                                                                 guides. No gameplay timing or speed is fixed.
+
+
+
+       JR-ANM-025 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                   025 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 25
+    heading: Ordinary jump airborne pose
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 5d1f3f0311e852379190daf1eb8377ea48b097f0246f1d98f59d0a2a9a0e19b1
+    mediaSha256: ee3130384c860b0c5e4d2368d43c8c0e0911c22a35c4b95794a2648db18fccae
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-025
+    printedReference: Concept 7; Asset 2, 15; Rig 24, 34, 91
+    relatedSourcePanels:
+    - asset-p002
+    - asset-p015
+    - concept-p007
+    - rig-p024
+    - rig-p034
+    - rig-p091
+- id: animation-p026
+  group: source-animation-p026
+  image: media/animation-p026.avif
+  caption: Ordinary jump landing
+  notes:
+    action: Animation · page 26
+    caption: |2
+                                         3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                         JUNGLE RASCAL
+      HERO GROUND MOVEMENT | JR-ANM-026                                                Concept 7; Asset 2, 15; Rig 24, 34, 91
+
+
+                                          Ordinary jump landing
+
+      Restore physical sole contact after the airborne phase and absorb the landing through ankles,
+      knees and pelvis.
+
+                 Existing design reference                                     Timing & control intent
+
+                                                                      Proposed 70–90% of jump reference
+
+
+
+
+                                                                      Create the named Action or pose strip. Key
+                                                                      ROOT-motion reference, CTRL targets and matching
+                                                                      FK; evaluate DEF chains and full costume.
+                  Source artwork • design identity only
+
+
+                             Key poses and event sequence | normalized phase
+
+                       70%                                      80%                                   90%
+
+
+
+
+                    Descent                                 First plant                             Absorb
+
+                    Feet align                            Contact confirmed                         Knees flex
+
+
+
+                                                      Animation contract
+
+        Foot IK                          Align target to actual landing grade; snap FK to IK
+
+
+        Pelvis                           Lower through impact then rise, keep body over support
+
+
+        Contact                          FOOT_DOWN only on confirmed terrain support
+
+
+        Root                             Motor ends airborne state; no rollback or forced landing
+
+
+
+
+       Acceptance gate                                              Design boundary
+       No penetration, floating or foot skid; dust event            Existing design and rig dimensions govern;
+       occurs once after verified contact.                          phases are proposed normalized authoring
+                                                                    guides. No gameplay timing or speed is fixed.
+
+
+
+       JR-ANM-026 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                      026 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 26
+    heading: Ordinary jump landing
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 3d3cd40591f50284ee30048baf9bad7719bab1245701029f888e5d06e86b4805
+    mediaSha256: dd2782af46c14a893e552fd39c4158506ed805f8fa50f1424f8e7efc7b814118
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-026
+    printedReference: Concept 7; Asset 2, 15; Rig 24, 34, 91
+    relatedSourcePanels:
+    - asset-p002
+    - asset-p015
+    - concept-p007
+    - rig-p024
+    - rig-p034
+    - rig-p091
+- id: animation-p027
+  group: source-animation-p027
+  image: media/animation-p027.avif
+  caption: Jump-to-run transition
+  notes:
+    action: Animation · page 27
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      HERO GROUND MOVEMENT | JR-ANM-027                                              Concept 7; Asset 2, 15; Rig 24, 34, 91
+
+
+                                        Jump-to-run transition
+
+      Blend landing recovery into the matching next running stance instead of restarting the whole
+      locomotion cycle.
+
+                Existing design reference                                    Timing & control intent
+
+                                                                    Proposed 90–100% of jump reference
+                                                                    and next gait phase
+
+
+
+
+                                                                    Create the named Action or pose strip. Key
+                                                                    ROOT-motion reference, CTRL targets and matching
+                                                                    FK; evaluate DEF chains and full costume.
+                Source artwork • design identity only
+
+
+                           Key poses and event sequence | normalized phase
+
+                     90%                                      95%                                  100%
+
+
+
+
+                  Absorbed                              Step through                                Run
+
+                 Sole support                           Transfer weight                       Matching contact
+
+
+
+                                                    Animation contract
+
+        Blend                          Match knee, pelvis and torso to next valid run contact
+
+
+        Root                           Keep path and forward displacement continuity
+
+
+        Foot                           Release landing foot only in correct stance phase
+
+
+        State                          Return RUN when motor permits; no new action chaining policy
+
+
+
+
+       Acceptance gate                                           Design boundary
+       Loop resumes at compatible phase, no snap,                Existing design and rig dimensions govern;
+       double contact or new collision immunity.                 phases are proposed normalized authoring
+                                                                 guides. No gameplay timing or speed is fixed.
+
+
+
+       JR-ANM-027 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                  027 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 27
+    heading: Jump-to-run transition
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: ae9d27f035e1f6564669d24ba8c27dc6334261772870d712cf844449e136938d
+    mediaSha256: dd0eaa14cd9e81c0c4d395c143a8d4bee20291ba7d4fa00947e1f763a7acfc19
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-027
+    printedReference: Concept 7; Asset 2, 15; Rig 24, 34, 91
+    relatedSourcePanels:
+    - asset-p002
+    - asset-p015
+    - concept-p007
+    - rig-p024
+    - rig-p034
+    - rig-p091

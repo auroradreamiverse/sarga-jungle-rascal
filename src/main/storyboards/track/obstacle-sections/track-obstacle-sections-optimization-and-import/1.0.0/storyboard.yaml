@@ -1,0 +1,655 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-obstacle-sections-optimization-and-import
+  title: Obstacle Sections — Optimization And Import · Part 1
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track
+    id: obstacle-sections
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import
+  description: Jungle Rascal design reference for Obstacle Sections — Optimization And Import · Part 1.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Obstacle Sections — Optimization And Import · Part 1.
+  tags:
+  - jungle-rascal
+  - optimization-and-import
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p079
+  title: Standing tree obstacle section
+  parent: null
+  description: Game Asset Optimization · page 79
+- id: source-optimization-p080
+  title: Fallen trunk obstacle section
+  parent: null
+  description: Game Asset Optimization · page 80
+- id: source-optimization-p081
+  title: Low branch slide section - Variant A
+  parent: null
+  description: Game Asset Optimization · page 81
+- id: source-optimization-p082
+  title: Low branch roll section - Variant B
+  parent: null
+  description: Game Asset Optimization · page 82
+- id: source-optimization-p083
+  title: Animal head-on approach section
+  parent: null
+  description: Game Asset Optimization · page 83
+- id: source-optimization-p084
+  title: Animal sideways crossing section
+  parent: null
+  description: Game Asset Optimization · page 84
+panels:
+- id: optimization-p079
+  group: source-optimization-p079
+  image: media/optimization-p079.avif
+  caption: Standing tree obstacle section
+  notes:
+    action: Game Asset Optimization · page 79
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      TRACK MODULES | JR-OPT-079                                                              P1 14,45; P2 56–58,97; P3 105
+
+
+
+                                 Standing tree obstacle section
+
+      Optimize the referenced reusable module rather than altering its authored design. Base terrain is
+      one continuous shell; independent hazards, supports and query instances retain their own
+      budgets.
+
+                Existing design reference                                  Budget / measurement plan
+
+                                                                            Proposed triangle ceilings
+                                                                    LOD0                                         12,000
+
+
+                                                                    LOD1                                           6,000
+
+
+                                                                    LOD2                                           3,000
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                triangles / base render shell
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Geometry lock                 L03 C blocked at Y15; trunk Ø1.50; root Ø≤2.40; source pivot on actual
+                                      grade.
+
+        Render budget                 Base terrain 12k/6k/3k + L03 complete 10k/5k/2.5k; retain trunk
+                                      silhouette/collider independent.
+
+        Physics / routes              Side gaps .45 m < hero .85 m; no slip-through; L/R open; required reachable
+                                      C→L/R before obstruction.
+
+        Assembly                      Keep typed local sockets, anchors and per-occurrence state. Count separately
+                                      instanced geometry once in scene metrics; no fused gameplay objects.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Preserve                              02 Derive                           03 Test
+        Lock source local frame, exact           Create render LODs and share        Sweep each permitted route and
+        guide splines, grade, sockets and        material batches; retain            motion; compare seams, bounds
+        anchor transforms.                       independent gameplay                and full camera sequence.
+                                                 geometry.
+
+
+
+       Acceptance gate                                            Design boundary
+       Standing tree blocks centre at every LOD,                  Proposed production budgets; actual meshes,
+       alternatives remain reachable.                             device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-079 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                  079 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 79
+    heading: Standing tree obstacle section
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: b68b30c67f1b8edd3de11bbd723a54dbf7096927ae8828a575d64ca4f9912214
+    mediaSha256: 59041dc5bb505ae6819f0e9829ec294ec70c3dbf86122882269c6ffedb7eec76
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-079
+    printedReference: P1 14,45; P2 56–58,97; P3 105
+    relatedSourcePanels:
+    - asset-p014
+    - asset-p045
+    - material-p105
+    - model-p056
+    - model-p057
+    - model-p058
+    - model-p097
+- id: optimization-p080
+  group: source-optimization-p080
+  image: media/optimization-p080.avif
+  caption: Fallen trunk obstacle section
+  notes:
+    action: Game Asset Optimization · page 80
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      TRACK MODULES | JR-OPT-080                                                                 P1 15,48; P2 62,98; P3 106
+
+
+
+                                   Fallen trunk obstacle section
+
+      Optimize the referenced reusable module rather than altering its authored design. Base terrain is
+      one continuous shell; independent hazards, supports and query instances retain their own
+      budgets.
+
+                Existing design reference                                  Budget / measurement plan
+
+                                                                             Proposed triangle ceilings
+                                                                    LOD0                                         12,000
+
+
+                                                                    LOD1                                           6,000
+
+
+                                                                    LOD2                                           3,000
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                triangles / base render shell
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Geometry lock                 W01 C pivot(.650,15,.100), axis+X, L3.20, nominal Ø.60; peak/depth ≤.65.
+
+
+        Render budget                 Base shell + W01 ≤1800/900/450. Keep log top and end shapes across
+                                      reductions.
+
+        Physics / routes              Jump foot rise .90 target, reserve .25; test actual arc Y12.5–17.5, no early
+                                      collider release; L/R open.
+
+        Assembly                      Keep typed local sockets, anchors and per-occurrence state. Count separately
+                                      instanced geometry once in scene metrics; no fused gameplay objects.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Preserve                              02 Derive                           03 Test
+        Lock source local frame, exact           Create render LODs and share        Sweep each permitted route and
+        guide splines, grade, sockets and        material batches; retain            motion; compare seams, bounds
+        anchor transforms.                       independent gameplay                and full camera sequence.
+                                                 geometry.
+
+
+
+       Acceptance gate                                            Design boundary
+       Same jump and fail outcomes; no lowered visual             Proposed production budgets; actual meshes,
+       or physical obstacle.                                      device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-080 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                  080 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 80
+    heading: Fallen trunk obstacle section
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: dacf2fd92ee32681008b146d91d0b8d105a4a57c8f5b199a117da9f8688ba6de
+    mediaSha256: 2341eb8d42bc4465b39ec7595e3bf42e1eaee95eaacba94a8ac4ad81d8e6702e
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-080
+    printedReference: P1 15,48; P2 62,98; P3 106
+    relatedSourcePanels:
+    - asset-p015
+    - asset-p048
+    - material-p106
+    - model-p062
+    - model-p098
+- id: optimization-p081
+  group: source-optimization-p081
+  image: media/optimization-p081.avif
+  caption: Low branch slide section - Variant A
+  notes:
+    action: Game Asset Optimization · page 81
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      TRACK MODULES | JR-OPT-081                                                                 P1 16,48; P2 63,99; P3 107
+
+
+
+                          Low branch slide section - Variant A
+
+      Optimize the referenced reusable module rather than altering its authored design. Base terrain is
+      one continuous shell; independent hazards, supports and query instances retain their own
+      budgets.
+
+                Existing design reference                                  Budget / measurement plan
+
+                                                                            Proposed triangle ceilings
+                                                                    LOD0                                         12,000
+
+
+                                                                    LOD1                                           6,000
+
+
+                                                                    LOD2                                           3,000
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                triangles / base render shell
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Geometry lock                 W02A support(-2.20,15,.10); underside .85, centre1.05, span4.60, max depth
+                                      .40.
+
+        Render budget                 Base shell + branch ≤1600/800/400, trunk ≤2000/1000/500; retain full
+                                      underside at all LOD.
+
+        Physics / routes              Slide H.65 clears with .20 m reserve; stand and roll blocked; root r≤.80; L/R
+                                      clear.
+
+        Assembly                      Keep typed local sockets, anchors and per-occurrence state. Count separately
+                                      instanced geometry once in scene metrics; no fused gameplay objects.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Preserve                              02 Derive                           03 Test
+        Lock source local frame, exact           Create render LODs and share        Sweep each permitted route and
+        guide splines, grade, sockets and        material batches; retain            motion; compare seams, bounds
+        anchor transforms.                       independent gameplay                and full camera sequence.
+                                                 geometry.
+
+
+
+       Acceptance gate                                            Design boundary
+       Only slide through centre; test sweep under                Proposed production budgets; actual meshes,
+       complete branch and safe stand restoration.                device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-081 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                  081 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 81
+    heading: Low branch slide section - Variant A
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 2ed098a16830172cf4f24def62579b48b2043fd5566bcc2525672b9306481d7b
+    mediaSha256: 7c25aef1141685ea540c6a8ce2fa3bc4215685fc486d6cfe488e8969b9d3752e
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-081
+    printedReference: P1 16,48; P2 63,99; P3 107
+    relatedSourcePanels:
+    - asset-p016
+    - asset-p048
+    - material-p107
+    - model-p063
+    - model-p099
+- id: optimization-p082
+  group: source-optimization-p082
+  image: media/optimization-p082.avif
+  caption: Low branch roll section - Variant B
+  notes:
+    action: Game Asset Optimization · page 82
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      TRACK MODULES | JR-OPT-082                                                                P1 16,48; P2 64,100; P3 108
+
+
+
+                            Low branch roll section - Variant B
+
+      Optimize the referenced reusable module rather than altering its authored design. Base terrain is
+      one continuous shell; independent hazards, supports and query instances retain their own
+      budgets.
+
+                Existing design reference                                  Budget / measurement plan
+
+                                                                             Proposed triangle ceilings
+                                                                    LOD0                                         12,000
+
+
+                                                                    LOD1                                           6,000
+
+
+                                                                    LOD2                                           3,000
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                triangles / base render shell
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Geometry lock                 W02B same support pivot/span/depth; underside1.25, centre1.45 m.
+
+
+        Render budget                 Use separate variant, shared materials; same render cap as A; never
+                                      substitute A collider for B.
+
+        Physics / routes              Roll H1.05 clears with .20 reserve; slide also valid; stand blocked, no extra
+                                      twigs.
+
+        Assembly                      Keep typed local sockets, anchors and per-occurrence state. Count separately
+                                      instanced geometry once in scene metrics; no fused gameplay objects.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Preserve                              02 Derive                           03 Test
+        Lock source local frame, exact           Create render LODs and share        Sweep each permitted route and
+        guide splines, grade, sockets and        material batches; retain            motion; compare seams, bounds
+        anchor transforms.                       independent gameplay                and full camera sequence.
+                                                 geometry.
+
+
+
+       Acceptance gate                                            Design boundary
+       B permits roll and slide; standing blocked; exact          Proposed production budgets; actual meshes,
+       clearance preserved.                                       device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-082 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                  082 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 82
+    heading: Low branch roll section - Variant B
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 1657b2c6282e681a8be9b8f1e85bfa168a4d458152fcd421846d42f74df8fc5c
+    mediaSha256: e779d08d8978f4c0fbfa5cb1e037d7b526ea0ccda1869ee54f81508abae842e5
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-082
+    printedReference: P1 16,48; P2 64,100; P3 108
+    relatedSourcePanels:
+    - asset-p016
+    - asset-p048
+    - material-p108
+    - model-p064
+    - model-p100
+- id: optimization-p083
+  group: source-optimization-p083
+  image: media/optimization-p083.avif
+  caption: Animal head-on approach section
+  notes:
+    action: Game Asset Optimization · page 83
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      TRACK MODULES | JR-OPT-083                                                           P1 17,41–42; P2 101; P5 107–114
+
+
+
+                              Animal head-on approach section
+
+      Optimize the referenced reusable module rather than altering its authored design. Base terrain is
+      one continuous shell; independent hazards, supports and query instances retain their own
+      budgets.
+
+                Existing design reference                                  Budget / measurement plan
+
+                                                                            Proposed triangle ceilings
+                                                                    LOD0                                         12,000
+
+
+                                                                    LOD1                                           6,000
+
+
+                                                                    LOD2                                           3,000
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                triangles / base render shell
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Geometry lock                 A(.122,24,.034) → B(.338,6,.134) along C reverse; ELE envelope
+                                      6×2.20×3.80; DEE 2×1×1.80.
+
+        Render budget                 Base shell + separate animal LODs: ELE22k/11k/5.5k or DEE14k/7k/3.5k;
+                                      retain actual heading.
+
+        Physics / routes              Swept Y≈2.89–27.13; outer-path clearance≥1.24; reachable alternative
+                                      before cutoff; activation/retirement offscreen only.
+
+        Assembly                      Keep typed local sockets, anchors and per-occurrence state. Count separately
+                                      instanced geometry once in scene metrics; no fused gameplay objects.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Preserve                              02 Derive                           03 Test
+        Lock source local frame, exact           Create render LODs and share        Sweep each permitted route and
+        guide splines, grade, sockets and        material batches; retain            motion; compare seams, bounds
+        anchor transforms.                       independent gameplay                and full camera sequence.
+                                                 geometry.
+
+
+
+       Acceptance gate                                            Design boundary
+       Same moving obstacle trajectory and visibility; no         Proposed production budgets; actual meshes,
+       new pursuit state.                                         device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-083 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                  083 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 83
+    heading: Animal head-on approach section
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: d56e4519b597706e8d65806d2cafb2aac49846946fe08da38a59f804954eab92
+    mediaSha256: c9c5cca33ad03ad0f757e877677105ccd0333c283d7b63f21d17707f701058bd
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-083
+    printedReference: P1 17,41–42; P2 101; P5 107–114
+    relatedSourcePanels:
+    - animation-p107
+    - animation-p108
+    - animation-p109
+    - animation-p110
+    - animation-p111
+    - animation-p112
+    - animation-p113
+    - animation-p114
+    - asset-p017
+    - asset-p041
+    - asset-p042
+    - model-p101
+- id: optimization-p084
+  group: source-optimization-p084
+  image: media/optimization-p084.avif
+  caption: Animal sideways crossing section
+  notes:
+    action: Game Asset Optimization · page 84
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      TRACK MODULES | JR-OPT-084                                                           P1 18,41–42; P2 102; P5 107–114
+
+
+
+                              Animal sideways crossing section
+
+      Optimize the referenced reusable module rather than altering its authored design. Base terrain is
+      one continuous shell; independent hazards, supports and query instances retain their own
+      budgets.
+
+                Existing design reference                                  Budget / measurement plan
+
+                                                                            Proposed triangle ceilings
+                                                                    LOD0                                         12,000
+
+
+                                                                    LOD1                                           6,000
+
+
+                                                                    LOD2                                           3,000
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                triangles / base render shell
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Geometry lock                 A(−3.10,11.90) → P(0,15) → B(3.10,18.10), two R3.10 quarter arcs,
+                                      +Y→+X→+Y; source wider interior X table.
+
+        Render budget                 Base shell + separate ELE or DEE ceilings; adapt visual grade, clear true
+                                      turning corridor.
+
+        Physics / routes              ELE swept Y8.90–21.10, sampled outer edge gap .38 m. No route through
+                                      staging bays; keep L/R and reachable connector.
+
+        Assembly                      Keep typed local sockets, anchors and per-occurrence state. Count separately
+                                      instanced geometry once in scene metrics; no fused gameplay objects.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Preserve                              02 Derive                           03 Test
+        Lock source local frame, exact           Create render LODs and share        Sweep each permitted route and
+        guide splines, grade, sockets and        material batches; retain            motion; compare seams, bounds
+        anchor transforms.                       independent gameplay                and full camera sequence.
+                                                 geometry.
+
+
+
+       Acceptance gate                                            Design boundary
+       Actual gait and turning sweep fit; no seam                 Proposed production budgets; actual meshes,
+       crossing or visible spawn/despawn.                         device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-084 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                  084 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 84
+    heading: Animal sideways crossing section
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 025237a88a500fe9a779571cc9b9a5213f04778608e546555e85fbdd767080b5
+    mediaSha256: d5c9ae78779fde2fa2a55f3e19d390bab3f1a64ad8ac535cb2331ebb63f9823d
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-084
+    printedReference: P1 18,41–42; P2 102; P5 107–114
+    relatedSourcePanels:
+    - animation-p107
+    - animation-p108
+    - animation-p109
+    - animation-p110
+    - animation-p111
+    - animation-p112
+    - animation-p113
+    - animation-p114
+    - asset-p018
+    - asset-p041
+    - asset-p042
+    - model-p102

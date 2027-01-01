@@ -1,0 +1,212 @@
+---
+schemaVersion: 3
+metadata:
+  id: game-pursuit-and-collisions-gait-optimization
+  title: Pursuit And Collisions — Animal animation compression and gait preservation
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.game
+    id: pursuit-and-collisions
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: gait-optimization
+  description: Jungle Rascal design reference for Pursuit And Collisions — Animal animation compression and gait preservation.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Pursuit And Collisions — Animal animation compression and gait preservation.
+  tags:
+  - jungle-rascal
+  - gait-optimization
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p114
+  title: Animal animation compression and gait preservation
+  parent: null
+  description: Game Asset Optimization · page 114
+panels:
+- id: optimization-p114
+  group: source-optimization-p114
+  image: media/optimization-p114.avif
+  caption: Animal animation compression and gait preservation
+  notes:
+    action: Game Asset Optimization · page 114
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      ANIMATION OPTIMIZATION | JR-OPT-114                                                         P4 35–81,96; P5 82–122,137
+
+
+
+        Animal animation compression and gait preservation
+
+      Optimize each species-specific locomotion and secondary movement without simplifying its
+      required skeleton, source sweep or physical role. Keep critical contacts at full evaluation.
+
+
+                Existing design reference                                  Budget / measurement plan
+
+                                                                     REFERENCE
+                                                                     Species gait and envelopes
+
+
+                                                                     REDUCE
+                                                                     Free channels only
+
+
+                                                                     CHECK
+                                                                     Contact, arc and collision
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Gait locks                    OST steps/neck; CHE gallop/spine; BEA paws; PYT 4 m arc/39 guides; GOR
+                                      knuckle support; ELE/DEE obstacle gait.
+
+        Compression trial             30 fps reference; noncritical tracks candidate ≤.005 m / .5°; adaptive keys;
+                                      far update reduction only for noninteracting actors.
+
+        Constraints                   Hold true paws/hooves/knuckle contacts; preserve python history and source
+                                      sweep, rescued animal support and tail limits.
+
+        Runtime                       Same pursuer stays active and authoritative; no update skipping that alters
+                                      collisions, capture, or movement timing.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Record                                02 Reduce                           03 Replay
+        Capture per-species gait, stance,        Test reduced channels and curve     Test turns, canopy underpass,
+        root and critical guides at              tolerance; never remove             crossing, capture and actual
+        reference sample rate.                   necessary guide/bone.               contacts.
+
+
+
+
+       Acceptance gate                                            Design boundary
+       No gait slip, shortened python, changed sweep or           Proposed production budgets; actual meshes,
+       lost capture eligibility.                                  device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-114 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                 114 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 114
+    heading: Animal animation compression and gait preservation
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: a94fe4e5977d78a8f383f2d21addf4c10f89f14b1fd8796d3db8b4b2c7acf8a0
+    mediaSha256: 07f5a8ff91b0fe6c4fcfd0f52cca220411862f2a915340c382c217cca0209d08
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-114
+    printedReference: P4 35–81,96; P5 82–122,137
+    relatedSourcePanels:
+    - animation-p082
+    - animation-p083
+    - animation-p084
+    - animation-p085
+    - animation-p086
+    - animation-p087
+    - animation-p088
+    - animation-p089
+    - animation-p090
+    - animation-p091
+    - animation-p092
+    - animation-p093
+    - animation-p094
+    - animation-p095
+    - animation-p096
+    - animation-p097
+    - animation-p098
+    - animation-p099
+    - animation-p100
+    - animation-p101
+    - animation-p102
+    - animation-p103
+    - animation-p104
+    - animation-p105
+    - animation-p106
+    - animation-p107
+    - animation-p108
+    - animation-p109
+    - animation-p110
+    - animation-p111
+    - animation-p112
+    - animation-p113
+    - animation-p114
+    - animation-p115
+    - animation-p116
+    - animation-p117
+    - animation-p118
+    - animation-p119
+    - animation-p120
+    - animation-p121
+    - animation-p122
+    - animation-p137
+    - rig-p035
+    - rig-p036
+    - rig-p037
+    - rig-p038
+    - rig-p039
+    - rig-p040
+    - rig-p041
+    - rig-p042
+    - rig-p043
+    - rig-p044
+    - rig-p045
+    - rig-p046
+    - rig-p047
+    - rig-p048
+    - rig-p049
+    - rig-p050
+    - rig-p051
+    - rig-p052
+    - rig-p053
+    - rig-p054
+    - rig-p055
+    - rig-p056
+    - rig-p057
+    - rig-p058
+    - rig-p059
+    - rig-p060
+    - rig-p061
+    - rig-p062
+    - rig-p063
+    - rig-p064
+    - rig-p065
+    - rig-p066
+    - rig-p067
+    - rig-p068
+    - rig-p069
+    - rig-p070
+    - rig-p071
+    - rig-p072
+    - rig-p073
+    - rig-p074
+    - rig-p075
+    - rig-p076
+    - rig-p077
+    - rig-p078
+    - rig-p079
+    - rig-p080
+    - rig-p081
+    - rig-p096

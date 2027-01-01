@@ -1,0 +1,121 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-seam-contract-ground-rig-integration
+  title: Seam Contract — Ground movement rig integration
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track
+    id: seam-contract
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: ground-rig-integration
+  description: Jungle Rascal design reference for Seam Contract — Ground movement rig integration.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Seam Contract — Ground movement rig integration.
+  tags:
+  - jungle-rascal
+  - ground-rig-integration
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p090
+  title: Ground movement rig integration
+  parent: null
+  description: Rigging and Skinning · page 90
+panels:
+- id: rig-p090
+  group: source-rig-p090
+  image: media/rig-p090.avif
+  caption: Ground movement rig integration
+  notes:
+    action: Rigging and Skinning · page 90
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      TRACK RIG INTEGRATION | JR-RIG-090                                                SOURCE: PDF 1, P. 6; PDF 2 / PDF 3
+
+
+                            Ground movement rig integration
+
+      Keep hero root on actual grade and directed route; foot IK aligns to terrain surface. The source
+      three tracks curve independently.
+
+
+                   Existing source design                                 Rig construction schematic
+
+                                                                               Path spline + terrain Z(Y)
+
+                                                                             Root oriented along tangent
+
+                                                                                Foot IK contacts grade
+
+                                                                                 Evaluated pose / seam
+
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+         Track                           30×18; paths W2.40; centre seam X−5,0,+5
+
+         Grade                           Z Y0/5/10/15/20/25/30 = 0/.12/.25/.10/−.10/.05/0
+
+         Hero envelope                   W .85; stand H1.80; path headroom2.20
+
+         Foot IK                         Two-link solve + ground normal; no stretch
+
+         Seam                            Ground in/out Z0, tangent +Y local; no reset of gait phase
+
+
+
+                                           Blender construction workflow
+
+         01 Route                        Use exact smoothstep path X and grade Z; set actor root with evaluated
+                                         tangent frame.
+
+         02 Pose                         Project contacting soles onto terrain, solve feet and knees; maintain
+                                         pelvis offsets and no foot sliding.
+
+         03 Test                         Traverse straight, curved and branched seams with unchanged scale and
+                                         full costume.
+
+
+       Source boundary                                            Acceptance gate
+       Source route coordinates, dimensions and                   Verify no floating feet, no abrupt root
+       connectivity govern. Controls are rig integration          heading/grade jump, no footfall reset.
+       proposals; no new gameplay or motion timing.
+
+
+
+           JR-RIG-090 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        090 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 90
+    heading: Ground movement rig integration
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 56d52ef929d05c252918fee0c60069a6b49eac8d84c856c4e3f3569da45f427a
+    mediaSha256: df055c7c7bbfe476c9c730df75697da7f7310a001f4fb7b07f1f4078c88039ae
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-090
+    printedReference: 'SOURCE: PDF 1, P. 6; PDF 2 / PDF 3'
+    relatedSourcePanels:
+    - asset-p006

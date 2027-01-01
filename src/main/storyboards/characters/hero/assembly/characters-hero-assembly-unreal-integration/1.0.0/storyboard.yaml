@@ -1,0 +1,426 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-assembly-unreal-integration
+  title: Hero Assembly — Unreal Integration
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: assembly
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: unreal-integration
+  description: Jungle Rascal design reference for Hero Assembly — Unreal Integration.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Assembly — Unreal Integration.
+  tags:
+  - jungle-rascal
+  - unreal-integration
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-integration-p017
+  title: Complete hero skeletal mesh export
+  parent: null
+  description: Game Asset Export and Integration · page 17
+- id: source-integration-p025
+  title: Hero skeleton, skin weights and LOD integration
+  parent: null
+  description: Game Asset Export and Integration · page 25
+- id: source-integration-p026
+  title: Hero materials and texture configuration
+  parent: null
+  description: Game Asset Export and Integration · page 26
+panels:
+- id: integration-p017
+  group: source-integration-p017
+  image: media/integration-p017.avif
+  caption: Complete hero skeletal mesh export
+  notes:
+    action: Game Asset Export and Integration · page 17
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      PLAYER | JR-INT-017                                                                    P1 29–35; P2 16–29; P4 10–34; P6 13,21
+
+
+
+                                Complete hero skeletal mesh export
+
+      Export JR-CHR-HERO-01 as the canonical assembled skeletal character with its existing body,
+      facial, hair, cloth and accessory identity. Preserve editable parts and exact anatomy.
+
+
+                    Existing design reference                                               Integration flow
+
+                                                                              SOURCE
+                                                                              JR-CHR-HERO-01 at 20° A pose
+
+
+                                                                              EXPORT
+                                                                              SK_JR_CHR_HERO_01.fbx
+
+
+                                                                              IMPORT
+                                                                              Canonical SK / SKEL + slots
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source height                       180 cm skull, hair 186.5 cm, 20° A pose; bare torso/feet, sash left, strap
+                                             left→right bag. Empty bag in master.
+
+         Package                             Combine approved skinned parts into one logical skeletal render asset or
+                                             proven compatible modular components, never duplicate both. Keep part IDs.
+
+         LOD / materials                     P6 combined proposal 31k/15.5k/7.75k triangles; ≤10 near sections; slot map
+                                             for skin, hair, cloth, leather, brass, eyes.
+
+         Skeleton                            Preserve ROOT-motion and complete required DEF hierarchy, sockets and
+                                             tested morphs. Import matching skeleton only after bind fixture.
+
+
+
+                                                    Build and integration workflow
+
+        01 Stage                                          02 Export                          03 Import
+        Audit visible parts, source bind                  Selected render mesh + required    Compare height, floor origin,
+        pose, LODs and material slots.                    bones; separate animations and     pose and clothing orientation.
+                                                          maps.
+
+
+
+
+        Acceptance gate                                                    Design boundary
+        Same body/face/costume, no duplicate render, no                    Proposed implementation; actual asset export,
+        permanent props, source proportions unchanged.                     import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-017 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX skeletal mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                             017 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 17
+    heading: Complete hero skeletal mesh export
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: de814c7ca9cf5145a5498c5bd8e9af92edd319ecc9137a9247f00f209b145900
+    mediaSha256: 6daa9cd7096b9ec95ef683370aea8a46d594ecc3f772dc65603ad1c9c9c4b271
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-017
+    printedReference: P1 29–35; P2 16–29; P4 10–34; P6 13,21
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-skeletal-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p029
+    - asset-p030
+    - asset-p031
+    - asset-p032
+    - asset-p033
+    - asset-p034
+    - asset-p035
+    - model-p016
+    - model-p017
+    - model-p018
+    - model-p019
+    - model-p020
+    - model-p021
+    - model-p022
+    - model-p023
+    - model-p024
+    - model-p025
+    - model-p026
+    - model-p027
+    - model-p028
+    - model-p029
+    - optimization-p013
+    - optimization-p021
+    - rig-p010
+    - rig-p011
+    - rig-p012
+    - rig-p013
+    - rig-p014
+    - rig-p015
+    - rig-p016
+    - rig-p017
+    - rig-p018
+    - rig-p019
+    - rig-p020
+    - rig-p021
+    - rig-p022
+    - rig-p023
+    - rig-p024
+    - rig-p025
+    - rig-p026
+    - rig-p027
+    - rig-p028
+    - rig-p029
+    - rig-p030
+    - rig-p031
+    - rig-p032
+    - rig-p033
+    - rig-p034
+- id: integration-p025
+  group: source-integration-p025
+  image: media/integration-p025.avif
+  caption: Hero skeleton, skin weights and LOD integration
+  notes:
+    action: Game Asset Export and Integration · page 25
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      PLAYER | JR-INT-025                                                                               P4 10–34,105–108; P6 13–23
+
+
+
+              Hero skeleton, skin weights and LOD integration
+
+      Create exactly one canonical hero Skeleton and use it for all reviewed hero render LODs and
+      animations. Verify evaluated Blender bind and socket geometry before accepting import.
+
+
+                    Existing design reference                                              Integration flow
+
+                                                                               DEF MAP
+                                                                               ROOT-motion → pelvis → spine
+
+
+                                                                               SKEL HERO
+                                                                               One compatible rest hierarchy
+
+
+                                                                               LOD0/1/2
+                                                                               Same skeleton, stable contacts
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Hierarchy                           Source blueprint 86 DEF / 17 root/control/socket markers, solver copies excluded;
+                                             export required runtime bones, do not claim final count until measured.
+
+         Skin                                Normalized influences; P6 proposes ≤4 per vertex after validation. Preserve
+                                             original waist, finger, leg and costume weights, bind matrices.
+
+         LOD                                 31k/15.5k/7.75k combined proposed; assign explicit per-part LODs, canonical
+                                             skeleton, same material/anchor map.
+
+         UE fixture                          Check bone parent list/rest matrices; preserve ROOT-motion, hand/foot and
+                                             bag sockets. Validate morph curves and pose under all LODs.
+
+
+
+                                                    Build and integration workflow
+
+        01 Compare                                        02 Import                           03 Test
+        Record DEF and root hierarchy,                    Create canonical SKEL once;         Inspect all locomotion and
+        bind pose and skin weight totals.                 assign same rig and material        encounter support poses.
+                                                          map.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        No unintended hierarchy/bind update, lost contact                   Proposed implementation; actual asset export,
+        bone, changed equip orientation or LOD collision.                   import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-025 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX skeletal mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                             025 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 25
+    heading: Hero skeleton, skin weights and LOD integration
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 579dedadb3bf208c631aaaa92949eeb3bbb631728ea73c592b9719e6e669ca0d
+    mediaSha256: f09ba810ee0f70f442471470dc7c91d9a48efa0869932d1983122f81d67fdb39
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-025
+    printedReference: P4 10–34,105–108; P6 13–23
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-skeletal-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - optimization-p013
+    - optimization-p014
+    - optimization-p015
+    - optimization-p016
+    - optimization-p017
+    - optimization-p018
+    - optimization-p019
+    - optimization-p020
+    - optimization-p021
+    - optimization-p022
+    - optimization-p023
+    - rig-p010
+    - rig-p011
+    - rig-p012
+    - rig-p013
+    - rig-p014
+    - rig-p015
+    - rig-p016
+    - rig-p017
+    - rig-p018
+    - rig-p019
+    - rig-p020
+    - rig-p021
+    - rig-p022
+    - rig-p023
+    - rig-p024
+    - rig-p025
+    - rig-p026
+    - rig-p027
+    - rig-p028
+    - rig-p029
+    - rig-p030
+    - rig-p031
+    - rig-p032
+    - rig-p033
+    - rig-p034
+    - rig-p105
+    - rig-p106
+    - rig-p107
+    - rig-p108
+- id: integration-p026
+  group: source-integration-p026
+  image: media/integration-p026.avif
+  caption: Hero materials and texture configuration
+  notes:
+    action: Game Asset Export and Integration · page 26
+    caption: |2
+                              3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                 JUNGLE RASCAL
+      PLAYER | JR-INT-026                                                                                  P1 35; P3 18–29; P6 7–9,22
+
+
+
+                         Hero materials and texture configuration
+
+      Recreate the source hero palette using explicit Unreal material slots and approved maps, rather
+      than automatically generating one inconsistent shader per mesh part.
+
+
+                    Existing design reference                                                Integration flow
+
+                                                                                MAPS
+                                                                                Original palette + PBR maps
+
+
+                                                                                MATERIALS
+                                                                                Reviewed masters / MI slots
+
+
+                                                                                HERO
+                                                                                Assign by source slot identity
+            Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Palette                              Skin #BB754B, hair #302218, beard #2B211B, olive #687132, sash
+                                              #C97722, leather #B17B42, brass #B78B42.
+
+         Texture                              P6 1024² body/head/hair/shorts, 512² sash/strap/bag/beard, eye256–512
+                                              trial. Keep colour/data encoding and normal direction.
+
+         Slot map                             Skin, lips, eye/cornea, hair/beard, cloth/sash, leather and brass; maintain
+                                              material identity, use shared compatible instances.
+
+         Budget                               Proposed ≤24 MiB hero resident textures and ≤10 near sections, measured
+                                              after device compression/cook, not source image size.
+
+
+
+                                                     Build and integration workflow
+
+        01 Import                                          02 Assign                           03 Review
+        Configure individual maps, colour                  Link exact MI by source mat ID;     Compare source swatches,
+        space, normal and scalar                           check shader and slot listing.      close-up and actual lit camera on
+        packing.                                                                               device.
+
+
+
+
+        Acceptance gate                                                      Design boundary
+        No palette mismatch, unintended gloss/metal,                         Proposed implementation; actual asset export,
+        texture duplication or incorrect normal.                             import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-026 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • Texture asset editor (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               026 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 26
+    heading: Hero materials and texture configuration
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: d7d2173c38b0a4d9d7e596ef73daf5e1014b7dc7dc2f3f35f4b9f7d005d78048
+    mediaSha256: 1c67efe0d8ab5843282a612769bff060766fc38a3b65e31781873023c3893743
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-026
+    printedReference: P1 35; P3 18–29; P6 7–9,22
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/texture-asset-editor-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p035
+    - material-p018
+    - material-p019
+    - material-p020
+    - material-p021
+    - material-p022
+    - material-p023
+    - material-p024
+    - material-p025
+    - material-p026
+    - material-p027
+    - material-p028
+    - material-p029
+    - optimization-p007
+    - optimization-p008
+    - optimization-p009
+    - optimization-p022

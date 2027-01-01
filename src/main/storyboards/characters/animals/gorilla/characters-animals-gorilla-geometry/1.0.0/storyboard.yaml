@@ -1,0 +1,310 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-gorilla-geometry
+  title: Gorilla — Geometry
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: gorilla
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: geometry
+  description: Jungle Rascal design reference for Gorilla — Geometry.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Gorilla — Geometry.
+  tags:
+  - jungle-rascal
+  - geometry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p040
+  title: Gorilla design
+  parent: null
+  description: Asset Design and Specification · page 40
+- id: source-model-p038
+  title: Gorilla torso and limb blockout
+  parent: null
+  description: 3D-Modeling · page 38
+- id: source-model-p039
+  title: Gorilla head, hands and feet
+  parent: null
+  description: 3D-Modeling · page 39
+panels:
+- id: asset-p040
+  group: source-asset-p040
+  image: media/asset-p040.avif
+  caption: Gorilla design
+  notes:
+    action: Asset Design and Specification · page 40
+    caption: |2
+                                         3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                         JUNGLE RASCAL
+      ANIMALS | JR-ANI-GOR-01                                                             PROPOSED ANIMAL STANDARD
+
+
+                                                 Gorilla design
+
+      Banana Grab pursuer (Game Concept p. 3). Retain the original charcoal-furred gorilla with broad
+      muscular shoulders, long powerful arms, compact legs, bare dark face and chest.
+
+
+                      Neutral upright turnaround and quadrupedal pursuit pose
+
+
+
+
+                 FRONT               RIGHT PROFILE                REAR                           KNUCKLE STANCE
+
+
+
+                              Proposed metric blockout • metres, +Y forward
+
+                    Feature                       Target                      Feature                      Target
+
+           Upright height / shoulder Z          1.65 / 1.36          Shoulder / outer arm W              0.99 / 1.28
+
+                  Chest W × D                  0.72 × 0.48                 Pelvis W × D                 0.57 × 0.42
+
+                Head H × W × L              0.30 × 0.28 × 0.30       Elbow / wrist Z (upright)           0.96 / 0.52
+
+             Upper arm / forearm L              0.43 / 0.43                 Hand L × W                  0.25 × 0.15
+
+              Hip / knee / ankle Z           0.75 / 0.40 / 0.10             Foot L × W                  0.30 × 0.16
+
+             Knuckle stance L/W/H            1.65 / 1.05 / 1.42          Chase sweep L/W/H            2.00 / 1.55 / 1.75
+
+             Ground path usable W                  2.40             Min canopy feet clearance               3.65
+
+
+
+
+       Anatomy and appearance                                      Pursuit asset contract
+       Broad chest, heavy brow and crown, flat broad               Ground-only pursuit in knuckle-running motion.
+       nose, long forearms and five digits per                     Articulate spine, shoulders, elbows, wrists,
+       hand/foot. Shorter hind legs, opposable big                 fingers, hips, knees, feet, jaw and eyes.
+       toe, no tail. Model visible hairless face, chest,           Validate grounded contact, turns and playful
+       palms and soles separately in the material                  capture; no limb sweep outside target
+       zones.                                                      envelope.
+
+       Fur #38332F; skin #49413D; accents #645244.                 Do not add combat behavior or canopy climbing.
+
+
+
+        JR-ANI-GOR-01 • 1.65 m upright height • Generated visual reference; metric targets
+
+
+       Aurora Dreamiverse • Blender production reference                                                           40 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 40
+    heading: Gorilla design
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 116183c6e0f3984d17528aa9629072c9fffc019564603f077d867df7223e1218
+    mediaSha256: 3ad685729bc733a2065d93606cecc77568a13022ff6729aaf1f6893c761c4c3d
+    avifQuality: 80
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANI-GOR-01
+    printedReference: PROPOSED ANIMAL STANDARD
+- id: model-p038
+  group: source-model-p038
+  image: media/model-p038.avif
+  caption: Gorilla torso and limb blockout
+  notes:
+    action: 3D-Modeling · page 38
+    caption: |2
+                                      3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                        JUNGLE RASCAL
+      ANIMAL MODELING | JR-MDL-038                                                                  SOURCE: PDF 1, P. 40
+
+
+                              Gorilla torso and limb blockout
+
+      Build the broad-shouldered Banana Grab pursuer with long muscular forearms and compact hind
+      legs. Match the upright turnaround and reserve the knuckle-running silhouette.
+
+
+                      Original gorilla turnaround • upright and knuckle stance
+                                                                      Metric construction targets
+
+                                                                       Feature                           Source target
+
+                                                                       Upright H / shoulder Z              1.65 / 1.36 m
+
+                                                                       Shoulder / outer arm W              0.99 / 1.28 m
+
+                                                                       Chest W × D                        0.72 × 0.48 m
+
+                                                                       Pelvis W × D                       0.57 × 0.42 m
+
+                                                                       Elbow / wrist Z                     0.96 / 0.52 m
+
+                                                                       Upper arm / forearm L               0.43 / 0.43 m
+
+                                                                       Hip/knee/ankle Z                0.75/0.40/0.10 m
+
+                                                                       Knuckle L/W/H                   1.65/1.05/1.42 m
+
+                                                                       Chase L/W/H                     2.00/1.55/1.75 m
+                 Front / side / rear / knuckle stance
+                  Neutral body and pursuit pose; no tail.
+
+
+
+                       Blender modeling workflow • mesh construction and fit
+
+        01 Torso cage                 Mirror the chest and pelvis on X. Shape the broad chest, tapered waist, rounded
+                                      back and heavy shoulders; place crown at Z1.65 and shoulder at Z1.36.
+
+        02 Arm structure              Mark elbow Z0.96 and wrist Z0.52; build long arms with elbow/wrist loops and
+                                      large deltoid transitions. Hold both 0.43 m limb length targets nominal.
+
+        03 Legs / pursuit             Build hips Z0.75, knees Z0.40, ankles Z0.10, short robust legs and broad contact
+                                      areas. Reserve knuckle stance and spine flexion.
+
+        04 Pose fitting               Fit ground-only sweep L/W/H 2.00/1.55/1.75 m. Do not silently change the
+                                      source: forearm nominal length is 10 mm shorter than wrist-to-elbow Z gap.
+
+
+
+
+       Modeling contract                                           Verification performed
+       Ground-only knuckle pursuit. No climbing or                 Blender gauges verified upright H1.65/W1.28,
+       combat. Preserve all nominal source markers;                chest/pelvis widths and depths, six joint Z
+       forearm L0.43 vs vertical gap 0.44 cannot both              markers, separate 0.43 m lengths and knuckle
+       be exact in one pose. A fitted rig requires                 envelope. Chase width reserve 0.85 m; canopy
+       resolution of the rounded targets.                          gap 1.90 m.
+
+       Do not alter PDF 1 dimensions.                              Gauge test, not a simultaneous fitted chain.
+
+
+
+                                 JR-MDL-038 • JR-ANI-GOR-01 • Body geometry
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                038 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 38
+    heading: Gorilla torso and limb blockout
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: f26606cd794f2821078cdd658c4720760cd9424a44f3adb2b27d2fc3fdcf2ef0
+    mediaSha256: 5666785492feb818ec2be75e33d993bcb069a849b2caa89ddcf80e158e8c74c7
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-038
+    printedReference: 'SOURCE: PDF 1, P. 40'
+    relatedSourcePanels:
+    - asset-p040
+- id: model-p039
+  group: source-model-p039
+  image: media/model-p039.avif
+  caption: Gorilla head, hands and feet
+  notes:
+    action: 3D-Modeling · page 39
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                         JUNGLE RASCAL
+      ANIMAL MODELING | JR-MDL-039                                                                   SOURCE: PDF 1, P. 40
+
+
+                                    Gorilla head, hands and feet
+
+      Detail the heavy brow, broad flat nose, dark bare face and chest, grasping fingers and opposable
+      big toes. Preserve exactly five digits on every hand and foot.
+
+
+                        Original face, hand and foot • anatomy detail references
+                                                                       Metric construction targets
+
+                                                                         Feature                          Source target
+
+                                                                         Head H × W × L               0.30 × 0.28 × 0.30
+
+                                                                         Hand L × W                        0.25 × 0.15 m
+
+                                                                         Foot L × W                        0.30 × 0.16 m
+
+                                                                         Digits per extremity                           5
+
+                                                                         Tail                                      None
+
+                                                                         Chase L/W/H                    2.00/1.55/1.75 m
+          Head / brow              Hand                   Foot
+                    Front-facing original reference
+               Bare skin regions: face, chest, palms and soles.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+         01 Face mesh                  Sculpt the 0.30×0.28×0.30 m skull volume with heavy crown, brow ridge, wide
+                                       nose and short muzzle. Retopologize mouth and eyelids; separate eyes.
+
+         02 Hand topology              Create each 0.25×0.15 m hand with palm volume, thumb and four fingers. Add
+                                       knuckle flexion loops, pads and nail regions; preserve contact geometry.
+
+         03 Foot topology              Build each 0.30×0.16 m foot with five distinct toes including an opposable big
+                                       toe. Shape heels and soles; keep ground contact on Z0.
+
+         04 Surface regions            Keep skin zones distinct at face, chest, palms and soles; sculpt sparse fur
+                                       silhouette clumps. Check fists, knuckle contact and toe clearance before rigging.
+
+
+
+
+       Modeling contract                                            Verification performed
+       Fur #38332F, skin #49413D, accents                           Blender metric gauges match head, hand and
+       #645244. Keep the original dark charcoal                     foot L/W/H where specified. Verified 20 digit
+       appearance, no tail, and separate facial and                 guide markers across four extremities. Final
+       digit deformation topology.                                  brow, fur, opposable toe flexion and knuckle
+                                                                    contact remain untested.
+
+       Fur, skin and eye shading follow PDF 3.                      Geometry reference checks only.
+
+
+
+                                  JR-MDL-039 • JR-ANI-GOR-01 • Detail geometry
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                 039 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 39
+    heading: Gorilla head, hands and feet
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 4dc30c05e93338114207fa1a01ee4d24ca3809061898dd412f1a57d8dd49bfff
+    mediaSha256: 607a4782649bc61b7a3f49c70d36738f0edd462ce142d4df5841e5763f9f8f99
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-039
+    printedReference: 'SOURCE: PDF 1, P. 40'
+    relatedSourcePanels:
+    - asset-p040

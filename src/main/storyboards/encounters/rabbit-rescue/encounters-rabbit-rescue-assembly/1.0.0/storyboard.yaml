@@ -1,0 +1,224 @@
+---
+schemaVersion: 3
+metadata:
+  id: encounters-rabbit-rescue-assembly
+  title: Rabbit Rescue — Assembly
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.encounters
+    id: rabbit-rescue
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: assembly
+  description: Jungle Rascal design reference for Rabbit Rescue — Assembly.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Rabbit Rescue — Assembly.
+  tags:
+  - jungle-rascal
+  - assembly
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p067
+  title: Rabbit rescue encounter assembly
+  parent: null
+  description: Asset Design and Specification · page 67
+- id: source-model-p115
+  title: Rabbit Rescue — cheetah opening
+  parent: null
+  description: 3D-Modeling · page 115
+panels:
+- id: asset-p067
+  group: source-asset-p067
+  image: media/asset-p067.avif
+  caption: Rabbit rescue encounter assembly
+  notes:
+    action: Asset Design and Specification · page 67
+    caption: |2
+                                         3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                        JUNGLE RASCAL
+      ENCOUNTER ASSEMBLY | JR-ENC-02                                                             PROPOSED OPENING STAGE
+
+
+                               Rabbit rescue encounter assembly
+
+      Confirmed opening: Rabbit Rescue → Cheetah. Reserve an unpopulated FWD-01 opening module;
+      the hero scoops the small rabbit up just before the cheetah reaches it.
+
+
+                           Opening stage plan and original concept chase reference
+
+                   L        C       R
+        30 m
+
+
+                                R
+
+
+
+                                P
+
+
+
+
+                       H        B
+
+
+                                C
+
+
+
+        0m                                           Original chase pose: rabbit tucked in the left forearm. H/C = staged
+                   L        C       R                actors, B = rabbit, R/P = sample running handoff poses. Art is not a
+                 PLAN • +Y upward                    map.
+
+
+
+                  Proposed Blender Empty markers • local XYZ metres, yaw about +Z
+
+               Marker suffix                  Asset / role                          X, Y, Z                      Yaw
+
+                 01_HERO                    JR-CHR-HERO-01                    -0.739, 8.00, +0.204               −90°
+
+                 02_CHE                      JR-ANI-CHE-01                    +0.400, 5.00, +0.120                0°
+
+                 03_RAB                      JR-ANI-RAB-01                    +0.011, 8.00, +0.204                0°
+
+                04_CARRY                Rabbit pelvis (hero local)           −0.200, +0.24, +1.140               +30°
+
+                 05_RUN                      Hero handoff R                  +0.200, 25.00, +0.050                0°
+
+                06_CHASE                   Cheetah handoff P                  -0.550, 20.00, -0.100               0°
+
+
+
+
+       Staged opening                                                Handoff and identity
+       Prefix A_ENC_C_. H scoops B as C approaches.                  Blend to R/P on C without teleport. Validate
+       Parent rabbit pelvis at 04_CARRY; support                     cheetah sweep 2.70 × 0.85 m and pose fit;
+       chest and limbs without clipping (p. 43).                     G_OUT_C=(0,30,0). Ongoing carry undecided.
+
+
+
+        JR-ENC-02 • EncounterDef binds JR-ANI-CHE-01 to the entire run (Architecture p. 8)
+
+
+       Aurora Dreamiverse • Blender production reference                                                           67 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 67
+    heading: Rabbit rescue encounter assembly
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: f1f58156171a18ecb8d64c8cc316583ec7c670bf29a5cd4af91f9e3d538b5b2c
+    mediaSha256: 5e5a91fd5abad5cefe205bc456240e2a455560fbb5fba85b8917c488dfb96643
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ENC-02
+    printedReference: PROPOSED OPENING STAGE
+- id: model-p115
+  group: source-model-p115
+  image: media/model-p115.avif
+  caption: Rabbit Rescue — cheetah opening
+  notes:
+    action: 3D-Modeling · page 115
+    caption: |2
+                                      3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                       JUNGLE RASCAL
+      OPENING ENCOUNTERS | JR-MDL-115                                                                 SOURCE: PDF 1, P. 67
+
+
+                            Rabbit Rescue — cheetah opening
+
+      Assemble the rescue of the small rabbit just ahead of the cheetah. Reserve an unpopulated
+      opening module; keep the two animals and hero separate and fully editable.
+
+
+                                Original chase art • rabbit carry and handoff
+                                                                        Metric construction targets
+
+                                                                         Feature                           Source target
+
+                                                                         01 HERO XYZ / yaw             −.739/8/.204 / −90°
+
+                                                                         02 CHE XYZ / yaw                  +.40/5/.120 / 0°
+
+                                                                         03 RAB XYZ / yaw                 +.011/8/.204 / 0°
+
+                                                                         04 CARRY hero local                 −.20/.24/1.14
+
+        Stage markers                        Run / pursuit handoff       Carry yaw                                      +30°
+                                       R
+                                  P
+                                                                         05 RUN XYZ                           +.20/25/.050
+                             Object
+                               H        A                                06 CHASE XYZ                       −.55/20/−.100
+
+          Stage plan (centre path); art is reference, not map            Cheetah sweep L/W                     2.70 / .85 m
+              One selected opening • same cheetah continues.
+
+
+
+                        Blender modeling workflow • mesh construction and fit
+
+         01 Stage assets              Use FWD-01 without normal hazards/pickups; prefix A_ENC_C_. Instance
+                                      HERO-01, CHE-01 and RAB-01 at source markers with stated yaw.
+
+         02 Carry socket              Parent rabbit pelvis to hero-local 04_CARRY (−.20,.24,1.14), yaw+30 only at
+                                      staged scoop. Support chest and limbs; test p.43 pose fit.
+
+         03 Mesh validation           Keep rabbit independent, avoid body, strap and fingers clipping. Preserve
+                                      2.70×.85 cheetah swept bounds, actual gait and visual clearance.
+
+         04 Handoff                   Blend hero and same CHE to 05_RUN/06_CHASE with yaw0, leave
+                                      G_OUT_C=(0,30,0). Never replace the pursuer or snap actors.
+
+
+
+
+       Modeling contract                                             Verification performed
+       EncounterDef permanently binds                                Blender six marker fixtures, hero/rabbit
+       JR-ANI-CHE-01 during that run. Carry duration                 horizontal distance .75 m, hero local carry
+       after opening undecided; rabbit rescue does                   transform and yaw checked; RUN/CHASE on
+       not add permanent costume geometry or new                     exact C and cheetah gauge.
+       ability.
+
+       Handoff Y values are staging targets, not game tuning.        No fully rigged carry pose or chase timing test.
+
+
+
+                            JR-MDL-115 • JR-ENC-02 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                   115 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 115
+    heading: Rabbit Rescue — cheetah opening
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: a664fb49a907b3dafa507230b8e997c957f01e4dc08c3fe68d0db7b91c37f941
+    mediaSha256: d20f68967cb074ee47d75842961f5b357b9b4769004a1174df69110fa081111a
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-115
+    printedReference: 'SOURCE: PDF 1, P. 67'
+    relatedSourcePanels:
+    - asset-p067

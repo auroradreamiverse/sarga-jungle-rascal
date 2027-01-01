@@ -1,0 +1,142 @@
+---
+schemaVersion: 3
+metadata:
+  id: game-input-and-movement-jump-slide-and-roll
+  title: Input And Movement — Jump Slide And Roll
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.game
+    id: input-and-movement
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: jump-slide-and-roll
+  description: Jungle Rascal design reference for Input And Movement — Jump Slide And Roll.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Input And Movement — Jump Slide And Roll.
+  tags:
+  - jungle-rascal
+  - jump-slide-and-roll
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-concept-p007
+  title: Jumping Over Obstacles
+  parent: null
+  description: Game Requirements · page 7
+- id: source-concept-p008
+  title: Sliding and Rolling
+  parent: null
+  description: Game Requirements · page 8
+panels:
+- id: concept-p007
+  group: source-concept-p007
+  image: media/concept-p007.avif
+  caption: Jumping Over Obstacles
+  notes:
+    action: Game Requirements · page 7
+    caption: |2
+                                                     GAME CONCEPT
+
+
+
+
+                        JUNGLE RASCAL
+                                      Jumping Over Obstacles
+
+        A jump carries the runner over an obstacle on a forest path. The landing returns him to
+                       onward movement among trees, roots and undergrowth.
+
+
+
+
+                            Front view: the runner jumps toward the viewer over a fallen trunk.
+
+
+            CLEAR A LOW                           KEEP MOVING                           THE ORDINARY JUMP
+             OBSTACLE                              FORWARD
+                                                                                      Ordinary jumping is the
+      Use an ordinary jump to clear        Forward travel continues                   baseline action. A
+      a low fallen trunk. The              through the jump. Nearby                   higher-jump herb enhances
+      obstacle and landing space           paths weave separately                     this ability, with its effect
+      stay readable on the natural         through the trees and
+                                                                                      explained on the herb page.
+      path.                                vegetation around the
+                                           obstacle.
+
+
+
+                               Clear the obstacle and keep the run moving.
+
+
+        Jungle Rascal                                 Game concept                                             07
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: concept
+    page: 7
+    heading: Jumping Over Obstacles
+    pdfSha256: fa519b7929ebbaaab15caa4d2dbcde32bbf4ff1c4fe4e96477e42d85729ed15e
+    renderedRgbSha256: f83008683e39b8dc7d3af308bc62dba9d0792c7f92de92f88ae4ede005aac584
+    mediaSha256: 457e7603017aff76649686da614b68922604f4acecf16eae3efb85ddfee32ad3
+    avifQuality: 80
+    pixelWidth: 1018
+    pixelHeight: 1440
+- id: concept-p008
+  group: source-concept-p008
+  image: media/concept-p008.avif
+  caption: Sliding and Rolling
+  notes:
+    action: Game Requirements · page 8
+    caption: |2
+                                                         GAME CONCEPT
+
+
+
+
+                           JUNGLE RASCAL
+                                             Sliding and Rolling
+
+         Slides and forward rolls keep the runner moving. A brief downward swipe triggers a
+                      feet-first slide; a forward roll tucks the body into rotation.
+
+
+
+
+                 Forward-roll entry toward the viewer: rounded back above the tucked head, legs following behind.
+
+
+      SWIPE DOWN TO SLIDE                            FORWARD ROLL                         CONTINUOUS MOTION
+
+
+      A brief downward swipe                   Bend forward, tuck the head               Both actions keep forward
+      starts a feet-first slide beneath        and roll over the rounded                 progress continuous. The
+      suitable low branches. The               back. As the feet come down,              input gesture for the forward
+      runner continues forward and             the head rises and the runner             roll remains to be decided.
+      returns directly to running.             flows back into running.
+
+
+
+
+                                Slide or roll, then flow directly back into running.
+
+
+         Jungle Rascal                                    Game concept                                              08
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: concept
+    page: 8
+    heading: Sliding and Rolling
+    pdfSha256: fa519b7929ebbaaab15caa4d2dbcde32bbf4ff1c4fe4e96477e42d85729ed15e
+    renderedRgbSha256: b4002c28bf2fd1fb65871333ea0bf30cd6f6e14b6140a88c688e505e14f78daf
+    mediaSha256: 3a67afd799585902b702e868d086c1b70b050803f2ab520a6b641083989dc1ff
+    avifQuality: 80
+    pixelWidth: 1018
+    pixelHeight: 1440

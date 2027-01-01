@@ -1,0 +1,210 @@
+---
+schemaVersion: 3
+metadata:
+  id: collectibles-herbs-goldenleaf-geometry
+  title: Goldenleaf — Geometry
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.collectibles.herbs
+    id: goldenleaf
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: geometry
+  description: Jungle Rascal design reference for Goldenleaf — Geometry.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Goldenleaf — Geometry.
+  tags:
+  - jungle-rascal
+  - geometry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p062
+  title: Goldenleaf — double fruit collection
+  parent: null
+  description: Asset Design and Specification · page 62
+- id: source-model-p090
+  title: Goldenleaf candidate herb geometry
+  parent: null
+  description: 3D-Modeling · page 90
+panels:
+- id: asset-p062
+  group: source-asset-p062
+  image: media/asset-p062.avif
+  caption: Goldenleaf — double fruit collection
+  notes:
+    action: Asset Design and Specification · page 62
+    caption: |2
+                                      3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                      JUNGLE RASCAL
+      COLLECTIBLES | JR-COL-HRB-H05                                          CANDIDATE • EFFECT NOT APPROVED
+
+
+                        Goldenleaf — double fruit collection
+
+      Game Concept p. 12 proposes crediting two fruits per pickup while collecting the same regular
+      fruit. Goldenleaf’s name, appearance and double-fruit effect remain proposals for review.
+
+
+                  Goldenleaf • delicate branching stems and small golden leaves
+
+
+
+
+               FRONT                  RIGHT PROFILE                  REAR                       LEAF DETAIL
+
+
+
+                   Proposed metric blockout • metres; canopy Z relative to grip
+
+                    Feature                    Target                  Feature                       Target
+
+            Plant H / foliage Ø max           0.34 / 0.29         Root crown radius                    0.05
+
+               Mature leaf L × W            0.070 × 0.040          Young leaf L × W               0.045 × 0.025
+
+               Main stem count                   3–4            Gold leaf count target                16–22
+
+               Main stem max Ø                  0.012         Pick-up centre above base                0.17
+
+           Candidate ground base H               0.63          Target centre H (if used)               0.80
+
+           Candidate canopy base Z              −0.82          Target centre Z (if used)              −0.65
+
+               Root crown origin           Host attachment    Runtime spawn eligibility              Disabled
+
+
+
+
+       Shape and material targets                            Candidate contract only
+       Match lower-centre concept herb: slender              Fit a nonblocking rooted plant to a host only for
+       staggered green stems with opposite pairs of          prototype review. Heights show compatibility,
+       small pointed golden leaves. Use botanical            not assignment to H01 anchors. Double-fruit
+       gold pigment, not metal, coins, fruit or glowing      credit, duration, stacking and scoring require
+       vein lines. Retain its upright branching              approval. Do not duplicate normal fruit
+       silhouette to distinguish it from Y01 fruit.          geometry or activate gameplay.
+
+       Leaf #D6A62A; underside #9A8535; stem #657839.        No substitution for Leapleaf or normal fruit.
+
+
+
+          JR-COL-HRB-H05 • Proposed only • Exclude from the active herb generation pool
+
+
+       Aurora Dreamiverse • Blender production reference                                                      62 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 62
+    heading: Goldenleaf — double fruit collection
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 6d79f5a3c20030679211939b3a2abc717ac1f1c770cede17d72fcf3a7e71e90d
+    mediaSha256: 1fdf0ed3c685e923b8513b8701dce1adbf3d6fa0c7097efd4824b05961568c0f
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-COL-HRB-H05
+    printedReference: CANDIDATE • EFFECT NOT APPROVED
+- id: model-p090
+  group: source-model-p090
+  image: media/model-p090.avif
+  caption: Goldenleaf candidate herb geometry
+  notes:
+    action: 3D-Modeling · page 90
+    caption: |2
+                                         3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                          JUNGLE RASCAL
+      FRUIT AND HERB MODELING | JR-MDL-090                                                              SOURCE: PDF 1, P. 62
+
+
+                           Goldenleaf candidate herb geometry
+
+      Build the delicate golden botanical leaves on staggered upright stems for review only. Preserve
+      its plant silhouette, not the shape or role of regular golden fruit.
+
+
+                                    Goldenleaf • branching stem and leaf pairs
+                                                                            Metric construction targets
+
+                                                                             Feature                        Source target
+
+                                                                             H / foliage Ø                      .34 / .29 m
+
+                                                                             Crown radius / stem Ø           .05 / ≤.012 m
+
+                                                                             Mature leaf L × W               .070 × .040 m
+
+                                                                             Young leaf L × W                .045 × .025 m
+
+                                                                             Main stems                                3–4
+                                                         Pickup centre       Leaf count                             16–22
+
+                                                                             Centre above base                       .17 m
+        Crown pivot
+                      Gold pigment, not coin or fruit                        Candidate base H / Z             .63 / −.82 m
+                      Runtime spawn eligibility: disabled.
+
+
+
+                          Blender modeling workflow • mesh construction and fit
+
+         01 Leaf shapes                 Model small pointed mature .070×.040 and young .045×.025 m leaf cages; keep
+                                        organic gold surface and softly bent margins.
+
+         02 Branch assembly             Build 3–4 upright staggered stems Ø≤.012 around root radius .05; attach
+                                        opposite leaf pairs, 16–22 leaves total.
+
+         03 Bounds and mask             Fit H.34/Ø.29 m; separate botanical gold leaf, muted underside and green stem
+                                        material zones. No fruit or metal tokens.
+
+         04 Review pose                 Local centre +.17; base .63 or −.82 gives .80/−.65. No assignment to H01
+                                        anchors and no scoring changes.
+
+
+
+
+       Modeling contract                                                 Verification performed
+       Leaf #D6A62A; underside #9A8535; stem                             Blender four-stem/20-leaf fixture with
+       #657839. Double-fruit credit, duration and                        measured mature and young sizes, stem
+       stacking require approval. Do not create                          diameter, crown envelope and centre positions
+       duplicate fruit geometry or active gameplay.                      verified.
+
+
+       Runtime spawn disabled.                                           Candidate geometry fixture only.
+
+
+
+                         JR-MDL-090 • JR-COL-HRB-H05 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                   090 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 90
+    heading: Goldenleaf candidate herb geometry
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 08c96713705abd42d03bf9d0b338b78d513a6b078059740df09347bd8e5b5ba0
+    mediaSha256: 264ef05a4b36587fc0877aad125fad37f00a84de761a1be707a240e179cfc4c0
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-090
+    printedReference: 'SOURCE: PDF 1, P. 62'
+    relatedSourcePanels:
+    - asset-p062

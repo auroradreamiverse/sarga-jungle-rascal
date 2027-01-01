@@ -1,0 +1,555 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-head-and-hair-geometry
+  title: Hero Head And Hair — Geometry · Part 1
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: head-and-hair
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: geometry
+  description: Jungle Rascal design reference for Hero Head And Hair — Geometry · Part 1.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Head And Hair — Geometry · Part 1.
+  tags:
+  - jungle-rascal
+  - geometry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p031
+  title: Facial features and expressions
+  parent: null
+  description: Asset Design and Specification · page 31
+- id: source-asset-p032
+  title: Hair and facial hair design
+  parent: null
+  description: Asset Design and Specification · page 32
+- id: source-model-p020
+  title: Hero head and neutral face sculpt
+  parent: null
+  description: 3D-Modeling · page 20
+- id: source-model-p021
+  title: Hero eyes and eyelid topology
+  parent: null
+  description: 3D-Modeling · page 21
+- id: source-model-p022
+  title: Hero mouth and facial topology
+  parent: null
+  description: 3D-Modeling · page 22
+- id: source-model-p023
+  title: Hero swept-back curl hair mesh
+  parent: null
+  description: 3D-Modeling · page 23
+panels:
+- id: asset-p031
+  group: source-asset-p031
+  image: media/asset-p031.avif
+  caption: Facial features and expressions
+  notes:
+    action: Asset Design and Specification · page 31
+    caption: |2
+                                       3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                       JUNGLE RASCAL
+      PLAYER | JR-CHR-HERO-FACE-01                                                    PROPOSED FACIAL STANDARD
+
+
+                               Facial features and expressions
+
+      Retain the master hero’s expressive adult face. Use neutral views for the sculpt and consistent
+      emotional states for the same mesh; expressions must not alter identity or head proportions.
+
+
+                     Face reference • same character, six views and expressions
+
+
+
+
+                                 TOP: Neutral front • Three-quarter • Right profile
+                               BOTTOM: Playful grin • Focused run • Surprise / capture
+
+
+                              Proposed neutral facial dimensions • millimetres
+                    Feature                    Target                  Feature                   Target
+            Head H / W / D (no hair)       240 / 170 / 200   Pupil spacing / iris diameter       67 / 12
+              Eye opening W × H                31 × 19            Cheek / jaw width             145 / 115
+           Brow / pupil Z above chin          157 / 137        Nose width / projection           39 / 27
+             Nose base / lip line Z            93 / 58       Mouth neutral / grin width          55 / 65
+                  Ear height                     55              Brow max thickness                8
+
+
+
+       Neutral face identity                                 Expression targets
+       Brown eyes, bold brows, curved nose, defined          Grin: cheeks rise, lips spread. Focus: brows
+       cheekbones and rounded jaw. Preserve                  lower. Surprise: brows rise, jaw opens.
+       symmetric base face; hair separate.                   Validate eyelid/lip closure.
+
+
+       JR-CHR-HERO-FACE-01 • 240 mm head height • Generated facial references, metric targets
+
+
+       Aurora Dreamiverse • Blender production reference                                               31 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 31
+    heading: Facial features and expressions
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 50c49e03115317a278f7174e3f54f7dbe549d754a9e2ec7ce52ce6585dc160b6
+    mediaSha256: 2ccee64e77c42b2b6299d8ef44472b6b056d5138410e005958e5eed3ac52aa99
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-CHR-HERO-FACE-01
+    printedReference: PROPOSED FACIAL STANDARD
+- id: asset-p032
+  group: source-asset-p032
+  image: media/asset-p032.avif
+  caption: Hair and facial hair design
+  notes:
+    action: Asset Design and Specification · page 32
+    caption: |2
+                                       3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                       JUNGLE RASCAL
+      PLAYER | JR-CHR-HERO-HAIR-01                                                        PROPOSED HAIR STANDARD
+
+
+                                    Hair and facial hair design
+
+      Retain the master hero’s swept-back dark-brown curls and connected short beard. Sculpt a coherent
+      silhouette in three views; use the stated envelopes rather than measuring generated art.
+
+
+                Hair sculpt reference • same hero from front, right side and rear
+
+
+
+
+                    FRONT                              RIGHT PROFILE                          REAR
+
+
+                          Proposed hair and beard dimensions • millimetres
+                   Feature                     Target                      Feature                    Target
+           Anatomical head H / W / D       240 / 170 / 200      Full silhouette W / D max            260 / 255
+              Crown above skull                  65             Highest tip Z above floor             1,865
+            Nape tip Z above floor              1,530                  Major curl width               20–40
+            Beard at chin thickness             12–20           Beard at cheek thickness               5–10
+             Moustache thickness                 4–8             Eyebrow thickness max                  8
+              Scalp contact inset                0–2             Beard lowest tip Z min               1,540
+
+
+
+       Mesh design and silhouette                              Fit and movement validation
+       Scalp cap with layered swept S-curls, distinct          Keep eyes and lips visible; no scalp gaps or
+       quiff, rounded sides and nape. Separate beard,          beard/lip intersections through page 31
+       moustache and left/right brows. Dark brown with         expressions. Check neck tilt, overhead reach,
+       warm highlights.                                        slide and roll.
+
+
+        JR-CHR-HERO-HAIR-01 • Max crown Z = 1.865 m • Master silhouette (p. 29) governs
+
+
+       Aurora Dreamiverse • Blender production reference                                                      32 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 32
+    heading: Hair and facial hair design
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 064ed0beffce29f8b6332800f62cc9963f9254009dc930c9a1ecd5d49045da20
+    mediaSha256: 3a8511f7e6738620aa58e329545f21454e35210a2b4bba07bcef9c4823fcd477
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-CHR-HERO-HAIR-01
+    printedReference: PROPOSED HAIR STANDARD
+- id: model-p020
+  group: source-model-p020
+  image: media/model-p020.avif
+  caption: Hero head and neutral face sculpt
+  notes:
+    action: 3D-Modeling · page 20
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                        JUNGLE RASCAL
+      PLAYER MODELING | JR-MDL-020                                                               SOURCE: PDF 1, PP. 29–31
+
+
+                             Hero head and neutral face sculpt
+
+      Sculpt the same original adult hero with the master facial proportions, distinct cheekbones,
+      rounded jaw and curved prominent nose. The head envelope excludes hair and facial hair.
+
+
+                       Neutral reference • exact head and facial landmark guides
+                                                                        170 mm skull W
+                                                                                                 Skull 240
+
+
+
+
+                                                                                                 Brow 157
+                                                                                                 Pupil 137
+
+
+                                                                                                 Nose base 93
+
+                                                                                                 Lip line 58
+
+                 Front                    Right profile
+
+           Original neutral face from PDF 1, p. 31. Ignore the                               Chin 0
+       hair/beard volumes when fitting the anatomical envelope.       Head D = 200 mm • cheek W 145 • jaw W 115
+
+
+
+                           Blender workflow • neutral sculpt before facial detail
+
+         01 Head base                  Set anatomical envelope X/Y/Z = 0.170/0.200/0.240 m; chin Z=1.56, crown
+                                       Z=1.80. Align neutral views, not expression images.
+
+         02 Face planes                Sculpt forehead, cheekbone (145 mm W), jaw (115 mm W) and chin. Nose: 39
+                                       mm width, 27 mm projection. Ears 55 mm high.
+
+         03 Retopology                 Mirror base across X=0. Form continuous head/neck mesh; place orbit loops, nose
+                                       alae and nasolabial flow; keep mouth and eyelid boundaries for rows 21–22.
+
+         04 Identity check             Compare front and profile against the original. Match brow/pupil/nose/lip levels
+                                       above chin. Keep scalp separate from later hair and beard geometry.
+
+
+
+
+       Modeling contract                                            Verification performed
+       Eye spacing 67 mm; eye opening 31×19 mm;                     Blender gauge: X/Y/Z 170/200/240 mm;
+       mouth 55 mm neutral. Head silhouette is                      chin/crown Z=1.56/1.80 m. Reference empties
+       240×170×200 mm (H/W/D). Preserve prominent                   for brow/pupil/nose base/lip line at
+       curved nose and adult proportions; do not                    157/137/93/58 mm above chin; pupil X
+       measure generated curls or beard as skin.                    separation 67 mm.
+
+       Head shape illustration schematic; source appearance         No finished sculpt or facial expressions verified yet.
+       governs.
+
+
+                         JR-MDL-020 • JR-CHR-HERO-FACE-01 • Neutral head geometry
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                   020 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 20
+    heading: Hero head and neutral face sculpt
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: cb04a68808b75f4033bcdccfee81107359ae6cde85c520a475f55905c5fb5371
+    mediaSha256: 6ff5f350b40b769da2040725045e6d58307acfdf8a1dedec17313ea9abbda8a9
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-020
+    printedReference: 'SOURCE: PDF 1, PP. 29–31'
+    relatedSourcePanels:
+    - asset-p029
+    - asset-p030
+    - asset-p031
+- id: model-p021
+  group: source-model-p021
+  image: media/model-p021.avif
+  caption: Hero eyes and eyelid topology
+  notes:
+    action: 3D-Modeling · page 21
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                         JUNGLE RASCAL
+      PLAYER MODELING | JR-MDL-021                                                                    SOURCE: PDF 1, PP. 31, 35
+
+
+                                  Hero eyes and eyelid topology
+
+      Construct a symmetric brown-eyed pair with independent globe meshes and separate cornea
+      surfaces. Preserve 67 mm pupil spacing, 12 mm iris diameter and 31 × 19 mm neutral eye openings.
+
+
+                             Exact eye opening • orbital loop and globe section
+
+
+
+                      67 mm pupil spacing
+                                                                                                          Lid edge
+
+
+
+
+                                                                  19 mm
+                                                                                                                    +Y
+
+                                                                                                          Iris
+
+                                                                                                         Cornea shell
+
+                                                Iris Ø12 mm
+             31 mm
+                                                                                36 mm proposed globe
+
+                  Pupil level: 137 mm above chin                          Globe eye-pivot depth is fitted to the head; sphere size
+                                                                          and 0.7 mm neutral lid offset are modeling proposals.
+            Loop counts illustrative; aperture dimensions exact
+
+
+
+                   Blender workflow • independent eyeballs and integrated eyelids
+
+         01 Globe meshes               Place centres X=±0.0335 m, pupil level Z=1.697 m. Fit Y depth to head. Start
+                                       proposed Ø36 mm UV spheres, separate L/R pivots.
+
+         02 Iris / cornea              Model Ø12 mm iris region on the front globe; keep sclera integrated. Add
+                                       separate thin cornea shell over iris. Reserve material slots for PDF 3.
+
+         03 Eyelid loops               Cut exact 31×19 mm neutral projected opening; wrap edge over globe, bridge
+                                       orbit loops into facial topology and keep inner lid rim.
+
+         04 Closure checks             Preserve round globe and pupil identity; inspect lid/globe fit, tear-duct corners
+                                       and shutter path. Later validate full blink, focus and surprise.
+
+
+
+
+       Modeling contract                                                  Verification performed
+       Eye opening 31×19 mm, iris Ø12, pupil                              Blender guide fixture: two spheres, mirrored X
+       separation 67, brow Z above chin 157 mm. Keep                      positions, pupil Z=1.697 m. Both 64-point
+       eyes visible and naturally expressive. Brown iris,                 aperture rings measure 31×19 mm; iris rings
+       warm off-white sclera and clear cornea use                         Ø12 mm. Lid rings sit on proposed 18.7 mm
+       separate material slots; shader work follows.                      radius.
+
+       Pupil diameter, globe size and loop count are proposed.            No eyelid closure animation or final eye mesh verified
+                                                                          yet.
+
+
+                      JR-MDL-021 • JR-CHR-HERO-FACE-01 • Eye and eyelid geometry
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                         021 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 21
+    heading: Hero eyes and eyelid topology
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 07f00ad392dbacd188cc4fe9a9367b3a9e29e64bd9451d692179dc3f163dd08b
+    mediaSha256: ad7db3ee59d415581206be3451a7e0e9a403484bfb6095a6114340d69c6c4f10
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-021
+    printedReference: 'SOURCE: PDF 1, PP. 31, 35'
+    relatedSourcePanels:
+    - asset-p031
+    - asset-p035
+- id: model-p022
+  group: source-model-p022
+  image: media/model-p022.avif
+  caption: Hero mouth and facial topology
+  notes:
+    action: 3D-Modeling · page 22
+    caption: |2
+                                     3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                      JUNGLE RASCAL
+      PLAYER MODELING | JR-MDL-022                                                                  SOURCE: PDF 1, P. 31
+
+
+                              Hero mouth and facial topology
+
+      Create neutral lips, connected facial loops and an enclosed mouth cavity for the same hero identity.
+      Preserve 55 mm neutral mouth width and 65 mm grin width; validate closure before rigging.
+
+
+                           Expression references • neutral and grin lip topology
+
+                                                                     NEUTRAL
+
+
+
+
+                                                                                           55 mm
+                                                                     GRIN
+          Playful grin       Focused run           Surprise
+
+
+        Source expression reference, p. 31: grin widens and
+        raises cheeks; focus lowers brows; surprise raises brows
+        and opens jaw. Expressions must retain the same facial
+        proportions and mesh identity.
+                                                                                           65 mm
+                                                                               Matched corners and vertex order
+
+
+
+               Blender workflow • lip seal, inner mouth and expression-ready loops
+
+         01 Mouth opening            Place neutral lip line Z=1.618 m (58 mm above chin), corners X=±0.0275.
+                                     Model Cupid’s bow, lower lip and corners to match source.
+
+         02 Loop flow                Bridge concentric upper/lower lip loops into cheek and chin; maintain paired
+                                     vertex order. Keep corners joined, separate lip borders for correct closure.
+
+         03 Inner mouth              Extrude inner lip loops into a closed cavity. Add separate upper/lower teeth,
+                                     gum and tongue meshes with matching jaw fit. No exposed void behind lips.
+
+         04 Pose targets             Prepare neutral, grin 65 mm, focus and surprise reference poses on same
+                                     topology. Inspect lip seal, jaw opening, cheek rise and beard clearance.
+
+
+
+
+       Modeling contract                                           Verification performed
+       Maintain identical neutral face proportions; no             Blender guide: 33 matched points per lip,
+       new face mesh for each expression. Grin                     neutral 55 mm with exact paired closure, grin
+       spreads mouth by 10 mm total. Preserve brow,                65 mm with joined corners on the same vertex
+       eyelid and jaw proportions, with separate                   order. Lip-line Z=1.618 m. This is a
+       mouth interior/teeth/tongue surfaces.                       guide-shape check only.
+
+       Expression opening heights and lip loop count are           Actual teeth, tongue, skin deformation and rig remain
+       proposals.                                                  later work.
+
+
+                         JR-MDL-022 • JR-CHR-HERO-FACE-01 • Mouth / facial geometry
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                 022 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 22
+    heading: Hero mouth and facial topology
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 3a73f6715d24d7e5ba6f0fd185635626d968cf8d219fc2857bcbb9e7e139bd7a
+    mediaSha256: ebab82cb3ec0902f833e5ee0bc21e2ebfb2c1f7f26861aea8e73e511144ce2c6
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-022
+    printedReference: 'SOURCE: PDF 1, P. 31'
+    relatedSourcePanels:
+    - asset-p031
+- id: model-p023
+  group: source-model-p023
+  image: media/model-p023.avif
+  caption: Hero swept-back curl hair mesh
+  notes:
+    action: 3D-Modeling · page 23
+    caption: |2
+                                     3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                      JUNGLE RASCAL
+      PLAYER MODELING | JR-MDL-023                                                             SOURCE: PDF 1, PP. 29, 32
+
+
+                             Hero swept-back curl hair mesh
+
+      Model the master hero’s swept-back dark-brown curls as a fitted scalp cap and layered sculpted
+      locks. Preserve the 260 × 255 mm full silhouette and crown 65 mm above the skull.
+
+
+                Original hair reference • bounded silhouette and curl construction
+                                                                              260 mm max W
+                                                                                                        Crown 1.865 m
+
+
+                                                                                                        Skull 1.800 m
+
+
+
+
+                                                                                                        Max D 255 mm
+                        Front • profile • rear
+
+       Asymmetric quiff, large swept S-curls, rounded sides and                                         Nape 1.530 m
+       low nape. Preserve face identity; no scalp gaps.
+                                                                          Scalp inset 0–2 mm; major curl W 20–40 mm
+
+
+
+                      Blender workflow • sculpted lock layout and scalp contact
+
+         01 Scalp cap                Duplicate scalp region from row-20 head; separate cap and inset 0–2 mm using
+                                     shrinkwrap/normal offset. Keep hairline per original.
+
+         02 Main curl clumps         Use tapered curve profiles or sculpted tube strips (20–40 mm major lock W).
+                                     Sweep quiff rearward; layer side and nape curls over cap.
+
+         03 Refine and retopo        Sculpt grooves along flow, rounded junctions and tapered ends. Retopologize
+                                     coherent mesh locks; avoid open roots or hidden duplicate surfaces.
+
+         04 Envelope check           Measure full W/D ≤260/255 mm, highest Z=1.865 m, nape tip Z=1.530 m.
+                                     Check three views; eyes, ears and lips remain clear.
+
+
+
+
+       Modeling contract                                          Verification performed
+       Hair remains a separate mesh family from head              Blender gauge: 260×255 mm W/D; crown
+       and facial hair. Preserve dark-brown sculpted              Z=1.865, nape Z=1.530 m. Ellipsoidal cap
+       swept-back curls and asymmetric quiff. Avoid an            guide uses 1 mm inset (within 0–2 mm);
+       exposed scalp, faceted silhouette or clipping              20/30/40 mm curl gauges pass. Actual hero
+       into eyes; retain the exact max envelope.                  scalp fit not yet tested.
+
+       Hair texture and roughness belong to PDF 3.                The cap fixture is not a finished hairstyle.
+
+
+
+                   JR-MDL-023 • JR-CHR-HERO-HAIR-01 • Scalp cap and sculpted curls
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                    023 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 23
+    heading: Hero swept-back curl hair mesh
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 7d66caf8696f90d3e1ac785c1aca029fd749f0dfad6a094fc2d2657af8637267
+    mediaSha256: a31e215ecff29fd01b091c3be4c91ceeaae2eaf6ff95266587a21873b4282de4
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-023
+    printedReference: 'SOURCE: PDF 1, PP. 29, 32'
+    relatedSourcePanels:
+    - asset-p029
+    - asset-p032

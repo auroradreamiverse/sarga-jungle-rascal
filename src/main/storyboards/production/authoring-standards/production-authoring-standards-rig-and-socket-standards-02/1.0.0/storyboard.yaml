@@ -1,0 +1,364 @@
+---
+schemaVersion: 3
+metadata:
+  id: production-authoring-standards-rig-and-socket-standards-02
+  title: Authoring Standards — Rig And Socket Standards · Part 2
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.production
+    id: authoring-standards
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: rig-and-socket-standards/part-2
+  description: Jungle Rascal design reference for Authoring Standards — Rig And Socket Standards · Part 2.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Authoring Standards — Rig And Socket Standards · Part 2.
+  tags:
+  - jungle-rascal
+  - rig-and-socket-standards
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p007
+  title: IK and FK architecture
+  parent: null
+  description: Rigging and Skinning · page 7
+- id: source-rig-p008
+  title: Skinning and weight painting
+  parent: null
+  description: Rigging and Skinning · page 8
+- id: source-rig-p009
+  title: Attachment and socket standards
+  parent: null
+  description: Rigging and Skinning · page 9
+panels:
+- id: rig-p007
+  group: source-rig-p007
+  image: media/rig-p007.avif
+  caption: IK and FK architecture
+  notes:
+    action: Rigging and Skinning · page 7
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      RIGGING STANDARDS | JR-RIG-007                                           SOURCE: PDF 1, PP. 2, 29–44; PDF 2, PP. 1–5
+
+
+                                        IK and FK architecture
+
+      Use FK for authored rotations and IK when end-effectors must touch the ground, vine or prop.
+      Switch without a visual discontinuity.
+
+
+                   Existing source design                                   Rig construction schematic
+
+                                                                                   FK chain / IK chain
+
+                                                                                    CTRL switch 0…1
+
+                                                                                Matched DEF transforms
+
+                                                                                  Hand or foot contact
+
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                     Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        FK mode                          Parent-to-child rotations; switch=0
+
+        IK mode                          Endpoint + pole; switch=1; limb chain count 2
+
+        Stretch                          Disabled for source limb lengths
+
+        Pole setup                       Use anatomical bend plane; avoid collinear rest singularity
+
+        Switch                           Snap inactive chain to evaluated active pose before switching
+
+
+
+                                           Blender construction workflow
+
+        01 Build                         Duplicate limb solver chains in MCH with same rest axes as DEF. Use IK
+                                         endpoint and pole in consistent space; set chain count 2.
+
+        02 Blend                         Use FK Copy Transforms at influence 1, then IK Copy Transforms at
+                                         influence switch; snap endpoint and pole before change.
+
+        03 Test                          Test switch at bent and extended joints, both sides. Check no pops,
+                                         stretch, flipping or double transformations.
+
+
+       Source boundary                                            Acceptance gate
+       IK/FK authoring choice is proposed; it does not            Compare switch pose endpoint error ≤2 mm
+       add movement abilities or establish animation              and rotation ≤0.5° proposal on guide; actual
+       timing.                                                    mesh test pending.
+
+
+
+           JR-RIG-007 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                       007 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 7
+    heading: IK and FK architecture
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 5d65ae6c5343c3e8d6bba9a261ef1b542f6a220ee95397616f9a73a6bb554e5b
+    mediaSha256: 2d56a68b5cc9b84469cf321bcf386eadc4d7ca0c3a14f9aaf1564d3d05fa6f76
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-007
+    printedReference: 'SOURCE: PDF 1, PP. 2, 29–44; PDF 2, PP. 1–5'
+    relatedSourcePanels:
+    - asset-p002
+    - asset-p029
+    - asset-p030
+    - asset-p031
+    - asset-p032
+    - asset-p033
+    - asset-p034
+    - asset-p035
+    - asset-p036
+    - asset-p037
+    - asset-p038
+    - asset-p039
+    - asset-p040
+    - asset-p041
+    - asset-p042
+    - asset-p043
+    - asset-p044
+    - model-p001
+    - model-p002
+    - model-p003
+    - model-p004
+    - model-p005
+- id: rig-p008
+  group: source-rig-p008
+  image: media/rig-p008.avif
+  caption: Skinning and weight painting
+  notes:
+    action: Rigging and Skinning · page 8
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      RIGGING STANDARDS | JR-RIG-008                                           SOURCE: PDF 1, PP. 2, 29–44; PDF 2, PP. 1–5
+
+
+                                 Skinning and weight painting
+
+      Skin each continuous mesh to the matching DEF skeleton. Preserve anatomical volume, separate
+      rigid parts and original material IDs.
+
+
+                   Existing source design                                    Rig construction schematic
+                                                                                  A / B normalized blend
+
+
+
+
+                                                                 1.0 / 0.0                  0.5 / 0.5                    0.0 / 1.0
+
+                                                                             Illustrative weight ramp; fit actual mesh
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Weight invariant                 All influenced vertices: Σw=1; w≥0
+
+        Initial influence target         ≤4 per vertex proposed; final budgets PDF 6
+
+        Hinge ramp                       Example adjacent blend .75/.25 → .5/.5 → .25/.75
+
+        Rigid parts                      1.0 to one DEF or parent to precise socket
+
+        Correctives                      Named pose-driven shapes only where mesh test requires
+
+
+
+                                           Blender construction workflow
+
+        01 Bind                          Use automatic weights only as initial seed; clean by anatomical regions.
+                                         Transfer weights to clothing from fitted body, then edit clearance.
+
+        02 Normalize                     Remove orphan groups/near-zero weights, normalize, mirror symmetric
+                                         skin only. Inspect shoulder, hip, jaw, elbow, knee and toe flexion.
+
+        03 Validate                      Test extreme required poses with material preview; preserve texture scale
+                                         and volume. Document corrective drivers and actual vertex assignments.
+
+
+       Source boundary                                            Acceptance gate
+       Exact weights need actual evaluated topology;              Detect unweighted vertices, nonfinite weights
+       illustrated ramps are normalized skinning                  and influence overflow; inspect seam gaps and
+       targets, not per-vertex final data.                        intersections.
+
+
+
+           JR-RIG-008 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                           008 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 8
+    heading: Skinning and weight painting
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 4512c3993b5c424da16ecf37b87687440d2aa415f6264861e6cf4e4e9bd3a8c4
+    mediaSha256: 4874d79d11b235dc5deea2282bf609a6fcb14e3659634274dcf55b3d7a2d5861
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-008
+    printedReference: 'SOURCE: PDF 1, PP. 2, 29–44; PDF 2, PP. 1–5'
+    relatedSourcePanels:
+    - asset-p002
+    - asset-p029
+    - asset-p030
+    - asset-p031
+    - asset-p032
+    - asset-p033
+    - asset-p034
+    - asset-p035
+    - asset-p036
+    - asset-p037
+    - asset-p038
+    - asset-p039
+    - asset-p040
+    - asset-p041
+    - asset-p042
+    - asset-p043
+    - asset-p044
+    - model-p001
+    - model-p002
+    - model-p003
+    - model-p004
+    - model-p005
+- id: rig-p009
+  group: source-rig-p009
+  image: media/rig-p009.avif
+  caption: Attachment and socket standards
+  notes:
+    action: Rigging and Skinning · page 9
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      RIGGING STANDARDS | JR-RIG-009                                     SOURCE: PDF 1, PP. 27, 63–70; PDF 2, PP. 91–96
+
+
+                             Attachment and socket standards
+
+      Keep prop and contact transforms separate from body topology. Each socket is a named reference
+      frame with a documented parent and local matrix.
+
+
+                   Existing source design                                Rig construction schematic
+
+                                                                             World prop / typed anchor
+
+                                                                           Match socket world transform
+
+                                                                        Preserve offset; enable constraint
+
+                                                                        Detach with preserved world pose
+
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                     Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Naming                           SOCKET-hand.L, SOCKET-foot.R; source marker IDs retained
+
+        Pose ownership                   Socket follows evaluated parent bone; no skin weights
+
+        Binding                          Child Of / bone parent with inverse matched at pickup
+
+        Switching                        Preserve world transform on attach/detach
+
+        Identity                         One selected opening prop; no permanent equipment contents
+
+
+
+                                           Blender construction workflow
+
+        01 Author                        Place socket at physical grip/contact on source geometry. Record local
+                                         XYZ and orientation; use named Empty for static module references.
+
+        02 Attach                        Keep independent object and its rest origin. Match incoming socket and
+                                         prop transform; calculate inverse once, verify stable orientation.
+
+        03 Test                          Pose parent through relevant range. Validate prop support, fingers, strap
+                                         and body collision; source carry duration remains undecided.
+
+
+       Source boundary                                            Acceptance gate
+       Source encounter anchors and prop pivots are               Check attachment continuity at bind/unbind, no
+       in PDF 1 pp.63–70; socket naming is proposed.              duplicate prop, no object scaling or unintended
+       No new collectible behavior.                               matrix drift.
+
+
+
+           JR-RIG-009 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                       009 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 9
+    heading: Attachment and socket standards
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 8e5b3efe642ec91444c7357739f89985f28f0c786e8ed80b073c8ad7f1bc3d31
+    mediaSha256: 35d65442d2c9c26d9e5b58b1569be8bd220d162618f6538a87b325d07feb5dc8
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-009
+    printedReference: 'SOURCE: PDF 1, PP. 27, 63–70; PDF 2, PP. 91–96'
+    relatedSourcePanels:
+    - asset-p027
+    - asset-p063
+    - asset-p064
+    - asset-p065
+    - asset-p066
+    - asset-p067
+    - asset-p068
+    - asset-p069
+    - asset-p070
+    - model-p091
+    - model-p092
+    - model-p093
+    - model-p094
+    - model-p095
+    - model-p096

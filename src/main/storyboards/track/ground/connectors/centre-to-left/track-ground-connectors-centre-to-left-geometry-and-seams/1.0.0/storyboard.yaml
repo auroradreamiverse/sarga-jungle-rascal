@@ -1,0 +1,216 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-ground-connectors-centre-to-left-geometry-and-seams
+  title: Ground Connector Centre To Left — Geometry And Seams
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track.ground.connectors
+    id: centre-to-left
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: geometry-and-seams
+  description: Jungle Rascal design reference for Ground Connector Centre To Left — Geometry And Seams.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Ground Connector Centre To Left — Geometry And Seams.
+  tags:
+  - jungle-rascal
+  - geometry-and-seams
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p011
+  title: Centre-to-left path connector
+  parent: null
+  description: Asset Design and Specification · page 11
+- id: source-model-p012
+  title: Centre-to-left path connector
+  parent: null
+  description: 3D-Modeling · page 12
+panels:
+- id: asset-p011
+  group: source-asset-p011
+  image: media/asset-p011.avif
+  caption: Centre-to-left path connector
+  notes:
+    action: Asset Design and Specification · page 11
+    caption: |2
+                                               3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                               JUNGLE RASCAL
+      TRACK | JR-TRK-GND-CON-CL-01                                                                  PROPOSED ASSET DESIGN
+
+
+                                       Centre-to-left path connector
+
+      An authored forward connector joins the centre path to the left path through an actual clear
+      opening. Other main paths remain continuous; the connector is a separate traversal edge.
+
+
+                              Geometry reference • forward-only directed connector
+
+                              L        C       R                       ISOMETRIC • cleared connector surface
+
+
+
+                          B
+
+
+
+
+            30.00 m
+
+                                                     +Y
+
+
+                                   A
+
+
+                                                                A = branch from centre (Y=5 m)
+                                                                B = merge with left (Y=25 m)
+                              L      C         R
+                                  18.00 m                       Amber = connector highlight; use base soil and Z(s).
+
+
+
+                                   Connector construction coordinates • metres
+
+            Station                        5              10              15                 20                  25
+
+                      X                0.400           -0.522           -2.550              -4.578             -5.500
+
+                      Z                +0.12           +0.25            +0.10               -0.10              +0.05
+
+        X(t) = 0.40 + (-5.90)(3t² − 2t³); t = (Y − 5)/20. Z follows page-6 profile. Endpoint tangents match both parent
+        paths; maximum horizontal heading deflection ≈ 23.9°.
+
+
+
+       Physical opening                                              Traversal definition
+       Clear the union of main and connector                         Create directed edge C → L, from A to B with
+       corridors: 2.40 m width perpendicular to                      +Y progress. Proposed request window
+       branch, 2.20 m headroom. No roots, trees or                   Y=3–5 m; no teleport. Crossing geometry
+       hazards in the fork/merge swept envelope.                     may overlap near joins; use branch graph
+       Use soil reference from page 6.                               identity until merge.
+
+
+
+                          JR-TRK-GND-CON-CL-01 • G → G • Branch Y=5 m • Merge Y=25 m
+
+
+       Aurora Dreamiverse • Blender production reference                                                               11 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 11
+    heading: Centre-to-left path connector
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: fbecef520e83a95981ff72fd0347045622cf37d6b3a07a00b172ccfa300ff218
+    mediaSha256: 7a2ca1aadaa6fa82e8214626785c31679348c48c43cb40648c09a2d4f70a3aea
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TRK-GND-CON-CL-01
+    printedReference: PROPOSED ASSET DESIGN
+- id: model-p012
+  group: source-model-p012
+  image: media/model-p012.avif
+  caption: Centre-to-left path connector
+  notes:
+    action: 3D-Modeling · page 12
+    caption: |2
+                                            3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                             JUNGLE RASCAL
+      BASE TRACK MODELING | JR-MDL-012                                                                         SOURCE: PDF 1, P. 11
+
+
+                                        Centre-to-left path connector
+
+      Build JR-TRK-GND-CON-CL-01: an actual cleared forward branch from centre at Y=5 m to left at
+      Y=25 m. Preserve the three continuous main paths and the 30 × 18 m seam interface.
+
+
+                          Scaled plan • directed C → L corridor and physical union
+
+                          L     C       R                      Branch construction coordinates (m)
+
+                                                                       Y                X                Z              Point
+                      B
+                                                                       5              +0.400           +0.12              A
+                                                                       10             -0.522           +0.25              —
+                                                                       15             -2.550           +0.10              —
+
+               30 m                                                    20             -4.578           -0.10              —
+                                                                       25             -5.500           +0.05              B
+
+                                                               Maximum heading deflection 23.9°
+                                    A
+                                                               X(t) = +0.40 + (-5.90)(3t²−2t³); t=(Y−5)/20. Z follows source
+                                                               grade. Branch and merge tangents match +Y. No reverse link;
+                     L      C      R                           request window Y=3–5 m (proposed).
+             Amber = branch footprint only
+               One soil surface after union
+
+
+
+                              Blender workflow • cut and classify the single surface
+
+         01 Branch guide                    Create separate guide C → L from A to B with exact smoothstep. Offset ±1.2 m
+                                            normal to heading; sample rails every 0.10 m.
+
+         02 Cut the terrain                 Use row-7 lattice plus all main/branch boundary wires in 2D constrained
+                                            Delaunay triangulation (mathutils.geometry). Keep 43 seam vertices.
+
+         03 Union soil mask                 Classify triangles inside ANY of the four corridor polygons as soil. Lift to grade(Y);
+                                            add bottom at −0.60 m and side walls only.
+
+         04 Clear the route                 Reserve 2.20 m headroom over the whole union; exclude roots, trunks, hazards
+                                            and blocking dressing. Preserve directed A→B graph ID.
+
+
+
+
+       Fabrication check                                                    Verification performed
+       Soil polygons may overlap in plan, never as                          Blender prototype: 6,380 top triangles, 540 m²
+       stacked mesh faces. Preserve full 2.40 m                             plan; two soil groups (linked pair + third trail).
+       branch width and all parent trails. Clean                            43 seam vertices preserved; normal width
+       narrow triangles at intersections without                            2.400 m. Tiny cut triangles require cleanup.
+       moving seam vertices.
+
+       Traversal direction is runtime data, not a physical wall.            Fixture only; no runtime traversal or obstacle test.
+
+
+
+                                JR-MDL-012 • JR-TRK-GND-CON-CL-01 • G → G • C → L
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                           012 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 12
+    heading: Centre-to-left path connector
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 39f96a01b56a49e912b90575024533d59bd3face3ae639cc7e2bca0c6f7dc2ef
+    mediaSha256: ddba9aacb2da8440c318c85078c137d4f14bba6ac06a8def911ea4b23f3d735d
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-012
+    printedReference: 'SOURCE: PDF 1, P. 11'
+    relatedSourcePanels:
+    - asset-p011

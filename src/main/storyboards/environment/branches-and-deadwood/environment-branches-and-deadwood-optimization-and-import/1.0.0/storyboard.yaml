@@ -1,0 +1,444 @@
+---
+schemaVersion: 3
+metadata:
+  id: environment-branches-and-deadwood-optimization-and-import
+  title: Branches And Deadwood — Optimization And Import
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.environment
+    id: branches-and-deadwood
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import
+  description: Jungle Rascal design reference for Branches And Deadwood — Optimization And Import.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Branches And Deadwood — Optimization And Import.
+  tags:
+  - jungle-rascal
+  - optimization-and-import
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p045
+  title: Fallen trunks
+  parent: null
+  description: Game Asset Optimization · page 45
+- id: source-optimization-p046
+  title: Low branches and branch variants
+  parent: null
+  description: Game Asset Optimization · page 46
+- id: source-integration-p049
+  title: Fallen trunks
+  parent: null
+  description: Game Asset Export and Integration · page 49
+- id: source-integration-p050
+  title: Low branches and branch variants
+  parent: null
+  description: Game Asset Export and Integration · page 50
+panels:
+- id: optimization-p045
+  group: source-optimization-p045
+  image: media/optimization-p045.avif
+  caption: Fallen trunks
+  notes:
+    action: Game Asset Optimization · page 45
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      ENVIRONMENT | JR-OPT-045                                                                        P1 15,48; P2 62; P3 63
+
+
+
+                                                     Fallen trunks
+
+      Preserve the source geometry envelope and visual identity. Derive lower-cost render meshes
+      without changing the existing placement, path topology, contacts or collider.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                                Proposed triangle ceilings
+                                                                     LOD0                                         1,800
+
+
+                                                                     LOD1                                            900
+
+
+                                                                     LOD2                                            450
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                      triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source lock                   W01 length 3.20, nominal Ø.60; max depth/H .65; centre H.30 m; placed
+                                      C(.650,15,.100).
+
+        Render reduction              Retain full log crest, end profile and axis +X; bake fissures. Keep obstacle
+                                      collider fitted at all LODs.
+
+        Material / draw cost          Shared bark/moss plus end grain 1024² authoring →512² trial; ≤2 sections.
+
+
+        Clearance                     Jump foot rise .90 vs peak .65 m; no extra protrusion; L/R open.
+
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Measure                               02 Derive                            03 Validate
+        Record evaluated triangles,              Create reduced mesh, share           Test actual route and grip
+        sections, texture residency and          existing maps and compare            volume; record per-LOD count
+        full wind bounds.                        silhouettes. Preserve pivot.         and screen coverage.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       Same pass/block result from actual jump arc at              Proposed production budgets; actual meshes,
+       each LOD.                                                   device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-045 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                045 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 45
+    heading: Fallen trunks
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: a4721a70381f267610ae78fa3f117da70afc2ef8dc12a89ad150cad1b3681225
+    mediaSha256: fbb79c2f8cfb17d7e189b5f510d28943288abd5176daab2aacf1ae33a077cc8a
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-045
+    printedReference: P1 15,48; P2 62; P3 63
+    relatedSourcePanels:
+    - asset-p015
+    - asset-p048
+    - material-p063
+    - model-p062
+- id: optimization-p046
+  group: source-optimization-p046
+  image: media/optimization-p046.avif
+  caption: Low branches and branch variants
+  notes:
+    action: Game Asset Optimization · page 46
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      ENVIRONMENT | JR-OPT-046                                                                 P1 16,48; P2 63–65; P3 64–66
+
+
+
+                            Low branches and branch variants
+
+      Preserve the source geometry envelope and visual identity. Derive lower-cost render meshes
+      without changing the existing placement, path topology, contacts or collider.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                                Proposed triangle ceilings
+                                                                     LOD0                                        1,600
+
+
+                                                                     LOD1                                           800
+
+
+                                                                     LOD2                                           400
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                      triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source lock                   W02 span4.60, Ø.40, depth≤.40; A underside .85/centre1.05; B 1.25/1.45.
+                                      W03 1.20×.45×.18 m.
+
+        Render reduction              Each W02 branch ≤1.6k; support trunk separately ≤2k/1k/500; W03
+                                      ≤300/150/75. Preserve underside.
+
+        Material / draw cost          Shared bark; no unique maps for variants; leaf/deadwood shared; separate
+                                      trunk and branch physics.
+
+        Clearance                     Trunk Ø1.10, root r≤.80; pivot (-2.20,15,.10); no downward foliage; W03
+                                      scenic only.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Measure                               02 Derive                            03 Validate
+        Record evaluated triangles,              Create reduced mesh, share           Test actual route and grip
+        sections, texture residency and          existing maps and compare            volume; record per-LOD count
+        full wind bounds.                        silhouettes. Preserve pivot.         and screen coverage.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       A slide only; B roll or slide; standing blocked;            Proposed production budgets; actual meshes,
+       lateral routes open.                                        device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-046 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                               046 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 46
+    heading: Low branches and branch variants
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 787c1267defd835aa33d18502218da419469b9df89cd7f7f85226071439070f6
+    mediaSha256: 7a5da5a5763ee46b666625375be5bcb70202b3edc769d510d1687f10af625fa1
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-046
+    printedReference: P1 16,48; P2 63–65; P3 64–66
+    relatedSourcePanels:
+    - asset-p016
+    - asset-p048
+    - material-p064
+    - material-p065
+    - material-p066
+    - model-p063
+    - model-p064
+    - model-p065
+- id: integration-p049
+  group: source-integration-p049
+  image: media/integration-p049.avif
+  caption: Fallen trunks
+  notes:
+    action: Game Asset Export and Integration · page 49
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      ENVIRONMENT | JR-INT-049                                                                        P1 15,48; P2 62; P3 63; P6 45
+
+
+
+                                                               Fallen trunks
+
+      Import the exact authored environment variant as reusable UE geometry, with its source pivot,
+      material map and route role. Keep static visuals separate from gameplay anchors and collision.
+
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-ENV-WOD-W01
+
+
+                                                                               IMPORT
+                                                                               SM_JR_ENV_WOD_W01
+
+
+                                                                               ASSEMBLE
+                                                                               Module-local placement / LOD
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source (m)                           W01 length 3.20, nominal Ø.60; max depth/H .65; centre H.30 m; placed
+                                              C(.650,15,.100).
+
+         Mesh / maps                          1800/900/450 triangles; bark/moss and shared end grain 1024²→512² trial,
+                                              ≤2 sections.
+
+         Placement / role                     W01 independent static mesh + fitted proxy, placed via C obstacle anchor;
+                                              maintain actual +X source axis and full crest .65 m. L/R clear.
+
+         UE contract                          Use approved static FBX profile and explicit LOD import; registry maps source
+                                              variant to SM_JR_ENV_WOD_W01. Preserve origin, UV and exact material identity.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                          03 Place
+        Select each variant and its                       Assign canonical mesh, explicit    Convert exact local transforms;
+        intended collision proxy only;                    LODs and shared material           check source bounds and
+        retain local pivot.                               instances.                         clearance.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Same pass/block result from actual jump arc at                      Proposed implementation; actual asset export,
+        each LOD.                                                           import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-049 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                             049 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 49
+    heading: Fallen trunks
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 7ceade1993d083ff5d0d1a75f548117a3e624b15a78205ab482abe0f71a85e4e
+    mediaSha256: 8bf36878039228d7959775565ed38cffefed0712dd21c611ca95fe480f0a7335
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-049
+    printedReference: P1 15,48; P2 62; P3 63; P6 45
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p015
+    - asset-p048
+    - material-p063
+    - model-p062
+    - optimization-p045
+- id: integration-p050
+  group: source-integration-p050
+  image: media/integration-p050.avif
+  caption: Low branches and branch variants
+  notes:
+    action: Game Asset Export and Integration · page 50
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      ENVIRONMENT | JR-INT-050                                                                       P1 16,48; P2 63–65; P3 64–66; P6 46
+
+
+
+                                  Low branches and branch variants
+
+      Import the exact authored environment variant as reusable UE geometry, with its source pivot,
+      material map and route role. Keep static visuals separate from gameplay anchors and collision.
+
+
+                    Existing design reference                                                  Integration flow
+
+                                                                                SOURCE
+                                                                                JR-ENV-WOD-W02A/W02B/W03
+
+
+                                                                                IMPORT
+                                                                                SM_JR_ENV_WOD_W02A/B/W03
+
+
+                                                                                ASSEMBLE
+                                                                                Module-local placement / LOD
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source (m)                           W02 span4.60, Ø.40, depth≤.40; A underside .85/centre1.05; B 1.25/1.45.
+                                              W03 1.20×.45×.18 m.
+
+         Mesh / maps                          W02 ≤1600/800/400 each; support trunk≤2000/1000/500; W03≤300/150/75.
+                                              Shared bark maps.
+
+         Placement / role                     Separate W02A/B branch proxies and support trunk; actual undersides
+                                              .85/1.25 m. W03 scenic only; no trip obstacle.
+
+         UE contract                          Use approved static FBX profile and explicit LOD import; registry maps source variant to
+                                              SM_JR_ENV_WOD_W02A/B/W03. Preserve origin, UV and exact material identity.
+
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                              03 Place
+        Select each variant and its                       Assign canonical mesh, explicit        Convert exact local transforms;
+        intended collision proxy only;                    LODs and shared material               check source bounds and
+        retain local pivot.                               instances.                             clearance.
+
+
+
+
+        Acceptance gate                                                      Design boundary
+        A slide only; B roll or slide; standing blocked;                     Proposed implementation; actual asset export,
+        lateral routes open.                                                 import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-050 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                                   050 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 50
+    heading: Low branches and branch variants
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: c410d4d64eb3a8fa3155e872265c016d04e156ff9e9004ff73327a9ff409009d
+    mediaSha256: bfabfa104f45b7f78be18f6464b8e9db67c09dac0bdf6a0da61f6cb361fb2d4c
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-050
+    printedReference: P1 16,48; P2 63–65; P3 64–66; P6 46
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p016
+    - asset-p048
+    - material-p064
+    - material-p065
+    - material-p066
+    - model-p063
+    - model-p064
+    - model-p065
+    - optimization-p046

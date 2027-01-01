@@ -1,0 +1,219 @@
+---
+schemaVersion: 3
+metadata:
+  id: encounters-rabbit-rescue-hero-and-response-clips
+  title: Rabbit Rescue — Hero And Response Clips
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.encounters
+    id: rabbit-rescue
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: hero-and-response-clips
+  description: Jungle Rascal design reference for Rabbit Rescue — Hero And Response Clips.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Rabbit Rescue — Hero And Response Clips.
+  tags:
+  - jungle-rascal
+  - hero-and-response-clips
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p074
+  title: Rabbit Rescue — hero sequence
+  parent: null
+  description: Animation · page 74
+- id: source-animation-p075
+  title: Rabbit Rescue — cheetah reaction
+  parent: null
+  description: Animation · page 75
+panels:
+- id: animation-p074
+  group: source-animation-p074
+  image: media/animation-p074.avif
+  caption: Rabbit Rescue — hero sequence
+  notes:
+    action: Animation · page 74
+    caption: |2
+                                         3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                         JUNGLE RASCAL
+      OPENING ENCOUNTERS | JR-ANM-074                                                                   Asset 67; Rig 98
+
+
+                                Rabbit Rescue — hero sequence
+
+      Lift the existing rabbit with both hands, support its body on the left forearm and move onto the
+      run path.
+
+                  Existing design reference                                   Timing & control intent
+
+                                                                   Approach → confirm support → lift →
+                                                                   carry stage.
+
+
+
+
+                                                                   Author an individual Action with the source rig.
+                                                                   Preview contact targets, evaluated meshes and
+                                                                   envelope at the actual motor trajectory.
+                  Source artwork • design identity only
+
+
+                              Key poses and event sequence | normalized phase
+
+                   0%                             35%                         65%                     100%
+
+
+
+
+               Approach                         Crouch                        Lift                     Run
+
+               Rabbit ahead                     Support                  Both hands                 Carry stage
+
+
+
+                                                      Animation contract
+
+        Hero                             (-.739,8,.204), yaw −90°; RAB feet (.011,8,.204)
+
+
+        Carry                            Pelvis local (−.20,.24,1.14), yaw+30°
+
+
+        Tuck                             .22 × .14 × .28 m; no ear squash
+
+
+        Exit                             RUN (.20,25,.05) yaw0; actual path
+
+
+
+
+       Acceptance gate                                            Design boundary
+       Hands support belly and hindquarters; rabbit               Opening staging and transfer are source-defined.
+       remains unscaled, no floating transfer.                    Exact animation duration and carry beyond the
+                                                                  shown staging remain unapproved.
+
+
+
+       JR-ANM-074 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                               074 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 74
+    heading: Rabbit Rescue — hero sequence
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 3af146dbcc2aec17eeb582ae0e6528d5b3e587d0cf4bce8daa246b48a8906f42
+    mediaSha256: 52d11679438e0c1793b593daedaaf0e85f275c054a630d131213faf41285ef01
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-074
+    printedReference: Asset 67; Rig 98
+    relatedSourcePanels:
+    - asset-p067
+    - rig-p098
+- id: animation-p075
+  group: source-animation-p075
+  image: media/animation-p075.avif
+  caption: Rabbit Rescue — cheetah reaction
+  notes:
+    action: Animation · page 75
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      OPENING ENCOUNTERS | JR-ANM-075                                                                 Asset 67; Rig 98
+
+
+                           Rabbit Rescue — cheetah reaction
+
+      Show the cheetah notice the rescue and transition from alert stance into the existing chase.
+
+
+                Existing design reference                                     Timing & control intent
+
+                                                                 After rescue confirmation; preserve
+                                                                 grounded contact.
+
+
+
+
+                                                                 Author an individual Action with the source rig.
+                                                                 Preview contact targets, evaluated meshes and
+                                                                 envelope at the actual motor trajectory.
+                Source artwork • design identity only
+
+
+                           Key poses and event sequence | normalized phase
+
+                 0%                             35%                       70%                       100%
+
+
+
+
+                Stand                          Orient                   Launch                      Gallop
+
+                Watch                       Head & spine                Paw drive                 Match cycle
+
+
+
+                                                    Animation contract
+
+        Actor                          CHE (.4,5,.12); one selected pursuer
+
+
+        Spine                          Controlled expansion; no mesh length scaling
+
+
+        Paws                           Fixed stance contacts; gallop on ground route
+
+
+        Exit                           CHASE (−.55,20,−.10) yaw0; no teleport
+
+
+
+
+       Acceptance gate                                          Design boundary
+       No strike or new action; preserve exact cheetah          Opening staging and transfer are source-defined.
+       and rabbit roles.                                        Exact animation duration and carry beyond the
+                                                                shown staging remain unapproved.
+
+
+
+       JR-ANM-075 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                             075 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 75
+    heading: Rabbit Rescue — cheetah reaction
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: e7fb69a92c57d5e7cba23d7073a11ad6ad2f1764db81f6a827442085f9428551
+    mediaSha256: 2129b9f50ffa9763ca28c0be1dea484e0a38f0411dffa0294e05af44c4fbce38
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-075
+    printedReference: Asset 67; Rig 98
+    relatedSourcePanels:
+    - asset-p067
+    - rig-p098

@@ -1,0 +1,409 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-head-and-hair-materials
+  title: Hero Head And Hair — Materials
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: head-and-hair
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: materials
+  description: Jungle Rascal design reference for Hero Head And Hair — Materials.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Head And Hair — Materials.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p019
+  title: Facial skin and lips
+  parent: null
+  description: Materials and Texturing · page 19
+- id: source-material-p020
+  title: Hero eyes
+  parent: null
+  description: Materials and Texturing · page 20
+- id: source-material-p021
+  title: Hair and eyebrows
+  parent: null
+  description: Materials and Texturing · page 21
+- id: source-material-p022
+  title: Beard and moustache
+  parent: null
+  description: Materials and Texturing · page 22
+panels:
+- id: material-p019
+  group: source-material-p019
+  image: media/material-p019.avif
+  caption: Facial skin and lips
+  notes:
+    action: Materials and Texturing · page 19
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      PLAYER MATERIALS | JR-TEX-019                                          SOURCE: PDF 1, PP. 31, 35; PDF 2, PP. 20, 22
+
+
+                                            Facial skin and lips
+
+      Preserve the same face identity in neutral, playful, focused and surprised expressions. Warm
+      accents must follow actual facial features, not change their proportions.
+
+
+               Original asset appearance                                  Proposed texture-map study
+
+
+
+                                                                               Skin                     Lips / accents
+                                                                            #BB754B                        #92533C
+
+
+
+
+                                                                      Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                       Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Skin; lips/warm accent mask
+        Roughness / metallic        0.48 source / 0 source
+        UV / map size               Unique head UV0 / 2048² authoring (proposal)
+        Maps and channels           BC, R, N; linear accent/SSS mask
+        Shader proposal             Principled dielectric; blend lip mask into skin
+
+
+
+                                           Blender construction workflow
+
+        01 Paint regions               Use base #BB754B, gentle #92533C lip and warm accent masks. Separate
+                                       mouth interior map from outer face; never paint openings on closed geometry.
+
+
+        02 Seam continuity             Match neck skin to body. Mark back-of-head and ear seams; keep lips,
+                                       eyelids, nose and eyebrows consistent across facial expressions.
+
+
+        03 Details                     Keep pores and lip ridges subtle; design colour around geometry rather
+                                       than baking expression-dependent highlights or shadow lines.
+
+
+
+       Source requirement                                          Acceptance
+       p.35 skin/lips roughness 0.48; both metallic 0.             Check neutral, grin, focus and surprise pose
+       p.31 facial dimensions and expression identity              when rig exists; no stretchy lip colour, mask
+       are preserved.                                              gaps or neck hue shift.
+
+
+
+                JR-TEX-019 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                     019 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 19
+    heading: Facial skin and lips
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: ce98e1db3406600e8963144d3260e78e5d952f7d9b6bacec671091478d587244
+    mediaSha256: b1cb5822dee7dbefcc8243278e7f58d8df2bf9ecd170fd8ee786d0f7c1100b12
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-019
+    printedReference: 'SOURCE: PDF 1, PP. 31, 35; PDF 2, PP. 20, 22'
+    relatedSourcePanels:
+    - asset-p031
+    - asset-p035
+    - model-p020
+    - model-p022
+- id: material-p020
+  group: source-material-p020
+  image: media/material-p020.avif
+  caption: Hero eyes
+  notes:
+    action: Materials and Texturing · page 20
+    caption: |2
+                               3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                         JUNGLE RASCAL
+      PLAYER MATERIALS | JR-TEX-020                                                    SOURCE: PDF 1, PP. 31, 35; PDF 2, P. 21
+
+
+                                                          Hero eyes
+
+      Keep the brown eyes and warm off-white sclera. Separate iris/sclera from the clear cornea so the
+      highlight is produced by light, not painted into the iris.
+
+
+                  Original asset appearance                                  Proposed texture-map study
+
+
+
+                                                                                   Iris                       Sclera
+                                                                               #56331F                       #F4E9D1
+
+
+
+
+                                                                        Base colour          Roughness             Normal
+                  Source art • not final texture pixels
+                                                                         Procedural study only; author final maps separately.
+
+
+
+                                           Surface construction parameters
+        Material slots                Iris, sclera, clear cornea; separate slots
+        Roughness / metallic          0.40/0.33 source / 0 source
+        UV / map size                 Unique sphere UV; 512² iris study (proposal)
+        Maps and channels             BC iris/sclera, R; radial iris and pupil masks
+        Shader proposal               Principled iris/sclera; clear cornea transmission proposal
+
+
+
+                                             Blender construction workflow
+
+        01 Iris                          Use radial brown iris detail around actual pupil; preserve source iris diameter
+                                         12 mm and pupil spacing 67 mm. Keep dark pupil as separate mask.
+
+
+        02 Sclera / cornea               Use #F4E9D1 sclera roughness 0.33; iris 0.40. Clear cornea geometry
+                                         uses transparent dielectric surface; test IOR 1.38 (proposal).
+
+
+        03 UV & fit                      Orient UV pole away from visible iris; keep eye front region undistorted.
+                                         Check highlight movement as gaze changes; no fixed white glint.
+
+
+
+       Source requirement                                            Acceptance
+       Source p.35 sets iris #56331F and sclera                      Compare both eyes; no colour mismatch,
+       #F4E9D1, roughness 0.40/0.33, metal 0.                        painted glare, opaque cornea or seam through
+       Cornea clear.                                                 visible iris.
+
+
+
+                  JR-TEX-020 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                       020 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 20
+    heading: Hero eyes
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 6a51e2d3b11282063fde1cf98236d86d3930df9b4197beb982d783c82637f757
+    mediaSha256: 75573b3d0d2ccd675f1d0d2ebe18ead606d20fc5c968e45f287f9df96016ce64
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-020
+    printedReference: 'SOURCE: PDF 1, PP. 31, 35; PDF 2, P. 21'
+    relatedSourcePanels:
+    - asset-p031
+    - asset-p035
+    - model-p021
+- id: material-p021
+  group: source-material-p021
+  image: media/material-p021.avif
+  caption: Hair and eyebrows
+  notes:
+    action: Materials and Texturing · page 21
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      PLAYER MATERIALS | JR-TEX-021                                                  SOURCE: PDF 1, PP. 32, 35; PDF 2, P. 23
+
+
+                                             Hair and eyebrows
+
+      Keep swept-back dark-brown sculpted curls, distinct eyebrows and warm strand accents. Surface
+      direction follows the modeled curl flow rather than random noise.
+
+
+               Original asset appearance                                   Proposed texture-map study
+
+
+
+                                                                           Hair / brows                  Warm strands
+                                                                             #302218                       #71503B
+
+
+
+
+                                                                       Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                        Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Hair cap/curls; L/R brow slots
+        Roughness / metallic        0.36 source / 0 source
+        UV / map size               Unique curl UV + repeat detail / 2048² (proposal)
+        Maps and channels           BC, R, N; strand orientation mask
+        Shader proposal             Principled anisotropy 0.25 proposed; no alpha on solid curls
+
+
+
+                                           Blender construction workflow
+
+        01 Palette                     Use #302218 main and #71503B restrained warm strand accents; no
+                                       baked hard highlights or solid orange streaks.
+
+
+        02 Direction                   Lay narrow fiber direction along each 20–40 mm major curl and eyebrow
+                                       growth. UV seams hidden between curl groups; preserve scalp contact.
+
+
+        03 Surface                     Directional normal/roughness detail supports sculpted S-curves; keep
+                                       modeled shapes and 1.865 m highest hair tip unchanged.
+
+
+
+       Source requirement                                            Acceptance
+       p.32 curl shape, brow max 8 mm and hair                       Check isolated front/profile/rear under neutral
+       silhouette; p.35 roughness 0.36 and metallic 0.               and warm lights. Reject visible UV seam, scalp
+                                                                     gaps or unnatural glossy cap.
+
+
+
+                JR-TEX-021 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                      021 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 21
+    heading: Hair and eyebrows
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 7b6b54d381c050bad7b50384307ba4ec8b8ebe4af11d22ca090ec596cf352d0f
+    mediaSha256: ff278cd7160fabb20eec33a81b1a36247ac6ca7c80cb5567757376efb6889df4
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-021
+    printedReference: 'SOURCE: PDF 1, PP. 32, 35; PDF 2, P. 23'
+    relatedSourcePanels:
+    - asset-p032
+    - asset-p035
+    - model-p023
+- id: material-p022
+  group: source-material-p022
+  image: media/material-p022.avif
+  caption: Beard and moustache
+  notes:
+    action: Materials and Texturing · page 22
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      PLAYER MATERIALS | JR-TEX-022                                             SOURCE: PDF 1, PP. 31–32, 35; PDF 2, P. 24
+
+
+                                         Beard and moustache
+
+      Preserve the short connected facial hair and distinct moustache. Follow growth direction across
+      cheek, jaw, chin and upper lip while keeping mouth and expressions readable.
+
+
+               Original asset appearance                                    Proposed texture-map study
+
+
+
+                                                                                           Facial hair
+                                                                                            #2B211B
+
+
+
+
+                                                                        Base colour        Roughness              Normal
+                Source art • not final texture pixels
+                                                                        Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Beard and moustache separate slots
+        Roughness / metallic        0.46 source / 0 source
+        UV / map size               Unique beard/moustache UV / 1024² (proposal)
+        Maps and channels           BC, R, N; directional detail mask
+        Shader proposal             Principled dielectric; directional normal study
+
+
+
+                                           Blender construction workflow
+
+        01 Base colour                 Use dark #2B211B facial hair; retain subtle strand value difference
+                                       without adding grey or coloured streaks.
+
+
+        02 Grain direction             Orient cheek strands down toward jaw, chin strands with growth and
+                                       moustache along lip curve. Use seams on hidden undersides.
+
+
+        03 Face fit                    Check transitions at cheek, mouth and neck. Keep facial hair separate
+                                       from skin and lip masks; preserve modeled thickness and silhouette.
+
+
+
+       Source requirement                                         Acceptance
+       p.32 beard chin 12–20 mm, cheeks 5–10 mm,                  Check all three views and mouth motion; no
+       moustache 4–8 mm; p.35 roughness 0.46,                     face material baked into beard, broken lip
+       metal 0.                                                   edge or excessive glare.
+
+
+
+                JR-TEX-022 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                      022 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 22
+    heading: Beard and moustache
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 7abbb755b68dc9bcccc669630610424e38cffedd8e9a44d752091cd79d577177
+    mediaSha256: c4ecbbdc8aa7818ae8812dcc9568ba58adf2e5c353663b56de2daf47eedccea8
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-022
+    printedReference: 'SOURCE: PDF 1, PP. 31–32, 35; PDF 2, P. 24'
+    relatedSourcePanels:
+    - asset-p031
+    - asset-p032
+    - asset-p035
+    - model-p024

@@ -1,0 +1,121 @@
+---
+schemaVersion: 3
+metadata:
+  id: collectibles-herbs-goldenleaf-materials
+  title: Goldenleaf — Goldenleaf H05 — candidate
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.collectibles.herbs
+    id: goldenleaf
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: materials
+  description: Jungle Rascal design reference for Goldenleaf — Goldenleaf H05 — candidate.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Goldenleaf — Goldenleaf H05 — candidate.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p090
+  title: Goldenleaf H05 — candidate
+  parent: null
+  description: Materials and Texturing · page 90
+panels:
+- id: material-p090
+  group: source-material-p090
+  image: media/material-p090.avif
+  caption: Goldenleaf H05 — candidate
+  notes:
+    action: Materials and Texturing · page 90
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      COLLECTIBLE MATERIALS | JR-TEX-090                                                SOURCE: PDF 1, P. 62; PDF 2, P. 90
+
+
+                                  Goldenleaf H05 — candidate
+
+      Proposed upright branching herb with small golden botanical leaves. Preserve distinct silhouette
+      from golden fruit; double-fruit credit remains unapproved.
+
+
+               Original asset appearance                                    Proposed texture-map study
+
+
+
+                                                                          Leaf             Underside              Stem
+                                                                        #D6A62A             #9A8535              #657839
+
+
+
+
+                                                                       Base colour        Roughness              Normal
+                Source art • not final texture pixels
+                                                                       Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Prototype-only leaf, veins/tips, stem
+        Roughness / metallic        0.59 proposed / 0 proposed
+        UV / map size               Unique herb UV / 1024² (proposal)
+        Maps and channels           BC, R, N; isolated identity mask
+        Shader proposal             Principled nonmetallic; candidate only
+
+
+
+                                           Blender construction workflow
+
+        01 Palette / UV                Use #D6A62A leaf, #9A8535 underside, #657839 stem. Map each
+                                       pointed pair along its own UV; retain staggered slender branches.
+
+
+        02 Material mask               Use botanical colour and subtle normal, no coin metal, glowing vein or
+                                       spherical fruit accent. Keep upper/lower surfaces distinct.
+
+
+        03 Disabled asset              Store material with candidate-only asset. Test visual appearance on an isolated
+                                       prototype host; no active H01 anchors, spawn, effect or replacement.
+
+
+
+       Source requirement                                         Acceptance
+       p.62 H.34/Ø.29, 3–4 stems, 16–22 leaves;                   Compare with Y01 fruit; no metallic reflection,
+       mature .070×.040 m. Runtime spawn disabled.                altered normal fruit credit or active herb pool.
+
+
+
+
+                JR-TEX-090 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                     090 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 90
+    heading: Goldenleaf H05 — candidate
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 531b37f6718b7dc2a0df58c5b7398c3c6209b65debce90ac2bd0ab676dd71806
+    mediaSha256: 8d75ae9de1ea72e475a30d2f70d5c8732ef5319e4a581eca888fa14313949c53
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-090
+    printedReference: 'SOURCE: PDF 1, P. 62; PDF 2, P. 90'
+    relatedSourcePanels:
+    - asset-p062
+    - model-p090

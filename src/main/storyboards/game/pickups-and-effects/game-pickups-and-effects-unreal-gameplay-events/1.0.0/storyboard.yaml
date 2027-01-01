@@ -1,0 +1,134 @@
+---
+schemaVersion: 3
+metadata:
+  id: game-pickups-and-effects-unreal-gameplay-events
+  title: Pickups And Effects — Obstacles, collectibles and gameplay event integration
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.game
+    id: pickups-and-effects
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: unreal-gameplay-events
+  description: Jungle Rascal design reference for Pickups And Effects — Obstacles, collectibles and gameplay event integration.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Pickups And Effects — Obstacles, collectibles and gameplay event integration.
+  tags:
+  - jungle-rascal
+  - unreal-gameplay-events
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-integration-p125
+  title: Obstacles, collectibles and gameplay event integration
+  parent: null
+  description: Game Asset Export and Integration · page 125
+panels:
+- id: integration-p125
+  group: source-integration-p125
+  image: media/integration-p125.avif
+  caption: Obstacles, collectibles and gameplay event integration
+  notes:
+    action: Game Asset Export and Integration · page 125
+    caption: |2
+                         3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                          JUNGLE RASCAL
+      GAME INTEGRATION | JR-INT-125                                                    PA 14–17; P1 14–19,24; P6 67,120–123
+
+
+
+       Obstacles, collectibles and gameplay event integration
+
+      Connect imported static obstacles, moving animal hazards and nonblocking pickups to the
+      authoritative run coordinator. Visual assets may change LOD, but accepted events and results
+      never change.
+
+                 Existing design reference                                          Integration flow
+
+                                                                       ANCHORS
+                                                                       Typed hazard / pickup occurrences
+
+
+                                                                       MOTOR / QUERY
+                                                                       Sweep + exact spatial test
+
+
+                                                                       RUN EVENTS
+                                                                       Commit once and present
+          Existing source art / schematic; not an engine capture
+
+
+
+                       Export / import contract | implementation and source lock
+
+        Hazards                         Trunk, log, branch A/B and ELE/DEE moving obstacles; source
+                                        route/clearance and timed bounds, stable proxy; decoration ignored.
+
+        Pickups                         Validated route and .85 m XY/±.45 Z query in source units; fruit increments
+                                        run count, H01 higher jump only; reserved H02–05 disabled.
+
+        Event IDs                       RunId + chunkIndex + spawn/anchor/event ID and tick; exact once. On
+                                        terminal obstacle collision, finalize once and use same pursuer capture.
+
+        Result                          Immutable RunSummary, local save and Try Again new RunContext as
+                                        architecture p17; no added health, lives, economy or speed/catch rule.
+
+
+
+                                              Build and integration workflow
+
+        01 Register                                02 Connect                         03 Replay
+        Resolve typed module actors,               Motor sweep and query results      Test valid/invalid paths, repeated
+        hazards, pickup defs and original          feed coordinator, visuals          query, terminal collision and
+        event IDs.                                 subscribe.                         reset.
+
+
+
+
+       Acceptance gate                                              Design boundary
+       No duplicate event, false capture/pickup or                  Proposed implementation; actual asset export,
+       unapproved gameplay change.                                  import and engine-side validation pending.
+
+
+
+
+                              JR-INT-125 • Specification • Import / gameplay tests pending
+
+
+       Aurora Dreamiverse • Blender-to-Unreal integration specification                                      125 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 125
+    heading: Obstacles, collectibles and gameplay event integration
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 19c2664eaa3721dd597a4cf845c53123e04694027e41ec961717c8084adbaba5
+    mediaSha256: 7934c215a2ae7f6fc3150a98a636f9da6ac73ad02201ef3b401d1ab03640caab
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-125
+    printedReference: PA 14–17; P1 14–19,24; P6 67,120–123
+    relatedSourcePanels:
+    - asset-p014
+    - asset-p015
+    - asset-p016
+    - asset-p017
+    - asset-p018
+    - asset-p019
+    - asset-p024
+    - optimization-p067
+    - optimization-p120
+    - optimization-p121
+    - optimization-p122
+    - optimization-p123

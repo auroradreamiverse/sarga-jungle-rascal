@@ -1,0 +1,215 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-elephant-materials
+  title: Elephant — Materials
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: elephant
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: materials
+  description: Jungle Rascal design reference for Elephant — Materials.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Elephant — Materials.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p040
+  title: Elephant body skin
+  parent: null
+  description: Materials and Texturing · page 40
+- id: source-material-p041
+  title: Elephant trunk, ears, tusks and feet
+  parent: null
+  description: Materials and Texturing · page 41
+panels:
+- id: material-p040
+  group: source-material-p040
+  image: media/material-p040.avif
+  caption: Elephant body skin
+  notes:
+    action: Materials and Texturing · page 40
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ANIMAL MATERIALS | JR-TEX-040                                                   SOURCE: PDF 1, P. 41; PDF 2, P. 40
+
+
+                                            Elephant body skin
+
+      JR-ANI-ELE-01 uses warm-grey skin, subtle wrinkles and dust across barrel torso and thick limbs.
+      The elephant remains a ground-route obstacle, not pursuer.
+
+
+               Original asset appearance                                  Proposed texture-map study
+
+
+
+                                                                                            Skin
+                                                                                          #80705F
+
+
+
+
+                                                                     Base colour        Roughness              Normal
+                Source art • not final texture pixels
+                                                                     Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Body and limbs skin; dust mask
+        Roughness / metallic        0.75 proposed / 0 proposed
+        UV / map size               Unique large body UV / 2048² (proposal)
+        Maps and channels           BC, R, N; subtle wrinkle/dust masks
+        Shader proposal             Principled matte dielectric; wrinkle normal strength 0.35 proposed
+
+
+
+                                           Blender construction workflow
+
+        01 Skin palette                Start from #80705F. Paint subtle tone and dust variation near legs and
+                                       folds without mud blocks or an unrelated skin colour.
+
+
+        02 Wrinkles                    Use normal and roughness for fine branching wrinkles oriented around
+                                       joints and torso. Keep silhouette and limb dimensions from modeling.
+
+
+        03 UV continuity               Use underside/back leg seams and continuous torso map; match trunk/ear
+                                       skin at joints. Check fold direction under posed deformation later.
+
+
+
+       Source requirement                                        Acceptance
+       p.41 skin #80705F, reserved animated                      Check body, shoulder, limbs from multiple
+       6.00×2.20×3.80 m; never under occupied                    views; no harsh texture cracks, metallic gloss
+       canopy.                                                   or displaced wrinkles.
+
+
+
+                JR-TEX-040 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                   040 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 40
+    heading: Elephant body skin
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 970dd15769a9896d90699f307a5cb62656d0c7eb04a2df9602e273d1076540b9
+    mediaSha256: a178a31216de56ed6db924e836804852ead50b5cd89c8fc7c06202a3c72c93af
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-040
+    printedReference: 'SOURCE: PDF 1, P. 41; PDF 2, P. 40'
+    relatedSourcePanels:
+    - asset-p041
+    - model-p040
+- id: material-p041
+  group: source-material-p041
+  image: media/material-p041.avif
+  caption: Elephant trunk, ears, tusks and feet
+  notes:
+    action: Materials and Texturing · page 41
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ANIMAL MATERIALS | JR-TEX-041                                                      SOURCE: PDF 1, P. 41; PDF 2, P. 41
+
+
+                         Elephant trunk, ears, tusks and feet
+
+      Define flexible trunk, compact ears, two ivory tusks and thick feet with distinct surface regions.
+      Use the same warm-grey skin as the torso.
+
+
+               Original asset appearance                                   Proposed texture-map study
+
+
+
+                                                                          Skin                  Ear                Ivory
+                                                                         #80705F             #8E7761             #DFD1AF
+
+
+
+
+                                                                       Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                        Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Trunk, ears, tusks, feet/nails, eyes, tail
+        Roughness / metallic        0.65 proposed / 0 proposed
+        UV / map size               Separate head/trunk/ear/foot UV / 2048² (proposal)
+        Maps and channels           BC, R, N; skin/ear/ivory region masks
+        Shader proposal             Principled dielectric; tusk R0.40 proposed
+
+
+
+                                           Blender construction workflow
+
+         01 Palette                    Use #80705F skin, #8E7761 ears and #DFD1AF ivory; do not make tusks
+                                       metallic. Use ear inner surface detail with restrained colour.
+
+
+         02 Direction                  Orient trunk ring wrinkles across actual flexible trunk; keep eye/nail and
+                                       tail surfaces separate. Tusk longitudinal detail follows curved shape.
+
+
+         03 UV fit                     Seams on hidden trunk underside, behind ears and lower feet. Match
+                                       body skin at trunk root and tail; no new tusks or altered geometry.
+
+
+
+       Source requirement                                           Acceptance
+       p.41 ears .95×.85 m, exposed tusks .65 m,                    Inspect both tusks, trunk folds and ear
+       trunk 2.25 m; inherited exact skin/ear/ivory                 transition. Maintain relative readability and no
+       colours.                                                     UV seams through trunk face.
+
+
+
+                JR-TEX-041 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                      041 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 41
+    heading: Elephant trunk, ears, tusks and feet
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 0337984344ec78e29d12d52832ded05f14ccdd3ee6cee22a364bd8e49d5d566e
+    mediaSha256: f5829b4b0efec567933b8c98bd38846c377b4a2e045fe78866a4acba8a5187d7
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-041
+    printedReference: 'SOURCE: PDF 1, P. 41; PDF 2, P. 41'
+    relatedSourcePanels:
+    - asset-p041
+    - model-p041

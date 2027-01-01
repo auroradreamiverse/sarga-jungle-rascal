@@ -1,0 +1,86 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-ground-forward-route-readability
+  title: Forward — Three Natural Paths Through the Forest
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track.ground
+    id: forward
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: route-readability
+  description: Jungle Rascal design reference for Forward — Three Natural Paths Through the Forest.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Forward — Three Natural Paths Through the Forest.
+  tags:
+  - jungle-rascal
+  - route-readability
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-concept-p005
+  title: Three Natural Paths Through the Forest
+  parent: null
+  description: Game Requirements · page 5
+panels:
+- id: concept-p005
+  group: source-concept-p005
+  image: media/concept-p005.avif
+  caption: Three Natural Paths Through the Forest
+  notes:
+    action: Game Requirements · page 5
+    caption: |2
+                                                      GAME CONCEPT
+
+
+
+
+                        JUNGLE RASCAL
+                       Three Natural Paths Through the Forest
+
+      Three independent paths wind through the same forest. Each curves around its own trees
+                and undergrowth, while the player reads the available routes ahead.
+
+
+
+
+                          Each trail follows its own natural opening through trees and undergrowth.
+
+         THREE NATURAL FOOTPATHS                         THREE PATH CHOICES. Left, centre and right
+                                                         identify the available paths. Each is a narrow natural
+                                                         passage through the surrounding forest growth.
+
+                                                         INDEPENDENT CURVES. One path can curve around
+                                                         a trunk while another passes between bushes. Their
+                                                         shapes and spacing follow different natural openings.
+
+                                                         A READABLE FOREST. Trees and vegetation separate
+                                                         the paths. Clear gaps between them make changes of
+                                                         route understandable while the continuous run moves
+        Left           Centre           Right
+                                                         forward.
+
+
+                           Three separate paths weave through one wild forest.
+
+
+       Jungle Rascal                                    Game concept                                          05
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: concept
+    page: 5
+    heading: Three Natural Paths Through the Forest
+    pdfSha256: fa519b7929ebbaaab15caa4d2dbcde32bbf4ff1c4fe4e96477e42d85729ed15e
+    renderedRgbSha256: dc5aeea775a51440f4a4c07b1c27dc6b9631737af8388bbb1894d13165a99125
+    mediaSha256: 58dc47321347e74f3231381ce94694c1d5f9abab995cd75a93199a65ad1e0001
+    avifQuality: 80
+    pixelWidth: 1018
+    pixelHeight: 1440

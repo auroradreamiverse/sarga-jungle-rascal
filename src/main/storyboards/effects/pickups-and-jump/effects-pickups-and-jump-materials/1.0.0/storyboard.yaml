@@ -1,0 +1,318 @@
+---
+schemaVersion: 3
+metadata:
+  id: effects-pickups-and-jump-materials
+  title: Pickups And Jump — Materials
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.effects
+    id: pickups-and-jump
+    version: 1.0.0
+  type: sarga.storyboard.visual-effects-design
+  aspect: materials
+  description: Jungle Rascal design reference for Pickups And Jump — Materials.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Pickups And Jump — Materials.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p130
+  title: Fruit pickup burst F01
+  parent: null
+  description: Materials and Texturing · page 130
+- id: source-material-p131
+  title: Leapleaf pickup pulse H01
+  parent: null
+  description: Materials and Texturing · page 131
+- id: source-material-p132
+  title: Enhanced-jump accent J01
+  parent: null
+  description: Materials and Texturing · page 132
+panels:
+- id: material-p130
+  group: source-material-p130
+  image: media/material-p130.avif
+  caption: Fruit pickup burst F01
+  notes:
+    action: Materials and Texturing · page 130
+    caption: |2
+                              3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      LIGHTING AND VISUAL EFFECTS | JR-TEX-130                                      SOURCE: PDF 1, P. 72; PDF 2, P. 120
+
+
+                                         Fruit pickup burst F01
+
+      Both R01 and Y01 use the same brief six-dot pickup feedback at the removed fruit centre. Keep
+      attached fruit materials natural until a confirmed pickup.
+
+
+               Source appearance reference                                    Construction schematic
+
+
+
+
+                                                                              6 dots Ø.020 m; radius .30 m
+
+
+                                                                      Event                        .25 s • fade out
+               Inherited illustration / model schematic
+                                                                               Diagram • proposed workflow
+
+
+
+                                                    Technical settings
+        Tint                        #F5CE6B sRGB
+
+        Radius                      .30 m
+
+        Lifetime                    .25 s (cosmetic)
+
+        Dots / diameter             6 / .020 m
+
+        Origin / collision          Former fruit centre / none
+
+
+
+                                            Blender construction workflow
+
+        01 Dot shader                   Apply the supplied golden tint to six small dot geometry instances; proposed
+                                        unlit/emissive colour with soft fade, no persistent illumination or flare.
+
+
+        02 Pickup event                 Spawn once from confirmed ordinary fruit pickup; use removed instance
+                                        centre. R01 and Y01 share identical shader and geometry.
+
+
+        03 Fade                         Fade all dots to transparent within .25 s; stay inside .30 m radius.
+                                        Remove only collected instance; host keeps existing leaf and bark slots.
+
+
+
+       Source requirement                                          Acceptance
+       F01 is cosmetic, not new fruit or scoring. No               Compare both fruit variants and
+       permanent glow, floating icon, collision or                 ground/canopy pickups; count six dots, confirm
+       query.                                                      .020 m diameter and brief fade.
+
+
+
+               JR-TEX-130 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                                130 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 130
+    heading: Fruit pickup burst F01
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 06f73ed965532d2d90f49ed6791c4f8f52d7d7e7f709dd1be0b4e64a6773b24b
+    mediaSha256: d29e9d06aa0823ec76d454d593df99736d9df0d6050ebecbc00d7b95b816c2e0
+    avifQuality: 80
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-130
+    printedReference: 'SOURCE: PDF 1, P. 72; PDF 2, P. 120'
+    relatedSourcePanels:
+    - asset-p072
+    - model-p120
+- id: material-p131
+  group: source-material-p131
+  image: media/material-p131.avif
+  caption: Leapleaf pickup pulse H01
+  notes:
+    action: Materials and Texturing · page 131
+    caption: |2
+                              3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      LIGHTING AND VISUAL EFFECTS | JR-TEX-131                                         SOURCE: PDF 1, P. 72; PDF 2, P. 120
+
+
+                                    Leapleaf pickup pulse H01
+
+      Apply a brief yellow-green pulse rooted at the collected Leapleaf base. This separates the
+      confirmed higher-jump herb from ordinary fruit without a permanent icon.
+
+
+               Source appearance reference                                      Construction schematic
+
+
+
+
+                                                                                              Base
+
+                                                                                     Pulse radius .45 m
+
+
+                                                                        Event                          .40 s • fade out
+               Inherited illustration / model schematic
+                                                                                 Diagram • proposed workflow
+
+
+
+                                                    Technical settings
+        Tint                        #D6E34B sRGB
+
+        Radius                      .45 m
+
+        Lifetime                    .40 s (cosmetic)
+
+        Origin                      Collected herb base; geometry guide PDF 2
+
+        Candidate effects           H02–H05 disabled; no query/collision
+
+
+
+                                            Blender construction workflow
+
+        01 Ring surface                 Use the .45 m pulse guide with proposed soft-opacity unlit yellow-green
+                                        material. Keep ring width a visual study; no collision, volume or physical height.
+
+
+        02 Confirmed pickup             Spawn once at the H01 plant base after actual pickup. Remove only
+                                        selected herb instance. Preserve host/root surface; no pre-pickup beacon.
+
+
+        03 Fade                         Fade pulse within .40 s. Use same material in ground/canopy placement;
+                                        no persistent glow or inferred duration of higher-jump ability.
+
+
+
+       Source requirement                                           Acceptance
+       H01 only confirmed herb. Pulse .40 s is                      Verify root origin and .45 m radius, pulse
+       appearance timing, not ability                               visibility and termination; H02–H05 remain
+       duration/strength/stacking.                                  outside active material/effect pool.
+
+
+
+                 JR-TEX-131 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                                   131 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 131
+    heading: Leapleaf pickup pulse H01
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: ab109f6d51496d9cc0f7c726dad31b9eddcb2f38828c5cb43f848aeec714ba3c
+    mediaSha256: 506e48d9807cc908131479112dd1d4d589e4c92f0f124d12c5e09cd9d28c958b
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-131
+    printedReference: 'SOURCE: PDF 1, P. 72; PDF 2, P. 120'
+    relatedSourcePanels:
+    - asset-p072
+    - model-p120
+- id: material-p132
+  group: source-material-p132
+  image: media/material-p132.avif
+  caption: Enhanced-jump accent J01
+  notes:
+    action: Materials and Texturing · page 132
+    caption: |2
+                              3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      LIGHTING AND VISUAL EFFECTS | JR-TEX-132                                       SOURCE: PDF 1, P. 72; PDF 2, P. 120
+
+
+                                    Enhanced-jump accent J01
+
+      Show a short yellow-green accent at the hero foot sockets only on an actual enhanced jump. Use
+      the existing arc guide and avoid any permanent trail or new ability rule.
+
+
+               Source appearance reference                                    Construction schematic
+
+
+
+
+                                                                               Foot socket
+                                                                                   Arc length ≤.50 m
+
+
+                                                                      Event                        .30 s • fade out
+               Inherited illustration / model schematic
+                                                                               Diagram • proposed workflow
+
+
+
+                                                    Technical settings
+        Tint                        #D6E34B sRGB
+
+        Arc length                  ≤.50 m
+
+        Visual life                 .30 s (cosmetic)
+
+        Origin                      Foot sockets
+
+        Trigger / collision         Actual enhanced jump / none
+
+
+
+                                           Blender construction workflow
+
+        01 Accent strip                 Use the modeled curve/strip guide; proposed smooth alpha across width,
+                                        unlit tint and short fade. Do not exceed .50 m visible arc length.
+
+
+        02 Attachment                   Follow actual foot-socket transforms; keep hero costume, shoe-free source
+                                        foot geometry, terrain and vine materials unchanged. No physical extension.
+
+
+        03 Trigger guard                Emit only on confirmed enhanced jump; expire in .30 s. Normal jumps
+                                        have no J01. Share H01 tint; do not infer ability rules from appearance.
+
+
+
+       Source requirement                                         Acceptance
+       J01 is cosmetic only; no collision or query, no            Review both ordinary and enhanced jump,
+       extra movement or new gameplay. H02–H05                    foot-origin alignment, arc length and fade; no
+       effects not enabled.                                       persistent trail or obscured landing.
+
+
+
+                 JR-TEX-132 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                                132 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 132
+    heading: Enhanced-jump accent J01
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 7f2666d326689df8d28ea3f648e2e5dc3c71c0f40e11d9e6910117a69e15a3ec
+    mediaSha256: 979d0ddd0e16f315949e43baf3008b8717d4fdf43730e3976016ac6c3dff185d
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-132
+    printedReference: 'SOURCE: PDF 1, P. 72; PDF 2, P. 120'
+    relatedSourcePanels:
+    - asset-p072
+    - model-p120

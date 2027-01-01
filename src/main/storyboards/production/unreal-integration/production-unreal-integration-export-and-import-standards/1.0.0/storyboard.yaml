@@ -1,0 +1,660 @@
+---
+schemaVersion: 3
+metadata:
+  id: production-unreal-integration-export-and-import-standards
+  title: Unreal Integration — Export And Import Standards · Part 1
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.production
+    id: unreal-integration
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: export-and-import-standards
+  description: Jungle Rascal design reference for Unreal Integration — Export And Import Standards · Part 1.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Unreal Integration — Export And Import Standards · Part 1.
+  tags:
+  - jungle-rascal
+  - export-and-import-standards
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-integration-p001
+  title: Master Blender-to-Unreal asset pipeline
+  parent: null
+  description: Game Asset Export and Integration · page 1
+- id: source-integration-p002
+  title: Blender project and collection structure
+  parent: null
+  description: Game Asset Export and Integration · page 2
+- id: source-integration-p003
+  title: Unreal Engine content folder structure
+  parent: null
+  description: Game Asset Export and Integration · page 3
+- id: source-integration-p004
+  title: Asset naming conventions and identifiers
+  parent: null
+  description: Game Asset Export and Integration · page 4
+- id: source-integration-p005
+  title: Measurement units, scale and coordinate conversion
+  parent: null
+  description: Game Asset Export and Integration · page 5
+- id: source-integration-p006
+  title: Object origins, pivots and transformations
+  parent: null
+  description: Game Asset Export and Integration · page 6
+panels:
+- id: integration-p001
+  group: source-integration-p001
+  image: media/integration-p001.avif
+  caption: Master Blender-to-Unreal asset pipeline
+  notes:
+    action: Game Asset Export and Integration · page 1
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      STANDARDS | JR-INT-001                                                           P1 73; P2 122; P3 135; P4 108; P5 144; P6 125
+
+
+
+                          Master Blender-to-Unreal asset pipeline
+
+      Carry the exact six production specifications into an auditable import pipeline: authoring master,
+      portable deliverable, Unreal asset and validated runtime reference. Preserve every source ID and
+      revision.
+
+                    Existing design reference                                              Integration flow
+
+                                                                              BLENDER
+                                                                              Source master + reviewed derivatives
+
+
+                                                                              PACKAGE
+                                                                              Mesh, maps, clip + manifest
+
+
+                                                                              UNREAL
+                                                                              Import, assemble, validate
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Authority                            PDFs 1–6 + game concept and architecture. P1 geometry, P2 topology, P3
+                                              materials, P4 rig, P5 motion, P6 budgets.
+
+         Package                              Proposed FBX runtime mesh/animation, separate lossless texture exports
+                                              and UTF-8 manifest for exact local transforms and typed anchors.
+
+         Editor                               Import canonical assets first, then masters/material instances, actors, module
+                                              data and integration fixtures. Keep source vs generated output separate.
+
+         Gate                                 Record source SHA/revision, import profile, engine build, actual counts,
+                                              bounds, sockets and tests. Do not mark built assets validated from a PDF.
+
+
+
+                                                     Build and integration workflow
+
+        01 Freeze                                         02 Export                          03 Import
+        Pin source revisions and source                   Generate evaluated derivatives     Assign shared references;
+        asset IDs; protect Blender                        using a reproducible profile.      compare visual and gameplay
+        masters.                                                                             fixtures.
+
+
+
+
+        Acceptance gate                                                    Design boundary
+        All imported asset IDs trace to one authoritative                  Proposed pipeline settings; pin installed Blender/UE
+        source, with measured verification before release.                 versions and validate on real assets.
+
+
+
+
+                                   JR-INT-001 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX content pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                              001 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 1
+    heading: Master Blender-to-Unreal asset pipeline
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 2f8050d42e463381bf9792a53b1e82ef9a201c52711b0f38355f2478e11b9ab4
+    mediaSha256: aed1a51620d6c91bcdccb134ca9ecc5dcfbe2231cd4c70592027ce3d5240dc22
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-001
+    printedReference: P1 73; P2 122; P3 135; P4 108; P5 144; P6 125
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-content-pipeline
+    relatedSourcePanels:
+    - animation-p144
+    - asset-p073
+    - material-p135
+    - model-p122
+    - optimization-p125
+    - rig-p108
+- id: integration-p002
+  group: source-integration-p002
+  image: media/integration-p002.avif
+  caption: Blender project and collection structure
+  notes:
+    action: Game Asset Export and Integration · page 2
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                               JUNGLE RASCAL
+      STANDARDS | JR-INT-002                                                                            P2 1–4,122; P4 1–9; P6 1,124
+
+
+
+                         Blender project and collection structure
+
+      Organize Blender authoring and delivery collections so the exported object set is explicit,
+      repeatable and isolated from construction helpers and source artwork.
+
+
+                   Existing design reference                                               Integration flow
+
+                                                                              MASTER
+                                                                              Editable source and material library
+
+
+                                                                              REVIEW
+                                                                              Evaluated render + deform rig
+
+
+                                                                              EXPORT
+                                                                              Selected deliverable collections
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source layout                      Proposed /Blender/{Characters,Animals,Environment,Track,Props,FX}; one
+                                            .blend per reviewed family or assembly. Retain revision history.
+
+         Collections                        SRC, RENDER_LOD0/1/2, RIG_CTRL, RIG_DEF, COLLISION, ANCHORS, GUIDE;
+                                            collection labels are proposed, source asset IDs remain unchanged.
+
+         Selection                          Static mesh: selected render mesh + matching proxies only. Skeletal mesh: selected
+                                            mesh and required deform hierarchy; exclude cameras/lamps/control helpers.
+
+
+         Staging                            Export from local origin with dependency links resolved; separate temporary
+                                            derivative scene so modifiers/transforms never alter authoring master.
+
+
+
+                                                   Build and integration workflow
+
+        01 Organize                                       02 Stage                            03 Audit
+        Link reusable assets by stable                    Evaluate only necessary             Compare exported objects,
+        family ID.                                        modifiers and bake required         geometry and metadata to
+                                                          deformation.                        manifest.
+
+
+
+
+        Acceptance gate                                                    Design boundary
+        No omitted gameplay component, duplicate                           Proposed pipeline settings; pin installed Blender/UE
+        source mesh or leaked scene helper.                                versions and validate on real assets.
+
+
+
+
+                                  JR-INT-002 • Specification • Import / gameplay tests pending
+
+      Technical reference: Blender • FBX manual (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               002 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 2
+    heading: Blender project and collection structure
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 94a6d70b568461f6b4ef8780263c52f95a2b4239fb2abb99a4e1ae8256b28aab
+    mediaSha256: 2b0b76fef0b6dcdac05bfaab0dd0a33e0fc077caa0e5154e28e3c321e8d5912f
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-002
+    printedReference: P2 1–4,122; P4 1–9; P6 1,124
+    externalLinks:
+    - https://docs.blender.org/manual/en/latest/addons/import_export/scene_fbx.html
+    relatedSourcePanels:
+    - model-p001
+    - model-p002
+    - model-p003
+    - model-p004
+    - model-p122
+    - optimization-p001
+    - optimization-p124
+    - rig-p001
+    - rig-p002
+    - rig-p003
+    - rig-p004
+    - rig-p005
+    - rig-p006
+    - rig-p007
+    - rig-p008
+    - rig-p009
+- id: integration-p003
+  group: source-integration-p003
+  image: media/integration-p003.avif
+  caption: Unreal Engine content folder structure
+  notes:
+    action: Game Asset Export and Integration · page 3
+    caption: |2
+                         3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                          JUNGLE RASCAL
+      STANDARDS | JR-INT-003                                                                              P6 124–125; PA 5,10
+
+
+
+                        Unreal Engine content folder structure
+
+      Keep imported assets and gameplay assembly references separate in a single proposed
+      JungleRascal content root. Never create different copies of the same model for every track
+      occurrence.
+
+                 Existing design reference                                             Integration flow
+
+                                                                         CONTENT
+                                                                         /Game/JungleRascal
+
+
+                                                                         ASSETS
+                                                                         Meshes, textures, rigs, clips
+
+
+                                                                         ASSEMBLY
+                                                                         Actors, modules, data, tests
+          Existing source art / schematic; not an engine capture
+
+
+
+                       Export / import contract | implementation and source lock
+
+        Root                            /Game/JungleRascal/{Characters,Animals,Environment,Collectibles,Track,Enc
+                                        ounters,FX}; shared material/texture resources in Shared.
+
+        Within family                   Meshes, Skeletons, Animations, Materials, Textures, Physics; use the relevant
+                                        subfolders, not redundant empty folders.
+
+        Assembly                        Data and Blueprints hold source-ID references; Tests contains validation
+                                        maps/fixtures (not required runtime assets).
+
+        Ownership                       Imported mesh/texture revisions and authored UE materials are separate
+                                        responsibilities. Reimport to same asset path, preserve references.
+
+
+
+                                              Build and integration workflow
+
+        01 Set root                                02 Import                             03 Inspect
+        Create agreed folder convention            Import canonical dependency           Audit asset reference graph;
+        and stable source-ID crosswalk.            first; avoid generated duplicate      verify reimport leaves references
+                                                   materials.                            intact.
+
+
+
+
+       Acceptance gate                                                Design boundary
+       One stable UE path per logical asset, no                       Proposed pipeline settings; pin installed Blender/UE
+       duplicated shared resources or orphaned cooked                 versions and validate on real assets.
+       dependencies.
+
+
+
+                              JR-INT-003 • Specification • Import / gameplay tests pending
+
+
+       Aurora Dreamiverse • Blender-to-Unreal integration specification                                         003 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 3
+    heading: Unreal Engine content folder structure
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 55aa84eab8db80fca655f4babc86eaf296122dceddcc8c9c5210395e5a204f4a
+    mediaSha256: d5cfdcdc7918e0367188c9b546c58a3e2e389edd206e1b022e2ae898e3c18e24
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-003
+    printedReference: P6 124–125; PA 5,10
+    relatedSourcePanels:
+    - optimization-p124
+    - optimization-p125
+- id: integration-p004
+  group: source-integration-p004
+  image: media/integration-p004.avif
+  caption: Asset naming conventions and identifiers
+  notes:
+    action: Game Asset Export and Integration · page 4
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      STANDARDS | JR-INT-004                                                           P1 73; P2 122; P3 133; P4 105; P5 2,142; P6 124
+
+
+
+                        Asset naming conventions and identifiers
+
+      Preserve the authored JR asset identifier in a registry. Define portable filename and Unreal object
+      names as a separate deterministic mapping, never replacing the source ID.
+
+
+                    Existing design reference                                                 Integration flow
+
+                                                                               SOURCE ID
+                                                                               JR-CHR-HERO-01
+
+
+                                                                               PORTABLE
+                                                                               JR_CHR_HERO_01.fbx
+
+
+                                                                               UE ASSET
+                                                                               SK_JR_CHR_HERO_01
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Names                                Proposed prefixes SM static, SK skeletal, SKEL skeleton, PA physics, MI
+                                              material instance, T texture, A animation, BP actor, DA data.
+
+         Variants                             Use stable variant and suffix LOD0/1/2 in export names; exact source IDs
+                                              such as JR-TRK-GND-FWD-01 map 1:1, no renumbering.
+
+         Sockets                              Retain original anchor / bone names including G_IN_C, C_OUT_L, A_ENC_C_…;
+                                              UCX_ names follow actual exported render mesh.
+
+         Registry                             Source ID, canonical UE path, file stem, revision, class, dependencies and
+                                              import profile. ASCII export names; unique case-insensitive key.
+
+
+
+                                                     Build and integration workflow
+
+        01 Map                                            02 Check                             03 Save
+        Derive safe names from registry                   Reject duplicate paths, case-only    Log import name, source revision
+        rules.                                            collision or missing anchor.         and intended reimport target.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Every source ID, material slot and bone/socket                      Proposed pipeline settings; pin installed Blender/UE
+        maps exactly once; collision names match render                     versions and validate on real assets.
+        object.
+
+
+
+                                   JR-INT-004 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                                004 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 4
+    heading: Asset naming conventions and identifiers
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 6962a527889d3f1a63b0e29faac53db3f17cdcd3121ebf4810b689ce5828c93f
+    mediaSha256: a9e6eee3fee23ee48e9755838a50df6829fd00deb13e6f133a97f1dafb638a7e
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-004
+    printedReference: P1 73; P2 122; P3 133; P4 105; P5 2,142; P6 124
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - animation-p002
+    - animation-p142
+    - asset-p073
+    - material-p133
+    - model-p122
+    - optimization-p124
+    - rig-p105
+- id: integration-p005
+  group: source-integration-p005
+  image: media/integration-p005.avif
+  caption: Measurement units, scale and coordinate conversion
+  notes:
+    action: Game Asset Export and Integration · page 5
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                               JUNGLE RASCAL
+      STANDARDS | JR-INT-005                                                                                    P1 4–5; P2 2; P4 2; P5 4
+
+
+
+         Measurement units, scale and coordinate conversion
+
+      Source design uses metres, +Y forward, +X right, +Z up. Unreal uses centimetres, +X forward,
+      +Y right, +Z up. Convert precisely once, using a measured orientation fixture.
+
+
+                   Existing design reference                                                 Integration flow
+
+                                                                               BLENDER METRES
+                                                                               X right / Y forward / Z up
+
+
+                                                                               BASIS CONVERSION
+                                                                               UE (100Y, 100X, 100Z)
+
+
+                                                                               UE CENTIMETRES
+                                                                               X forward / Y right / Z up
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock                        1 m = 100 cm. 30×18 m base → 3000×1800 cm; trail width 2.40 m → 240
+                                            cm; canopy contact H6 m → 600 cm.
+
+         Anchors                            Source G_OUT_C (0,30,0) → UE (3000,0,0); G_IN_L (−5,0,0) → (0,−500,0).
+
+
+         Transforms                         Convert full rotation via basis conjugation, not a naive yaw/axis swap. Reverse
+                                            winding/normal handedness as exporter requires; convert mesh and sidecar
+                                            consistently.
+
+         Profile                            Candidate FBX axis/unit conversion; import scale 1 after successful fixture.
+                                            Never multiply both FBX output and UE actor scale by 100.
+
+
+
+                                                   Build and integration workflow
+
+        01 Fixture                                       02 Import                              03 Lock
+        Build 1 m cube, asymmetric axis                  Measure world distances,               Save exact versioned profile only
+        arrows, G/C socket pair.                         front/right orientation and            after passing conversion.
+                                                         normals.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        3000 cm seam length, 1800 cm width, 500 cm                          Proposed pipeline settings; pin installed Blender/UE
+        route spacing; left remains left. Snap ≤1 cm,                       versions and validate on real assets.
+        tangent ≤.1° per source.
+
+
+
+                                  JR-INT-005 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • Coordinate system and spaces (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                                  005 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 5
+    heading: Measurement units, scale and coordinate conversion
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 346822dd79bf40c272f710218e272a2c37db89999ca720fe03cc87f6f03f5d00
+    mediaSha256: 5f8b185e69f716019a20a9c073b8c9e4161160e0592dc0be776286d1b1a93ee2
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-005
+    printedReference: P1 4–5; P2 2; P4 2; P5 4
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/coordinate-system-and-spaces-in-unreal-engine
+    relatedSourcePanels:
+    - animation-p004
+    - asset-p004
+    - asset-p005
+    - model-p002
+    - rig-p002
+- id: integration-p006
+  group: source-integration-p006
+  image: media/integration-p006.avif
+  caption: Object origins, pivots and transformations
+  notes:
+    action: Game Asset Export and Integration · page 6
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      STANDARDS | JR-INT-006                                                                       P1 4,27–28,63–65; P2 2–5; P6 95–96
+
+
+
+                       Object origins, pivots and transformations
+
+      Preserve functional origin and attachment transforms. Source mesh pivot, parent frame and local
+      anchor positions must survive import independently of world placement.
+
+
+                    Existing design reference                                               Integration flow
+
+                                                                               MASTER
+                                                                               Source origin and Local TRS
+
+
+                                                                               DERIVATIVE
+                                                                               Freeze safe transforms only
+
+
+                                                                               UE
+                                                                               Pivot / socket / actor frame
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Static                               Origin at authored base or centre (track entry O, fruit body centre,
+                                              prop-specific pivot). Export in local frame; avoid centring every asset.
+
+         Skeletal                             Keep bind pose, bone hierarchy and root transform. No destructive apply on
+                                              rig or mesh after bind; test non-uniform/negative scales.
+
+         Module                               Transform module entry seam to predecessor output via full frame; actor
+                                              placement is not baked into reusable vertex coordinates.
+
+         Anchors                              Manifest holds typed local transforms in metres with axis ID; convert full
+                                              matrices once. Validate origin and child transform at unit scale.
+
+
+
+                                                     Build and integration workflow
+
+        01 Inspect                                        02 Export                            03 Round trip
+        Mark origin and exact source                      Use a clean local staging frame      Compare pivot, world pose, scale
+        pivots before staging.                            and source IDs.                      and all child anchors.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        No double transform, mirror, offset root, swapped                   Proposed pipeline settings; pin installed Blender/UE
+        handedness or shifted socket.                                       versions and validate on real assets.
+
+
+
+
+                                   JR-INT-006 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               006 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 6
+    heading: Object origins, pivots and transformations
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 912ee282e55f53c92394c7fa6cfa636b7f3536642ebfb143dc8757aaca990519
+    mediaSha256: 35573cb2e565453880f3c81f9e3930a240083e2b38262e635faf827de313b6df
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-006
+    printedReference: P1 4,27–28,63–65; P2 2–5; P6 95–96
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p004
+    - asset-p027
+    - asset-p028
+    - asset-p063
+    - asset-p064
+    - asset-p065
+    - model-p002
+    - model-p003
+    - model-p004
+    - model-p005
+    - optimization-p095
+    - optimization-p096

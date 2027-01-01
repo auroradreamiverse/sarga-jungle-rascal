@@ -1,0 +1,229 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-ground-forward-optimization-and-import
+  title: Forward — Optimization And Import
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track.ground
+    id: forward
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import
+  description: Jungle Rascal design reference for Forward — Optimization And Import.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Forward — Optimization And Import.
+  tags:
+  - jungle-rascal
+  - optimization-and-import
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p071
+  title: Forward ground section
+  parent: null
+  description: Game Asset Optimization · page 71
+- id: source-integration-p075
+  title: Forward ground section
+  parent: null
+  description: Game Asset Export and Integration · page 75
+panels:
+- id: optimization-p071
+  group: source-optimization-p071
+  image: media/optimization-p071.avif
+  caption: Forward ground section
+  notes:
+    action: Game Asset Optimization · page 71
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      TRACK MODULES | JR-OPT-071                                                                            P1 6; P2 7; P3 97
+
+
+
+                                         Forward ground section
+
+      Optimize the referenced reusable module rather than altering its authored design. Base terrain is
+      one continuous shell; independent hazards, supports and query instances retain their own
+      budgets.
+
+                Existing design reference                                  Budget / measurement plan
+
+                                                                            Proposed triangle ceilings
+                                                                    LOD0                                         12,000
+
+
+                                                                    LOD1                                           6,000
+
+
+                                                                    LOD2                                           3,000
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                triangles / base render shell
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Geometry lock                 FWD-01 G→G. Grade Y0/5/10/15/20/25/30 → Z0/.12/.25/.10/−.10/.05/0,
+                                      smoothstep.
+
+        Render budget                 Preserve terrain mask and grade at path contacts; triangle ceiling includes
+                                      substrate, not plants.
+
+        Physics / routes              Separate stable collision shell; no grade/normal change from render LOD;
+                                      match seam tangent.
+
+        Assembly                      Keep typed local sockets, anchors and per-occurrence state. Count separately
+                                      instanced geometry once in scene metrics; no fused gameplay objects.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Preserve                              02 Derive                           03 Test
+        Lock source local frame, exact           Create render LODs and share        Sweep each permitted route and
+        guide splines, grade, sockets and        material batches; retain            motion; compare seams, bounds
+        anchor transforms.                       independent gameplay                and full camera sequence.
+                                                 geometry.
+
+
+
+       Acceptance gate                                            Design boundary
+       All three routes continuous and exact grade at             Proposed production budgets; actual meshes,
+       source stations.                                           device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-071 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                  071 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 71
+    heading: Forward ground section
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: d7d7a6b95e81a304080ab5d6ae6daf6c6abd1cf0f6cb22aa2a2d3494f2287568
+    mediaSha256: 7b2bc3f46da234fd0391814433413643711790320afe2bf1a4d11513c6e13a10
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-071
+    printedReference: P1 6; P2 7; P3 97
+    relatedSourcePanels:
+    - asset-p006
+    - material-p097
+    - model-p007
+- id: integration-p075
+  group: source-integration-p075
+  image: media/integration-p075.avif
+  caption: Forward ground section
+  notes:
+    action: Game Asset Export and Integration · page 75
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      TRACK | JR-INT-075                                                                                     P1 6; P2 7; P3 97; P6 71
+
+
+
+                                                Forward ground section
+
+      Import the authored module shell and its independent assets. Assemble a reusable Unreal
+      actor/data definition with exact route, seam, placement and contact transforms; preserve the
+      original module topology.
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-TRK-GND-FWD-01
+
+
+                                                                               UE PACKAGE
+                                                                               Shell + asset references
+
+
+                                                                               ROUTES
+                                                                               Typed graph + local anchors
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock (m)                      FWD-01 G→G. Grade Y0/5/10/15/20/25/30 → Z0/.12/.25/.10/−.10/.05/0,
+                                              smoothstep.
+
+         Definition                           SM_JR_TRK_GND_FWD_01 + DA_JR_TRK_GND_FWD_01; source base terrain,
+                                              soil mask, L/C/R splines and G seam frames.
+
+         UE local conversion                  UE X0/500/1000/1500/2000/2500/3000 → Z0/12/25/10/−10/5/0 cm; UE Y
+                                              from source route offsets.
+
+         Runtime binding                      Exact smoothstep grades and support independently of render LOD;
+                                              continuous G→G; no height step or duplicate floor.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                           03 Test
+        Stage shell, approved proxy and                   Assign shell LOD and material       Sweep each route, compare
+        typed local metadata;                             slots; construct module from        exact source seams, anchors and
+        independent assets remain refs.                   data.                               collision.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        All three routes continuous and exact grade at                      Proposed implementation; actual asset export,
+        source stations.                                                    import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-075 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               075 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 75
+    heading: Forward ground section
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 57be3677462e2ce72afe94ff34af530475b09b14eff4d28dda78d0934f0e8c70
+    mediaSha256: 3fb09eaa356b08bd2135d3e2c569fdfcbd3ade85bbd8476c7ba64ef917039450
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-075
+    printedReference: P1 6; P2 7; P3 97; P6 71
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p006
+    - material-p097
+    - model-p007
+    - optimization-p071

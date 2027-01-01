@@ -1,0 +1,652 @@
+---
+schemaVersion: 3
+metadata:
+  id: production-optimization-budgets-and-measurement-02
+  title: Optimization — Budgets And Measurement · Part 2
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.production
+    id: optimization
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: budgets-and-measurement/part-2
+  description: Jungle Rascal design reference for Optimization — Budgets And Measurement · Part 2.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Optimization — Budgets And Measurement · Part 2.
+  tags:
+  - jungle-rascal
+  - budgets-and-measurement
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p007
+  title: Texture resolution and memory budgets
+  parent: null
+  description: Game Asset Optimization · page 7
+- id: source-optimization-p008
+  title: Texture compression, mipmaps and atlases
+  parent: null
+  description: Game Asset Optimization · page 8
+- id: source-optimization-p009
+  title: Material instances and draw-call reduction
+  parent: null
+  description: Game Asset Optimization · page 9
+- id: source-optimization-p010
+  title: Collision mesh optimization standards
+  parent: null
+  description: Game Asset Optimization · page 10
+- id: source-optimization-p011
+  title: Skeleton, skinning and animation optimization standards
+  parent: null
+  description: Game Asset Optimization · page 11
+- id: source-optimization-p012
+  title: Asset measurement and optimization acceptance criteria
+  parent: null
+  description: Game Asset Optimization · page 12
+panels:
+- id: optimization-p007
+  group: source-optimization-p007
+  image: media/optimization-p007.avif
+  caption: Texture resolution and memory budgets
+  notes:
+    action: Game Asset Optimization · page 7
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      STANDARDS | JR-OPT-007                                                                      P3 3–5, 9, 135; Arch 18
+
+
+
+                      Texture resolution and memory budgets
+
+      Preserve full-resolution source textures and authoring maps. Use per-asset runtime tiers only
+      after image comparisons and memory accounting, including mip chains and unique resource
+      reuse.
+
+                Existing design reference                                 Budget / measurement plan
+
+                                                                     AUTHOR
+                                                                     2048 / 1024 / 512² sources
+
+
+                                                                     DERIVE
+                                                                     512–2048² runtime tiers
+
+
+                                                                     MEASURE
+                                                                     Resident unique resource bytes
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Calculation                   Uncompressed RGBA8 full chain ≈ W×H×4×4/3 bytes; 2048² ≈21.33 MiB,
+                                      1024²≈5.33, 512²≈1.33 per map.
+
+        Working cap                   Proposed resident texture diagnostic cap 96 MiB for active scene; final
+                                      memory threshold depends on chosen device and stream profile.
+
+        Tiers                         Mixed resolution per map; preserve source palette, texel scale, UV padding
+                                      and unique asymmetric markings.
+
+        Accounting                    Count actual compressed bytes by pixel format/mips; shared map counted
+                                      once, not multiplied by material instances.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Inventory                             02 Derive                          03 Measure
+        Record original map sizes, color         Make non-destructive reduced       Capture resident and peak
+        space and reuse IDs.                     copies from sources, review        streaming bytes; tune map tiers
+                                                 sharpness.                         by evidence.
+
+
+
+
+       Acceptance gate                                            Design boundary
+       No unsupported device format assumption;                   Proposed production budgets; actual meshes,
+       uncompressed examples distinguish map math                 device profile and runtime validation pending.
+       from actual residency.
+
+
+
+        JR-OPT-007 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                             007 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 7
+    heading: Texture resolution and memory budgets
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: a7a799255298ddb6fe33c7502cd74941ff698a9f3d057ee1b8985ea15d56c08b
+    mediaSha256: 4ab3031d5ae30ee7b1cf7520e0ae9b651680dbca7a2663072aa5cbfff75629b0
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-007
+    printedReference: P3 3–5, 9, 135; Arch 18
+    relatedSourcePanels:
+    - architecture-p018
+    - material-p003
+    - material-p004
+    - material-p005
+    - material-p009
+    - material-p135
+- id: optimization-p008
+  group: source-optimization-p008
+  image: media/optimization-p008.avif
+  caption: Texture compression, mipmaps and atlases
+  notes:
+    action: Game Asset Optimization · page 8
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      STANDARDS | JR-OPT-008                                                                          P3 3–9, 135; Arch 18
+
+
+
+                  Texture compression, mipmaps and atlases
+
+      Reduce texture transfer and residency using platform-supported formats and compatible mip
+      chains. Do not mix color maps with non-color data, damage masks, or atlas unrelated UVs without
+      validation.
+
+                Existing design reference                                  Budget / measurement plan
+
+                                                                      MAPS
+                                                                      BC sRGB; N/R/M/AO data
+
+
+                                                                      PACK
+                                                                      Compatible channels only
+
+
+                                                                      MIPS
+                                                                      Padding, bleed and quality
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Color space                   Base color sRGB; normal, roughness, metallic, AO and masks non-color per
+                                      PDF 3. Preserve normal orientation and channel convention.
+
+        Compression                   Test platform-compatible block formats for color, normal and masks; sample
+                                      actual quality/bytes. No finalized format before target approval.
+
+        Packing                       Channel pack AO/R/M only with same UV, resolution, data color space and
+                                      sampling; preserve normal map separately.
+
+        Atlas                         16 px at 2048² source padding proposal (scale by mip need); test all mip
+                                      levels and border sampling; avoid unique duplicated maps.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Group                                 02 Build                            03 Inspect
+        Find matching UV and sampling            Pack derived maps, edge dilation    Compare close/far color, normal,
+        contracts; inventory colors and          and full mip chain; keep source     mask and leaf-edge coverage.
+        data roles.                              images.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       No normal inversion, atlas bleeding, alpha popping          Proposed production budgets; actual meshes,
+       or color shift; actual format verified on device.           device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-008 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                              008 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 8
+    heading: Texture compression, mipmaps and atlases
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 5662b3b98dfb6d34221b57405a8aff93ca25b1c16baf6eeb7c572f417195ba01
+    mediaSha256: 1184cca18098d13432d49cc5c53ccf128d2fc6c0d304eea6d875d92ee60906ef
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-008
+    printedReference: P3 3–9, 135; Arch 18
+    relatedSourcePanels:
+    - architecture-p018
+    - material-p003
+    - material-p004
+    - material-p005
+    - material-p006
+    - material-p007
+    - material-p008
+    - material-p009
+    - material-p135
+- id: optimization-p009
+  group: source-optimization-p009
+  image: media/optimization-p009.avif
+  caption: Material instances and draw-call reduction
+  notes:
+    action: Game Asset Optimization · page 9
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      STANDARDS | JR-OPT-009                                                                         P3 6, 8, 135; Arch 18
+
+
+
+                  Material instances and draw-call reduction
+
+      Reuse compatible material definitions and textures instead of per-instance duplicates. Reduce
+      material sections and state changes without changing authored surface response or object
+      identity.
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                      MASTER
+                                                                      Shared material families
+
+
+                                                                      INSTANCE
+                                                                      Allowed palette variation
+
+
+                                                                      SUBMIT
+                                                                      Count actual draw sections
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Shared                        Bark, broadleaf, terrain, moss, cloth/leather where compatible; preserve
+                                      JR-MAT IDs and source variants.
+
+        Sections                      Proposed static asset 1–2 sections; hero ≤10 near; each animal 2–4 where
+                                      visually valid. Count actual render sections.
+
+        Instance rule                 Static repeated shrubs, leaves and props share mesh/material; vary
+                                      approved tint/transform only. Unique pickups and hazards retain identities.
+
+        Scene                         Diagnostic ≤350 draw submissions at peak visible scene; include shadow and
+                                      transparency costs separately.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Audit                                 02 Consolidate                      03 Profile
+        List material slots and duplicated       Merge compatible adjacent           Compare draw calls, overdraw
+        texture datablocks.                      sections; preserve masks, color,    and visual output at same seed
+                                                 UV and normal controls.             and camera.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       No merged materials change original texture                 Proposed production budgets; actual meshes,
+       response; actor ID and pickup semantics remain              device profile and runtime validation pending.
+       intact.
+
+
+
+        JR-OPT-009 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                             009 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 9
+    heading: Material instances and draw-call reduction
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: f923d23f95b85d9e05576673503e06c89ace663f929de18dce51d957192a06b8
+    mediaSha256: ca3267c4684b5122096a52544b42518ad5bc6d761dca19db10d12423bc756f73
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-009
+    printedReference: P3 6, 8, 135; Arch 18
+    relatedSourcePanels:
+    - architecture-p018
+    - material-p006
+    - material-p008
+    - material-p135
+- id: optimization-p010
+  group: source-optimization-p010
+  image: media/optimization-p010.avif
+  caption: Collision mesh optimization standards
+  notes:
+    action: Game Asset Optimization · page 10
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      STANDARDS | JR-OPT-010                                                                  P1 2, 14–18, 27; P2 5; P5 139
+
+
+
+                        Collision mesh optimization standards
+
+      Use separate collision and interaction proxies with exact source role and clearance. Visual
+      simplification is permitted only where the physical and logical traversal remains unchanged.
+
+
+                Existing design reference                                  Budget / measurement plan
+
+                                                                     RENDER
+                                                                     Visual mesh and LODs
+
+
+                                                                     PROXY
+                                                                     Stable collision/query geometry
+
+
+                                                                     TEST
+                                                                     Swept body, grade, contacts
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Hero                          Width .85 m; standing clearance 2.20; slide H.65/min .80; roll H1.05/min1.20.
+                                      Actual body sweep across animation.
+
+        Obstacles                     Log peak .65 m; branch A/B underside .85/1.25 m; tree blocked remains
+                                      blocked. Never shrink hazard to fit LOD.
+
+        Canopy                        V01 grip surface and hand contact independent; hang sweep r.625 m and
+                                      grip-to-feet 2.25 m.
+
+        Proxy rule                    Simple primitive/convex pieces when fit is proven; terrain and curved
+                                      connectors retain necessary topology. No collision on decorative FX.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Classify                              02 Construct                       03 Sweep
+        Separate solid blocking, support,        Fit conservative proxy to source   Measure full trajectories and all
+        query and decorative geometry.           contact/clearance; protect seams   pose transitions, not only static
+                                                 and anchors.                       bounds.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       Same reachable routes, hazard outcomes,                     Proposed production budgets; actual meshes,
+       contacts and pickup queries at every LOD.                   device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-010 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                               010 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 10
+    heading: Collision mesh optimization standards
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 70eb851bd3427b74debf1916e6c6b52da4509c47afa46666c01eb6a410378332
+    mediaSha256: 09b046b0d4f8e43d36fc5d639146fa5ddc221420f697d4e041af3417e660a3c1
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-010
+    printedReference: P1 2, 14–18, 27; P2 5; P5 139
+    relatedSourcePanels:
+    - animation-p139
+    - asset-p002
+    - asset-p014
+    - asset-p015
+    - asset-p016
+    - asset-p017
+    - asset-p018
+    - asset-p027
+    - model-p005
+- id: optimization-p011
+  group: source-optimization-p011
+  image: media/optimization-p011.avif
+  caption: Skeleton, skinning and animation optimization standards
+  notes:
+    action: Game Asset Optimization · page 11
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      STANDARDS | JR-OPT-011                                                                    P4 105–108; P5 1–8, 139–144
+
+
+       Skeleton, skinning and animation optimization standards
+
+      Keep original rest matrices, support chains, named sockets and exact source action identity.
+      Optimize evaluation and compression on derived assets after actual rig fitting and animation
+      tests.
+
+                 Existing design reference                                    Budget / measurement plan
+
+                                                                     RIG
+                                                                     Original bind and constraints
+
+
+                                                                     BAKE
+                                                                     Derived evaluated controls
+
+
+                                                                     TEST
+                                                                     Contact and phase errors
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Skinning                      Proposed ≤4 normalized deform influences per vertex after weight transfer;
+                                      test near joints, hands, face, neck and tails.
+
+        Bones                         Keep all source deform chains needed for mesh, supported contacts and
+                                      attachments. Do not delete named roots/sockets or change bind matrices.
+
+        Animation                     30 fps authoring proposal from PDF 5; compression test starts from actual
+                                      evaluated clips, not arbitrary shortened durations.
+
+        LOD                           Visual detail update rate may reduce only when offscreen/low importance
+                                      and not required for collision, contact or event authority.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Fit                                   02 Derive                          03 Compare
+        Check bind, weights, constraints,        Evaluate/bake then reduce          Measure joint, socket, skin and
+        IK and all source landmarks.             redundant keys using error         event drift before allowing
+                                                 bounds.                            runtime derivative.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       No hand/foot slip, prop transfer pop, tail                  Proposed production budgets; actual meshes,
+       shortening, root motion change or lost event.               device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-011 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                               011 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 11
+    heading: Skeleton, skinning and animation optimization standards
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: fdb729cff99b2ab1a98a97289c4d78372c9d783082f0b3a76a5903b864264182
+    mediaSha256: 32b27fcea0cc085006716a2b3fb6cb80b08f708ded7f7cdcafecbe8e920fe63d
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-011
+    printedReference: P4 105–108; P5 1–8, 139–144
+    relatedSourcePanels:
+    - animation-p001
+    - animation-p002
+    - animation-p003
+    - animation-p004
+    - animation-p005
+    - animation-p006
+    - animation-p007
+    - animation-p008
+    - animation-p139
+    - animation-p140
+    - animation-p141
+    - animation-p142
+    - animation-p143
+    - animation-p144
+    - rig-p105
+    - rig-p106
+    - rig-p107
+    - rig-p108
+- id: optimization-p012
+  group: source-optimization-p012
+  image: media/optimization-p012.avif
+  caption: Asset measurement and optimization acceptance criteria
+  notes:
+    action: Game Asset Optimization · page 12
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      STANDARDS | JR-OPT-012                                              P2 121–122; P3 133–135; P4 106–108; P5 143–144
+
+
+
+       Asset measurement and optimization acceptance criteria
+
+      Every optimized derivative must have reproducible before/after evidence and a source-lock
+      check. An unbuilt asset has no valid measured triangle, memory or runtime performance result.
+
+
+                Existing design reference                                 Budget / measurement plan
+
+                                                                    BASELINE
+                                                                    Record version and measured data
+
+
+                                                                    COMPARE
+                                                                    LOD, UV, rig and proxy tests
+
+
+                                                                    ACCEPT
+                                                                    Evidence or explicit failure
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Record                        Source and derivative IDs/revisions; triangle/vertex/section counts; texture
+                                      bytes; rig/clip metrics; tested hardware/scene.
+
+        Numeric check                 Declared ceiling is proposed; actual count from evaluated mesh. Compare
+                                      budget difference, maximum contact/visual error and frame trace.
+
+        Pass rules                    Exact source dimensions, sockets and roles; no new collision result;
+                                      acceptable silhouette and texture comparison.
+
+        Evidence status               No actual production assets or runtime captures supplied. Rows define test
+                                      plans; do not mark asset tests passed based on PDF completion.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Capture                               02 Validate                        03 Decide
+        Save baseline and fixed                  Record comparison images and       Reject failing derivative,
+        camera/pose/seed scenarios.              actual measured differences.       document cause and revise
+                                                                                    optimization only.
+
+
+
+
+       Acceptance gate                                           Design boundary
+       Every row has a proposed contract and test gate;          Proposed production budgets; actual meshes,
+       real asset acceptance requires execution                  device profile and runtime validation pending.
+       evidence.
+
+
+
+        JR-OPT-012 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                               012 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 12
+    heading: Asset measurement and optimization acceptance criteria
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 350098cd5fc60da982d746499d0a7917d7a4c706c3ca7212f520903f786afc8e
+    mediaSha256: 8bc2d0578ff61757d137da0a81a0cc571ab7c1a6b127ffe0cc399f02962885e3
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-012
+    printedReference: P2 121–122; P3 133–135; P4 106–108; P5 143–144
+    relatedSourcePanels:
+    - animation-p143
+    - animation-p144
+    - material-p133
+    - material-p134
+    - material-p135
+    - model-p121
+    - model-p122
+    - rig-p106
+    - rig-p107
+    - rig-p108

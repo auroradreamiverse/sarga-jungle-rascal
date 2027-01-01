@@ -1,0 +1,406 @@
+---
+schemaVersion: 3
+metadata:
+  id: environment-vines-and-foliage-vine-geometry
+  title: Vines And Foliage — Vine Geometry
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.environment
+    id: vines-and-foliage
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: vine-geometry
+  description: Jungle Rascal design reference for Vines And Foliage — Vine Geometry.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Vines And Foliage — Vine Geometry.
+  tags:
+  - jungle-rascal
+  - vine-geometry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p049
+  title: Natural climbing vines
+  parent: null
+  description: Asset Design and Specification · page 49
+- id: source-model-p066
+  title: Graspable climbing vine stock
+  parent: null
+  description: 3D-Modeling · page 66
+- id: source-model-p067
+  title: Support tree vine wrap
+  parent: null
+  description: 3D-Modeling · page 67
+- id: source-model-p068
+  title: Decorative vine side shoot
+  parent: null
+  description: 3D-Modeling · page 68
+panels:
+- id: asset-p049
+  group: source-asset-p049
+  image: media/asset-p049.avif
+  caption: Natural climbing vines
+  notes:
+    action: Asset Design and Specification · page 49
+    caption: |2
+                                      3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                      JUNGLE RASCAL
+      ENVIRONMENT | JR-ENV-VIN                                                             PROPOSED VINE STANDARD
+
+
+                                      Natural climbing vines
+
+      Model woody, organic lianas matching Game Concept p. 16. The climbing vines follow the authored
+      ascent and descent guide surfaces, with sparse leaves and support wraps—not manufactured ladders.
+
+
+                       Support wrap, rising graspable vine and modular detail
+
+
+
+
+             V02 • TREE WRAP                            V01 • GRIP VINE                       V01 / V03 • DETAIL
+
+
+
+                    Metric construction • metres; geometry follows track guides
+
+                    Feature                    Target                      Feature                    Target
+
+             V01 grip vine Ø range            0.06–0.10               V01 nominal Ø                     0.08
+
+              V01 stock section L               1.50                 Grip arc step max                  0.50
+
+            Grip lateral offset max             0.20                 V02 wrap stem Ø                0.025–0.05
+
+            M01 trunk + wrap Ø max              0.90                 V03 side shoot Ø               0.012–0.025
+
+                V03 leaf L × W               0.15 × 0.075                 V03 shoot L                   0.35
+
+             ASC contact H at Y=6               2.25               DSC contact H at Y=24                2.25
+
+              Canopy seam grip H                6.00                 H measured from             Local terrain grade
+
+
+
+
+       Shape, materials and meshing                             Authored track contract
+       Build V01 as swept irregular curves, joining             Use exact ASC p. 20 and DSC p. 25 contact
+       smoothly at segment ends. Mark bare                      stations and interpolation. Seat the vine surface
+       reachable lower/outward contact surfaces. V02            on the guide; solve centreline offset from local
+       hugs the M01 trunk; V03 is decorative foliage.           cross-section, not a shifted path. Keep ground
+       Keep leaves, forks and knots clear of actual             pursuit continuous. Validate hands, torso and
+       grip and hanging volumes.                                feet through auto climb and release.
+
+
+       Stem #58613A; bark #603A2A; leaves #456548.              Page 50 extends this system across the canopy.
+
+
+
+          JR-ENV-VIN-V01/V02/V03 • Grip geometry follows the exact track contact guides
+
+
+       Aurora Dreamiverse • Blender production reference                                                       49 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 49
+    heading: Natural climbing vines
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 86c8c9d5a77053d00730036a86088222e4a04f8d9b1bf7cccc515fb6559dff63
+    mediaSha256: 63ba7fb367323100b0a60ca33539727115b3109fbc0a8fd7fda2338c24219569
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ENV-VIN
+    printedReference: PROPOSED VINE STANDARD
+- id: model-p066
+  group: source-model-p066
+  image: media/model-p066.avif
+  caption: Graspable climbing vine stock
+  notes:
+    action: 3D-Modeling · page 66
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                         JUNGLE RASCAL
+      ENVIRONMENT MODELING | JR-MDL-066                                                                     SOURCE: PDF 1, P. 49
+
+
+                                  Graspable climbing vine stock
+
+      Model the natural climbing liana as a reusable swept stock section. Its lower/outward surface
+      must meet the authored grip guide, rather than shifting the playable guide.
+
+
+                                    Original climbing vine • grip cross-section
+                                                                            Metric construction targets
+
+                                                                             Feature                              Source target
+
+                                                                             Grip Ø range                            0.06–0.10 m
+
+                                                                             Nominal Ø                                    0.08 m
+
+                                                                             Stock section L                              1.50 m
+
+                                                                             Grip arc step max                            0.50 m
+
+        Centreline                                             r=Ø/2         Lateral offset max                           0.20 m
+
+                                                                             ASC contact H at Y6                          2.25 m
+
+                                                         Contact guide
+                                                                             DSC contact H at Y24                         2.25 m
+
+                Section centreline offset from contact                       Canopy seam grip H                           6.00 m
+               Grip target is the surface, not the curve centre.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+         01 Stock curve                 Author Bezier curve L1.50 m along centreline arc, use bevel radius 0.04 m
+                                        nominal with 0.03–0.05 range. Retain tangent-compatible end loops.
+
+         02 Contact offset              For grip point P and outward contact normal N, solve centre C=P−rN. Sweep
+                                        cross-section so actual lower/outward surface touches P.
+
+         03 Mesh topology               Convert duplicate to ring mesh; bridge stock ends with matching tangents, no doubled
+                                        caps. Keep reachable bark bare; decoration outside grip and hanging sweep.
+
+         04 Authored path fit           Use exact pp. 20/25 station interpolation; contact step≤0.50 and lateral
+                                        offset≤0.20 m. Do not translate grip path for natural curve variation.
+
+
+
+
+       Modeling contract                                                 Verification performed
+       Stem #58613A, bark #603A2A, leaves                                Blender 1.50 m stock ring sample Ø0.08, guide
+       #456548. Natural liana, not manufactured                          on lower surface via 0.04 m offset; three 0.50
+       ladder. Maintain run/pursuit state; hand and                      m arc steps. Range diameter rings 0.06/0.10
+       torso validation follows rig/animation.                           checked.
+
+
+       PDF 1 p. 50 defines connected overhead network.                   Stock straight fixture; actual route curve fit later.
+
+
+
+                         JR-MDL-066 • JR-ENV-VIN-V01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                         066 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 66
+    heading: Graspable climbing vine stock
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 56cafb201b078ddad42c60f73444751d99afd4307aa9d4ceb480d853cd131909
+    mediaSha256: 027380502022a75549e58c4f26744b120c767bedd20f8be291906e5f5b71c5d8
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-066
+    printedReference: 'SOURCE: PDF 1, P. 49'
+    relatedSourcePanels:
+    - asset-p049
+- id: model-p067
+  group: source-model-p067
+  image: media/model-p067.avif
+  caption: Support tree vine wrap
+  notes:
+    action: 3D-Modeling · page 67
+    caption: |2
+                                     3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT MODELING | JR-MDL-067                                                            SOURCE: PDF 1, P. 49
+
+
+                                        Support tree vine wrap
+
+      Create a decorative woody wrap hugging the M01 support trunk. The combined solid trunk and
+      wrap must never exceed the prescribed Ø0.90 m above the root flare.
+
+
+                                  Original trunk wrap • radial cross section
+                                                                       Metric construction targets
+
+                                                                        Feature                         Source target
+
+                                                                        Wrap stem Ø                       0.025–0.05 m
+
+                                                                        M01 trunk nominal Ø                     0.80 m
+
+                                                                        Trunk + wrap max Ø                      0.90 m
+
+                                                                        Solid radius max                        0.45 m
+        Trunk Ø0.80                                  Wrap ≤Ø0.90
+                                                                        Grip sweep radius                      0.625 m
+
+                                                                        CAN min pivot gap                       1.43 m
+                                                  Stem hugs trunk
+                                                                        Grip reserve                           0.355 m
+               Vine hugs support trunk, not grip route
+                   Worst case 0.05 m stem on each side.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+        01 Trunk surface             Use M01 measured trunk mesh as reference; create wrap curve winding upwards
+                                     with variable pitch. Keep leaf groups away from actual hand-contact surface.
+
+        02 Profile fit               Sweep stem of Ø0.025–0.05 m. For nominal trunk r0.40 and stem r0.025, centre
+                                     r0.425 gives outer r0.45; taper as trunk tapers.
+
+        03 Mesh wrap                 Convert bevel curve to separate mesh, add sparse V03 tips only outside grip
+                                     volumes. Avoid detached intersections and bark spikes beyond combined Ø0.90.
+
+        04 Clearance                 Measure evaluated radial distance from parent pivot above flare; max r0.45 m.
+                                     1.43−0.45−0.625=0.355 m sampled nominal grip reserve.
+
+
+
+
+       Modeling contract                                            Verification performed
+       V02 is decorative support wrap, not an                       Blender helix ring fixture around nominal trunk
+       additional handhold or route. Preserve existing              r0.40 m: stem r0.025 at centre r0.425. Outer
+       ASC/CAN/DSC pivots, trunk radius and                         radius≤0.45 m verified; gap reserve computed
+       continuous ground pursuit.                                   as 0.355 m.
+
+
+       No modification of authored grip coordinates.                Nominal wrap sample; actual taper/sway fit pending.
+
+
+
+                         JR-MDL-067 • JR-ENV-VIN-V02 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                               067 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 67
+    heading: Support tree vine wrap
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 6eb9ac2f798aafd4f6199e4f778eb3302850d540743a0d0d9d67a634a7505e67
+    mediaSha256: 985ec6b01131435b389f71276394ff475a2fcfa864f3ee7c9b8a209b77b10c01
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-067
+    printedReference: 'SOURCE: PDF 1, P. 49'
+    relatedSourcePanels:
+    - asset-p049
+- id: model-p068
+  group: source-model-p068
+  image: media/model-p068.avif
+  caption: Decorative vine side shoot
+  notes:
+    action: 3D-Modeling · page 68
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                        JUNGLE RASCAL
+      ENVIRONMENT MODELING | JR-MDL-068                                                                 SOURCE: PDF 1, P. 49
+
+
+                                     Decorative vine side shoot
+
+      Build the small leaf-bearing side shoot as a separate decorative asset. Keep the fine stems and
+      leaves clear of all graspable surfaces and playable movement envelopes.
+
+
+                              Original vine detail • short stem and leaf layout
+                                                                           Metric construction targets
+
+                                                                            Feature                           Source target
+
+                                                                            Shoot centreline L                       0.35 m
+
+                                                                            Side stem Ø                       0.012–0.025 m
+
+                                                                            Leaf L × W                       0.15 × 0.075 m
+
+                                                                            Origin (proposal)              Shoot attachment
+
+                                                                            Grip/route                                 None
+
+        Base attachment                       Linked leaf / tip units
+
+                   Non-grippable decorative branch
+              The main vine remains a separate reusable asset.
+
+
+
+                        Blender modeling workflow • mesh construction and fit
+
+         01 Stem curve                Sweep a curved 0.35 m shoot centreline from attachment; taper from Ø0.025
+                                      toward Ø0.012, keeping organic profile and no large knobs.
+
+         02 Leaf meshes               Create tapered leaf variant L0.15/W0.075 m from C04 topology principles; do
+                                      not rescale C04’s material/geometry master. Link leaves at petiole anchors.
+
+         03 Assembly                  Attach shoots to V01 or V02 via separate collection instance. Vary orientation
+                                      and sparse leaves; preserve stem and leaf material slots.
+
+         04 Reject intrusion          Check entire shoot, leaf tips and planned sway against hand contacts, hanging
+                                      volume and support trunk cap. Do not create another grip route.
+
+
+
+
+       Modeling contract                                                Verification performed
+       Stem #58613A, bark #603A2A, leaves                               Blender shoot length guide 0.35 m, diameter
+       #456548. Decorative only; no collectibles.                       rings 0.012/0.025, leaf L/W0.15/0.075 gauge
+       Attachment-point pivot is a proposed                             and linked leaf fixtures verified.
+       convention since source does not specify V03
+       pivot.
+
+       Foliage shading follows PDF 3.                                   Decorative subassembly guide, not final foliage.
+
+
+
+                         JR-MDL-068 • JR-ENV-VIN-V03 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                     068 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 68
+    heading: Decorative vine side shoot
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: a89b68f384c1a78a9d0df3ace3120130eb316a58097d9f961905e8efb9d24d03
+    mediaSha256: b573f82d386f06ec1782536e3a85560be112da6e5be97416fa57751bf6ba23b6
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-068
+    printedReference: 'SOURCE: PDF 1, P. 49'
+    relatedSourcePanels:
+    - asset-p049

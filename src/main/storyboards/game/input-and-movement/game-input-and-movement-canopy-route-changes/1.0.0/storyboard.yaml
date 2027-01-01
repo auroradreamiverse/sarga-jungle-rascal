@@ -1,0 +1,86 @@
+---
+schemaVersion: 3
+metadata:
+  id: game-input-and-movement-canopy-route-changes
+  title: Input And Movement — Changing Routes and Collecting Overhead
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.game
+    id: input-and-movement
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: canopy-route-changes
+  description: Jungle Rascal design reference for Input And Movement — Changing Routes and Collecting Overhead.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Input And Movement — Changing Routes and Collecting Overhead.
+  tags:
+  - jungle-rascal
+  - canopy-route-changes
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-concept-p015
+  title: Changing Routes and Collecting Overhead
+  parent: null
+  description: Game Requirements · page 15
+panels:
+- id: concept-p015
+  group: source-concept-p015
+  image: media/concept-p015.avif
+  caption: Changing Routes and Collecting Overhead
+  notes:
+    action: Game Requirements · page 15
+    caption: |2
+                                                       GAME CONCEPT
+
+
+
+
+                          JUNGLE RASCAL
+                       Changing Routes and Collecting Overhead
+
+      The canopy offers left, centre and right travel areas within its connected growth. The runner
+       changes position and reaches collectibles while continuous forward movement continues.
+
+
+
+
+                         Rear view: move forward into the forest and shift across connected handholds.
+
+         CONNECTED NATURAL VINES                          SHIFT ACROSS THE MESH. Move through natural
+                                                          cross-connections to shift left or right while continuous
+                                                          forward hand movement carries the character between the
+                                                          trees.
+                                                          FOLLOW THE FRUIT. Fruit-bearing branches grow
+                                                          beside some overhead routes. Fruits remain the regular
+                                                          collectible in both ground travel and suitable canopy
+                                                          sections.
+                                                          RECOGNIZE THE HERBS. Distinctive herb clusters
+                                                          appear among the foliage near the route. Their shapes and
+                                                          colours distinguish ability pickups from fruit and ordinary
+         Left           Centre         Right
+                                                          leaves.
+
+
+                       Change position and collect while the canopy run keeps moving.
+
+
+       Jungle Rascal                                     Game concept                                         15
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: concept
+    page: 15
+    heading: Changing Routes and Collecting Overhead
+    pdfSha256: fa519b7929ebbaaab15caa4d2dbcde32bbf4ff1c4fe4e96477e42d85729ed15e
+    renderedRgbSha256: e81be724fa7f2acc982b372a8ae42c70a91dd4d4353e3d17a66808c411204739
+    mediaSha256: f4b50e88b74f95608bedbc13c739ed95189c2dccab27bd14472bc761b9df2ebf
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440

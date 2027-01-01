@@ -1,0 +1,659 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-obstacle-sections-optimization-and-import-02
+  title: Obstacle Sections — Optimization And Import · Part 2
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track
+    id: obstacle-sections
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import/part-2
+  description: Jungle Rascal design reference for Obstacle Sections — Optimization And Import · Part 2.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Obstacle Sections — Optimization And Import · Part 2.
+  tags:
+  - jungle-rascal
+  - optimization-and-import
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p085
+  title: Ground fruit and herb collection section
+  parent: null
+  description: Game Asset Optimization · page 85
+- id: source-integration-p083
+  title: Standing tree obstacle section
+  parent: null
+  description: Game Asset Export and Integration · page 83
+- id: source-integration-p084
+  title: Fallen trunk obstacle section
+  parent: null
+  description: Game Asset Export and Integration · page 84
+- id: source-integration-p085
+  title: Low branch slide section - Variant A
+  parent: null
+  description: Game Asset Export and Integration · page 85
+- id: source-integration-p086
+  title: Low branch roll section - Variant B
+  parent: null
+  description: Game Asset Export and Integration · page 86
+- id: source-integration-p087
+  title: Animal head-on approach section
+  parent: null
+  description: Game Asset Export and Integration · page 87
+panels:
+- id: optimization-p085
+  group: source-optimization-p085
+  image: media/optimization-p085.avif
+  caption: Ground fruit and herb collection section
+  notes:
+    action: Game Asset Optimization · page 85
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      TRACK MODULES | JR-OPT-085                                                                 P1 19,56–58; P2 103; P3 111
+
+
+
+                     Ground fruit and herb collection section
+
+      Optimize the referenced reusable module rather than altering its authored design. Base terrain is
+      one continuous shell; independent hazards, supports and query instances retain their own
+      budgets.
+
+                Existing design reference                                  Budget / measurement plan
+
+                                                                             Proposed triangle ceilings
+                                                                    LOD0                                          12,000
+
+
+                                                                    LOD1                                            6,000
+
+
+                                                                    LOD2                                            3,000
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                 triangles / base render shell
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Geometry lock                 F01 L Y5, F02 C Y10, F03 R Y15, F04 L Y20, H01 C Y25; actual source X/Z and
+                                      host transforms fixed.
+
+        Render budget                 Base shell + separately instanced hosts/fruit/herb (rows 62–65). Query data
+                                      independent; no merged harvest meshes.
+
+        Physics / routes              Host root offsets 1.85, fruit .75; H fruit1.10, herb centre .80; .85 XY/±.45 Z,
+                                      ground+1.00 reference.
+
+        Assembly                      Keep typed local sockets, anchors and per-occurrence state. Count separately
+                                      instanced geometry once in scene metrics; no fused gameplay objects.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Preserve                              02 Derive                            03 Test
+        Lock source local frame, exact           Create render LODs and share         Sweep each permitted route and
+        guide splines, grade, sockets and        material batches; retain             motion; compare seams, bounds
+        anchor transforms.                       independent gameplay                 and full camera sequence.
+                                                 geometry.
+
+
+
+       Acceptance gate                                            Design boundary
+       All legal pickups remain reachable, host stays, no         Proposed production budgets; actual meshes,
+       obstacle overlap.                                          device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-085 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                   085 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 85
+    heading: Ground fruit and herb collection section
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 85e7cae62bf300b41ab6a5d0f89dcb129b03ac417f61cee32beb40e3ab5b04ec
+    mediaSha256: 20428c5d4810e9077baefe6ac7d2bd62c64bf2e9662ab6806acd6b495f090677
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-085
+    printedReference: P1 19,56–58; P2 103; P3 111
+    relatedSourcePanels:
+    - asset-p019
+    - asset-p056
+    - asset-p057
+    - asset-p058
+    - material-p111
+    - model-p103
+- id: integration-p083
+  group: source-integration-p083
+  image: media/integration-p083.avif
+  caption: Standing tree obstacle section
+  notes:
+    action: Game Asset Export and Integration · page 83
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      TRACK | JR-INT-083                                                                        P1 14,45; P2 56–58,97; P3 105; P6 79
+
+
+
+                                       Standing tree obstacle section
+
+      Import the authored module shell and its independent assets. Assemble a reusable Unreal
+      actor/data definition with exact route, seam, placement and contact transforms; preserve the
+      original module topology.
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-TRK-GND-OBS-TR-01
+
+
+                                                                               UE PACKAGE
+                                                                               Shell + asset references
+
+
+                                                                               ROUTES
+                                                                               Typed graph + local anchors
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock (m)                      L03 C blocked at Y15; trunk Ø1.50; root Ø≤2.40; source pivot on actual
+                                              grade.
+
+         Definition                           DA_JR_TRK_GND_OBS_TR_01; base terrain with reference to
+                                              SM_JR_ENV_TRE_L03 and independent source trunk/root proxy.
+
+         UE local conversion                  C obstacle at source Y15/X.65/Z.10 → UE(1500,65,10) cm; trunk Ø150, root
+                                              footprint≤240.
+
+         Runtime binding                      Blocked C; lateral gaps45 cm < hero85; verify reachable C→L/R before cutoff.
+                                              Mesh LOD never changes trunk collider.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                           03 Test
+        Stage shell, approved proxy and                   Assign shell LOD and material       Sweep each route, compare
+        typed local metadata;                             slots; construct module from        exact source seams, anchors and
+        independent assets remain refs.                   data.                               collision.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Standing tree blocks centre at every LOD,                           Proposed implementation; actual asset export,
+        alternatives remain reachable.                                      import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-083 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                              083 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 83
+    heading: Standing tree obstacle section
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: d85c79107ff0e0c1d059d7512eb6296f69b2991bb27a1dec79166d92e09a3636
+    mediaSha256: b5af0853a4c0690bfc059398eeb877c7098db31556dbdb85261c17c0c9889f01
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-083
+    printedReference: P1 14,45; P2 56–58,97; P3 105; P6 79
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p014
+    - asset-p045
+    - material-p105
+    - model-p056
+    - model-p057
+    - model-p058
+    - model-p097
+    - optimization-p079
+- id: integration-p084
+  group: source-integration-p084
+  image: media/integration-p084.avif
+  caption: Fallen trunk obstacle section
+  notes:
+    action: Game Asset Export and Integration · page 84
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      TRACK | JR-INT-084                                                                           P1 15,48; P2 62,98; P3 106; P6 80
+
+
+
+                                         Fallen trunk obstacle section
+
+      Import the authored module shell and its independent assets. Assemble a reusable Unreal
+      actor/data definition with exact route, seam, placement and contact transforms; preserve the
+      original module topology.
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-TRK-GND-OBS-LOG-01
+
+
+                                                                               UE PACKAGE
+                                                                               Shell + asset references
+
+
+                                                                               ROUTES
+                                                                               Typed graph + local anchors
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock (m)                      W01 C pivot(.650,15,.100), axis+X, L3.20, nominal Ø.60; peak/depth ≤.65.
+
+
+         Definition                           DA_JR_TRK_GND_OBS_LOG_01; terrain + W01 prop and validated stable jump
+                                              collider; no baked prop into shell.
+
+         UE local conversion                  W01 source(.650,15,.100)→UE(1500,65,10) cm; log axis UE +Y; length320
+                                              cm, peak≤65.
+
+         Runtime binding                      Hero ordinary jump foot-rise90 trial; test actual sweep X1250–1750, L/R
+                                              open. No changed timing/clearance.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                           03 Test
+        Stage shell, approved proxy and                   Assign shell LOD and material       Sweep each route, compare
+        typed local metadata;                             slots; construct module from        exact source seams, anchors and
+        independent assets remain refs.                   data.                               collision.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Same jump and fail outcomes; no lowered visual                      Proposed implementation; actual asset export,
+        or physical obstacle.                                               import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-084 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                              084 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 84
+    heading: Fallen trunk obstacle section
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 183587c8283e5172fcfacf3a66986df2e0f866698fea2870127a7dec99c0bb5f
+    mediaSha256: 234dfd2c80a47dbb54376f35a5861ba81cf020354ecbfd6a2040d84c8bda5d44
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-084
+    printedReference: P1 15,48; P2 62,98; P3 106; P6 80
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p015
+    - asset-p048
+    - material-p106
+    - model-p062
+    - model-p098
+    - optimization-p080
+- id: integration-p085
+  group: source-integration-p085
+  image: media/integration-p085.avif
+  caption: Low branch slide section - Variant A
+  notes:
+    action: Game Asset Export and Integration · page 85
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      TRACK | JR-INT-085                                                                           P1 16,48; P2 63,99; P3 107; P6 81
+
+
+
+                               Low branch slide section - Variant A
+
+      Import the authored module shell and its independent assets. Assemble a reusable Unreal
+      actor/data definition with exact route, seam, placement and contact transforms; preserve the
+      original module topology.
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-TRK-GND-OBS-BR-01 / A
+
+
+                                                                               UE PACKAGE
+                                                                               Shell + asset references
+
+
+                                                                               ROUTES
+                                                                               Typed graph + local anchors
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock (m)                      W02A support(-2.20,15,.10); underside .85, centre1.05, span4.60, max depth
+                                              .40.
+
+         Definition                           DA_JR_TRK_GND_OBS_BR_A; W02A branch + independent support proxy
+                                              under source actor frame.
+
+         UE local conversion                  Support source(−2.20,15,.10)→UE(1500,−220,10) cm; underside85 above
+                                              grade, span460, depth≤40.
+
+         Runtime binding                      A slide H65, reserve20 cm; roll/standing blocked. Preserve root r≤80 and
+                                              open L/R. Restore collider only after clear.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                           03 Test
+        Stage shell, approved proxy and                   Assign shell LOD and material       Sweep each route, compare
+        typed local metadata;                             slots; construct module from        exact source seams, anchors and
+        independent assets remain refs.                   data.                               collision.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Only slide through centre; test sweep under                         Proposed implementation; actual asset export,
+        complete branch and safe stand restoration.                         import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-085 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                              085 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 85
+    heading: Low branch slide section - Variant A
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: ba0f4b8b3f50868db2e7846c13fa581f040875c49e4e127de340be9d7b77424e
+    mediaSha256: f690a1cb0d180c4c5b8fe080e3eff21ce1ffeab2e578f8632d97cce658495c54
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-085
+    printedReference: P1 16,48; P2 63,99; P3 107; P6 81
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p016
+    - asset-p048
+    - material-p107
+    - model-p063
+    - model-p099
+    - optimization-p081
+- id: integration-p086
+  group: source-integration-p086
+  image: media/integration-p086.avif
+  caption: Low branch roll section - Variant B
+  notes:
+    action: Game Asset Export and Integration · page 86
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      TRACK | JR-INT-086                                                                          P1 16,48; P2 64,100; P3 108; P6 82
+
+
+
+                                 Low branch roll section - Variant B
+
+      Import the authored module shell and its independent assets. Assemble a reusable Unreal
+      actor/data definition with exact route, seam, placement and contact transforms; preserve the
+      original module topology.
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-TRK-GND-OBS-BR-01 / B
+
+
+                                                                               UE PACKAGE
+                                                                               Shell + asset references
+
+
+                                                                               ROUTES
+                                                                               Typed graph + local anchors
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock (m)                      W02B same support pivot/span/depth; underside1.25, centre1.45 m.
+
+
+         Definition                           DA_JR_TRK_GND_OBS_BR_B; separate branch variant and collider, no A
+                                              substitution; shared support and material.
+
+         UE local conversion                  Same support UE(1500,−220,10) cm; full branch underside125, centre145
+                                              cm above grade.
+
+         Runtime binding                      B roll H105 and slide H65 both valid, standing blocked. Confirm physical
+                                              clearance and source state transitions.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                           03 Test
+        Stage shell, approved proxy and                   Assign shell LOD and material       Sweep each route, compare
+        typed local metadata;                             slots; construct module from        exact source seams, anchors and
+        independent assets remain refs.                   data.                               collision.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        B permits roll and slide; standing blocked; exact                   Proposed implementation; actual asset export,
+        clearance preserved.                                                import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-086 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                              086 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 86
+    heading: Low branch roll section - Variant B
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 6700b803be1d9c94434f19fdb38f5fcb259e4fab54327d053da6a8c41f14436c
+    mediaSha256: 06f0e2e1b877b755d59602048d9c491528718498f2216623f5da4c0cc28f4373
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-086
+    printedReference: P1 16,48; P2 64,100; P3 108; P6 82
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p016
+    - asset-p048
+    - material-p108
+    - model-p064
+    - model-p100
+    - optimization-p082
+- id: integration-p087
+  group: source-integration-p087
+  image: media/integration-p087.avif
+  caption: Animal head-on approach section
+  notes:
+    action: Game Asset Export and Integration · page 87
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      TRACK | JR-INT-087                                                                      P1 17,41–42; P2 101; P5 107–114; P6 83
+
+
+
+                                   Animal head-on approach section
+
+      Import the authored module shell and its independent assets. Assemble a reusable Unreal
+      actor/data definition with exact route, seam, placement and contact transforms; preserve the
+      original module topology.
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-TRK-GND-ANI-HO-01
+
+
+                                                                               UE PACKAGE
+                                                                               Shell + asset references
+
+
+                                                                               ROUTES
+                                                                               Typed graph + local anchors
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock (m)                      A(.122,24,.034) → B(.338,6,.134) along C reverse; ELE envelope
+                                              6×2.20×3.80; DEE 2×1×1.80.
+
+         Definition                           DA_JR_TRK_GND_ANI_HO_01; independent ELE or DEE actor reference and C
+                                              reverse route; never fuse animal into shell.
+
+         UE local conversion                  A(2400,12.2,3.4)→B(600,33.8,13.4) cm; ELE 600×220×380; DEE
+                                              200×100×180 animated proxy.
+
+         Runtime binding                      C head-on, L/R alternative reachable; activate/retire only offscreen and
+                                              outside interaction. Same pursuer unaffected.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                           03 Test
+        Stage shell, approved proxy and                   Assign shell LOD and material       Sweep each route, compare
+        typed local metadata;                             slots; construct module from        exact source seams, anchors and
+        independent assets remain refs.                   data.                               collision.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Same moving obstacle trajectory and visibility; no                  Proposed implementation; actual asset export,
+        new pursuit state.                                                  import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-087 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                              087 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 87
+    heading: Animal head-on approach section
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 208245db570269f4c1392a9aa71e3c06666b2de3b7390b799d382be0c95fc7d0
+    mediaSha256: ae1d0aaa8d56cc37c1dcb3f9994011a90a233fd47b6ba40f5faecdcd4aebddc0
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-087
+    printedReference: P1 17,41–42; P2 101; P5 107–114; P6 83
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - animation-p107
+    - animation-p108
+    - animation-p109
+    - animation-p110
+    - animation-p111
+    - animation-p112
+    - animation-p113
+    - animation-p114
+    - asset-p017
+    - asset-p041
+    - asset-p042
+    - model-p101
+    - optimization-p083

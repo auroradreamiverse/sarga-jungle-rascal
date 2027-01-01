@@ -1,0 +1,448 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-rabbit-optimization-and-import
+  title: Rabbit — Optimization And Import
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: rabbit
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: optimization-and-import
+  description: Jungle Rascal design reference for Rabbit — Optimization And Import.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Rabbit — Optimization And Import.
+  tags:
+  - jungle-rascal
+  - optimization-and-import
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p038
+  title: Rabbit - geometry, materials and LODs
+  parent: null
+  description: Game Asset Optimization · page 38
+- id: source-optimization-p039
+  title: Rabbit - rig, rescue and carry animation optimization
+  parent: null
+  description: Game Asset Optimization · page 39
+- id: source-integration-p042
+  title: Rabbit - skeletal mesh, materials and LOD import
+  parent: null
+  description: Game Asset Export and Integration · page 42
+- id: source-integration-p043
+  title: Rabbit - skeleton, rescue animations and attachment integration
+  parent: null
+  description: Game Asset Export and Integration · page 43
+panels:
+- id: optimization-p038
+  group: source-optimization-p038
+  image: media/optimization-p038.avif
+  caption: Rabbit - geometry, materials and LODs
+  notes:
+    action: Game Asset Optimization · page 38
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      RABBIT | JR-OPT-038                                                                       P1 43; P2–3 44–45; P4 71–75
+
+
+
+                       Rabbit - geometry, materials and LODs
+
+      Optimize the original rabbit (RAB) as a rescued animal. Preserve its source profile, scale,
+      materials and role, especially silhouette at the actual opening/chase camera.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                              Proposed triangle ceilings
+                                                                     LOD0                                        6,000
+
+
+                                                                     LOD1                                        3,000
+
+
+                                                                     LOD2                                        1,500
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                      triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Identity / bounds             Seated .20/.13/.30; tuck .22/.14/.28; head .096/.09/.09 m.
+
+
+        Mesh reduction                Protect ear outline, small paw contacts and original eyes; bake fur. Keep high
+                                      tier in visible rescue.
+
+        Texture / sections            1024² body / 512² face → 512² / 256–512² trial; ≤2 sections.
+
+
+        LOD gate                      Proposed triangle ceilings per rendered animal, not measured. Keep near
+                                      LOD if visibility, silhouette or critical markings degrade.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Measure                               02 Derive                           03 Compare
+        Record actual evaluated source           Create role-specific lower meshes   Inspect source views, all moving
+        triangles, sections and bound;           and mapped surface detail; keep     poses and full visible silhouette.
+        retain high-detail master.               material IDs.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       RAB: No unsupported lift, scaled rabbit or carry            Proposed production budgets; actual meshes,
+       rule beyond documented stage.                               device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-038 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                               038 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 38
+    heading: Rabbit - geometry, materials and LODs
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 3a30c9d376113a47c464d022e1f3f3775dadfa55ce8530489cb19d1edde451e6
+    mediaSha256: b01ea6526163dcbf2c066031a842f47c137bc1a6b49733615c09336ac74ef999
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-038
+    printedReference: P1 43; P2–3 44–45; P4 71–75
+    relatedSourcePanels:
+    - asset-p043
+    - rig-p071
+    - rig-p072
+    - rig-p073
+    - rig-p074
+    - rig-p075
+- id: optimization-p039
+  group: source-optimization-p039
+  image: media/optimization-p039.avif
+  caption: Rabbit - rig, rescue and carry animation optimization
+  notes:
+    action: Game Asset Optimization · page 39
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      RABBIT | JR-OPT-039                                                                     P1 43; P4 71–75; P5 115–118
+
+
+
+       Rabbit - rig, rescue and carry animation optimization
+
+      Optimize the evaluated motion and separate collision/attachment representation for rabbit,
+      without changing the existing rescued animal role, actual support, opening sequence or terminal
+      outcomes.
+
+                 Existing design reference                                Budget / measurement plan
+
+                                                                     PRESERVE
+                                                                     Bind, chain and source socket
+
+
+                                                                     DERIVE
+                                                                     Baked evaluated motion
+
+
+                                                                     COMPARE
+                                                                     Contact, envelope and phase
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source rig                    Ears .10 × .035; tail Ø.045; paws .048/.027 and .075/.035; pelvis carry
+                                      (−.20,.24,1.14) yaw+30.
+
+        Motion / support              Support forearm/body transfer; preserve source staged tucked pose and
+                                      exact world attachment.
+
+        Optimization                  Proposed max 4 normalized influences/vertex; remove redundant keys only
+                                      after actual fitted rig tests. Preserve required joints and evaluated bounds.
+
+        Collision / stage             Seated .20/.13/.30; tuck .22/.14/.28; head .096/.09/.09 m.
+
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Fit                                   02 Reduce                          03 Sweep
+        Check skeleton lengths,                  Bake derived movement, test key    Compare real paths, actual
+        constraints, source pose/profile         reduction; keep necessary          contact frames, actor role and
+        and attachment anchors.                  support and query geometry.        collision outcome.
+
+
+
+
+       Acceptance gate                                            Design boundary
+       No unsupported lift, scaled rabbit or carry rule           No actual rig or clips available. Numerical bounds
+       beyond documented stage.                                   inherited; optimization targets await measured
+                                                                  validation.
+
+
+
+        JR-OPT-039 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                             039 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 39
+    heading: Rabbit - rig, rescue and carry animation optimization
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 0a3dbe24871ec20d2864ca8421067ed7199592cec18ee7f849bd823c3abdafbb
+    mediaSha256: e6287693506deedb9afaaefdac1b83e07e7869353ac9d636c04d82b8f21320a1
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-039
+    printedReference: P1 43; P4 71–75; P5 115–118
+    relatedSourcePanels:
+    - animation-p115
+    - animation-p116
+    - animation-p117
+    - animation-p118
+    - asset-p043
+    - rig-p071
+    - rig-p072
+    - rig-p073
+    - rig-p074
+    - rig-p075
+- id: integration-p042
+  group: source-integration-p042
+  image: media/integration-p042.avif
+  caption: Rabbit - skeletal mesh, materials and LOD import
+  notes:
+    action: Game Asset Export and Integration · page 42
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      RABBIT | JR-INT-042                                                                          P1 43; P2–3 44–45; P4 71–75; P6 38
+
+
+
+             Rabbit - skeletal mesh, materials and LOD import
+
+      Import the original rabbit as a species-specific canonical Skeletal Mesh. Its source role is rescued
+      animal; keep its silhouette, anatomy, material identities and skeleton distinct.
+
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-ANI-RAB-01
+
+
+                                                                               EXPORT
+                                                                               JR_ANI_RAB_01.fbx
+
+
+                                                                               UE SKELETAL
+                                                                               SK_JR_ANI_RAB_01
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock                         Seated .20/.13/.30; tuck .22/.14/.28; head .096/.09/.09 m.
+
+
+         Mesh and LOD                        SK_JR_ANI_RAB_01; explicit LOD0/1/2 proposed 6,000/3,000/1,500 triangles;
+                                             exact bind, original UVs, no mirrored scale.
+
+         Material / maps                     1024² body / 512² face → 512² / 256–512² trial; ≤2 sections.
+
+
+         Import                              Create canonical species SKEL once; preserve source reference pose, slot
+                                             names and weight map. Use separate physics and gameplay proxy.
+
+
+
+                                                    Build and integration workflow
+
+        01 Stage                                          02 Import                            03 Compare
+        Select species render + required                  Bind canonical SKEL, assign          Inspect source turnaround and
+        rig, verify source proportions.                   source MIs and exact LOD files.      deformed silhouettes at each
+                                                                                               LOD.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        No unsupported lift, scaled rabbit or carry rule                    Proposed implementation; actual asset export,
+        beyond documented stage.                                            import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-042 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX skeletal mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               042 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 42
+    heading: Rabbit - skeletal mesh, materials and LOD import
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: d32df60e217f8995dc6ec2a6834907e6a2649da2758a6bb9cc688c6b3dd956ab
+    mediaSha256: 2af51ffaa15d1c5eec30d67e55bba6781e7099c9d3f02be58afd9f4d68cfad4f
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-042
+    printedReference: P1 43; P2–3 44–45; P4 71–75; P6 38
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-skeletal-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p043
+    - optimization-p038
+    - rig-p071
+    - rig-p072
+    - rig-p073
+    - rig-p074
+    - rig-p075
+- id: integration-p043
+  group: source-integration-p043
+  image: media/integration-p043.avif
+  caption: Rabbit - skeleton, rescue animations and attachment integration
+  notes:
+    action: Game Asset Export and Integration · page 43
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      RABBIT | JR-INT-043                                                                          P1 43; P4 71–75; P5 115–118; P6 39
+
+
+        Rabbit - skeleton, rescue animations and attachment integration
+
+      Connect the existing rabbit deform skeleton and animation clips to a species-specific UE
+      animation and contact adapter. Import animation-only files on the canonical SKEL; preserve
+      actual gameplay support.
+
+                    Existing design reference                                                 Integration flow
+
+                                                                               SKELETON
+                                                                               SKEL_JR_ANI_RAB_01
+
+
+                                                                               CLIPS
+                                                                               Species actions and event map
+
+
+                                                                               RUNTIME
+                                                                               Actual contacts / proxy / role
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Rig lock                            Ears .10 × .035; tail Ø.045; paws .048/.027 and .075/.035; pelvis carry
+                                             (−.20,.24,1.14) yaw+30.
+
+         Clip package                        Seated, rescue/lift, forearm carry, ear/face; one evaluated clip/file;
+                                             normalized phase, motor owns route displacement.
+
+         Runtime role                        Rescue support; exact hero-local carry transform, no permanent carry rule.
+
+
+         Physics / attachment                Support forearm/body transfer; preserve source staged tucked pose and
+                                             exact world attachment.
+
+
+
+                                                    Build and integration workflow
+
+        01 Import                                         02 Connect                           03 Replay
+        Use compatible species skeleton;                  Apply approved ABP states, fitted    Run source role and every
+        compare bind and clip frame                       proxy and required                   support/contact case, verify
+        range.                                            contact/attachment targets.          event and pose.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        No unsupported lift, scaled rabbit or carry rule                    Proposed implementation; actual asset export,
+        beyond documented stage.                                            import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-043 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX animation pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               043 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 43
+    heading: Rabbit - skeleton, rescue animations and attachment integration
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 21733574bbc2041b44bc4a3134bc918c5d8ba660b94963e79d01a9ad178f465b
+    mediaSha256: 85d6d8847dfb69eb84062636e313f9ec21dc7cd83915994b9812d26a04bfbe49
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-043
+    printedReference: P1 43; P4 71–75; P5 115–118; P6 39
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-animation-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - animation-p115
+    - animation-p116
+    - animation-p117
+    - animation-p118
+    - asset-p043
+    - optimization-p039
+    - rig-p071
+    - rig-p072
+    - rig-p073
+    - rig-p074
+    - rig-p075

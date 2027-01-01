@@ -1,0 +1,403 @@
+---
+schemaVersion: 3
+metadata:
+  id: environment-vines-and-foliage-foliage-materials
+  title: Vines And Foliage — Foliage Materials
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.environment
+    id: vines-and-foliage
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: foliage-materials
+  description: Jungle Rascal design reference for Vines And Foliage — Foliage Materials.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Vines And Foliage — Foliage Materials.
+  tags:
+  - jungle-rascal
+  - foliage-materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p050
+  title: Broadleaf surface C04
+  parent: null
+  description: Materials and Texturing · page 50
+- id: source-material-p051
+  title: Sapling foliage C03
+  parent: null
+  description: Materials and Texturing · page 51
+- id: source-material-p052
+  title: Intermediate foliage C02
+  parent: null
+  description: Materials and Texturing · page 52
+- id: source-material-p053
+  title: Crown foliage C01
+  parent: null
+  description: Materials and Texturing · page 53
+panels:
+- id: material-p050
+  group: source-material-p050
+  image: media/material-p050.avif
+  caption: Broadleaf surface C04
+  notes:
+    action: Materials and Texturing · page 50
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT MATERIALS | JR-TEX-050                                                 SOURCE: PDF 1, P. 55; PDF 2, P. 48
+
+
+                                         Broadleaf surface C04
+
+      C04 is the shared tropical leaf, with a green upper side, lighter underside and organic central
+      veins; use original sheet geometry rather than a rectangular card.
+
+
+               Original asset appearance                                    Proposed texture-map study
+
+
+
+                                                                        Leaf upper          Underside            Leaf tips
+                                                                         #355B28             #65763D             #7E984A
+
+
+
+
+                                                                        Base colour        Roughness              Normal
+                Source art • not final texture pixels
+                                                                        Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              JR-MAT-FOL-C04; upper/underside; stalk
+        Roughness / metallic        0.55 proposed / 0 proposed
+        UV / map size               Unique leaf UV / 512² (proposal)
+        Maps and channels           BC, R, N; vein / tip / side masks
+        Shader proposal             Principled leaf; restrained transmission proposal
+
+
+
+                                           Blender construction workflow
+
+         01 Leaf zones                 Upper #355B28, underside #65763D, tip #7E984A. Paint branching side
+                                       veins from midrib. Preserve tapered leaf shape; no fruit or marker.
+
+
+         02 UV plan                    Unwrap petiole-to-tip along V; keep midrib at U=.5. Choose side colour by
+                                       actual upper/lower face normal or separate slot; no backface disappearance.
+
+
+         03 Shading                    Keep subtle moisture sheen and fine veins within normal. Retain 0.0015
+                                       m sheet thickness; do not inflate leaf geometry with displacement.
+
+
+
+       Source requirement                                          Acceptance
+       p.55 C04 leaf 0.18×0.085 m; stalk 0.028 m,                  Compare both sides and silhouette. Verify tip
+       thickness .0015 m; exact palette.                           and veins under neutral light; no excessive
+                                                                   translucency or altered thickness.
+
+
+
+                JR-TEX-050 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                      050 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 50
+    heading: Broadleaf surface C04
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: ad62fa1acff2e47c1b0504e55ca21409fb5f6226607a654004baf724d9e79fb0
+    mediaSha256: 0ebe9a487a14621f274abbb9e70c50f94ace9df3e02fcd9cbc0b7b802908ee2e
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-050
+    printedReference: 'SOURCE: PDF 1, P. 55; PDF 2, P. 48'
+    relatedSourcePanels:
+    - asset-p055
+    - model-p048
+- id: material-p051
+  group: source-material-p051
+  image: media/material-p051.avif
+  caption: Sapling foliage C03
+  notes:
+    action: Materials and Texturing · page 51
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT MATERIALS | JR-TEX-051                                              SOURCE: PDF 1, P. 55; PDF 2, P. 49
+
+
+                                            Sapling foliage C03
+
+      C03 branch tips reuse the C04 surface at true leaf size. Keep natural muted variation with
+      coherent petiole-to-tip texturing of each leaf.
+
+
+               Original asset appearance                                  Proposed texture-map study
+
+
+
+                                                                    Leaf upper           Underside            Leaf tips
+                                                                     #355B28              #65763D             #7E984A
+
+
+
+
+                                                                    Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                     Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              C04 leaf; stem/bark row 48
+        Roughness / metallic        0.55 proposed / 0 proposed
+        UV / map size               Reuse C04 + branch tile (proposal)
+        Maps and channels           Shared BC, R, N; per-leaf tint mask
+        Shader proposal             Shared leaf shader; matte branch
+
+
+
+                                           Blender construction workflow
+
+        01 Instance                    Assign C04 upper/underside and vein maps without stretching leaves
+                                       across tip cluster. Each leaf uses its own valid UV.
+
+
+        02 Stem                        Use shared bark on the 0.012 m branch base; branch UV V follows length.
+                                       Keep petiole joins distinct and matched under the same green tones.
+
+
+        03 Variation                   Vary brightness subtly per leaf without changing the source palette. Keep
+                                       all foliage away from fruit markers and authored body/grip sweeps.
+
+
+
+       Source requirement                                        Acceptance
+       p.55 C03 0.40×0.28×0.22 m incl. sway; no                  Check diffuse and backlit views of the
+       new route contacts.                                       complete tip; no transparent gaps at
+                                                                 attachments or pattern stretching.
+
+
+
+                JR-TEX-051 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                   051 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 51
+    heading: Sapling foliage C03
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 67ed049ab14b7290e2008040b07cd4d6f6ddf111824bb4cc316efb9f82e61433
+    mediaSha256: 29aa577511b1b152cd4b0c318e72861ba27224fadd819c35b55af3788a7da393
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-051
+    printedReference: 'SOURCE: PDF 1, P. 55; PDF 2, P. 49'
+    relatedSourcePanels:
+    - asset-p055
+    - model-p049
+- id: material-p052
+  group: source-material-p052
+  image: media/material-p052.avif
+  caption: Intermediate foliage C02
+  notes:
+    action: Materials and Texturing · page 52
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT MATERIALS | JR-TEX-052                                               SOURCE: PDF 1, P. 55; PDF 2, P. 50
+
+
+                                      Intermediate foliage C02
+
+      C02 branch sprays combine foliage tips and branching stems. Reuse shared maps and retain the
+      silhouette of the intermediate natural branch spray.
+
+
+               Original asset appearance                                   Proposed texture-map study
+
+
+
+                                                                   Leaf upper      Underside      Leaf tips         Bark
+                                                                    #355B28         #65763D       #7E984A         #603A2A
+
+
+
+
+                                                                     Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                      Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              C04 leaves; shared branch bark
+        Roughness / metallic        0.55 proposed / 0 proposed
+        UV / map size               Reuse C04 / C03; stem tile (proposal)
+        Maps and channels           BC, R, N; per-cluster tone variation
+        Shader proposal             Shared leaf + bark instances
+
+
+
+                                           Blender construction workflow
+
+        01 Combine                     Reference C03 tips and C04 leaf materials; retain individual leaf UVs.
+                                       Avoid rebaking each spray as a new texture atlas.
+
+
+        02 Branch                      Follow V along main stem and forks; use row 48 bark, scaled to actual
+                                       small branch rather than giant-trunk grooves.
+
+
+        03 Variation                   Use subtle stable tint variation across leaves. Keep the same dark upper
+                                       surface and underside; no extra herb-colour highlights.
+
+
+
+       Source requirement                                          Acceptance
+       p.55 C02 0.95×0.65×0.45 m; branch base                      Inspect leaf shape/branch grain and check
+       Ø0.035 m; full sway included.                               every tip stays outside clearance; no bright
+                                                                   clumps confused with collectibles.
+
+
+
+                JR-TEX-052 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                    052 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 52
+    heading: Intermediate foliage C02
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: bafea8e2f73f2f63eabc9d504584f8bc870a30d3fce98ecb06e5fbfb962b5503
+    mediaSha256: bdf655254562adc075ce38e9cedf5c85c9b6828e2754daf72ccfc56bcfe7ef77
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-052
+    printedReference: 'SOURCE: PDF 1, P. 55; PDF 2, P. 50'
+    relatedSourcePanels:
+    - asset-p055
+    - model-p050
+- id: material-p053
+  group: source-material-p053
+  image: media/material-p053.avif
+  caption: Crown foliage C01
+  notes:
+    action: Materials and Texturing · page 53
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT MATERIALS | JR-TEX-053                                                  SOURCE: PDF 1, P. 55; PDF 2, P. 51
+
+
+                                             Crown foliage C01
+
+      C01 crown clusters create the layered forest canopy using existing C02 sprays and C03 tips.
+      Avoid baking lighting or hiding open grip spaces.
+
+
+               Original asset appearance                                    Proposed texture-map study
+
+
+
+                                                                    Leaf upper       Underside       Leaf tips         Bark
+                                                                     #355B28          #65763D        #7E984A         #603A2A
+
+
+
+
+                                                                      Base colour           Roughness              Normal
+                Source art • not final texture pixels
+                                                                         Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              C04 leaf instances; branch bark
+        Roughness / metallic        0.55 proposed / 0 proposed
+        UV / map size               Reuse C02/C03/C04 (proposal)
+        Maps and channels           BC, R, N; stable cluster variation
+        Shader proposal             Shared leaf shader + branch bark
+
+
+
+                                           Blender construction workflow
+
+        01 Reuse                       Assemble C02/C03/C04 materials without new atlas; preserve actual leaf
+                                       dimensions on every cluster. Use stable low-amplitude tint variation.
+
+
+        02 Shade                       Keep upper and underside colour zones; allow world lighting to create
+                                       canopy shadow. Do not bake dark canopy shadow into base colour.
+
+
+        03 Clearance                   Maintain all crown dimensions; above grip sweep the lower tips stay at
+                                       least 0.30 m above contact Z. Include wind in later tests.
+
+
+
+       Source requirement                                          Acceptance
+       p.55 C01 2.40×1.80×1.25 m, branch base                      Check crown against canopy guide and hero
+       Ø0.12 m; source foliage reserve.                            view. Reject excessive glare, hidden guide or
+                                                                   new contact surfaces.
+
+
+
+                JR-TEX-053 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                       053 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 53
+    heading: Crown foliage C01
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 81403da7ec355861993d14fb48a14d4943f8cd646a37b313dcfedf8e5b3d13e0
+    mediaSha256: c78f444999984697974c193df8d2d3abf19b0da8c19e6934fbbc0a043b26fbc5
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-053
+    printedReference: 'SOURCE: PDF 1, P. 55; PDF 2, P. 51'
+    relatedSourcePanels:
+    - asset-p055
+    - model-p051

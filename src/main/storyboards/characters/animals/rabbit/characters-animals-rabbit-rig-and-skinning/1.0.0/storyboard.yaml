@@ -1,0 +1,494 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-rabbit-rig-and-skinning
+  title: Rabbit — Rig And Skinning
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: rabbit
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: rig-and-skinning
+  description: Jungle Rascal design reference for Rabbit — Rig And Skinning.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Rabbit — Rig And Skinning.
+  tags:
+  - jungle-rascal
+  - rig-and-skinning
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p071
+  title: Complete rabbit skeleton
+  parent: null
+  description: Rigging and Skinning · page 71
+- id: source-rig-p072
+  title: Spine and limb rig
+  parent: null
+  description: Rigging and Skinning · page 72
+- id: source-rig-p073
+  title: Head, eyes, ears and tail rig
+  parent: null
+  description: Rigging and Skinning · page 73
+- id: source-rig-p074
+  title: Rescue carry attachment
+  parent: null
+  description: Rigging and Skinning · page 74
+- id: source-rig-p075
+  title: Skinning and deformation (Rabbit)
+  parent: null
+  description: Rigging and Skinning · page 75
+panels:
+- id: rig-p071
+  group: source-rig-p071
+  image: media/rig-p071.avif
+  caption: Complete rabbit skeleton
+  notes:
+    action: Rigging and Skinning · page 71
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      RABBIT | JR-RIG-071                                                           SOURCE: PDF 1, P. 43; PDF 2, PP. 44–45
+
+
+                                      Complete rabbit skeleton
+
+      Rig the original seated cream/brown rabbit as an independent rescue animal with a pelvis support
+      marker.
+
+
+                   Existing source design                                  Rig construction schematic
+
+
+
+
+                                                                              SIDE • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                       Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Neutral                          L .20/W .13/H .30; skull crown .21
+
+        Hierarchy                        Pelvis→spine→neck→head; fore/hind limbs, ears, tail
+
+        Carry                            Tuck L/W/H .22/.14/.28; support at hero left
+
+        Named blueprint                  24 DEF / 2 root + control/socket markers
+
+        Runtime L/W/H                    .22 / .14 / .28 m
+
+
+
+                                           Blender construction workflow
+
+        01 Align                         Preserve source rest pose and pivot. Create ROOT-motion with applied
+                                         object transforms.
+
+        02 Build                         Create Edit Bones in parent order from next-page guides; mirror X.
+                                         Controls and solver bones never deform.
+
+        03 Bind                          Fit to source joint loops and rigid parts; record rest matrices. Validate
+                                         representative poses against the role envelope.
+
+
+       Source boundary                                             Acceptance gate
+       Source geometry and rescue animal role locked.              Rescue role only; keep carry duration and
+       New guide coordinates and controls are                      continued state undecided.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-071 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                         071 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 71
+    heading: Complete rabbit skeleton
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 882c33abd7723c4f228772e45cb32a9d0317edc073f359f9e2eadca4ef94896c
+    mediaSha256: b1e667c9b8661d5ca1ddf46a64307bb043922457d84921738b71e80e41163dab
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-071
+    printedReference: 'SOURCE: PDF 1, P. 43; PDF 2, PP. 44–45'
+    relatedSourcePanels:
+    - asset-p043
+    - model-p044
+    - model-p045
+- id: rig-p072
+  group: source-rig-p072
+  image: media/rig-p072.avif
+  caption: Spine and limb rig
+  notes:
+    action: Rigging and Skinning · page 72
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      RABBIT | JR-RIG-072                                                          SOURCE: PDF 1, P. 43; PDF 2, PP. 44–45
+
+
+                                             Spine and limb rig
+
+      Preserve folded haunches and small forelimbs; seat and tuck are controlled poses of one source
+      mesh.
+
+
+                   Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                             SIDE • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Core                             Pelvis (0,−.038,.069)→(0,−.014,.105); chest W.09
+
+        Fore R                           (.035,.03,.13)→(.035,.045,.08)→(.035,.055,.026)
+
+        Hind R                           (.045,−.045,.085)→(.049,.018,.062)→(.048,−.008,.025)
+
+        Paws                             Fore .048×.027; hind .075×.035; hip W.12
+
+        Control                          Tuck FK limbs, independent support marker; mirror X
+
+
+
+                                           Blender construction workflow
+
+        01 Fit                           Retain floor between hind paws and rest-seated silhouette; fit all hinge
+                                         offsets.
+
+        02 Rig                           FK spine and limbs with posed tuck; paw support and optional IK preview
+                                         only.
+
+        03 Test                          Seated reset and supported tuck; no foot clipping or enlarged rescue
+                                         pose.
+
+
+       Source boundary                                            Acceptance gate
+       Source geometry and rescue animal role locked.             L/W/H .22/.14/.28 tuck inclusive ears and paws.
+       New guide coordinates and controls are
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-072 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        072 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 72
+    heading: Spine and limb rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: a51414e38cf54b637d6631898b9adaee504121f6c5d8b5416845a1e8d2f4c85f
+    mediaSha256: 4c8855e23efd1c239fc0b6358a99db9f11199c535303e20819c05fc73319aa99
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-072
+    printedReference: 'SOURCE: PDF 1, P. 43; PDF 2, PP. 44–45'
+    relatedSourcePanels:
+    - asset-p043
+    - model-p044
+    - model-p045
+- id: rig-p073
+  group: source-rig-p073
+  image: media/rig-p073.avif
+  caption: Head, eyes, ears and tail rig
+  notes:
+    action: Rigging and Skinning · page 73
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      RABBIT | JR-RIG-073                                                          SOURCE: PDF 1, P. 43; PDF 2, PP. 44–45
+
+
+                                   Head, eyes, ears and tail rig
+
+      Maintain rounded head, expressive eyes, thin ears and small spherical tail.
+
+
+
+                   Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                             SIDE • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Head                             L/W/H .096/.09/.09; crown Z.21; eye Ø.017
+
+        Nose                             W .014; eyebrow/lid shapes; whiskers head-bound
+
+        Ears                             2 × .05 per ear; W .035; seated top Z.30 by fit
+
+        Tail                             Ø .045; small rigid root/skin blend
+
+        Controls                         Ear bend FK; eye aim; jaw/lid shapes by mesh fit
+
+
+
+                                           Blender construction workflow
+
+        01 Fit                           Set eye centres and ear roots on actual skull. Preserve ear length and tip
+                                         height.
+
+        02 Bind                          Blend ear bases and second segments; tail follows pelvis, whiskers follow
+                                         head.
+
+        03 Test                          Ear tilt and tuck, head turn and blink; no ears entering hero face in carry.
+
+
+
+       Source boundary                                             Acceptance gate
+       Source geometry and rescue animal role locked.              Original proportions and palette intact; exact tip
+       New guide coordinates and controls are                      fit, no new growth.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-073 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        073 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 73
+    heading: Head, eyes, ears and tail rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: d43f870556359ae533c339f54120ca6d8c99619ecb9478d6e3462cb3f0b156e4
+    mediaSha256: d281a2b9626c3da8398bcfc7220325b3de57776e4250d2db4539238adefbb482
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-073
+    printedReference: 'SOURCE: PDF 1, P. 43; PDF 2, PP. 44–45'
+    relatedSourcePanels:
+    - asset-p043
+    - model-p044
+    - model-p045
+- id: rig-p074
+  group: source-rig-p074
+  image: media/rig-p074.avif
+  caption: Rescue carry attachment
+  notes:
+    action: Rigging and Skinning · page 74
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      RABBIT | JR-RIG-074                                                          SOURCE: PDF 1, P. 43; PDF 2, PP. 44–45
+
+
+                                      Rescue carry attachment
+
+      Attach rescued rabbit at the original hero pelvis socket using a solved support transform; keep the
+      two rigs independent.
+
+
+                   Existing source design                                 Rig construction schematic
+
+                                                                                 Hero pelvis socket −X
+
+                                                                               Rabbit support transform
+
+                                                                                Tuck + forearm support
+
+                                                                                Independent actor root
+
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Hero socket                      Carry pelvis at (−.20,.24,1.14), yaw +30°
+
+        Rabbit marker                    SOCKET-carry_support parent DEF-pelvis
+
+        Tuck sweep                       .22/.14/.28 m; resolve against both forearms
+
+        Constraint                       Child Of / socket matrix, inverse set on pickup
+
+        Role                             Rescue independent; carry duration remains undecided
+
+
+
+                                           Blender construction workflow
+
+        01 Align                         Pose rabbit tuck; align evaluated support to hero socket without scaling.
+
+
+        02 Solve                         Use absolute support transform; compensate both parents; avoid
+                                         parenting a cycle.
+
+        03 Test                          Contact/no penetration in support pose, preserve world transform on
+                                         release; no persistent carry rule invented.
+
+
+       Source boundary                                            Acceptance gate
+       Source geometry and rescue animal role locked.             Exact source attachment and tuck envelope; no
+       New guide coordinates and controls are                     gameplay-state extension.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-074 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        074 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 74
+    heading: Rescue carry attachment
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 1c7265b035f3c323e2a2764cca418cf8efdacfe1f662b09dcde31a562fdeaab9
+    mediaSha256: 5383fac4ba94651aec828cd3a51687ad77024017218fd415f688a1abb4a681d5
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-074
+    printedReference: 'SOURCE: PDF 1, P. 43; PDF 2, PP. 44–45'
+    relatedSourcePanels:
+    - asset-p043
+    - model-p044
+    - model-p045
+- id: rig-p075
+  group: source-rig-p075
+  image: media/rig-p075.avif
+  caption: Skinning and deformation (Rabbit)
+  notes:
+    action: Rigging and Skinning · page 75
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      RABBIT | JR-RIG-075                                                            SOURCE: PDF 1, P. 43; PDF 2, PP. 44–45
+
+
+                           Skinning and deformation (Rabbit)
+
+      Skin original seated rabbit with soft haunches and small ears. Preserve independent animal and
+      carry fit.
+
+
+                   Existing source design                                    Rig construction schematic
+                                                                                  A / B normalized blend
+
+
+
+
+                                                                 1.0 / 0.0                  0.5 / 0.5                    0.0 / 1.0
+
+                                                                             Illustrative weight ramp; fit actual mesh
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Core                             Pelvis/spine/neck blend, preserve rounded chest
+
+        Limbs                            Normalized haunch and forearm weights, isolate paws
+
+        Face                             Rigid globe, lid shape, head-weighted whiskers
+
+        Ears                             Two-segment gradual weights; tail root blend
+
+        Carry                            .22/.14/.28; support at (−.20,.24,1.14)
+
+
+
+                                           Blender construction workflow
+
+        01 Bind                          Paint body, seated legs and ears; maintain texture regions and fur
+                                         outline.
+
+        02 Correct                       Check tucked haunch and ear fold; avoid flattening juvenile silhouette.
+
+
+        03 Validate                      Seated and tuck with actual hero pose; no missing paws, detached fur or
+                                         intersection.
+
+
+       Source boundary                                            Acceptance gate
+       Source geometry and rescue animal role locked.             No claim of fitted rescue mesh; carry lifecycle
+       New guide coordinates and controls are                     remains unresolved.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-075 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                           075 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 75
+    heading: Skinning and deformation (Rabbit)
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 6d6cc944088b56c5d7b7e6c045d40bff129476304d83773f4d4f706cf792458a
+    mediaSha256: c8814f0f335ab326ba840fdf28d745a48859e05e78b4a0884ff75f9872160dd5
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-075
+    printedReference: 'SOURCE: PDF 1, P. 43; PDF 2, PP. 44–45'
+    relatedSourcePanels:
+    - asset-p043
+    - model-p044
+    - model-p045

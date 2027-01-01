@@ -1,0 +1,126 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-canopy-descent-materials
+  title: Descent — Automatic canopy descent
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track.canopy
+    id: descent
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials
+  description: Jungle Rascal design reference for Descent — Automatic canopy descent.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Descent — Automatic canopy descent.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p118
+  title: Automatic canopy descent
+  parent: null
+  description: Materials and Texturing · page 118
+panels:
+- id: material-p118
+  group: source-material-p118
+  image: media/material-p118.avif
+  caption: Automatic canopy descent
+  notes:
+    action: Materials and Texturing · page 118
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                      JUNGLE RASCAL
+      TRACK MATERIAL ASSEMBLY | JR-TEX-118                                           SOURCE: PDF 1, P. 25; PDF 2, P. 110
+
+
+                                    Automatic canopy descent
+
+      DSC-01 smoothly returns the hero from connected canopy to matching ground trail. Use the same
+      exposed grip surface along descending curves with no material cue for a fall.
+
+
+             Source appearance reference                                     Construction schematic
+
+
+                                                                       6.00 m
+
+
+
+
+                                                                                                        2.25 m
+
+
+                                                                             Soil below; V01 exposed grips
+              Inherited illustration / model schematic
+                                                                                Diagram • proposed workflow
+
+
+
+                                                   Technical settings
+        Ground                     Shared soil/moss/substrate; row 97
+
+        Grip material              V01 stem/bark row 67; exposed contact mask
+
+        Support and leaves         M01 row 60; V02/03 rows 68–69, foliage 50–53
+
+        Guide fit                  C_IN Z6.00; release H2.25 at Y24
+
+        Interface                  G+C→G; ground return Y24–27
+
+
+
+                                          Blender construction workflow
+
+        01 Material assignment Use bare woody V01 on actual contact curves, V02 on wraps, V03 decorative
+                                       shoots only. Match M01 bark and source natural foliage, not rope colour code.
+
+
+        02 Grip continuity             Map V01 along measured descending arc and join incoming C seam
+                                       without phase shift. Keep contact clear at reach/release.
+
+
+        03 Clearance                   Retain M01 pivot layout p.25 and guide distance ≥1.47 m sampled. Low
+                                       holds beside pursuit envelope, no physical bark or moss protrusion.
+
+
+
+       Source requirement                                         Acceptance
+       p.25 release with foot support, no airborne                Check incoming canopy join, release/return
+       drop or teleport; ground material continuous.              material visibility and uninterrupted
+                                                                  ground-pursuit path.
+
+
+
+               JR-TEX-118 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                                 118 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 118
+    heading: Automatic canopy descent
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 77817098fde14b52da0e16f3a2e391f4a78d99e10daced156e572dad75fcf4bc
+    mediaSha256: 5d0b05228e9a865d6f396531941f21579c857cd239418e4d4038a111e172b5f2
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-118
+    printedReference: 'SOURCE: PDF 1, P. 25; PDF 2, P. 110'
+    relatedSourcePanels:
+    - asset-p025
+    - model-p110

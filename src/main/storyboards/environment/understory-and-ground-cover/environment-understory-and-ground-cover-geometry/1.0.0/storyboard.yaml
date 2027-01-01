@@ -1,0 +1,573 @@
+---
+schemaVersion: 3
+metadata:
+  id: environment-understory-and-ground-cover-geometry
+  title: Understory And Ground Cover — Geometry · Part 1
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.environment
+    id: understory-and-ground-cover
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: geometry
+  description: Jungle Rascal design reference for Understory And Ground Cover — Geometry · Part 1.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Understory And Ground Cover — Geometry · Part 1.
+  tags:
+  - jungle-rascal
+  - geometry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p051
+  title: Bushes and shrubs
+  parent: null
+  description: Asset Design and Specification · page 51
+- id: source-asset-p052
+  title: Ferns and ground vegetation
+  parent: null
+  description: Asset Design and Specification · page 52
+- id: source-asset-p053
+  title: Grass, moss and leaf litter
+  parent: null
+  description: Asset Design and Specification · page 53
+- id: source-model-p069
+  title: Low jungle bush
+  parent: null
+  description: 3D-Modeling · page 69
+- id: source-model-p070
+  title: Upright jungle shrub
+  parent: null
+  description: 3D-Modeling · page 70
+- id: source-model-p071
+  title: Broadleaf heart-shaped bush
+  parent: null
+  description: 3D-Modeling · page 71
+panels:
+- id: asset-p051
+  group: source-asset-p051
+  image: media/asset-p051.avif
+  caption: Bushes and shrubs
+  notes:
+    action: Asset Design and Specification · page 51
+    caption: |2
+                                      3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                     JUNGLE RASCAL
+      ENVIRONMENT | JR-ENV-SHR                                                     PROPOSED SHRUB STANDARD
+
+
+                                         Bushes and shrubs
+
+      Use the dense, layered broadleaf forest undergrowth seen in Game Concept pp. 4–5. Four
+      ordinary shrub varieties fill tested vegetation pockets without mimicking fruit or ability pickups.
+
+
+                Low bush, upright shrub, broadleaf bush and muted accent shrub
+
+
+
+
+             S01 • LOW                S02 • UPRIGHT          S03 • BROADLEAF               S04 • ACCENT
+
+
+
+                   Proposed metric envelope • metres; include full foliage sway
+
+                    Feature                    Target                Feature                    Target
+
+              S01 height / max Ø              0.45 / 0.60         S01 leaf L × W              0.09 × 0.05
+
+              S02 height / max Ø              0.90 / 1.10         S02 leaf L × W              0.14 × 0.065
+
+              S03 height / max Ø              0.60 / 0.95         S03 leaf L × W              0.22 × 0.15
+
+              S04 height / max Ø              0.55 / 0.70         S04 leaf L × W              0.18 × 0.045
+
+             S01 / S02 root radius            0.12 / 0.20      S03 / S04 root radius           0.16 / 0.14
+
+              Edge reserve target                0.10         Minimum pocket for S01              0.80
+
+            Minimum pocket for S02               1.30                 Origin               Stem base on grade
+
+
+
+
+       Shape and material targets                           Placement and clearance
+       Multiple tapering stems with asymmetrical leaf       Keep every leaf and stem outside p. 5 usable
+       groups. S01 small elliptical leaves; S02 longer      corridors, connector openings, chase and
+       pointed leaves; S03 broad heart-shaped               interaction volumes. Test full pocket incl. sway
+       leaves; S04 muted bronze-red foliage only. No        and root geometry. Place tall shrubs farther
+       fruits, flowers, emissive colour or pickup           from obstacle approaches; low shrubs near
+       marker.                                              tested edges. No new hazard collider.
+
+       Leaf #355B28 / #456548; bronze #774B39.              Route topology—not shrub gaps—defines travel.
+
+
+
+        JR-ENV-SHR-S01/S02/S03/S04 • Decorative vegetation only; no collectible behaviour
+
+
+       Aurora Dreamiverse • Blender production reference                                                 51 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 51
+    heading: Bushes and shrubs
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: d90823951e06241807e15f74c5ea74d5fd64539795f03b26bd7f2501935e0d35
+    mediaSha256: ef4b04fa71f23ce8ff3ae7e8ff9f8552f902d04479da00eaf04aba8ca4322a40
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ENV-SHR
+    printedReference: PROPOSED SHRUB STANDARD
+- id: asset-p052
+  group: source-asset-p052
+  image: media/asset-p052.avif
+  caption: Ferns and ground vegetation
+  notes:
+    action: Asset Design and Specification · page 52
+    caption: |2
+                                       3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT | JR-ENV-GRV                                                        PROPOSED PLANT STANDARD
+
+
+                                Ferns and ground vegetation
+
+      Build the natural low plants around the tree roots and trail edges in Game Concept pp. 4–5. These
+      four decorative shapes are distinct from the ability herbs and fruit-bearing plants.
+
+
+              Feather fern, sword fern, small broadleaf and creeping groundcover
+
+
+
+
+           G01 • FEATHER               G02 • SWORD             G03 • BROADLEAF                 G04 • CREEPER
+
+
+
+                   Proposed metric envelope • metres; include full foliage sway
+
+                    Feature                    Target                   Feature                      Target
+
+                G01 H / max Ø                 0.28 / 0.48           G01 frond L × W                0.32 × 0.09
+
+                G02 H / max Ø                 0.50 / 0.90           G02 frond L × W                0.55 × 0.15
+
+                G03 H / max Ø                 0.22 / 0.40            G03 leaf L × W                0.16 × 0.085
+
+                G04 L × W × H              0.60 × .45 × .10          G04 leaf L × W               0.035 × 0.020
+
+             G01 / G02 frond count            7–9 / 9–12             G03 leaf count                    5–7
+
+             G01 / G02 root radius            0.06 / 0.10           G03 root radius                   0.05
+
+           Trail-edge reserve target             0.10                    Origin                  Crown on grade
+
+
+
+
+       Shape and material targets                             Placement and clearance
+       Fern fronds use a curved rachis with paired            Place in tested pockets among tree roots or
+       tapering leaflets. Vary frond angles around a          around shrubs. Include full frond sweep,
+       low crown. G03 has simple glossy leaves; G04           including wind, in footprint and edge reserve.
+       creeping stems follow the ground. Keep foliage         G04 conforms to local grade and stays outside
+       natural green without distinct herb markers.           the usable trail. No new collision hazard or
+                                                              collectible anchor.
+
+       Fern #5C7835; leaves #355B28; tips #7E984A.            No foliage inside the ground or grip envelope.
+
+
+
+              JR-ENV-GRV-G01/G02/G03/G04 • Decorative fern and ground plant meshes
+
+
+       Aurora Dreamiverse • Blender production reference                                                     52 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 52
+    heading: Ferns and ground vegetation
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 1cdd28c1e5477a65f3da14831c16dc6f94f655d987ad2264d4b233bc484de4bb
+    mediaSha256: 52506919c30b1a447b6b9b8bf0b74a27a91570149e0ede1e4be3bc82482146e1
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ENV-GRV
+    printedReference: PROPOSED PLANT STANDARD
+- id: asset-p053
+  group: source-asset-p053
+  image: media/asset-p053.avif
+  caption: Grass, moss and leaf litter
+  notes:
+    action: Asset Design and Specification · page 53
+    caption: |2
+                                      3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                     JUNGLE RASCAL
+      ENVIRONMENT | JR-ENV-LIT                                                         PROPOSED GROUND DRESSING
+
+
+                                    Grass, moss and leaf litter
+
+      Recreate the natural low moss and dry leaf accents of Game Concept pp. 4–5. Use geometric
+      dressing outside travel envelopes and flush material detail inside playable trail surfaces.
+
+
+               Grass clump, moss cushion, dry leaf scatter and flush surface detail
+
+
+
+
+            D01 • GRASS                 D02 • MOSS              D03 • LEAF LITTER          D04 • FLUSH SURFACE
+
+
+
+                          Proposed metric envelope • metres; H above grade
+
+                    Feature                    Target                    Feature                    Target
+
+                D01 max H / Ø                 0.25 / 0.30            D01 root radius                 0.08
+
+               D01 blade L × W               0.28 × 0.012           D01 blade count                  12–18
+
+                D02 L × W × H              0.60 × .45 × .035      D02 tip thickness max              0.005
+
+                D03 L × W × H              0.70 × .55 × .025      D03 leaf length range            0.08–0.15
+
+             D03 leaf width range            0.035–0.070             D03 leaf count                  18–28
+
+               D04 L × W sample              1.00 × 1.00          D04 raised physical H              0.00
+
+              Edge reserve target                0.10                   All pivots            Base centre on grade
+
+
+
+
+       Shape and material targets                              Placement and clearance
+       D01 tapered grass blades; D02 fine, irregular           D01–D03 stay outside all usable ground,
+       soft moss; D03 curled ochre and russet dry leaf         connector and pursuit envelopes; include wind
+       shapes. D04 blends embedded leaf and moss               deformation. Fit moss to roots or bark without
+       colours with packed earth using                         exceeding their authored bounds. D04 merges
+       normal/material detail, not a raised physical           with the path surface and adds zero positive
+       mesh.                                                   physical relief or collider.
+
+       Grass #65763D; moss #456548; litter #A56E39.            Preserve p. 6 terrain and seam geometry.
+
+
+
+           JR-ENV-LIT-D01/D02/D03/D04 • Decorative dressing; flush path treatment only
+
+
+       Aurora Dreamiverse • Blender production reference                                                     53 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 53
+    heading: Grass, moss and leaf litter
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 388642f554e743b7eea8afeb772645a6783cf3ee5170d08957b8858cd24d7d91
+    mediaSha256: 3d3bf144014c959dbc193efda0d9d7ff869bf76c9d300ca1f6c350806f05fd5a
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ENV-LIT
+    printedReference: PROPOSED GROUND DRESSING
+- id: model-p069
+  group: source-model-p069
+  image: media/model-p069.avif
+  caption: Low jungle bush
+  notes:
+    action: 3D-Modeling · page 69
+    caption: |2
+                                         3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                          JUNGLE RASCAL
+      ENVIRONMENT MODELING | JR-MDL-069                                                                   SOURCE: PDF 1, P. 51
+
+
+                                                   Low jungle bush
+
+      Model the low dense bush with small elliptical green leaves. Its full foliage sway envelope fits only
+      a tested pocket, not the playable trail.
+
+
+                         Original shrub • full sway and root placement schematic
+                                                                            Metric construction targets
+
+                                                                             Feature                           Source target
+
+                                                                             H / max Ø                           0.45 / 0.60 m
+
+                                                                             Leaf L × W                       0.090 × 0.050 m
+
+                                                                             Root radius                               0.12 m
+
+                                                                             Edge reserve                              0.10 m
+        H 0.45 m                                        Envelope Ø 0.6
+                                                                             Pocket W min                              0.80 m
+
+                                                                             Origin                        Stem base on grade
+        Root r 0.12                                 Full sway included
+                Bounded foliage with stem-base origin
+             Diagram is illustrative; dimensions include full sway.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+         01 Stem cage                   Build low multiple tapering stems radiating from a 0.12 m root radius; no tall
+                                        dominant trunk. Keep stem base at grade.
+
+         02 Leaf topology               Create elliptical leaf L0.09/W0.05 m with tapered tip, curved midrib and sparse
+                                        cross loops. Link staggered leaf groups around stems.
+
+         03 Assemble / fit              Shape rounded irregular bush H0.45/Ø0.60 m including wind; avoid uniform ball
+                                        silhouette and keep individual leaves visible.
+
+         04 Pocket check                Place only in pockets at least 0.80 m wide, allowing 0.10 m edge reserve per
+                                        side. Test against actual trail and chase envelopes.
+
+
+
+
+       Modeling contract                                                 Verification performed
+       Decorative vegetation only. Leaf #355B28 /                        Blender shrub gauge H0.45/Ø0.60, root
+       #456548; bronze #774B39 for S04 only. Keep                        radius0.12; leaf cage L0.090/W0.050 and
+       all foliage, roots and sway outside usable trails,                pocket width 0.80 m checked.
+       pursuit, connector and grip volumes. No new
+       hazard collider.
+
+       No fruits, flowers or pickup markers.                             Leaf and extent fixtures; full assembled sway pending.
+
+
+
+                         JR-MDL-069 • JR-ENV-SHR-S01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                       069 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 69
+    heading: Low jungle bush
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 515385e5dbfa9e4d7a998fe9ad27822d0f8d15315c0bf0dbec761e5080ad3429
+    mediaSha256: a24ceeb2eb05e610941d31b77bf1c853190b6bb501c6cb2c5ea8e5202184d49e
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-069
+    printedReference: 'SOURCE: PDF 1, P. 51'
+    relatedSourcePanels:
+    - asset-p051
+- id: model-p070
+  group: source-model-p070
+  image: media/model-p070.avif
+  caption: Upright jungle shrub
+  notes:
+    action: 3D-Modeling · page 70
+    caption: |2
+                                         3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                          JUNGLE RASCAL
+      ENVIRONMENT MODELING | JR-MDL-070                                                                   SOURCE: PDF 1, P. 51
+
+
+                                             Upright jungle shrub
+
+      Model the tall upright shrub with longer pointed leaves and multiple woody stems. Reserve its
+      foliage sway and open obstacle approaches.
+
+
+                         Original shrub • full sway and root placement schematic
+                                                                            Metric construction targets
+
+                                                                             Feature                           Source target
+
+                                                                             H / max Ø                           0.90 / 1.10 m
+
+                                                                             Leaf L × W                       0.140 × 0.065 m
+
+                                                                             Root radius                               0.20 m
+
+                                                                             Edge reserve                              0.10 m
+        H 0.9 m                                         Envelope Ø 1.1
+                                                                             Pocket W min                              1.30 m
+
+                                                                             Origin                        Stem base on grade
+        Root r 0.2                                  Full sway included
+                  Bounded foliage with stem-base origin
+             Diagram is illustrative; dimensions include full sway.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+         01 Stem cage                   Create taller stem system from radius0.20 m root base; sweep slender upward
+                                        stems with slight outward taper. Keep origin at grade.
+
+         02 Leaf topology               Create longer pointed leaf L0.14/W0.065 m; build tapered blade quads and
+                                        gentle camber. Link alternate groups; leaves incline toward light.
+
+         03 Assemble / fit              Maintain H0.90/Ø1.10 m maximum including wind. Keep top uneven and avoid
+                                        broad, uniformly opaque leaf canopy.
+
+         04 Pocket check                Pocket ≥1.30 m includes 0.10 m edge reserve each side. Place taller shrub
+                                        farther from obstacle approaches; preserve visibility and connectors.
+
+
+
+
+       Modeling contract                                                 Verification performed
+       Decorative vegetation only. Leaf #355B28 /                        Blender shrub gauge H0.90/Ø1.10, root
+       #456548; bronze #774B39 for S04 only. Keep                        radius0.20; leaf cage L0.140/W0.065 and
+       all foliage, roots and sway outside usable trails,                pocket width 1.30 m checked.
+       pursuit, connector and grip volumes. No new
+       hazard collider.
+
+       No fruits, flowers or pickup markers.                             Leaf and extent fixtures; full assembled sway pending.
+
+
+
+                         JR-MDL-070 • JR-ENV-SHR-S02 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                       070 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 70
+    heading: Upright jungle shrub
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 419a7799009d642a81e5e08059a967fc0cab275571d15e3e8f0822eb8c9fb7a9
+    mediaSha256: cee42665e31f226ee49c5fd7c9f6bb28713de31e7eeca51f330d410f9f925958
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-070
+    printedReference: 'SOURCE: PDF 1, P. 51'
+    relatedSourcePanels:
+    - asset-p051
+- id: model-p071
+  group: source-model-p071
+  image: media/model-p071.avif
+  caption: Broadleaf heart-shaped bush
+  notes:
+    action: 3D-Modeling · page 71
+    caption: |2
+                                         3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                          JUNGLE RASCAL
+      ENVIRONMENT MODELING | JR-MDL-071                                                                   SOURCE: PDF 1, P. 51
+
+
+                                    Broadleaf heart-shaped bush
+
+      Build broad heart-shaped leaves with distinctive central veins and a low dense stem cluster. The
+      complete decorative bush remains inside its measured footprint.
+
+
+                         Original shrub • full sway and root placement schematic
+                                                                            Metric construction targets
+
+                                                                             Feature                           Source target
+
+                                                                             H / max Ø                           0.60 / 0.95 m
+
+                                                                             Leaf L × W                       0.220 × 0.150 m
+
+                                                                             Root radius                               0.16 m
+
+                                                                             Edge reserve                              0.10 m
+        H 0.6 m                                       Envelope Ø 0.95
+                                                                             Pocket W min (calc.)                      1.15 m
+
+                                                                             Origin                        Stem base on grade
+        Root r 0.16                                 Full sway included
+                  Bounded foliage with stem-base origin
+             Diagram is illustrative; dimensions include full sway.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+         01 Stem cage                   Create multiple organic stems rising from radius0.16 m root base; widen toward
+                                        leaf anchors. Keep origins at grade and branches tapering.
+
+         02 Leaf topology               Model each heart leaf L0.22/W0.15 m with basal notch, broad shoulders, pointed
+                                        tip and raised midrib; retain curved blade quads.
+
+         03 Assemble / fit              Link broad leaves with varied tilt and overlap; limit overall H0.60/Ø0.95 m
+                                        including sway. Preserve silhouette and no fruit or flower geometry.
+
+         04 Pocket check                Derived minimum pocket width 1.15 m (0.95+2×0.10); check actual foliage and
+                                        root sweep against all route/interaction volumes.
+
+
+
+
+       Modeling contract                                                 Verification performed
+       Decorative vegetation only. Leaf #355B28 /                        Blender shrub gauge H0.60/Ø0.95, root
+       #456548; bronze #774B39 for S04 only. Keep                        radius0.16; leaf cage L0.220/W0.150 and
+       all foliage, roots and sway outside usable trails,                pocket width 1.15 m checked.
+       pursuit, connector and grip volumes. No new
+       hazard collider.
+
+       No fruits, flowers or pickup markers.                             Leaf and extent fixtures; full assembled sway pending.
+
+
+
+                         JR-MDL-071 • JR-ENV-SHR-S03 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                       071 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 71
+    heading: Broadleaf heart-shaped bush
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 5d9e1ac12de1d5463005db2aaae2a7d2c53ef24c638d38722c7c32a549813b92
+    mediaSha256: b57c7d1d1345630aaf7eee291425092e0d03e3eaf550876e4826783e7a241ac0
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-071
+    printedReference: 'SOURCE: PDF 1, P. 51'
+    relatedSourcePanels:
+    - asset-p051

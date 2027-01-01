@@ -1,0 +1,605 @@
+---
+schemaVersion: 3
+metadata:
+  id: environment-terrain-and-path-surfaces-materials
+  title: Terrain And Path Surfaces — Materials · Part 1
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.environment
+    id: terrain-and-path-surfaces
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials
+  description: Jungle Rascal design reference for Terrain And Path Surfaces — Materials · Part 1.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Terrain And Path Surfaces — Materials · Part 1.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p010
+  title: Packed-earth trail
+  parent: null
+  description: Materials and Texturing · page 10
+- id: source-material-p011
+  title: Forest moss surface
+  parent: null
+  description: Materials and Texturing · page 11
+- id: source-material-p012
+  title: Exposed earth substrate
+  parent: null
+  description: Materials and Texturing · page 12
+- id: source-material-p013
+  title: Embedded root surface
+  parent: null
+  description: Materials and Texturing · page 13
+- id: source-material-p014
+  title: Embedded leaf litter
+  parent: null
+  description: Materials and Texturing · page 14
+- id: source-material-p015
+  title: Terrain material blending
+  parent: null
+  description: Materials and Texturing · page 15
+panels:
+- id: material-p010
+  group: source-material-p010
+  image: media/material-p010.avif
+  caption: Packed-earth trail
+  notes:
+    action: Materials and Texturing · page 10
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      TERRAIN MATERIALS | JR-TEX-010                                             SOURCE: PDF 1, PP. 6, 54; PDF 2, PP. 6–7
+
+
+                                              Packed-earth trail
+
+      JR-MAT-SOIL-01 is the compacted brown walking surface for all three trails. Preserve the authored
+      2.40 m usable width and the continuous grade.
+
+
+               Original asset appearance                                    Proposed texture-map study
+
+
+
+                                                                                        Packed earth
+                                                                                          #8B6645
+
+
+
+
+                                                                     Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                      Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              JR-MAT-SOIL-01
+        Roughness / metallic        0.82 proposed / 0
+        UV / map size               2 m tile / 2048² authoring (proposal)
+        Maps and channels           BC sRGB; R, N, AO linear
+        Shader proposal             Principled; normal strength 0.30; no displacement
+
+
+
+                                           Blender construction workflow
+
+        01 Albedo                      Build subtle mottled brown variation around #8B6645; blend embedded
+                                       leaf colour separately (row 14). No baked directional shadows.
+
+
+        02 Microdetail                 Layer fine granular soil and compacted patches into normal and roughness.
+                                       Use proposed 2 m seamless tile; stone/root relief cannot extend trail geometry.
+
+
+        03 Assignment                  Assign the shared soil layer using the exact three path masks of each
+                                       ground module; use metric coordinates continuous along every seam.
+
+
+
+       Source requirement                                         Acceptance
+       PDF 1 p.54: #8B6645 packed earth. Keep                     Compare 2×2 repeats and neighbouring
+       30×18 m module and unchanged grade; no                     modules. Reject visible edges, wet glossy
+       additional obstacle mesh.                                  patches, raised roots or altered paths.
+
+
+
+                JR-TEX-010 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                    010 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 10
+    heading: Packed-earth trail
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 26a2172702e299c8c41f7c0b33f6ea7ddec061db3d717ebf970f7675fdcd9e2c
+    mediaSha256: f0106138a571a19d57a2a45eff7d563251675d2f0e22c92f66f0aa24dfc8966f
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-010
+    printedReference: 'SOURCE: PDF 1, PP. 6, 54; PDF 2, PP. 6–7'
+    relatedSourcePanels:
+    - asset-p006
+    - asset-p054
+    - model-p006
+    - model-p007
+- id: material-p011
+  group: source-material-p011
+  image: media/material-p011.avif
+  caption: Forest moss surface
+  notes:
+    action: Materials and Texturing · page 11
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      TERRAIN MATERIALS | JR-TEX-011                                       SOURCE: PDF 1, PP. 45, 47, 53–54; PDF 2, P. 78
+
+
+                                           Forest moss surface
+
+      JR-MAT-MOSS-01 is the shared moss and plant-zone surface. Use natural green variations outside
+      routes; trail moss is a flush blend.
+
+
+               Original asset appearance                                   Proposed texture-map study
+
+
+
+                                                                                              Moss
+                                                                                            #456548
+
+
+
+
+                                                                     Base colour          Roughness              Normal
+                Source art • not final texture pixels
+                                                                       Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              JR-MAT-MOSS-01
+        Roughness / metallic        0.88 proposed / 0
+        UV / map size               0.5 m detail tile / 1024² (proposal)
+        Maps and channels           BC, R, N; optional AO; placement mask
+        Shader proposal             Principled matte; normal strength 0.25
+
+
+
+                                           Blender construction workflow
+
+        01 Colour                      Start from inherited #456548. Create fine clumped colour and roughness
+                                       variation, without bright herb-like veins or emission.
+
+
+        02 Texture layer               Use compact fine tuft detail from periodic noise and baked normal; preserve
+                                       terrain height. For D02 actual raised cushion use the same material on the
+                                       modeled mesh.
+
+        03 Mask placement              Blend into tree bases and soil using stored moss masks. Keep trail D04
+                                       and R04 flush; seam masks use the same endpoint values.
+
+
+
+       Source requirement                                          Acceptance
+       D02 raised moss only outside usable routes.                 Inspect bark-to-moss and soil-to-moss borders;
+       Shared material does not add geometry. Moss                 distinguish natural moss from Leapleaf and
+       colour from pp.45,47,53,54.                                 decorative foliage.
+
+
+
+                JR-TEX-011 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                     011 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 11
+    heading: Forest moss surface
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 8f96384241558a4f271f398ab79d1a8ccd00606f3af7b0328020bf918f557e8d
+    mediaSha256: 00594d2a1c371a0b6addacef85894269677edf0eb9501f659b837507bc6cc445
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-011
+    printedReference: 'SOURCE: PDF 1, PP. 45, 47, 53–54; PDF 2, P. 78'
+    relatedSourcePanels:
+    - asset-p045
+    - asset-p047
+    - asset-p053
+    - asset-p054
+    - model-p078
+- id: material-p012
+  group: source-material-p012
+  image: media/material-p012.avif
+  caption: Exposed earth substrate
+  notes:
+    action: Materials and Texturing · page 12
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      TERRAIN MATERIALS | JR-TEX-012                                               SOURCE: PDF 1, PP. 6, 54; PDF 2, P. 6
+
+
+                                       Exposed earth substrate
+
+      JR-MAT-EARTH-01 defines darker exposed substrate on the continuous terrain shell. It
+      complements packed soil and moss without establishing another path type.
+
+
+               Original asset appearance                                   Proposed texture-map study
+
+
+
+                                                                                      Exposed earth
+                                                                                         #6D5235
+
+
+
+
+                                                                    Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                     Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              JR-MAT-EARTH-01
+        Roughness / metallic        0.86 proposed / 0
+        UV / map size               2 m seamless tile / 2048² (proposal)
+        Maps and channels           BC, R, N; optional AO
+        Shader proposal             Principled; normal strength 0.40; no displacement
+
+
+
+                                           Blender construction workflow
+
+        01 Surface palette             Match #6D5235. Build irregular dark earth variation with fine mineral
+                                       and compact clod detail; avoid a uniform flat brown.
+
+
+        02 Normal detail               Use non-colour grain/aggregate normal and roughness. Keep height-map
+                                       data as authoring-only, not a displacement or collision input.
+
+
+        03 Shell assignment            Assign substrate masks at exposed scenic zones and terrain sides as
+                                       appropriate; preserve packed trail areas, grade and seam tangent.
+
+
+
+       Source requirement                                        Acceptance
+       PDF 1 p.54 specifies #6D5235 and distinct                 Check colour separation from #8B6645 and
+       terrain masks. No new hazard or path role.                #456548 under both neutral and shaded
+                                                                 lighting; verify no geometry movement.
+
+
+
+                JR-TEX-012 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                   012 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 12
+    heading: Exposed earth substrate
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: cb0d2a2db3f3209a68539183ba3324d68fc7fb48fb3f3f1367132a81edb49c38
+    mediaSha256: 2519d40892118c644f3572180935ed81dd43b35cea5f9753d64e6c2204085db8
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-012
+    printedReference: 'SOURCE: PDF 1, PP. 6, 54; PDF 2, P. 6'
+    relatedSourcePanels:
+    - asset-p006
+    - asset-p054
+    - model-p006
+- id: material-p013
+  group: source-material-p013
+  image: media/material-p013.avif
+  caption: Embedded root surface
+  notes:
+    action: Materials and Texturing · page 13
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      TERRAIN MATERIALS | JR-TEX-013                                                   SOURCE: PDF 1, P. 47; PDF 2, P. 55
+
+
+                                        Embedded root surface
+
+      R04 is a 1.20 × 0.70 m flush surface detail on existing terrain, not a raised root mesh or new
+      collider. Preserve the original root and earth palette.
+
+
+               Original asset appearance                                  Proposed texture-map study
+
+
+
+                                                                          Bark               Moss                Earth
+                                                                       #603A2A             #456548             #8B6645
+
+
+
+
+                                                                      Base colour        Roughness              Normal
+                Source art • not final texture pixels
+                                                                      Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              R04 blend on existing soil material
+        Roughness / metallic        0.80 proposed / 0
+        UV / map size               1.20×0.70 m UV patch / 1024² study
+        Maps and channels           BC, R, N, linear root/moss mask
+        Shader proposal             Principled layer mix; normal only, no displacement
+
+
+
+                                           Blender construction workflow
+
+        01 Root mask                   Paint an organic branching root trace inside exact 1.20×0.70 m surface
+                                       patch; taper mask at ends and connect to nearby scenic roots visually.
+
+
+        02 Grain detail                Orient bark grain along trace, overlay fine moss where appropriate. Blend
+                                       colour/roughness and tangent normals into soil; no new coplanar mesh.
+
+
+        03 Height guard                Retain the original shell evaluated coordinates. Record patch transform
+                                       and masks; verify zero raised physical H and no extra collision.
+
+
+
+       Source requirement                                        Acceptance
+       PDF 1 p.47 R04 raised H=0.00 m. Root colours              Inspect seam at patch perimeter and grazing
+       follow bark, moss and earth; existing grade               light. Compare before/after terrain vertices; no
+       unchanged.                                                trip obstacle or duplicate face.
+
+
+
+                JR-TEX-013 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                    013 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 13
+    heading: Embedded root surface
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 449de4a84344a7b7c6e4caaa05fa5168fab8e4fc96b06a6706dc97a09f9c6379
+    mediaSha256: 53790ed37b9791c2f7253fe3e1d09d5fdc1ac159479bdf30a842f49abd0444f9
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-013
+    printedReference: 'SOURCE: PDF 1, P. 47; PDF 2, P. 55'
+    relatedSourcePanels:
+    - asset-p047
+    - model-p055
+- id: material-p014
+  group: source-material-p014
+  image: media/material-p014.avif
+  caption: Embedded leaf litter
+  notes:
+    action: Materials and Texturing · page 14
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      TERRAIN MATERIALS | JR-TEX-014                                                     SOURCE: PDF 1, P. 53; PDF 2, P. 80
+
+
+                                           Embedded leaf litter
+
+      D04 is a flush 1.00 × 1.00 m surface sample for leaf and moss detail in usable trails. Keep litter
+      visible in colour and normal only.
+
+
+               Original asset appearance                                    Proposed texture-map study
+
+
+
+                                                                          Earth               Litter               Moss
+                                                                         #8B6645             #A56E39              #456548
+
+
+
+
+                                                                        Base colour        Roughness              Normal
+                Source art • not final texture pixels
+                                                                        Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              D04 on existing soil layer
+        Roughness / metallic        0.84 proposed / 0
+        UV / map size               1 m patch / 1024² texture proposal
+        Maps and channels           BC, R, N, linear litter/moss mask
+        Shader proposal             Layered Principled; no displacement
+
+
+
+                                           Blender construction workflow
+
+         01 Masks                      Paint irregular sparse leaf silhouettes from ochre/russet palette and small
+                                       moss patches, blending at borders. Preserve clear packed-earth path.
+
+
+         02 Microdetail                Use leaf vein shapes in normal and roughness; no modeled folded leaves
+                                       or raised decal geometry in D04. Keep D03 scatter outside routes.
+
+
+         03 Assign                     Store patch mask on evaluated terrain; keep 1 m sample scale and
+                                       unchanged geometry. Match soil at module interfaces.
+
+
+
+       Source requirement                                         Acceptance
+       D04 raised physical H=0.00 m; D01–D03                      Inspect grazing camera angle and path
+       geometry only outside player, connector and                readability; confirm no physical height,
+       pursuit envelopes.                                         shadow-catching duplicate mesh or collision.
+
+
+
+                JR-TEX-014 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                      014 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 14
+    heading: Embedded leaf litter
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 88c5f005c835dfd85fd82d6766d9c48dfe05ce4f26f1de541a3804b0206fc3c2
+    mediaSha256: b4b7b985919a36e30dd1dc217f4cac5c6c5cb3e39e473289c566f383d5b01fa1
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-014
+    printedReference: 'SOURCE: PDF 1, P. 53; PDF 2, P. 80'
+    relatedSourcePanels:
+    - asset-p053
+    - model-p080
+- id: material-p015
+  group: source-material-p015
+  image: media/material-p015.avif
+  caption: Terrain material blending
+  notes:
+    action: Materials and Texturing · page 15
+    caption: |2
+                              3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      TERRAIN MATERIALS | JR-TEX-015                                           SOURCE: PDF 1, PP. 5–6, 54; PDF 2, PP. 6–7
+
+
+                                     Terrain material blending
+
+      Use one continuous terrain shell with three independently authored path masks and separate
+      plant/exposed soil zones. Blend base colour and normal without creating new geometry.
+
+
+               Source appearance reference                                 Construction schematic
+
+
+
+
+                                                                        Soil              Moss            Earth
+
+
+
+                                                                           Normalize masks → layer mix
+
+
+               Inherited illustration / model schematic
+                                                                                Diagram • proposed workflow
+
+
+
+                                                    Technical settings
+        Packed earth                #8B6645 • JR-MAT-SOIL-01
+
+        Moss                        #456548 • JR-MAT-MOSS-01
+
+        Substrate                   #6D5235 • JR-MAT-EARTH-01
+
+        Mask definition             Linear stored attributes; mutually normalized weights
+
+        Physical grade              Unchanged; one shell and no doubled faces
+
+
+
+                                           Blender construction workflow
+
+        01 Mask raster                  Derive L/C/R soil masks from exact road geometry; record vegetation
+                                        separator mask and substrate mask. Use linear data.
+
+
+        02 Mix layers                   Normalize blend weights to sum 1. Blend base colour in linear shading
+                                        space, roughness as scalar and re-normalize blended normal vectors.
+
+
+        03 Seam guard                   Save pairwise mask endpoints and common texture coordinates. Never
+                                        alter paths, grade or route clearances; R04/D04 are overlays only.
+
+
+
+       Source requirement                                        Acceptance
+       Three independently curved footpaths; 2.40 m              Inspect channel masks and shader output.
+       usable width. Do not mix layers in a way that             Check seamless endpoint values and one
+       changes their physical separation.                        unchanged shell with no displacement.
+
+
+
+               JR-TEX-015 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                                 015 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 15
+    heading: Terrain material blending
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 3a69b78f69b17696e79e94d1c8dd4776665dac836598a6ddc345aed04b1574c9
+    mediaSha256: f75bd537db57d01c182d431c3683b4b3eb451d63220627abd63908178ba07bc1
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-015
+    printedReference: 'SOURCE: PDF 1, PP. 5–6, 54; PDF 2, PP. 6–7'
+    relatedSourcePanels:
+    - asset-p005
+    - asset-p006
+    - asset-p054
+    - model-p006
+    - model-p007

@@ -1,0 +1,433 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-baby-monkey-rescue-clips
+  title: Baby Monkey — Rescue Clips
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: baby-monkey
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: rescue-clips
+  description: Jungle Rascal design reference for Baby Monkey — Rescue Clips.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Baby Monkey — Rescue Clips.
+  tags:
+  - jungle-rascal
+  - rescue-clips
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p119
+  title: Baby monkey seated animation
+  parent: null
+  description: Animation · page 119
+- id: source-animation-p120
+  title: Baby monkey rescue and lifting
+  parent: null
+  description: Animation · page 120
+- id: source-animation-p121
+  title: Baby monkey shoulder-perch animation
+  parent: null
+  description: Animation · page 121
+- id: source-animation-p122
+  title: Baby monkey tail and facial animation
+  parent: null
+  description: Animation · page 122
+panels:
+- id: animation-p119
+  group: source-animation-p119
+  image: media/animation-p119.avif
+  caption: Baby monkey seated animation
+  notes:
+    action: Animation · page 119
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      RESCUE ANIMALS | JR-ANM-119                                                                     Asset 44; Rig 76–81
+
+
+                                Baby monkey seated animation
+
+      Maintain the original baby monkey seated with minimal balancing and eye/head motion.
+
+
+                 Existing design reference                                   Timing & control intent
+
+                                                                    Local stationary idle cycle for rescue
+                                                                    opening.
+
+
+
+
+                                                                    Author an individual Action with the source rig.
+                                                                    Preview contact targets, evaluated meshes and
+                                                                    envelope at the actual motor trajectory.
+                 Source artwork • design identity only
+
+
+                             Key poses and event sequence | normalized phase
+
+                       0%                                     50%                                  100%
+
+
+
+
+                      Seat                                 Breathe                                 Seat
+
+                   Hands rest                             Tail follows                              Loop
+
+
+
+                                                     Animation contract
+
+        Seated                          H.45 m; envelope .40/.34/.45
+
+
+        Body                            .27 × .25 m; head .18/.16/.18
+
+
+        Limbs                           Arm .13/.12; leg .14/.12
+
+
+        Tail                            .52 m, eight .065 m links; not support
+
+
+
+
+       Acceptance gate                                             Design boundary
+       No unsupported posture or unapproved climbing               Source seated and rescue staging govern;
+       action.                                                     ongoing carry after opening is not defined.
+
+
+
+
+       JR-ANM-119 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                119 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 119
+    heading: Baby monkey seated animation
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: d4fd189e38cbd68e9cfed704a0a5753da1266423f3227c71518a9c633c7e233a
+    mediaSha256: e0cabf515a10416a019563a36396e42f8d7ee76debe162c71e906016e0443428
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-119
+    printedReference: Asset 44; Rig 76–81
+    relatedSourcePanels:
+    - asset-p044
+    - rig-p076
+    - rig-p077
+    - rig-p078
+    - rig-p079
+    - rig-p080
+    - rig-p081
+- id: animation-p120
+  group: source-animation-p120
+  image: media/animation-p120.avif
+  caption: Baby monkey rescue and lifting
+  notes:
+    action: Animation · page 120
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      RESCUE ANIMALS | JR-ANM-120                                                               Asset 44; Rig 76–81, 100
+
+
+                               Baby monkey rescue and lifting
+
+      Support torso and pelvis while lifting the small monkey into the source shoulder-perch stage.
+
+
+                 Existing design reference                                   Timing & control intent
+
+                                                                   Support → lift → perch; continuous
+                                                                   world transform.
+
+
+
+
+                                                                   Author an individual Action with the source rig.
+                                                                   Preview contact targets, evaluated meshes and
+                                                                   envelope at the actual motor trajectory.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                  0%                             35%                         70%                      100%
+
+
+
+
+                 Seat                         Support                        Lift                     Perch
+
+                Grounded                        Hands                   Body guided                   Attach
+
+
+
+                                                     Animation contract
+
+        Start                           Feet (.011,8,.204) m
+
+
+        Support                         Hero hands on torso/pelvis; tail not load-bearing
+
+
+        Perch                           Pelvis local (−.27,.02,1.45), yaw0
+
+
+        Envelope                        .38/.28/.45 m; retain source scale
+
+
+
+
+       Acceptance gate                                           Design boundary
+       No hanging by tail; contact with shoulder                 Source seated and rescue staging govern;
+       attained before transfer.                                 ongoing carry after opening is not defined.
+
+
+
+
+       JR-ANM-120 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                               120 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 120
+    heading: Baby monkey rescue and lifting
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 9280b364c386d2f6127ee738a0acae0dd625ca79c7c00d5b0a9ec5feb45e46f3
+    mediaSha256: dc9e6c079a17db65531908d1e7b1f874fcc4a5aa5346fadca5c787af5306ab7f
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-120
+    printedReference: Asset 44; Rig 76–81, 100
+    relatedSourcePanels:
+    - asset-p044
+    - rig-p076
+    - rig-p077
+    - rig-p078
+    - rig-p079
+    - rig-p080
+    - rig-p081
+    - rig-p100
+- id: animation-p121
+  group: source-animation-p121
+  image: media/animation-p121.avif
+  caption: Baby monkey shoulder-perch animation
+  notes:
+    action: Animation · page 121
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      RESCUE ANIMALS | JR-ANM-121                                                                Asset 44; Rig 76–81, 100
+
+
+                      Baby monkey shoulder-perch animation
+
+      Settle the monkey on the anatomical-left shoulder, using supported pelvis and natural hand/foot
+      contact.
+
+                 Existing design reference                                     Timing & control intent
+
+                                                                    Perch after confirmed staged transfer;
+                                                                    subtle local balance.
+
+
+
+
+                                                                    Author an individual Action with the source rig.
+                                                                    Preview contact targets, evaluated meshes and
+                                                                    envelope at the actual motor trajectory.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                       0%                                     50%                                  100%
+
+
+
+
+                     Perch                                  Balance                               Stable
+
+                 Pelvis supported                         Hands adjust                              Hold
+
+
+
+                                                     Animation contract
+
+        Pelvis                          (−.27,.02,1.45), yaw0
+
+
+        Envelope                        .38 × .28 × .45 m
+
+
+        Hands/feet                      .065/.085 m; fit actual hero contact
+
+
+        Tail                            Non-load-bearing; no wrapping as gameplay rule
+
+
+
+
+       Acceptance gate                                           Design boundary
+       No shoulder penetration; support and body scale           Source seated and rescue staging govern;
+       preserved.                                                ongoing carry after opening is not defined.
+
+
+
+
+       JR-ANM-121 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                121 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 121
+    heading: Baby monkey shoulder-perch animation
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 566e1eb0ed00ea9b27b472e786126e6d66e188753ced7030fa471b168b299366
+    mediaSha256: 338942daed005523482b437ef78113d45e016e76a8b20bdb56bb05416f7c9f1c
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-121
+    printedReference: Asset 44; Rig 76–81, 100
+    relatedSourcePanels:
+    - asset-p044
+    - rig-p076
+    - rig-p077
+    - rig-p078
+    - rig-p079
+    - rig-p080
+    - rig-p081
+    - rig-p100
+- id: animation-p122
+  group: source-animation-p122
+  image: media/animation-p122.avif
+  caption: Baby monkey tail and facial animation
+  notes:
+    action: Animation · page 122
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      RESCUE ANIMALS | JR-ANM-122                                                                     Asset 44; Rig 76–81
+
+
+                      Baby monkey tail and facial animation
+
+      Animate restrained tail curvature, gaze and eyelid motion while preserving the exact original
+      monkey face.
+
+                Existing design reference                                     Timing & control intent
+
+                                                                    Local FK/shape layer over seated or
+                                                                    perch pose.
+
+
+
+
+                                                                    Author an individual Action with the source rig.
+                                                                    Preview contact targets, evaluated meshes and
+                                                                    envelope at the actual motor trajectory.
+                Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                      0%                                      50%                                  100%
+
+
+
+
+                    Alert                                 Balance                                  Relax
+
+                  Eyes focus                             Tail counter                              Repeat
+
+
+
+                                                    Animation contract
+
+        Tail                           .52 m: 8 × .065; taper .04→.012 m
+
+
+        Head                           .18/.16/.18 m; ear span .23, eye .03
+
+
+        Face                           Blink and gaze only; no identity change
+
+
+        Support                        Tail not load-bearing; avoid hero hair and strap
+
+
+
+
+       Acceptance gate                                           Design boundary
+       No tail stretching or face redesign; no cloth             Source seated and rescue staging govern;
+       intersection.                                             ongoing carry after opening is not defined.
+
+
+
+
+       JR-ANM-122 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                 122 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 122
+    heading: Baby monkey tail and facial animation
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 07b71573cd5a601eff768a5126b348ab76c18a0a9b7468137a801612e32ba9d4
+    mediaSha256: 0963f241dd0af9c1c996ab17b9bd03fe66963a999e2742df17ecaf756988dc35
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-122
+    printedReference: Asset 44; Rig 76–81
+    relatedSourcePanels:
+    - asset-p044
+    - rig-p076
+    - rig-p077
+    - rig-p078
+    - rig-p079
+    - rig-p080
+    - rig-p081

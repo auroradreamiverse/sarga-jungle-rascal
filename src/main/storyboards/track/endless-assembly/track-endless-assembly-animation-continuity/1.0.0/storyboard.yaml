@@ -1,0 +1,131 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-endless-assembly-animation-continuity
+  title: Endless Assembly — Endless track animation continuity
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track
+    id: endless-assembly
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: animation-continuity
+  description: Jungle Rascal design reference for Endless Assembly — Endless track animation continuity.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Endless Assembly — Endless track animation continuity.
+  tags:
+  - jungle-rascal
+  - animation-continuity
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p138
+  title: Endless track animation continuity
+  parent: null
+  description: Animation · page 138
+panels:
+- id: animation-p138
+  group: source-animation-p138
+  image: media/animation-p138.avif
+  caption: Endless track animation continuity
+  notes:
+    action: Animation · page 138
+    caption: |2
+                                           3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                           JUNGLE RASCAL
+      INTEGRATION & VALIDATION | JR-ANM-138                                                Asset 3–5, 28; Arch 8–10; Rig 107
+
+
+                              Endless track animation continuity
+
+      Reuse the original modular track indefinitely. Animation progression, contact and attachment
+      data cannot restart at module boundaries.
+
+                   Existing design reference                                   Timing & control intent
+
+                                                                      Seam transition carries actual route
+                                                                      progress and evaluated pose.
+
+
+
+
+                                                                      Preview long alternating ground, ASC/CAN/DSC
+                                                                      chains including connectors; record state across
+                                                                      each seam.
+                    Source artwork • design identity only
+
+
+                               Key poses and event sequence | normalized phase
+
+                        Before                                 Seam                                  After
+
+
+      L                                            L                                  L
+      C                                            C                                  C
+      R                                            R                                  R
+
+                    Old module                                G/C join                           New module
+
+                      Active phase                          Retain support                          Continue
+
+
+
+                                                        Animation contract
+
+           Ground                          30×18 m modules, G seam Z0; X−5/0/+5
+
+
+           Canopy                          C seams Z6.00; continuous V01 grip sampling
+
+
+           State                           Persist phase, support hand/foot, selected pursuer, prop attachments
+
+
+           Lifetime                        Old module remains while active support or required path history exists
+
+
+
+
+          Acceptance gate                                           Design boundary
+          No animation restart, root jump, lost hand grip,          Endlessness uses module reuse, not repeated
+          python tail cut or duplicate event.                       reset of characters or encounter.
+
+
+
+
+       JR-ANM-138 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+          Aurora Dreamiverse • Blender animation specification                                                 138 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 138
+    heading: Endless track animation continuity
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: a8adf98774cb8a7691ac9db24f1734daf719cec8c3ebce783a2ae934258fd521
+    mediaSha256: 7ee72fc96fa798d155afd97ac54fe6782c3527c4ead9f38e0bd248afff5d88aa
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-138
+    printedReference: Asset 3–5, 28; Arch 8–10; Rig 107
+    relatedSourcePanels:
+    - architecture-p008
+    - architecture-p009
+    - architecture-p010
+    - asset-p003
+    - asset-p004
+    - asset-p005
+    - asset-p028
+    - rig-p107

@@ -1,0 +1,125 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-ground-connectors-right-to-centre-materials-and-continuity
+  title: Ground Connector Right To Centre — Right-to-centre connector
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track.ground.connectors
+    id: right-to-centre
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials-and-continuity
+  description: Jungle Rascal design reference for Ground Connector Right To Centre — Right-to-centre connector.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Ground Connector Right To Centre — Right-to-centre connector.
+  tags:
+  - jungle-rascal
+  - materials-and-continuity
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p104
+  title: Right-to-centre connector
+  parent: null
+  description: Materials and Texturing · page 104
+panels:
+- id: material-p104
+  group: source-material-p104
+  image: media/material-p104.avif
+  caption: Right-to-centre connector
+  notes:
+    action: Materials and Texturing · page 104
+    caption: |2
+                              3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      TRACK MATERIAL ASSEMBLY | JR-TEX-104                                         SOURCE: PDF 1, P. 13; PDF 2, P. 14
+
+
+                                     Right-to-centre connector
+
+      Texture the real R to C connector opening, using the same natural packed-earth surface as both
+      main paths. No coloured direction arrows in the game.
+
+
+               Source appearance reference                                 Construction schematic
+
+                                                                                           Soil mask
+
+                                                                                           Plant zones
+
+
+
+
+                                                                                       Plan / +Y up
+                                                                                       Diagram only
+               Inherited illustration / model schematic
+                                                                             Diagram • proposed workflow
+
+
+
+                                                    Technical settings
+        Connector                   R→C; branch Y5 m, merge Y25 m
+
+        X(t), t=(Y−5)/20            +5.80 − 5.60(3t²−2t³)
+
+        Clear opening               2.40 m wide; 2.20 m headroom
+
+        Soil                        Same JR-MAT-SOIL-01; union mask
+
+        Interface                   G→G; original ground sockets unchanged
+
+
+
+                                           Blender construction workflow
+
+        01 Union mask                   Derive the connector mask along its exact smoothstep curve from R to C.
+                                        Union with main path masks; preserve 2.40 m physical opening.
+
+
+        02 Fork and merge               Blend edges into moss only beyond union of clear corridors. At Y5/Y25,
+                                        use matching soil weight and metric tile; no doubled top faces.
+
+
+        03 Readability                  Maintain visible fork/merge and no root or foliage inside sweep. The
+                                        amber mark in source is documentation only; do not paint turn cues.
+
+
+
+       Source requirement                                        Acceptance
+       p.13 exact directed link; max heading                     Inspect fork, midpoint and merge at running
+       deflection ~22.8°. Geometry/route graph                   view; no mask pinch, painted shortcut,
+       unchanged.                                                backwards branch or seam discontinuity.
+
+
+
+               JR-TEX-104 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                              104 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 104
+    heading: Right-to-centre connector
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 090e1164065b5dc50b8e79695553a9e54a2aa48650a8395fa05d7f7332a4854f
+    mediaSha256: 5025af3597bd5aed921eb497086bf2ad6c79239a695b97a490d06261f905830c
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-104
+    printedReference: 'SOURCE: PDF 1, P. 13; PDF 2, P. 14'
+    relatedSourcePanels:
+    - asset-p013
+    - model-p014

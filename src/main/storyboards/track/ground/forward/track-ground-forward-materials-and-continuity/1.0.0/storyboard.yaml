@@ -1,0 +1,125 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-ground-forward-materials-and-continuity
+  title: Forward — Forward ground module
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track.ground
+    id: forward
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials-and-continuity
+  description: Jungle Rascal design reference for Forward — Forward ground module.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Forward — Forward ground module.
+  tags:
+  - jungle-rascal
+  - materials-and-continuity
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p097
+  title: Forward ground module
+  parent: null
+  description: Materials and Texturing · page 97
+panels:
+- id: material-p097
+  group: source-material-p097
+  image: media/material-p097.avif
+  caption: Forward ground module
+  notes:
+    action: Materials and Texturing · page 97
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                      JUNGLE RASCAL
+      TRACK MATERIAL ASSEMBLY | JR-TEX-097                                             SOURCE: PDF 1, P. 6; PDF 2, P. 7
+
+
+                                      Forward ground module
+
+      FWD-01 has three independently curved soil trails on one continuous shell. Apply the shared
+      terrain surface without inventing parallel painted lanes.
+
+
+              Source appearance reference                                   Construction schematic
+
+                                                                                            Soil mask
+
+                                                                                            Plant zones
+
+
+
+
+                                                                                        Plan / +Y up
+                                                                                        Diagram only
+              Inherited illustration / model schematic
+                                                                              Diagram • proposed workflow
+
+
+
+                                                   Technical settings
+        Trail soil                 JR-MAT-SOIL-01 #8B6645 (row 10)
+
+        Moss zones                 JR-MAT-MOSS-01 #456548 (row 11)
+
+        Substrate                  JR-MAT-EARTH-01 #6D5235 (row 12)
+
+        Physical interface         30×18 m; G→G; seam Z0, X −5/0/+5
+
+        Mapping                    World XY 2 m tile; local linear blend masks
+
+
+
+                                          Blender construction workflow
+
+        01 Path masks                  Derive three distinct soil masks from p.5 L/C/R spline curves, with full
+                                       2.40 m usable corridor; blend only outside their union.
+
+
+        02 Shared layers               Assign soil, moss and exposed earth using existing row 15/16 blend. Preserve
+                                       flush R04/D04 detail and keep geometric dressing outside sweeps.
+
+
+        03 Seam setup                  Use transformed world metric XY (row 17 proposal) and matched
+                                       path/vegetation masks at seam. No baked shadow or texture phase reset.
+
+
+
+       Source requirement                                        Acceptance
+       Retain PDF 1 exact path geometry, Z profile               Check all three curves and seam endpoints,
+       and 2.40 m width; no new material-driven                  forest separator and path readability; no
+       routes.                                                   duplicate overlay faces.
+
+
+
+               JR-TEX-097 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                               097 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 97
+    heading: Forward ground module
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: dca979089e8c7c55643e6fcc98996a9d99945bc388617aef583468e9125cd529
+    mediaSha256: e8f0778feb66d3260f498c0527a77620a74c11c6a181c046c7a38d7a9a6c2abc
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-097
+    printedReference: 'SOURCE: PDF 1, P. 6; PDF 2, P. 7'
+    relatedSourcePanels:
+    - asset-p006
+    - model-p007

@@ -1,0 +1,97 @@
+---
+schemaVersion: 3
+metadata:
+  id: game-run-lifecycle-worked-gameplay-example
+  title: Run Lifecycle — A Continuous Gameplay Example
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.game
+    id: run-lifecycle
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: worked-gameplay-example
+  description: Jungle Rascal design reference for Run Lifecycle — A Continuous Gameplay Example.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Run Lifecycle — A Continuous Gameplay Example.
+  tags:
+  - jungle-rascal
+  - worked-gameplay-example
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-concept-p019
+  title: A Continuous Gameplay Example
+  parent: null
+  description: Game Requirements · page 19
+panels:
+- id: concept-p019
+  group: source-concept-p019
+  image: media/concept-p019.avif
+  caption: A Continuous Gameplay Example
+  notes:
+    action: Game Requirements · page 19
+    caption: |2
+                                                   GAME CONCEPT
+
+
+
+
+                         JUNGLE RASCAL
+                             A Continuous Gameplay Example
+
+      This illustrated passage brings the established actions together, showing one continuous
+      chase through natural forest paths, collection, obstacles and a connected canopy section.
+
+                         Front views above; the canopy transition below reads left to right.
+
+
+
+                                                         BEGIN THE CHASE
+
+                                                         In this example, the random opening is an
+                                                         ostrich-egg theft. The jungle man escapes along
+                                                         three separate natural forest paths.
+
+
+
+
+                                                         MOVE AND COLLECT
+
+                                                         Collect fruit and a higher-jump herb, avoid a
+                                                         trunk, then slide beneath a suitable low branch
+                                                         while continuing forward.
+
+
+
+
+                                                         CONTINUE THROUGH THE CANOPY
+
+                                                         Climb automatically into a connected vine
+                                                         section, travel forward using the hands, and
+                                                         follow its downward slope back to a forest path.
+
+
+
+
+                       One runner, one pursuer, and one continuous passage of play.
+
+
+       Jungle Rascal                                Game concept                                      19
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: concept
+    page: 19
+    heading: A Continuous Gameplay Example
+    pdfSha256: fa519b7929ebbaaab15caa4d2dbcde32bbf4ff1c4fe4e96477e42d85729ed15e
+    renderedRgbSha256: 5757491d791cd89191493e17c70981008622091b10c57ff2629d3ab1fd1ab1e1
+    mediaSha256: 14d2b233132935e23953c46a6790e41caf8b6c43bb7338e16d37c9b90feef52a
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440

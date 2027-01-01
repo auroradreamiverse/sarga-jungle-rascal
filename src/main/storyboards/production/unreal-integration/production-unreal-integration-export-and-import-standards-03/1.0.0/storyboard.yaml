@@ -1,0 +1,495 @@
+---
+schemaVersion: 3
+metadata:
+  id: production-unreal-integration-export-and-import-standards-03
+  title: Unreal Integration — Export And Import Standards · Part 3
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.production
+    id: unreal-integration
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: export-and-import-standards/part-3
+  description: Jungle Rascal design reference for Unreal Integration — Export And Import Standards · Part 3.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Unreal Integration — Export And Import Standards · Part 3.
+  tags:
+  - jungle-rascal
+  - export-and-import-standards
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-integration-p013
+  title: LOD export and import configuration
+  parent: null
+  description: Game Asset Export and Integration · page 13
+- id: source-integration-p014
+  title: Collision mesh export and import configuration
+  parent: null
+  description: Game Asset Export and Integration · page 14
+- id: source-integration-p015
+  title: Asset dependencies, versioning and reimport
+  parent: null
+  description: Game Asset Export and Integration · page 15
+- id: source-integration-p016
+  title: Automated export and validation workflow
+  parent: null
+  description: Game Asset Export and Integration · page 16
+panels:
+- id: integration-p013
+  group: source-integration-p013
+  image: media/integration-p013.avif
+  caption: LOD export and import configuration
+  notes:
+    action: Game Asset Export and Integration · page 13
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      STANDARDS | JR-INT-013                                                                                  P6 4–8,13–61,119; P2 121
+
+
+
+                              LOD export and import configuration
+
+      Use actual reviewed derivatives for each near/mid/far asset. Export LODs with identical origins,
+      material identities and runtime attachment metadata. LOD cannot change gameplay collision.
+
+
+                    Existing design reference                                                   Integration flow
+
+                                                                                LOD0
+                                                                                Canonical near mesh
+
+
+                                                                                LOD1 / LOD2
+                                                                                Reviewed lower render meshes
+
+
+                                                                                UE
+                                                                                Explicit LOD assignment + checks
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Naming                              Proposed SM/SK asset name + _LOD0/1/2 files; import to same asset LOD
+                                             slots. Preserve material assignment and UVs.
+
+         Settings                            Explicit per-LOD import or verified grouped import; do not auto-generate
+                                             over reviewed derivatives. Use same skeleton for deform assets.
+
+         Switch                              PDF6 initial 220/100 projected-pixel trial, ~10% hysteresis candidate;
+                                             translate to measured UE screen-size settings, not directly 220 or 100.
+
+         Gate                                At each LOD, compare measured triangles to approved ceilings, silhouette,
+                                             visible sections, bones and sockets. Collision/query independent of render LOD.
+
+
+
+                                                    Build and integration workflow
+
+        01 Export                                         02 Assign                              03 Profile
+        Stage LOD variants with exact                     Load each LOD to its explicit slot;    Inspect transition, contacts, view
+        local transforms.                                 compare material slots.                angles and actual device frame
+                                                                                                 costs.
+
+
+
+
+        Acceptance gate                                                      Design boundary
+        Source size, origin, attachment and collision                        Proposed pipeline settings; pin installed Blender/UE
+        unchanged at every LOD; measured limits                              versions and validate on real assets.
+        pending.
+
+
+
+                                   JR-INT-013 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX import options (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                                 013 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 13
+    heading: LOD export and import configuration
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: eae5e74818b8f48cc1d8d344f3044ccc26c3918811334d9e13bf8a5d39455e69
+    mediaSha256: 2de7cc7099ac8ac293a192bfba71402895cd94df07e55762e32ddecfdd3412d8
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-013
+    printedReference: P6 4–8,13–61,119; P2 121
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-import-options-reference-in-unreal-engine
+    relatedSourcePanels:
+    - model-p121
+    - optimization-p004
+    - optimization-p005
+    - optimization-p006
+    - optimization-p007
+    - optimization-p008
+    - optimization-p013
+    - optimization-p014
+    - optimization-p015
+    - optimization-p016
+    - optimization-p017
+    - optimization-p018
+    - optimization-p019
+    - optimization-p020
+    - optimization-p021
+    - optimization-p022
+    - optimization-p023
+    - optimization-p024
+    - optimization-p025
+    - optimization-p026
+    - optimization-p027
+    - optimization-p028
+    - optimization-p029
+    - optimization-p030
+    - optimization-p031
+    - optimization-p032
+    - optimization-p033
+    - optimization-p034
+    - optimization-p035
+    - optimization-p036
+    - optimization-p037
+    - optimization-p038
+    - optimization-p039
+    - optimization-p040
+    - optimization-p041
+    - optimization-p042
+    - optimization-p043
+    - optimization-p044
+    - optimization-p045
+    - optimization-p046
+    - optimization-p047
+    - optimization-p048
+    - optimization-p049
+    - optimization-p050
+    - optimization-p051
+    - optimization-p052
+    - optimization-p053
+    - optimization-p054
+    - optimization-p055
+    - optimization-p056
+    - optimization-p057
+    - optimization-p058
+    - optimization-p059
+    - optimization-p060
+    - optimization-p061
+    - optimization-p119
+- id: integration-p014
+  group: source-integration-p014
+  image: media/integration-p014.avif
+  caption: Collision mesh export and import configuration
+  notes:
+    action: Game Asset Export and Integration · page 14
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      STANDARDS | JR-INT-014                                                                          P1 2,14–18,27; P6 10,23,95,120
+
+
+
+                Collision mesh export and import configuration
+
+      Transfer stable physics shapes separately from visible render LODs. A collider supports the
+      previously authored route and movement contract; it must not create new playable shortcuts or
+      blockers.
+
+                    Existing design reference                                                Integration flow
+
+                                                                               RENDER
+                                                                               SM/SK visual geometry
+
+
+                                                                               COLLISION
+                                                                               UCX / fitted physics / query
+
+
+                                                                               MOTOR
+                                                                               Verified support and sweeps
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Static                               Use matching UCX_[RenderMeshName]_nn convex proxies where appropriate.
+                                              Separate simple shapes and exact terrain support; inspect importer collision.
+
+         Skeletal                             Physics Asset fitted per family; explicitly separate movement collision, visible
+                                              anatomy and contact targets. Do not rely on auto shapes for gameplay.
+
+         Queries                              Collectibles nonblocking query; decorative vegetation/FX no new hazard.
+                                              Independent typed anchors and grip surfaces; no collision change by LOD.
+
+         Tests                                Source hero width .85 m →85 cm, slide65/roll105 cm, branch
+                                              undersides85/125 cm, log65 cm; test actual sweeps and support.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                            03 Sweep
+        Name separate proxy shapes and                    Inspect simple/complex collision     Compare blocking, overlap and
+        record intended role/channel.                     and fitted physics; disable          support vs source on every
+                                                          unwanted defaults.                   action.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Same legal and illegal movement result, no hidden                   Proposed pipeline settings; pin installed Blender/UE
+        extra proxy, no LOD-dependent collision.                            versions and validate on real assets.
+
+
+
+
+                                   JR-INT-014 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                              014 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 14
+    heading: Collision mesh export and import configuration
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: e99e24042d8694cff893354c5486981547a9bfc9a332be73d8fbea6574a4915f
+    mediaSha256: bac2d538cbed6d9c3b189aaace30203130477f29ddf01c7eb4a29aed44351c59
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-014
+    printedReference: P1 2,14–18,27; P6 10,23,95,120
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p002
+    - asset-p014
+    - asset-p015
+    - asset-p016
+    - asset-p017
+    - asset-p018
+    - asset-p027
+    - optimization-p010
+    - optimization-p023
+    - optimization-p095
+    - optimization-p120
+- id: integration-p015
+  group: source-integration-p015
+  image: media/integration-p015.avif
+  caption: Asset dependencies, versioning and reimport
+  notes:
+    action: Game Asset Export and Integration · page 15
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      STANDARDS | JR-INT-015                                                                            P2 122; P3 135; P6 124–125
+
+
+
+                   Asset dependencies, versioning and reimport
+
+      Keep authored IDs stable through revisions. Treat reimport as a controlled update to the existing
+      asset, not a new unrelated copy or a blind replacement of UE-authored dependencies.
+
+
+                    Existing design reference                                                Integration flow
+
+                                                                               REVISION
+                                                                               Source hash + import manifest
+
+
+                                                                               CHANGE SET
+                                                                               Reviewed derivative and dependencies
+
+
+                                                                               REIMPORT
+                                                                               Same UE identity, validate references
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Dependency map                      Record source .blend revision, FBX hash, texture IDs, skeleton, LODs,
+                                             material slots, sockets/anchors and UE asset path.
+
+         Reimport policy                     Update existing mesh/texture/clip using locked profile. Preserve authored
+                                             material assignments, collision and notifies unless explicit reviewed change.
+
+         Change gates                        Check new slot/bone/anchor list; incompatible version requires migration
+                                             plan and approval. Archive previous build and evidence.
+
+         Verification                        Run reference/asset registry checks, fixture reimport, cook reference scan,
+                                             visual/physics regressions; no source master overwritten.
+
+
+
+                                                    Build and integration workflow
+
+        01 Diff                                           02 Reimport                         03 Verify
+        Compare source and exported                       Use correct canonical target and    Check references, geometry,
+        manifest against previous                         reviewed migration only.            material, skeleton and runtime
+        revision.                                                                             outcome.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        No duplicates, broken UE references, stale                          Proposed pipeline settings; pin installed Blender/UE
+        slot/anchor or unreviewed skeleton changes.                         versions and validate on real assets.
+
+
+
+
+                                   JR-INT-015 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX import options (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               015 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 15
+    heading: Asset dependencies, versioning and reimport
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 4d0d5136c6c9c3210df38cfbd5c477a01d2053b1257cdd58f9d3197768b803dc
+    mediaSha256: 8e69e5e1da141ed8839a09fe6178e7df49ba3f3fe3f1802c29b3fb7882871cfa
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-015
+    printedReference: P2 122; P3 135; P6 124–125
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-import-options-reference-in-unreal-engine
+    relatedSourcePanels:
+    - material-p135
+    - model-p122
+    - optimization-p124
+    - optimization-p125
+- id: integration-p016
+  group: source-integration-p016
+  image: media/integration-p016.avif
+  caption: Automated export and validation workflow
+  notes:
+    action: Game Asset Export and Integration · page 16
+    caption: |2
+                         3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                          JUNGLE RASCAL
+      STANDARDS | JR-INT-016                                                                       P2 121; P5 143; P6 120–125
+
+
+
+                    Automated export and validation workflow
+
+      Define an automation contract suitable for the existing Blender-to-Unreal production workflow.
+      The process should fail explicitly at any mismatch, without overwriting sources or falsely marking
+      untested assets ready.
+
+                 Existing design reference                                           Integration flow
+
+                                                                        EXPORT TASK
+                                                                        Read manifest + validate source
+
+
+                                                                        IMPORT TASK
+                                                                        Stage profile + asset registry
+
+
+                                                                        REPORT
+                                                                        PASS / FAIL + evidence
+          Existing source art / schematic; not an engine capture
+
+
+
+                       Export / import contract | implementation and source lock
+
+        Blender task                    Proposed script stages selected asset IDs, validates transforms, expected
+                                        meshes/bones/maps, exports to versioned staging, writes hashes and diagnostics.
+
+        UE task                         Proposed Editor automation imports/reimports in dependency order; use
+                                        pinned importer profile and existing asset registry. Dry run first.
+
+        Validation                      Check dimensions, hierarchy, UV, material slots, LOD counts, sockets/anchors,
+                                        event markers and references; run dedicated gameplay fixtures separately.
+
+        Status                          Per asset: specified → staged → imported → visual/physics checked → runtime
+                                        verified. Failure blocks promotion and preserves previous revision.
+
+
+
+                                              Build and integration workflow
+
+        01 Plan                                    02 Execute                          03 Audit
+        Read explicit source manifest              Run staged export and editor        Compare resulting package and
+        and generate expected task list.           import; collect logs and exit       report actual validation failures.
+                                                   codes.
+
+
+
+
+       Acceptance gate                                               Design boundary
+       No silent fallback or success without recorded                Proposed pipeline settings; pin installed Blender/UE
+       artifacts and test evidence. Actual scripts and               versions and validate on real assets.
+       execution belong to implementation.
+
+
+
+                              JR-INT-016 • Specification • Import / gameplay tests pending
+
+
+       Aurora Dreamiverse • Blender-to-Unreal integration specification                                         016 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 16
+    heading: Automated export and validation workflow
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 532594a232e884b04ed3d8707236fb54954f799e71ef4c1fd50a191e51e04f03
+    mediaSha256: e5e3a29df5fb9d5da246138e639a2788b43faeea881568997c249af83bd679fd
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-016
+    printedReference: P2 121; P5 143; P6 120–125
+    relatedSourcePanels:
+    - animation-p143
+    - model-p121
+    - optimization-p120
+    - optimization-p121
+    - optimization-p122
+    - optimization-p123
+    - optimization-p124
+    - optimization-p125

@@ -1,0 +1,133 @@
+---
+schemaVersion: 3
+metadata:
+  id: game-concept-and-visual-identity-camera-and-presentation
+  title: Concept And Visual Identity — Automatic camera and character presentation integration
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.game
+    id: concept-and-visual-identity
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: camera-and-presentation
+  description: Jungle Rascal design reference for Concept And Visual Identity — Automatic camera and character presentation
+    integration.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Concept And Visual Identity — Automatic camera and character presentation integration.
+  tags:
+  - jungle-rascal
+  - camera-and-presentation
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-integration-p126
+  title: Automatic camera and character presentation integration
+  parent: null
+  description: Game Asset Export and Integration · page 126
+panels:
+- id: integration-p126
+  group: source-integration-p126
+  image: media/integration-p126.avif
+  caption: Automatic camera and character presentation integration
+  notes:
+    action: Game Asset Export and Integration · page 126
+    caption: |2
+                            3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                              JUNGLE RASCAL
+      GAME INTEGRATION | JR-INT-126                                                                 C 4,6,13–16; PA 11–13; P1 20–26
+
+
+       Automatic camera and character presentation integration
+
+      Connect the automatic gameplay camera to the accepted player route and traversal state.
+      Preserve the existing runner perspective without requiring mouse-driven view initialization or
+      manual camera control.
+
+                   Existing design reference                                               Integration flow
+
+                                                                             MOTOR
+                                                                             Authoritative route transform/mode
+
+
+                                                                             CAMERA
+                                                                             Automatic chase / framing target
+
+
+                                                                             VIEW
+                                                                             Clear path, hazards and grips
+           Existing source art / schematic; not an engine capture
+
+
+
+                         Export / import contract | implementation and source lock
+
+         Camera rig                         Proposed Camera Component with follow pivot and Spring Arm/validated obstacle
+                                            handling; anchor from source hero/world frame, no extra camera gameplay axis.
+
+         Control                            Camera yaw/position follows route tangent and motor phase with tested smoothing;
+                                            input actions remain independent. Do not bind mouse look to automatic runtime
+                                            camera.
+
+         Transitions                        Stage framing for opening, RUN, ASC, CAN, DSC, capture/result; align actual
+                                            route and grip targets. FOV/offset/blend time remain tuning values.
+
+         Gate                               Start accepts movement immediately without mouse click or look; no obstruction
+                                            hides required hazard/grip, sudden seam rotation or player state changes.
+
+
+
+                                                   Build and integration workflow
+
+        01 Configure                                    02 Connect                           03 Replay
+        Attach follow target and source                 Feed route position, tangent,        Test start, switches, curves,
+        camera reference on hero actor.                 accepted mode and selected           elevated route, obstruction and
+                                                        encounter phase.                     capture.
+
+
+
+
+        Acceptance gate                                                   Design boundary
+        Automatic stable camera; user input works at run                  Proposed implementation; actual asset export,
+        start; no unintended manual pan or geometry                       import and engine-side validation pending.
+        penetration.
+
+
+
+                                  JR-INT-126 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • Spring Arm components (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                              126 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 126
+    heading: Automatic camera and character presentation integration
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 9c3f9d69fab8e768c1f45e448fc13fb32e04f470b3e8b050875da7f4a1961202
+    mediaSha256: 1ef11e3e4b61e92d7689301cf4f6eadb01932d2b2a9a807c657178ff97f75749
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-126
+    printedReference: C 4,6,13–16; PA 11–13; P1 20–26
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/using-spring-arm-components-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p020
+    - asset-p021
+    - asset-p022
+    - asset-p023
+    - asset-p024
+    - asset-p025
+    - asset-p026

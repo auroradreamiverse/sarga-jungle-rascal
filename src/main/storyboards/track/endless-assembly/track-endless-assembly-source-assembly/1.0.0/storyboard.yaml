@@ -1,0 +1,216 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-endless-assembly-source-assembly
+  title: Endless Assembly — Source Assembly
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track
+    id: endless-assembly
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: source-assembly
+  description: Jungle Rascal design reference for Endless Assembly — Source Assembly.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Endless Assembly — Source Assembly.
+  tags:
+  - jungle-rascal
+  - source-assembly
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p028
+  title: Modular compatibility and endless assembly
+  parent: null
+  description: Asset Design and Specification · page 28
+- id: source-model-p113
+  title: Endless modular track assembly
+  parent: null
+  description: 3D-Modeling · page 113
+panels:
+- id: asset-p028
+  group: source-asset-p028
+  image: media/asset-p028.avif
+  caption: Modular compatibility and endless assembly
+  notes:
+    action: Asset Design and Specification · page 28
+    caption: |2
+                                           3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                         JUNGLE RASCAL
+      TRACK | JR-TRK-ASM-01                                                                          PROPOSED ASSEMBLY STANDARD
+
+
+                 Modular compatibility and endless assembly
+
+      Reuse a finite library of 30 m sections in validated combinations. Exact connection frames, route
+      topology and compatible asset layers make the forest endless without one infinite mesh.
+
+
+                             Worked 240 m assembly • eight reusable modules
+        WORLD PLAN • scaled 18 m transverse footprint and curved seams
+
+
+                  +Y
+
+                                                                                                               7             8
+                                                                                               6
+                                                                              5
+                                                             4
+                                             3
+                 1             2
+                                                                                           Numbered sections correspond to the table.
+
+        LONGITUDINAL PROFILE • continuous ground, canopy interval, return
+
+                                                        6 m grip
+                                                                                                        Ground pursuit continuous
+
+
+             1 FWD       2 CURVE-L         3 ASC           4 CAN            5 DSC          6 GND-LINK        7 CURVE-R       8 FWD
+
+
+
+           Exact example frame placement • entry/exit origin in metres, yaw in degrees
+
+              Module               Ports            In X            In Y            Yaw            Out X           Out Y         Yaw
+              1 FWD                G→G             0.000            0.000           +0°            0.000           30.000        +0°
+            2 CURVE-L              G→G             0.000           30.000           +0°            -3.905          59.658        +15°
+               3 ASC               G→G+C           -3.905          59.658           +15°           -11.669         88.636        +15°
+              4 CAN             G+C→G+C            -11.669         88.636           +15°           -19.434         117.614       +15°
+               5 DSC               G+C→G           -19.434         117.614          +15°           -27.198         146.592       +15°
+            6 GND-LINK             G→G             -27.198         146.592          +15°           -34.963         175.570       +15°
+            7 CURVE-R              G→G             -34.963         175.570          +15°           -38.868         205.228       +0°
+              8 FWD                G→G             -38.868         205.228          +0°            -38.868         235.228       +0°
+
+        Example 240 m centreline; world end (−38.868, 235.228). No nonadjacent footprint AABB overlap in sampled plan.
+
+
+
+       Compatibility and frame matching                                     Repeat without a finite limit
+       Match output ports to next input.                                    Use ≥1 CAN after ASC and ≥1 GND after DSC
+       T_next=T_current × T_out × inverse(T_in). Snap                       (proposed). Validate routes and hazards,
+       ≤0.01 m, ≤0.1°. No visible seam gap or overlap.                      stage ahead, recycle only behind both actors.
+
+
+
+               JR-TRK-ASM-01 • Match G / G+C seam signatures • Reuse, validate, repeat
+
+
+       Aurora Dreamiverse • Blender production reference                                                                         28 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 28
+    heading: Modular compatibility and endless assembly
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: b1659b00ca24c3440699ef56dd6cd25f1544866ee458280d3dbc1a52ac22de7a
+    mediaSha256: af00a77e4df07ba98242afd0bd59573f03c645b3b8a844daf3c8e652c5b30da6
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TRK-ASM-01
+    printedReference: PROPOSED ASSEMBLY STANDARD
+- id: model-p113
+  group: source-model-p113
+  image: media/model-p113.avif
+  caption: Endless modular track assembly
+  notes:
+    action: 3D-Modeling · page 113
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                        JUNGLE RASCAL
+      ADVANCED TRACK ASSEMBLY | JR-MDL-113                                                             SOURCE: PDF 1, P. 28
+
+
+                               Endless modular track assembly
+
+      Reuse a finite set of 30 m modules in validated combinations. Preserve exact ground/canopy port
+      signatures and real reachability; repeat without a finite map mesh.
+
+
+                                  Worked sequence • eight reusable modules
+                                                                          Metric construction targets
+
+                                                                           Feature                         Source target
+
+                                                                           Modules                               8 × 30 m
+
+                                                                           CURVE-L exit                    −3.905 / 59.658
+
+                                                                           ASC exit                       −11.669 / 88.636
+
+                                                                           CAN exit                     −19.434 / 117.614
+
+                                                                           DSC exit                     −27.198 / 146.592
+            1      2       3      4      5       6                         GND-LINK exit                −34.963 / 175.570
+                                                        7      8
+                                                                           Final exit                   −38.868 / 235.228
+        240 m of local modules               Repeat validated frames
+
+                  240 m authored centreline example                        Snap pos / yaw                    ≤.01 m / ≤.1°
+            Forest is endlessly assembled from reusable sections.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+         01 Source order               FWD, CURVE-L, ASC, CAN, DSC, GND-LINK, CURVE-R, FWD. Match G→G, G→G+C,
+                                       G+C→G+C and G+C→G ports.
+
+         02 Exact frames               Compose T_next=T_current×T_out×inverse(T_in). Curve sign ±15°,
+                                       R=30/rad15; use exact transforms, not rounded table values.
+
+         03 Verify seams               Check 43 transverse top vertices against transformed next inlet, same
+                                       grade/normal, C grip contact x−5/0/+5 Z6 when present. No doubled faces.
+
+         04 Reuse rules                At least one CAN after ASC and one GND after DSC (proposed). Validate
+                                       topology and sweeps, stage ahead; recycle only behind both live actors.
+
+
+
+
+       Modeling contract                                               Verification performed
+       Worked world end (−38.868,235.228), yaw 0°.                     Blender eight frame fixtures, all 7 inter-module
+       Source p.28 no sampled nonadjacent footprint                    port signatures and socket matches checked;
+       AABB overlap. Infinite safe generation requires                 end (−38.8675,235.2281), yaw0°.
+       per-candidate seam, reachability and overlap
+       checks.
+
+       No claim that static example proves infinite runtime.           Static frame example; streamed engine generation
+                                                                       pending.
+
+
+                         JR-MDL-113 • JR-TRK-ASM-01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                   113 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 113
+    heading: Endless modular track assembly
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: f9954039f37b88bc6738e805b3d85a0d7e72851e48572038c944a6ff85db3e98
+    mediaSha256: e8a8bb2f94ffa367ff8b1cf4dc11a530d30ce05b7973d95ebd23fbe0b3c82139
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-113
+    printedReference: 'SOURCE: PDF 1, P. 28'
+    relatedSourcePanels:
+    - asset-p028

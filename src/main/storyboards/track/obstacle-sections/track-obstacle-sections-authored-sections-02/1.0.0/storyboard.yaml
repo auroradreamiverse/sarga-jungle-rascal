@@ -1,0 +1,617 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-obstacle-sections-authored-sections-02
+  title: Obstacle Sections — Authored Sections · Part 2
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track
+    id: obstacle-sections
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: authored-sections/part-2
+  description: Jungle Rascal design reference for Obstacle Sections — Authored Sections · Part 2.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Obstacle Sections — Authored Sections · Part 2.
+  tags:
+  - jungle-rascal
+  - authored-sections
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-model-p097
+  title: Standing tree obstacle module
+  parent: null
+  description: 3D-Modeling · page 97
+- id: source-model-p098
+  title: Fallen trunk obstacle module
+  parent: null
+  description: 3D-Modeling · page 98
+- id: source-model-p099
+  title: Low branch module A — slide
+  parent: null
+  description: 3D-Modeling · page 99
+- id: source-model-p100
+  title: Low branch module B — roll / slide
+  parent: null
+  description: 3D-Modeling · page 100
+- id: source-model-p101
+  title: Animal head-on approach module
+  parent: null
+  description: 3D-Modeling · page 101
+- id: source-model-p102
+  title: Animal sideways crossing module
+  parent: null
+  description: 3D-Modeling · page 102
+panels:
+- id: model-p097
+  group: source-model-p097
+  image: media/model-p097.avif
+  caption: Standing tree obstacle module
+  notes:
+    action: 3D-Modeling · page 97
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                        JUNGLE RASCAL
+      ADVANCED TRACK ASSEMBLY | JR-MDL-097                                                             SOURCE: PDF 1, P. 14
+
+
+                                Standing tree obstacle module
+
+      Assemble the L03 blocking tree on FWD-01. It intentionally closes the centre trail, requiring a
+      visible preceding real connector to the left or right trail.
+
+
+                                   Tree obstacle • grade and blocking section
+                                                                       Metric construction targets
+
+                                                                        Feature                             Source target
+
+                                                                        Module / ports                       FWD-01 / G→G
+
+                                                                        Pivot XYZ                           +.65 / 15 / +.10
+
+                                                                        Trunk DBH / proxy Ø                            1.50 m
+
+                                                                        Root footprint Ø                        2.40 m max
+
+                                                                        Proxy trunk H                                 ≥3.40 m
+                                   Ø1.50
+                                                                        Side gap                                .45 m each
+        Root Ø2.40
+                                                                        Runner width                                    .85 m
+
+                 C blocked • L and R remain available                   Alternate access                        C→L or C→R
+                 Use separate tree, root and blocking proxy.
+
+
+
+                        Blender modeling workflow • mesh construction and fit
+
+         01 Base ground                Instance verified FWD-01 terrain and its seam signature. Put anchor at fixed
+                                       source XYZ and tree base on local grade; leave 43-vertex seam.
+
+         02 Tree assembly              Use L03 and matching root flare, separate trunk proxy Ø1.50/H≥3.40 and root
+                                       proxies; keep footprint ≤2.40 m and adapt to grade.
+
+         03 Block centre               Verify 2.40−1.50 leaves .45 m either side, below .85 m body width. All
+                                       root/trunk geometry and colliders stay outside L/R.
+
+         04 Reachability               Install a preceding C→L or C→R link; visually confirm approach. Work at actual
+                                       running speeds and reject any unreachable escape layout.
+
+
+
+
+       Modeling contract                                            Verification performed
+       No gap through C. Preserve G ports,                          Blender anchor XYZ exact, root and trunk
+       independent obstacle mesh and collision. No                  envelope, .45 m side gap vs .85 body checked.
+       connector fabricated by scenery; actual route                FWD centre route verified against source at
+       graph must provide alternate path.                           Y15.
+
+
+       Final swept capture and visibility are engine/animation      Static guide fixture; no final collision sweep.
+       tests.
+
+
+                     JR-MDL-097 • JR-TRK-GND-OBS-TR-01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                    097 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 97
+    heading: Standing tree obstacle module
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: a8d7aa9ef9ac6a6b6ee568ad5142eeea2af68742f097b4611a7a581166348f04
+    mediaSha256: b6ed7714fd5eea73a3d83e781838c89f8243fa0c30df45c7065f197833c5b380
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-097
+    printedReference: 'SOURCE: PDF 1, P. 14'
+    relatedSourcePanels:
+    - asset-p014
+- id: model-p098
+  group: source-model-p098
+  image: media/model-p098.avif
+  caption: Fallen trunk obstacle module
+  notes:
+    action: 3D-Modeling · page 98
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                         JUNGLE RASCAL
+      ADVANCED TRACK ASSEMBLY | JR-MDL-098                                                                  SOURCE: PDF 1, P. 15
+
+
+                                  Fallen trunk obstacle module
+
+      Assemble W01 across the centre trail at the same obstacle anchor as the standing tree, never at
+      the same time. Ordinary jumping must clear the full obstacle.
+
+
+                                       Log obstacle • jump clearance section
+                                                                              Metric construction targets
+
+                                                                               Feature                           Source target
+
+                                                                               Module / ports                     FWD-01 / G→G
+
+                                                                               Pivot XYZ                         +.65 / 15 / +.10
+
+                                                                               Axis / centre Z                        +X / +.30 rel.
+
+                                                                               Log L / nominal Ø                       3.20 / .60 m
+
+        Foot rise .90                                                          Y depth / peak                         ≤.65 / ≤.65 m
+
+                                                                               Jump foot rise                                 .90 m
+                                                                Log ≤.65
+                                                                               Nominal reserve                                .25 m
+
+                 Nominal foot rise .90 m • peak ≤.65 m                         Test Y window                           12.5–17.5 m
+                 Actual body sweep and timing still required.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+         01 Instance W01               Place log origin at exact grade anchor, +X along cross-path axis. Centreline .30
+                                       m above grade; apply scale 1, position separate from terrain.
+
+         02 Envelope fit               Keep bark and branch stubs within L3.20/Y≤.65 and peak≤.65 above local
+                                       grade. Align low convex proxy and real underside to terrain.
+
+         03 Clear approaches           Reserve C run-in and landing corridor Y12.5–17.5 as initial test. Keep log ends
+                                       outside L/R and avoid new raised roots in travel paths.
+
+         04 Jump validation            Foot-rise .90−.65=.25 nominal; evaluate full animated body and actual
+                                       supported speed. Keep G seam geometry and alternate trails unchanged.
+
+
+
+
+       Modeling contract                                                   Verification performed
+       Same anchor as row97, alternative placement.                        Blender W01 cylindrical nominal sample
+       No claim that static foot-height difference                         L3.20/Ø.60 and .65 cap gauge, anchor and .25
+       guarantees clearance. Collision proxy follows                       rise reserve checked; L/R at Y15 outside log
+       actual evaluated log.                                               ends.
+
+
+       No fixed jump timing set by this document.                          Static fixture; full jump sweep pending.
+
+
+
+                   JR-MDL-098 • JR-TRK-GND-OBS-LOG-01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                            098 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 98
+    heading: Fallen trunk obstacle module
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 4f1eadb7cb956ec4c5643fbbcaca113f1d3f897f55633aa74e2a76059908e1fc
+    mediaSha256: a789cee79cc0183a3d3d2c0456bfce54136700e9ec2b770e69468dfd2ffe7bcb
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-098
+    printedReference: 'SOURCE: PDF 1, P. 15'
+    relatedSourcePanels:
+    - asset-p015
+- id: model-p099
+  group: source-model-p099
+  image: media/model-p099.avif
+  caption: Low branch module A — slide
+  notes:
+    action: 3D-Modeling · page 99
+    caption: |2
+                                     3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                       JUNGLE RASCAL
+      ADVANCED TRACK ASSEMBLY | JR-MDL-099                                                         SOURCE: PDF 1, P. 16
+
+
+                                 Low branch module A — slide
+
+      Instance the living W02 branch across C at the chosen height. Keep the support tree, branch and
+      obstacle proxy separate; only one variant may occupy the anchor.
+
+
+                                    Low branch • full cross-path clearance
+                                                                        Metric construction targets
+
+                                                                         Feature                        Source target
+
+                                                                         Module / ports                  FWD-01 / G→G
+
+                                                                         Support XYZ                  −2.20 / 15 / +.10
+
+                                                                         Trunk Ø / root r                1.10 / ≤.80 m
+
+                                                                         Branch X range                 −2.20 to +2.40
+
+        Underside .85                                                    Branch span / Ø                   4.60 / .40 m
+
+                                                                         Underside min                           0.85 m
+                                                          Body .65
+                                                                         Body H target                           0.65 m
+
+              Variant A — slide • .20 m nominal reserve                  Nominal reserve                          .20 m
+             Clearance measured over the entire usable sweep.
+
+
+
+                        Blender modeling workflow • mesh construction and fit
+
+         01 Support tree             Place trunk diameter1.10, root radius≤.80 at exact support anchor. Trim root
+                                     form in actual corridor; no centre-floor or L/R intrusion.
+
+         02 Branch assembly          Fit W02 A branch span X−2.20 to +2.40. Nominal Ø.40 and underside≥0.85;
+                                     centre at grade+1.05 m where level.
+
+         03 Clearance check          Over entire path width and depth, keep underside≥0.85 above local grade.
+                                     Match convex proxy to shape. Body H0.65 leaves .20 m nominal reserve.
+
+         04 Route rules              Keep normal running blocked; slide only, roll not permitted. Test actual sweeps
+                                     and approach; higher-jump interactions unresolved.
+
+
+
+
+       Modeling contract                                             Verification performed
+       W02 variants mutually exclusive. Preserve                     Blender .40 diameter branch fixture
+       separate mesh and proxies, no added collider                  length4.60, support anchor and nominal
+       beneath underside. L/R remain open; G sockets                 underside 0.85; .20 m body reserve. Root
+       unchanged.                                                    radius gauge is max, not final shape.
+
+
+       Jump clearance not assumed.                                   Full under-branch animated sweep pending.
+
+
+
+                  JR-MDL-099 • JR-TRK-GND-OBS-BR-01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                               099 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 99
+    heading: Low branch module A — slide
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 0dc38dbc3b3228280e890b646dbf5d6eddf6b58c645dc8634af775f9dee405e3
+    mediaSha256: a86d7e106e0454360e9c27ca8ff5f9ee064f166494ffe52ca9d264e9adb07851
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-099
+    printedReference: 'SOURCE: PDF 1, P. 16'
+    relatedSourcePanels:
+    - asset-p016
+- id: model-p100
+  group: source-model-p100
+  image: media/model-p100.avif
+  caption: Low branch module B — roll / slide
+  notes:
+    action: 3D-Modeling · page 100
+    caption: |2
+                                     3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                       JUNGLE RASCAL
+      ADVANCED TRACK ASSEMBLY | JR-MDL-100                                                         SOURCE: PDF 1, P. 16
+
+
+                          Low branch module B — roll / slide
+
+      Instance the living W02 branch across C at the chosen height. Keep the support tree, branch and
+      obstacle proxy separate; only one variant may occupy the anchor.
+
+
+                                    Low branch • full cross-path clearance
+                                                                        Metric construction targets
+
+                                                                         Feature                        Source target
+
+                                                                         Module / ports                  FWD-01 / G→G
+
+                                                                         Support XYZ                  −2.20 / 15 / +.10
+
+                                                                         Trunk Ø / root r                1.10 / ≤.80 m
+
+                                                                         Branch X range                 −2.20 to +2.40
+
+                                                                         Branch span / Ø                   4.60 / .40 m
+        Underside 1.25
+                                                                         Underside min                           1.25 m
+                                                         Body 1.05
+                                                                         Body H target                           1.05 m
+
+            Variant B — roll / slide • .20 m nominal reserve             Nominal reserve                          .20 m
+             Clearance measured over the entire usable sweep.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+         01 Support tree             Place trunk diameter1.10, root radius≤.80 at exact support anchor. Trim root
+                                     form in actual corridor; no centre-floor or L/R intrusion.
+
+         02 Branch assembly          Fit W02 B branch span X−2.20 to +2.40. Nominal Ø.40 and underside≥1.25;
+                                     centre at grade+1.45 m where level.
+
+         03 Clearance check          Over entire path width and depth, keep underside≥1.25 above local grade.
+                                     Match convex proxy to shape. Body H1.05 leaves .20 m nominal reserve.
+
+         04 Route rules              Keep normal running blocked; slide or forward roll permitted. Test actual sweeps
+                                     and approach; higher-jump interactions unresolved.
+
+
+
+
+       Modeling contract                                             Verification performed
+       W02 variants mutually exclusive. Preserve                     Blender .40 diameter branch fixture
+       separate mesh and proxies, no added collider                  length4.60, support anchor and nominal
+       beneath underside. L/R remain open; G sockets                 underside 1.25; .20 m body reserve. Root
+       unchanged.                                                    radius gauge is max, not final shape.
+
+
+       Jump clearance not assumed.                                   Full under-branch animated sweep pending.
+
+
+
+                   JR-MDL-100 • JR-TRK-GND-OBS-BR-01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                               100 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 100
+    heading: Low branch module B — roll / slide
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 1da4753b9c9cbd64f268f444509a27bbb56f715dd0ada7a838c6ed117f138820
+    mediaSha256: e9b9e531364d5b6610a05f6db248c5f05b8b6e75692ce58ba18f1fe81b45aca4
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-100
+    printedReference: 'SOURCE: PDF 1, P. 16'
+    relatedSourcePanels:
+    - asset-p016
+- id: model-p101
+  group: source-model-p101
+  image: media/model-p101.avif
+  caption: Animal head-on approach module
+  notes:
+    action: 3D-Modeling · page 101
+    caption: |2
+                                      3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                       JUNGLE RASCAL
+      ADVANCED TRACK ASSEMBLY | JR-MDL-101                                                          SOURCE: PDF 1, P. 17
+
+
+                            Animal head-on approach module
+
+      Reuse the FWD-01 terrain and author a reverse centre-path hazard for elephant or deer. This
+      actor is separate from the chaser and must never cross a module seam.
+
+
+                                        Head-on hazard • reverse C spline
+                                                                       Metric construction targets
+
+                                                                        Feature                          Source target
+
+                                                                        Module / ports                    FWD-01 / G→G
+
+                                                                        Start A XYZ                   +.122 / 24 / +.034
+
+                                                                        End B XYZ                       +.338 / 6 / +.134
+
+                                                                        Elephant L/W/H                  6 / 2.20 / 3.80 m
+
+        L/R open                        A Y24                           Deer L/W/H                         2 / 1 / 1.80 m
+
+                                                                        Heading                              −Y tangent
+
+                                                                        Min L/R gap                      ≥1.24 m source
+                                        B Y6
+
+                L/R open and reachable before contact                   Sweep Y bounds                     2.89–27.13 m
+                    Reserve full animal swept envelope.
+
+
+
+                        Blender modeling workflow • mesh construction and fit
+
+         01 Reverse guide             Create C route curve reversed A Y24 to B Y6; sample exact smoothstep centre
+                                      and grade; orient actor −Y tangent without modifying source ground.
+
+         02 Hazard proxy              Link elephant or deer master, set source envelope in separate sweep collection.
+                                      Sample rectangle aligned to actual tangent along path.
+
+         03 Clear side paths          Keep L/R soil and connectors clear; source min elephant gap≥1.24 and no seam
+                                      crossing. Precede module with reachable C→L/R connector.
+
+         04 Actor lifecycle           Set start/end bound markers; activate only offscreen, retire when neither visible
+                                      nor interacting. Actual speed, sightline and pursuit verified later.
+
+
+
+
+       Modeling contract                                           Verification performed
+       No baked animal in terrain. Elephant and deer               Blender source start/end marker and
+       are moving hazards not chasers; only source                 tangent-oriented proxy sweep samples;
+       approved alternatives. No overlap with                      compare extrema to p.17 rounded values and
+       occupied canopy by default.                                 confirm no seam crossing.
+
+
+       Keep full trunk/head/feet inside animated bounds.           Guide/envelope samples only; no animated timing.
+
+
+
+                   JR-MDL-101 • JR-TRK-GND-ANI-HO-01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                 101 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 101
+    heading: Animal head-on approach module
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 19c6891015267284cb15af83e60a2884a2eb08293f56881401774bce3d9deb1c
+    mediaSha256: 7c9a15681fc6aab1ca1c0858ec91f6e22f514487c2aa8ac2c820e7273789c47d
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-101
+    printedReference: 'SOURCE: PDF 1, P. 17'
+    relatedSourcePanels:
+    - asset-p017
+- id: model-p102
+  group: source-model-p102
+  image: media/model-p102.avif
+  caption: Animal sideways crossing module
+  notes:
+    action: 3D-Modeling · page 102
+    caption: |2
+                                         3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                          JUNGLE RASCAL
+      ADVANCED TRACK ASSEMBLY | JR-MDL-102                                                            SOURCE: PDF 1, P. 18
+
+
+                                 Animal sideways crossing module
+
+      Rebuild the ground shell using the wider interior separators of the crossing variation. Preserve
+      unchanged G sockets while an independent animal follows two tangent-connected arcs.
+
+
+                                     Crossing hazard • continuous two-arc path
+                                                                         Metric construction targets
+
+                                                                          Feature                          Source target
+
+                                                                          Module / ports                    30 × 18 / G→G
+
+                                                                          A XY                               −3.10 / 11.90
+
+                                                                          P XY                                        0 / 15
+
+                                                                          B XY                               +3.10 / 18.10
+
+        L/R open                                    B                     Arc R / turn                     3.10 / 90° each
+
+                                                                          Elephant proxy                    6 / 2.20 / 3.80
+                                          P
+                                                                          Outer gap source                      .38 m min
+                             A
+
+                   A → P → B; mirror only after validation                Sweep Y range                      8.90–21.10 m
+                       Widen interior, not seam footprint.
+
+
+
+                          Blender modeling workflow • mesh construction and fit
+
+         01 Ground variation             Use p.18 seven X stations per trail, p.6 grade, normal width2.40. Build 43×65
+                                         lattice and same G seams; do not layer on FWD.
+
+         02 Crossing arcs                For q=0..π/2 use A→P=(−R cosq,15−R+R sinq), P→B=(R sinq,15+R−R cosq).
+                                         R3.10; terrain grade supplies Z.
+
+         03 Animal sweep                 Orient +Y→+X→+Y along arcs; reserve whole 6×2.20 elephant rectangle and
+                                         H3.80; deer alternative smaller. Clear solid plants and roots.
+
+         04 Route safety                 Preserve L/R and preceding C→L/R access. A/B are animal staging bays, not
+                                         player paths. Mirror only after checking geometric and timing constraints.
+
+
+
+
+       Modeling contract                                              Verification performed
+       Source p.18 X rows govern: left                                Blender sampled 2-arc path and proxy,
+       −5/−5.8/−6.8/−6.65/−6.8/−5.7/−5; centre                        matched tangent at P, source wide lattice and
+       0/.40/−.15/.30/−.25/.20/0; right mirrored left.                boundary frames checked. Actual timing and
+                                                                      gait radius pending.
+
+
+       No seam change; no baked actor.                                Sample sweep; not production animal motion.
+
+
+
+                      JR-MDL-102 • JR-TRK-GND-ANI-X-01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                  102 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 102
+    heading: Animal sideways crossing module
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 928bfdf3b293af737f2db130735345ee20c710b12059efe0abdd9172f8cae517
+    mediaSha256: 2b453ffe64570763dbb6739a59f049c4142109fd79d9e71657008e91f7331e62
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-102
+    printedReference: 'SOURCE: PDF 1, P. 18'
+    relatedSourcePanels:
+    - asset-p018

@@ -1,0 +1,451 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-bear-optimization-and-import
+  title: Bear — Optimization And Import
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: bear
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: optimization-and-import
+  description: Jungle Rascal design reference for Bear — Optimization And Import.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Bear — Optimization And Import.
+  tags:
+  - jungle-rascal
+  - optimization-and-import
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p028
+  title: Bear - geometry, materials and LODs
+  parent: null
+  description: Game Asset Optimization · page 28
+- id: source-optimization-p029
+  title: Bear - rig, animation and collision optimization
+  parent: null
+  description: Game Asset Optimization · page 29
+- id: source-integration-p032
+  title: Bear - skeletal mesh, materials and LOD import
+  parent: null
+  description: Game Asset Export and Integration · page 32
+- id: source-integration-p033
+  title: Bear - skeleton, animations and collision integration
+  parent: null
+  description: Game Asset Export and Integration · page 33
+panels:
+- id: optimization-p028
+  group: source-optimization-p028
+  image: media/optimization-p028.avif
+  caption: Bear - geometry, materials and LODs
+  notes:
+    action: Game Asset Optimization · page 28
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      BEAR | JR-OPT-028                                                                         P1 38; P2–3 34–35; P4 45–49
+
+
+
+                         Bear - geometry, materials and LODs
+
+      Optimize the original bear (BEA) as a ground pursuer. Preserve its source profile, scale, materials
+      and role, especially silhouette at the actual opening/chase camera.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                              Proposed triangle ceilings
+                                                                     LOD0                                       18,000
+
+
+                                                                     LOD1                                        9,000
+
+
+                                                                     LOD2                                        4,500
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                      triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Identity / bounds             Shoulder1.10, torso L1.25; neutral L1.75/W.83; chase 2.45/1.35/1.45 m.
+
+
+        Mesh reduction                Preserve heavy body silhouette, fur, muzzle and all five-digit paws; baked fur
+                                      detail.
+
+        Texture / sections            2048² fur + 1024² face/paws → 1024² + 512² trial; ≤3 sections.
+
+
+        LOD gate                      Proposed triangle ceilings per rendered animal, not measured. Keep near
+                                      LOD if visibility, silhouette or critical markings degrade.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Measure                               02 Derive                           03 Compare
+        Record actual evaluated source           Create role-specific lower meshes   Inspect source views, all moving
+        triangles, sections and bound;           and mapped surface detail; keep     poses and full visible silhouette.
+        retain high-detail master.               material IDs.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       BEA: Run, turn, capture and canopy underpass                Proposed production budgets; actual meshes,
+       preserve exact bounds and grounded pursuit.                 device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-028 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                               028 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 28
+    heading: Bear - geometry, materials and LODs
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 129345c69baf4b0dce643ffbd2b86f97b1251b6565632284dd3f001df03d528a
+    mediaSha256: 8f8769e8bed8cce5c445a738ec34d49274ee3ffe4caed4dcf40ce4795ac67430
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-028
+    printedReference: P1 38; P2–3 34–35; P4 45–49
+    relatedSourcePanels:
+    - asset-p038
+    - rig-p045
+    - rig-p046
+    - rig-p047
+    - rig-p048
+    - rig-p049
+- id: optimization-p029
+  group: source-optimization-p029
+  image: media/optimization-p029.avif
+  caption: Bear - rig, animation and collision optimization
+  notes:
+    action: Game Asset Optimization · page 29
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      BEAR | JR-OPT-029                                                                          P1 38; P4 45–49; P5 92–96
+
+
+
+             Bear - rig, animation and collision optimization
+
+      Optimize the evaluated motion and separate collision/attachment representation for bear,
+      without changing the existing ground pursuer role, actual support, opening sequence or terminal
+      outcomes.
+
+                 Existing design reference                                 Budget / measurement plan
+
+                                                                     PRESERVE
+                                                                     Bind, chain and source socket
+
+
+                                                                     DERIVE
+                                                                     Baked evaluated motion
+
+
+                                                                     COMPARE
+                                                                     Contact, envelope and phase
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source rig                    Fore .89/.50/.17; hind .88/.55/.21; fore/hind paws .26/.18 and .28/.17; tail .12.
+
+
+        Motion / support              Retain paw weight shifts and shoulder roll; no rear-up under canopy, no
+                                      attack animation added.
+
+        Optimization                  Proposed max 4 normalized influences/vertex; remove redundant keys only
+                                      after actual fitted rig tests. Preserve required joints and evaluated bounds.
+
+        Collision / stage             Shoulder1.10, torso L1.25; neutral L1.75/W.83; chase 2.45/1.35/1.45 m.
+
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Fit                                   02 Reduce                           03 Sweep
+        Check skeleton lengths,                  Bake derived movement, test key     Compare real paths, actual
+        constraints, source pose/profile         reduction; keep necessary           contact frames, actor role and
+        and attachment anchors.                  support and query geometry.         collision outcome.
+
+
+
+
+       Acceptance gate                                            Design boundary
+       Run, turn, capture and canopy underpass preserve           No actual rig or clips available. Numerical bounds
+       exact bounds and grounded pursuit.                         inherited; optimization targets await measured
+                                                                  validation.
+
+
+
+        JR-OPT-029 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                               029 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 29
+    heading: Bear - rig, animation and collision optimization
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 8c202b66c4851f6d3da2111a4cd655a6bdc741a1534c4ac68e1939a365620c0d
+    mediaSha256: c05acb8e3caf6a6a3c40fe7a57020daa3add4a70d5b7cc3905dede1726c483f4
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-029
+    printedReference: P1 38; P4 45–49; P5 92–96
+    relatedSourcePanels:
+    - animation-p092
+    - animation-p093
+    - animation-p094
+    - animation-p095
+    - animation-p096
+    - asset-p038
+    - rig-p045
+    - rig-p046
+    - rig-p047
+    - rig-p048
+    - rig-p049
+- id: integration-p032
+  group: source-integration-p032
+  image: media/integration-p032.avif
+  caption: Bear - skeletal mesh, materials and LOD import
+  notes:
+    action: Game Asset Export and Integration · page 32
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      BEAR | JR-INT-032                                                                            P1 38; P2–3 34–35; P4 45–49; P6 28
+
+
+
+                Bear - skeletal mesh, materials and LOD import
+
+      Import the original bear as a species-specific canonical Skeletal Mesh. Its source role is ground
+      pursuer; keep its silhouette, anatomy, material identities and skeleton distinct.
+
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-ANI-BEA-01
+
+
+                                                                               EXPORT
+                                                                               JR_ANI_BEA_01.fbx
+
+
+                                                                               UE SKELETAL
+                                                                               SK_JR_ANI_BEA_01
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock                         Shoulder1.10, torso L1.25; neutral L1.75/W.83; chase 2.45/1.35/1.45 m.
+
+
+         Mesh and LOD                        SK_JR_ANI_BEA_01; explicit LOD0/1/2 proposed 18,000/9,000/4,500 triangles;
+                                             exact bind, original UVs, no mirrored scale.
+
+         Material / maps                     2048² fur + 1024² face/paws → 1024² + 512² trial; ≤3 sections.
+
+
+         Import                              Create canonical species SKEL once; preserve source reference pose, slot
+                                             names and weight map. Use separate physics and gameplay proxy.
+
+
+
+                                                    Build and integration workflow
+
+        01 Stage                                          02 Import                            03 Compare
+        Select species render + required                  Bind canonical SKEL, assign          Inspect source turnaround and
+        rig, verify source proportions.                   source MIs and exact LOD files.      deformed silhouettes at each
+                                                                                               LOD.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Run, turn, capture and canopy underpass preserve                    Proposed implementation; actual asset export,
+        exact bounds and grounded pursuit.                                  import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-032 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX skeletal mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               032 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 32
+    heading: Bear - skeletal mesh, materials and LOD import
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 283293619806338e1fbd2a49d157a0775294d8b8970950989983067c136a09fc
+    mediaSha256: 66b58d5398a8aaf108759946643a19d05b1e0e335da46da27ebc6c0fac744cc6
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-032
+    printedReference: P1 38; P2–3 34–35; P4 45–49; P6 28
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-skeletal-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p038
+    - optimization-p028
+    - rig-p045
+    - rig-p046
+    - rig-p047
+    - rig-p048
+    - rig-p049
+- id: integration-p033
+  group: source-integration-p033
+  image: media/integration-p033.avif
+  caption: Bear - skeleton, animations and collision integration
+  notes:
+    action: Game Asset Export and Integration · page 33
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      BEAR | JR-INT-033                                                                              P1 38; P4 45–49; P5 92–96; P6 29
+
+
+
+         Bear - skeleton, animations and collision integration
+
+      Connect the existing bear deform skeleton and animation clips to a species-specific UE animation
+      and contact adapter. Import animation-only files on the canonical SKEL; preserve actual
+      gameplay support.
+
+                    Existing design reference                                                 Integration flow
+
+                                                                               SKELETON
+                                                                               SKEL_JR_ANI_BEA_01
+
+
+                                                                               CLIPS
+                                                                               Species actions and event map
+
+
+                                                                               RUNTIME
+                                                                               Actual contacts / proxy / role
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Rig lock                            Fore .89/.50/.17; hind .88/.55/.21; fore/hind paws .26/.18 and .28/.17; tail .12.
+
+
+         Clip package                        Run, torso/paws, turns, underpass, capture; one evaluated clip/file;
+                                             normalized phase, motor owns route displacement.
+
+         Runtime role                        Same pursuer; actual paw contact; no invented attack.
+
+
+         Physics / attachment                Retain paw weight shifts and shoulder roll; no rear-up under canopy, no
+                                             attack animation added.
+
+
+
+                                                    Build and integration workflow
+
+        01 Import                                         02 Connect                           03 Replay
+        Use compatible species skeleton;                  Apply approved ABP states, fitted    Run source role and every
+        compare bind and clip frame                       proxy and required                   support/contact case, verify
+        range.                                            contact/attachment targets.          event and pose.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Run, turn, capture and canopy underpass preserve                    Proposed implementation; actual asset export,
+        exact bounds and grounded pursuit.                                  import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-033 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX animation pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               033 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 33
+    heading: Bear - skeleton, animations and collision integration
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: f65f4fc1b1a4aa8371aa7c003c44de5c841f8ff1d744be552dc72a5c4f94eb62
+    mediaSha256: eb9af2260e9b376a2f707d59b9d7771795cda87a368c025f728984e2ab7d9665
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-033
+    printedReference: P1 38; P4 45–49; P5 92–96; P6 29
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-animation-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - animation-p092
+    - animation-p093
+    - animation-p094
+    - animation-p095
+    - animation-p096
+    - asset-p038
+    - optimization-p029
+    - rig-p045
+    - rig-p046
+    - rig-p047
+    - rig-p048
+    - rig-p049

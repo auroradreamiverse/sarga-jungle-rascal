@@ -1,0 +1,229 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-ground-connectors-left-to-centre-optimization-and-import
+  title: Ground Connector Left To Centre — Optimization And Import
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track.ground.connectors
+    id: left-to-centre
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import
+  description: Jungle Rascal design reference for Ground Connector Left To Centre — Optimization And Import.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Ground Connector Left To Centre — Optimization And Import.
+  tags:
+  - jungle-rascal
+  - optimization-and-import
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p075
+  title: Ground left-to-centre connector
+  parent: null
+  description: Game Asset Optimization · page 75
+- id: source-integration-p079
+  title: Ground left-to-centre connector
+  parent: null
+  description: Game Asset Export and Integration · page 79
+panels:
+- id: optimization-p075
+  group: source-optimization-p075
+  image: media/optimization-p075.avif
+  caption: Ground left-to-centre connector
+  notes:
+    action: Game Asset Optimization · page 75
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      TRACK MODULES | JR-OPT-075                                                                        P1 10; P2 11; P3 101
+
+
+
+                               Ground left-to-centre connector
+
+      Optimize the referenced reusable module rather than altering its authored design. Base terrain is
+      one continuous shell; independent hazards, supports and query instances retain their own
+      budgets.
+
+                Existing design reference                                  Budget / measurement plan
+
+                                                                            Proposed triangle ceilings
+                                                                    LOD0                                         12,000
+
+
+                                                                    LOD1                                           6,000
+
+
+                                                                    LOD2                                           3,000
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                triangles / base render shell
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Geometry lock                 CON-LC-01; branch Y5 X−5.400, merge Y25 X+.200. At Y5/10/15/20/25
+                                      X=−5.400/−4.525/−2.600/−.675/+.200.
+
+        Render budget                 Base shell includes connector opening and soil mask; preserve spline, join
+                                      tangents, union of corridor surfaces. No duplicate faces.
+
+        Physics / routes              2.40 m perpendicular width; request window Y3–5; actual directed +Y
+                                      branch; no reversal, teleport or foliage intrusion.
+
+        Assembly                      Keep typed local sockets, anchors and per-occurrence state. Count separately
+                                      instanced geometry once in scene metrics; no fused gameplay objects.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Preserve                              02 Derive                           03 Test
+        Lock source local frame, exact           Create render LODs and share        Sweep each permitted route and
+        guide splines, grade, sockets and        material batches; retain            motion; compare seams, bounds
+        anchor transforms.                       independent gameplay                and full camera sequence.
+                                                 geometry.
+
+
+
+       Acceptance gate                                            Design boundary
+       LC remains a real directed edge; check legal               Proposed production budgets; actual meshes,
+       branch / no request / missed request cases.                device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-075 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                  075 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 75
+    heading: Ground left-to-centre connector
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 310b129c9d8cec801ce82ac0bbe30b0835443f23cbe3edf3fa58777a9210a373
+    mediaSha256: 8931ec921e73aa381d3f992297df8bcd142de8c6f9e70568f58f56e06299534c
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-075
+    printedReference: P1 10; P2 11; P3 101
+    relatedSourcePanels:
+    - asset-p010
+    - material-p101
+    - model-p011
+- id: integration-p079
+  group: source-integration-p079
+  image: media/integration-p079.avif
+  caption: Ground left-to-centre connector
+  notes:
+    action: Game Asset Export and Integration · page 79
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      TRACK | JR-INT-079                                                                                  P1 10; P2 11; P3 101; P6 75
+
+
+
+                                     Ground left-to-centre connector
+
+      Import the authored module shell and its independent assets. Assemble a reusable Unreal
+      actor/data definition with exact route, seam, placement and contact transforms; preserve the
+      original module topology.
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-TRK-GND-CON-LC-01
+
+
+                                                                               UE PACKAGE
+                                                                               Shell + asset references
+
+
+                                                                               ROUTES
+                                                                               Typed graph + local anchors
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock (m)                      CON-LC-01; branch Y5 X−5.400, merge Y25 X+.200. At Y5/10/15/20/25
+                                              X=−5.400/−4.525/−2.600/−.675/+.200.
+
+         Definition                           SM/DA_JR_TRK_GND_CON_LC_01; continuous shell plus explicit directed edge
+                                              and source input window. Keep source main routes.
+
+         UE local conversion                  UE branch (500,−540,12) → merge (2500,20,5) cm; UE Y samples at
+                                              X500/1000/1500/2000/2500: −540/−452.5/−260/−67.5/+20.
+
+         Runtime binding                      Exact forward edge, request before branch X300–500 cm; link width240;
+                                              follow source spline and union corridor. No teleport or reverse.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                           03 Test
+        Stage shell, approved proxy and                   Assign shell LOD and material       Sweep each route, compare
+        typed local metadata;                             slots; construct module from        exact source seams, anchors and
+        independent assets remain refs.                   data.                               collision.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        LC remains a real directed edge; check legal                        Proposed implementation; actual asset export,
+        branch / no request / missed request cases.                         import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-079 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               079 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 79
+    heading: Ground left-to-centre connector
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 10ffeee6b0e6e5e360f34f14e38775280e00e893e8cc297f48fa347a0a7c6806
+    mediaSha256: f5b5974ac1ec389eee12b8d56a1e55bb090bd42baebb4772a24b45d9ddca9c7d
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-079
+    printedReference: P1 10; P2 11; P3 101; P6 75
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p010
+    - material-p101
+    - model-p011
+    - optimization-p075

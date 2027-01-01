@@ -1,0 +1,220 @@
+---
+schemaVersion: 3
+metadata:
+  id: environment-understory-and-ground-cover-geometry-03
+  title: Understory And Ground Cover — Geometry · Part 3
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.environment
+    id: understory-and-ground-cover
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: geometry/part-3
+  description: Jungle Rascal design reference for Understory And Ground Cover — Geometry · Part 3.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Understory And Ground Cover — Geometry · Part 3.
+  tags:
+  - jungle-rascal
+  - geometry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-model-p078
+  title: Moss cushion surface mesh
+  parent: null
+  description: 3D-Modeling · page 78
+- id: source-model-p079
+  title: Dry leaf litter geometry
+  parent: null
+  description: 3D-Modeling · page 79
+panels:
+- id: model-p078
+  group: source-model-p078
+  image: media/model-p078.avif
+  caption: Moss cushion surface mesh
+  notes:
+    action: 3D-Modeling · page 78
+    caption: |2
+                                      3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT MODELING | JR-MDL-078                                                               SOURCE: PDF 1, P. 53
+
+
+                                   Moss cushion surface mesh
+
+      Create an irregular low moss cushion for decorative root, bark or nontravel terrain pockets. Keep
+      geometric moss patches within the parent envelope and low relief.
+
+
+                                  Original moss cushion • thickness section
+                                                                        Metric construction targets
+
+                                                                         Feature                            Source target
+
+                                                                         L×W×H                          .60 × .45 × .035 m
+
+                                                                         Tip thickness max                        0.005 m
+
+                                                                         Edge reserve                               0.10 m
+
+                                                                         Origin                       Base centre on grade
+        Tip ≤ 5 mm                                       H ≤ 35 mm
+                                                                         Role                                   Decorative
+
+
+                             Terrain surface
+                  Moss geometry only outside paths
+               Edge taper blends into authored host surface.
+
+
+
+                        Blender modeling workflow • mesh construction and fit
+
+         01 Patch cage                Create irregular outline within L0.60/W0.45 m; build subdivided quad/tri mesh
+                                      following host surface. Set peak positive H≤0.035 m.
+
+         02 Taper boundary            Shape soft surface mounds from centre to edges; limit tip thickness≤0.005 m.
+                                      Model broad mound relief, not dense individual moss fibers.
+
+         03 Parent conform            Shrinkwrap a duplicate to root/bark/terrain base, keep original height offsets.
+                                      Check parent bounds do not expand beyond its measured footprint.
+
+         04 Placement                 Allow only outside usable routes, chase and connector sweeps; add 0.10 m edge
+                                      reserve. Inside tracks use zero-relief D04 material, not moss geometry.
+
+
+
+
+       Modeling contract                                             Verification performed
+       Moss #456548. Fine fibers, colour and normal                  Blender radial moss sample L0.60/W0.45, peak
+       detail follow PDF 3. Do not use D02 to                        H0.035 and edge thickness0.005 m; separate
+       introduce a new track surface or collision;                   bounds verified.
+       retain parent grade and mesh bounds.
+
+
+       Use low-relief geometry outside routes.                       Static patch sample; conform to final host later.
+
+
+
+                        JR-MDL-078 • JR-ENV-LIT-D02 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                   078 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 78
+    heading: Moss cushion surface mesh
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: c9a3b55d97b21acb8bb761b49522dfa4cf64c6ff846f7fbcda2b692db03adb7c
+    mediaSha256: fe68205db9c9bcb98c022730a26b1755877281045aac3809eb91f7edb2aa29d2
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-078
+    printedReference: 'SOURCE: PDF 1, P. 53'
+    relatedSourcePanels:
+    - asset-p053
+- id: model-p079
+  group: source-model-p079
+  image: media/model-p079.avif
+  caption: Dry leaf litter geometry
+  notes:
+    action: 3D-Modeling · page 79
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                        JUNGLE RASCAL
+      ENVIRONMENT MODELING | JR-MDL-079                                                                SOURCE: PDF 1, P. 53
+
+
+                                        Dry leaf litter geometry
+
+      Model curled ochre and russet dry leaves as a low scatter asset. Keep the approved count and
+      bounded height, and exclude all raised litter from usable paths.
+
+
+                               Original dry leaf scatter • placement schematic
+                                                                        Metric construction targets
+
+                                                                         Feature                            Source target
+
+                                                                         Scatter L × W × H               .70 × .55 × .025 m
+
+                                                                         Leaf L range                          0.08–0.15 m
+
+                                                                         Leaf W range                        0.035–0.070 m
+
+                                                                         Leaf count                                    18–28
+        Scattered curled leaves
+
+                                                                         Edge reserve                                  0.10 m
+
+                                                                         Origin                        Base centre on grade
+                                            No raised path overlap
+               Individual curled leaves remain editable
+                 Full combined footprint and height govern.
+
+
+
+                        Blender modeling workflow • mesh construction and fit
+
+         01 Dry blade                 Create irregular tapered leaf cages with L0.08–0.15/W0.035–0.070 m; add bent
+                                      rim, midrib and natural torn edges without excess relief.
+
+         02 Scatter                   Link blade variants into 18–28 leaf instances with mixed orientation and subtle
+                                      curling. Set seed and save editable original scatter collection.
+
+         03 Height guard              Limit evaluated extents L0.70/W0.55/H0.025 m above grade; prevent floating
+                                      leaves and deep stacks; no leaves above height cap.
+
+         04 Place outside             Conform to local surface in scenic pocket; test 0.10 m edge reserve against
+                                      playable and pursuit volumes. Flush D04 material only inside trails.
+
+
+
+
+       Modeling contract                                             Verification performed
+       Litter #A56E39 with ochre/russet variation. No                Blender sample: 24 leaf guide instances
+       hazard collider, interaction or bumpy trail                   (allowed 18–28), L/W extrema 0.08–0.15 /
+       geometry. Preserve dry leaf curls and                         0.035–0.070 m; scatter envelope
+       distinguish from living foliage.                              0.70×0.55×0.025 m.
+
+
+       Texture and dry-leaf colour detail in PDF 3.                  Scatter fixture; actual placement and grade fit
+                                                                     pending.
+
+
+                         JR-MDL-079 • JR-ENV-LIT-D03 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                    079 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 79
+    heading: Dry leaf litter geometry
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 0af0417176e24d0c8f92a9a9a9d83106d588d76da753bab8489775d45ddb3132
+    mediaSha256: 425c21ab62080a6d1f4022f46fc6657bf02ae4a337480a769cc5c2d5dd1aa00d
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-079
+    printedReference: 'SOURCE: PDF 1, P. 53'
+    relatedSourcePanels:
+    - asset-p053

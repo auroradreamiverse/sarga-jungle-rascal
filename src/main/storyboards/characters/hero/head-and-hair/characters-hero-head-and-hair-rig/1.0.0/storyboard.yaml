@@ -1,0 +1,496 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-head-and-hair-rig
+  title: Hero Head And Hair — Rig
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: head-and-hair
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: rig
+  description: Jungle Rascal design reference for Hero Head And Hair — Rig.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Head And Hair — Rig.
+  tags:
+  - jungle-rascal
+  - rig
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p015
+  title: Neck and head rig
+  parent: null
+  description: Rigging and Skinning · page 15
+- id: source-rig-p025
+  title: Eye rig
+  parent: null
+  description: Rigging and Skinning · page 25
+- id: source-rig-p026
+  title: Eyelid and eyebrow rig
+  parent: null
+  description: Rigging and Skinning · page 26
+- id: source-rig-p027
+  title: Jaw, lips and cheek rig
+  parent: null
+  description: Rigging and Skinning · page 27
+- id: source-rig-p028
+  title: Hair, beard and moustache attachments
+  parent: null
+  description: Rigging and Skinning · page 28
+panels:
+- id: rig-p015
+  group: source-rig-p015
+  image: media/rig-p015.avif
+  caption: Neck and head rig
+  notes:
+    action: Rigging and Skinning · page 15
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      PLAYER | JR-RIG-015                                                          SOURCE: PDF 1, P. 32; PDF 2, PP. 23–24
+
+
+                                              Neck and head rig
+
+      Use a neck segment from chest to chin-level reference and a head bone to anatomical skull crown.
+      Separate rigid eye/globe and shape-key facial children.
+
+
+                   Existing source design                                    Rig construction schematic
+
+
+
+
+                                                                             SIDE • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        DEF-neck                         DEF-chest | (0,0,1.45) → (0,0,1.56)
+
+        DEF-head                         DEF-neck | (0,0,1.56) → (0,0,1.8)
+
+        Head gauge                       Chin Z1.56; skull Z1.80; H .24; hair crown 1.865
+
+        Proposed test                    Yaw ±60°, pitch −35/+35°, roll ±25°
+
+        Controls                         CTRL-head FK, parent neck; gaze can use local/world target
+
+
+
+                                           Blender construction workflow
+
+        01 Fit                           Set reference neck/head chain on source vertical markers; true cranial
+                                         pivot Y/Z fit to actual sculpt before binding.
+
+        02 Assign                        Head skin near skull to DEF-head; neck blends into chest. Scalp and curls
+                                         follow rigidly; beard follows face/jaw where needed.
+
+        03 Test                          Check gaze turns, tuck for roll, overhead reach and surprise expression;
+                                         watch nape and shoulder strap.
+
+
+       Source boundary                                            Acceptance gate
+       Head pivot depth and rotation tests are                    No neck twisting artifacts, eye misalignment or
+       proposals. Source 240 mm head and 1.865 m                  hair/strap intersections.
+       hair silhouette retained.
+
+
+
+           JR-RIG-015 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        015 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 15
+    heading: Neck and head rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 69405f293333535dbf1c8adbc562c06ee739a88cd61a4021e146be6caaad8801
+    mediaSha256: 9c0e1334ebfda44a6b8ed6e2fd4cc559d7d6d2200e31e728b3f4a6d7a1495080
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-015
+    printedReference: 'SOURCE: PDF 1, P. 32; PDF 2, PP. 23–24'
+    relatedSourcePanels:
+    - asset-p032
+    - model-p023
+    - model-p024
+- id: rig-p025
+  group: source-rig-p025
+  image: media/rig-p025.avif
+  caption: Eye rig
+  notes:
+    action: Rigging and Skinning · page 25
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      PLAYER | JR-RIG-025                                                          SOURCE: PDF 1, P. 31; PDF 2, PP. 20–22
+
+
+                                                          Eye rig
+
+      Keep independent eyes and clear cornea surfaces with source 67 mm spacing and pupil height.
+      Both eye globes use stable independent pivot bones.
+
+
+                   Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                            FRONT • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        DEF-eye.R                        DEF-head | (0.034,0.062,1.697) → (0.034,0.08,1.697)
+
+        CTRL-gaze                        ROOT-motion | (0,0.65,1.697) → (0,0.75,1.697)
+
+        Eye centres                      X±.0335, Z1.697; Y .062 proposed fit depth
+
+        Globe / iris                     Ø.036 m globe proposal; iris Ø.012 source
+
+        Gaze test                        Yaw ±30°, pitch ±20°; inward convergence limited by lid fit
+
+
+
+                                           Blender construction workflow
+
+        01 Bind                          Set eye pivot at globe center; parent globe, iris and cornea to
+                                         corresponding DEF-eye rigidly. Preserve material slots.
+
+        02 Aim                           Use target CTRL-gaze, with paired offset targets and damped tracking to
+                                         local bone +Y; preserve head-local neutral orientation.
+
+        03 Test                          Inspect gaze, eyelid closure and head rotation. Correct pivot depth to
+                                         actual globe, avoid cross-eyed default.
+
+
+       Source boundary                                            Acceptance gate
+       Source eye aperture .031×.019 m, pupil                     Both eyes aim naturally, eye mesh remains
+       spacing .067. Globe depth is proposal.                     spherical, clear cornea alignment intact.
+
+
+
+
+           JR-RIG-025 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        025 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 25
+    heading: Eye rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 6e0c496f01bbc3f873984a9c7f8ee08c414cd87de9544faede08030f7bf9a636
+    mediaSha256: 8466a7857cbaf16451a582cd049edb50b717db2cccff0dc3e8f8d7ceae2f0834
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-025
+    printedReference: 'SOURCE: PDF 1, P. 31; PDF 2, PP. 20–22'
+    relatedSourcePanels:
+    - asset-p031
+    - model-p020
+    - model-p021
+    - model-p022
+- id: rig-p026
+  group: source-rig-p026
+  image: media/rig-p026.avif
+  caption: Eyelid and eyebrow rig
+  notes:
+    action: Rigging and Skinning · page 26
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      PLAYER | JR-RIG-026                                                          SOURCE: PDF 1, P. 31; PDF 2, PP. 20–22
+
+
+                                         Eyelid and eyebrow rig
+
+      Implement independent upper/lower eyelid and brow pose shapes rather than unnecessary face
+      skeleton joints. Preserve original bold brows and aperture.
+
+
+                   Existing source design                                 Rig construction schematic
+
+                                                                                Neutral eye 31 ×19 mm
+
+
+                                                                               Upper + lower lid shapes
+
+
+                                                                           Full closure / brow independent
+
+
+
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Eye aperture                     31 ×19 mm neutral; pupil Z1.697 m
+
+        Brow level                       1.717 m (157 mm above chin); max thickness 8 mm
+
+        Control properties               blink.L/R 0…1; brow_raise.L/R and brow_focus.L/R 0…1
+
+        Shape targets                    Blink upper/lower seal; brow up for surprise, down for focus
+
+        Implementation                   Pose shape keys; separate brow mesh copied compatible deformation
+
+
+
+                                           Blender construction workflow
+
+        01 Sculpt                        Create blink on same neutral mesh vertex order; close around actual
+                                         globe. Keep separate lid rim and tear duct.
+
+        02 Drive                         Create named head control properties and shape-key drivers; use separate
+                                         left/right masks. Brow meshes follow matching surface deformation.
+
+        03 Test                          Check neutral, full blink, focused run and surprise. No sclera gaps,
+                                         brow/eye overlap or lip changes.
+
+
+       Source boundary                                            Acceptance gate
+       Expressions are original p.31; shape                       Full closure follows globe and lips remain
+       displacement and drivers are proposed rather               unaffected; retain face identity.
+       than new expressions.
+
+
+
+           JR-RIG-026 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        026 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 26
+    heading: Eyelid and eyebrow rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 422c507d00670ad48f0d71b82daa9d9f78dd4fca7fa67fb4aea31de6959614c4
+    mediaSha256: 1a437d5265e0b3a128d3922ce45c54c07a293aee4947255a6ecb44e79d86c557
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-026
+    printedReference: 'SOURCE: PDF 1, P. 31; PDF 2, PP. 20–22'
+    relatedSourcePanels:
+    - asset-p031
+    - model-p020
+    - model-p021
+    - model-p022
+- id: rig-p027
+  group: source-rig-p027
+  image: media/rig-p027.avif
+  caption: Jaw, lips and cheek rig
+  notes:
+    action: Rigging and Skinning · page 27
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      PLAYER | JR-RIG-027                                                           SOURCE: PDF 1, P. 31; PDF 2, PP. 20–22
+
+
+                                         Jaw, lips and cheek rig
+
+      Combine a proposed jaw hinge with same-topology facial shape keys. Preserve the 55 mm neutral
+      mouth and 65 mm grin, with original focus and surprise expressions.
+
+
+                   Existing source design                                  Rig construction schematic
+
+
+
+
+                                                                              SIDE • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                       Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        DEF-jaw                          DEF-head | (0,0.01,1.625) → (0,0.08,1.566)
+
+        Mouth line                       Z1.618; neutral corners X±.0275; grin X±.0325
+
+        Controls                         jaw_open 0…1; grin, focus, surprise 0…1
+
+        Jaw test                         0–30° opening proposal; lower teeth rigid jaw, upper head
+
+        Shape targets                    Lip seal, cheeks rise on grin, jaw open on surprise
+
+
+
+                                           Blender construction workflow
+
+        01 Fit                           Set jaw pivot at condyle region per mesh, proposed center (0,.010,1.625);
+                                         align hinge local X along face width.
+
+        02 Skin                          Blend lower face into jaw; rigid lower teeth; tongue follows jaw initially.
+                                         Correct lip shapes with jaw-angle drivers.
+
+        03 Test                          Check neutral closure, 65 mm smile, focus and surprise. Preserve mouth
+                                         cavity, corners, beard and moustache fit.
+
+
+       Source boundary                                             Acceptance gate
+       Exact source mouth widths; jaw depth and 30°                No lip separation in closed pose, no teeth
+       opening are proposals. No new expressions.                  clipping or altered face proportions.
+
+
+
+
+           JR-RIG-027 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                         027 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 27
+    heading: Jaw, lips and cheek rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 4d828d483002b8c4a3be9b99cb8c9227178f2dc3d372a3776b8e60c053b5c27b
+    mediaSha256: 0b170b6740a3adc0f56d4c273c681001e139b2073d8409b654d662f4bd9b3cb0
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-027
+    printedReference: 'SOURCE: PDF 1, P. 31; PDF 2, PP. 20–22'
+    relatedSourcePanels:
+    - asset-p031
+    - model-p020
+    - model-p021
+    - model-p022
+- id: rig-p028
+  group: source-rig-p028
+  image: media/rig-p028.avif
+  caption: Hair, beard and moustache attachments
+  notes:
+    action: Rigging and Skinning · page 28
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      PLAYER | JR-RIG-028                                                          SOURCE: PDF 1, P. 32; PDF 2, PP. 23–24
+
+
+                     Hair, beard and moustache attachments
+
+      Attach the sculpted curls to the head; beard and moustache follow appropriate facial deformation
+      without multiplying unrelated bones.
+
+
+                   Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                             SIDE • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Scalp/curls                      Rigid DEF-head parent; cap inset 0–2 mm
+
+        Hair envelope                    W .260, D .255, crown Z1.865, nape Z1.530
+
+        Beard                            Head/jaw weights copied from face; 12–20 mm chin, 5–10 cheek
+
+        Moustache / brows                Transfer upper-lip/brow shape deltas; thickness 4–8 / ≤8 mm
+
+        Boundary                         No unapproved dynamic hair; maintain clear eyes and lips
+
+
+
+                                           Blender construction workflow
+
+        01 Attach                        Bind scalp and curl objects rigidly to head with inverse rest transform.
+                                         Keep materials and separate meshes.
+
+        02 Transfer                      Copy face weight and shape deformation to fitted
+                                         beard/moustache/brows. Edit seam zones so hair remains against skin.
+
+        03 Test                          Verify head tilt, full jaw open, grin and overhead reach. Inspect nape,
+                                         strap, scalp contact and roll tuck.
+
+
+       Source boundary                                            Acceptance gate
+       Original source hair and facial hair dimensions            No skin gaps or facial-hair clipping; preserve
+       retained. No actual animated strand system                 source silhouette.
+       claimed.
+
+
+
+           JR-RIG-028 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        028 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 28
+    heading: Hair, beard and moustache attachments
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 1728c7d2aacdc8dae002dd9ba8343275f374ff71386fa3b697f5418d5ee7b41d
+    mediaSha256: 8563d6e674315f6e04ea2bff883197f0256ffe3c0cd3c15d4620cb07445fda7e
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-028
+    printedReference: 'SOURCE: PDF 1, P. 32; PDF 2, PP. 23–24'
+    relatedSourcePanels:
+    - asset-p032
+    - model-p023
+    - model-p024

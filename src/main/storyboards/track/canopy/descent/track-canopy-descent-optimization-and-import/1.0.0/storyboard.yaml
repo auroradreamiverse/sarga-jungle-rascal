@@ -1,0 +1,239 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-canopy-descent-optimization-and-import
+  title: Descent — Optimization And Import
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track.canopy
+    id: descent
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import
+  description: Jungle Rascal design reference for Descent — Optimization And Import.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Descent — Optimization And Import.
+  tags:
+  - jungle-rascal
+  - optimization-and-import
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p093
+  title: Automatic canopy descent section
+  parent: null
+  description: Game Asset Optimization · page 93
+- id: source-integration-p097
+  title: Automatic canopy descent section
+  parent: null
+  description: Game Asset Export and Integration · page 97
+panels:
+- id: optimization-p093
+  group: source-optimization-p093
+  image: media/optimization-p093.avif
+  caption: Automatic canopy descent section
+  notes:
+    action: Game Asset Optimization · page 93
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      TRACK MODULES | JR-OPT-093                                                              P1 25,46,49; P2 110; P5 55–58
+
+
+
+                             Automatic canopy descent section
+
+      Optimize the referenced reusable module rather than altering its authored design. Base terrain is
+      one continuous shell; independent hazards, supports and query instances retain their own
+      budgets.
+
+                Existing design reference                                  Budget / measurement plan
+
+                                                                            Proposed triangle ceilings
+                                                                    LOD0                                         12,000
+
+
+                                                                    LOD1                                           6,000
+
+
+                                                                    LOD2                                           3,000
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                triangles / base render shell
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Geometry lock                 Y0/5/10/14/18/21/24; H6/6/6/6/5.20/3.50/2.25; offsets 0/0/0/0/.35/.65/.75.
+
+
+        Render budget                 Base shell + M01 supports and vines, measured per stock; exact low holds
+                                      retained at near tier.
+
+        Physics / routes              Release Y24 only on actual foot support; offset smoothstep to 0 at Y27;
+                                      G_OUT Y30. Pivots Y8/21 (R6/21), gap≥1.47.
+
+        Assembly                      Keep typed local sockets, anchors and per-occurrence state. Count separately
+                                      instanced geometry once in scene metrics; no fused gameplay objects.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Preserve                              02 Derive                           03 Test
+        Lock source local frame, exact           Create render LODs and share        Sweep each permitted route and
+        guide splines, grade, sockets and        material batches; retain            motion; compare seams, bounds
+        anchor transforms.                       independent gameplay                and full camera sequence.
+                                                 geometry.
+
+
+
+       Acceptance gate                                            Design boundary
+       No unsupported release, fall, teleport or lost same        Proposed production budgets; actual meshes,
+       pursuer.                                                   device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-093 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                  093 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 93
+    heading: Automatic canopy descent section
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 80833d712f52eac29fc4fa37dbfc01d6fe845be0e710d2675dbe4b5121222453
+    mediaSha256: f2f478f9e39ec2a05f07456d1412ab88518f81fd36a241fd5b750d1312c1289e
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-093
+    printedReference: P1 25,46,49; P2 110; P5 55–58
+    relatedSourcePanels:
+    - animation-p055
+    - animation-p056
+    - animation-p057
+    - animation-p058
+    - asset-p025
+    - asset-p046
+    - asset-p049
+    - model-p110
+- id: integration-p097
+  group: source-integration-p097
+  image: media/integration-p097.avif
+  caption: Automatic canopy descent section
+  notes:
+    action: Game Asset Export and Integration · page 97
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      TRACK | JR-INT-097                                                                        P1 25,46,49; P2 110; P5 55–58; P6 93
+
+
+
+                                  Automatic canopy descent section
+
+      Import the authored module shell and its independent assets. Assemble a reusable Unreal
+      actor/data definition with exact route, seam, placement and contact transforms; preserve the
+      original module topology.
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-TRK-DSC-01
+
+
+                                                                               UE PACKAGE
+                                                                               Shell + asset references
+
+
+                                                                               ROUTES
+                                                                               Typed graph + local anchors
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock (m)                      Y0/5/10/14/18/21/24; H6/6/6/6/5.20/3.50/2.25; offsets 0/0/0/0/.35/.65/.75.
+
+
+         Definition                           DA_JR_TRK_DSC_01; descending grip guides, ground shell, M01 supports and
+                                              transition metadata. Actual release target separate.
+
+         UE local conversion                  UE X0/500/1000/1400/1800/2100/2400; H600/600/600/600/520/350/225 cm
+                                              plus grade.
+
+         Runtime binding                      At X2400 release only actual ground support; offset return to0 at X2700;
+                                              G_OUT X3000. No drop or teleport, retain chaser.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                            03 Test
+        Stage shell, approved proxy and                   Assign shell LOD and material        Sweep each route, compare
+        typed local metadata;                             slots; construct module from         exact source seams, anchors and
+        independent assets remain refs.                   data.                                collision.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        No unsupported release, fall, teleport or lost same                 Proposed implementation; actual asset export,
+        pursuer.                                                            import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-097 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                              097 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 97
+    heading: Automatic canopy descent section
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: d9d04886d805bb8d16aa39582f2bcb8a41197bad0b8960efd594157d2eeb3fe4
+    mediaSha256: dbc3c10a48ad2b6581afad04c46b2486ff1ee8b3ad66cdbe9801791cc8842f06
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-097
+    printedReference: P1 25,46,49; P2 110; P5 55–58; P6 93
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - animation-p055
+    - animation-p056
+    - animation-p057
+    - animation-p058
+    - asset-p025
+    - asset-p046
+    - asset-p049
+    - model-p110
+    - optimization-p093

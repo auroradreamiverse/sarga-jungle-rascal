@@ -1,0 +1,497 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-body-arm-and-hand-rig
+  title: Hero Body — Arm And Hand Rig
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: body
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: arm-and-hand-rig
+  description: Jungle Rascal design reference for Hero Body — Arm And Hand Rig.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Body — Arm And Hand Rig.
+  tags:
+  - jungle-rascal
+  - arm-and-hand-rig
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p016
+  title: Shoulder and upper-arm rig
+  parent: null
+  description: Rigging and Skinning · page 16
+- id: source-rig-p017
+  title: Elbow and forearm rig
+  parent: null
+  description: Rigging and Skinning · page 17
+- id: source-rig-p018
+  title: Wrist and palm rig
+  parent: null
+  description: Rigging and Skinning · page 18
+- id: source-rig-p019
+  title: Finger and thumb rig
+  parent: null
+  description: Rigging and Skinning · page 19
+- id: source-rig-p020
+  title: Arm IK/FK controls
+  parent: null
+  description: Rigging and Skinning · page 20
+panels:
+- id: rig-p016
+  group: source-rig-p016
+  image: media/rig-p016.avif
+  caption: Shoulder and upper-arm rig
+  notes:
+    action: Rigging and Skinning · page 16
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      PLAYER | JR-RIG-016                                                          SOURCE: PDF 1, P. 30; PDF 2, PP. 16–19
+
+
+                                   Shoulder and upper-arm rig
+
+      Build the exact 0.31 m upper arm from source shoulder to calculated elbow in the 20° A pose.
+      Mirror bones anatomically and preserve natural joint support.
+
+
+                   Existing source design                                Rig construction schematic
+
+
+
+
+                                                                           FRONT • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                     Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        DEF-clavicle.R                   DEF-chest | (0,0,1.43) → (0.215,0,1.45)
+
+        DEF-upper_arm.R                  DEF-clavicle.R | (0.215,0,1.45) → (0.321,0,1.159)
+
+        Length                           0.310 m; elbow Z≈1.159 (source 1.16 rounded)
+
+        Joint test                       Flexion/abduction 0–160°; rotation ±60° proposal; overhead combined lift
+
+        Weights                          Deltoid blend into clavicle/chest and upper arm; no arm stretch
+
+
+
+                                           Blender construction workflow
+
+        01 Place                         Use X shoulder .215 and direction sin20° outward, cos20° down. Mirror
+                                         rest across X=0 (not negative scale).
+
+        02 Align                         Set local hinge/twist axes from shoulder anatomy; optional twist helper
+                                         only if mesh volume requires it.
+
+        03 Pose                          Check running swing, jump reach, forward roll and canopy grip; preserve
+                                         armpit loops, chest contour and strap.
+
+
+       Source boundary                                            Acceptance gate
+       Exact source lengths; rotation tests are                   Measured bone length .31 m; elbow rounding
+       proposed fit range, not final mechanical motion            within .005 m; evaluate overhead contact and
+       limits.                                                    shoulder volume.
+
+
+
+           JR-RIG-016 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                       016 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 16
+    heading: Shoulder and upper-arm rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: ef280e4bc5b532294b80733bfe8f882d1a4958d2cf06d55aabf28dffcdbd30ec
+    mediaSha256: 4a5ea2f814bb19c4c052c77a9d54dad919130fa5ba7c5e8afbcaeb215e27e304
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-016
+    printedReference: 'SOURCE: PDF 1, P. 30; PDF 2, PP. 16–19'
+    relatedSourcePanels:
+    - asset-p030
+    - model-p016
+    - model-p017
+    - model-p018
+    - model-p019
+- id: rig-p017
+  group: source-rig-p017
+  image: media/rig-p017.avif
+  caption: Elbow and forearm rig
+  notes:
+    action: Rigging and Skinning · page 17
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      PLAYER | JR-RIG-017                                                          SOURCE: PDF 1, P. 30; PDF 2, PP. 16–19
+
+
+                                         Elbow and forearm rig
+
+      Preserve 0.28 m forearm length and source rounded wrist Z=.90 m. Define forearm bend and twist
+      without seam collapse.
+
+
+                   Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                            FRONT • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        DEF-upper_arm.R                  DEF-clavicle.R | (0.215,0,1.45) → (0.321,0,1.159)
+
+        DEF-forearm.R                    DEF-upper_arm.R | (0.321,0,1.159) → (0.417,0,0.896)
+
+        Forearm length                   .280 m; wrist Z≈.896 (source .90 rounded)
+
+        Proposed test                    Elbow flex 0–145°; forearm pronation/supination ±80°
+
+        Skin blend                       Bend-plane elbow rings .75/.25 → .5/.5 → .25/.75
+
+
+
+                                           Blender construction workflow
+
+        01 Align                         Connect forearm exactly at elbow; roll local X parallel hinge plane;
+                                         validate reflected left axis.
+
+        02 Paint                         Maintain biceps and forearm volumes; blend skin across hinge rings.
+                                         Isolate pronation along forearm without twisting wrist mesh excessively.
+
+        03 Test                          Check crouch, hanging, grab and forearm carry; tune corrective shapes or
+                                         twist segmentation only if needed.
+
+
+       Source boundary                                            Acceptance gate
+       Exact source segment lengths unchanged; local              No pinched elbow, excessive forearm UV twist
+       rotation values are proposed tests, not                    or length change; verify intended bend
+       animation limits.                                          direction.
+
+
+
+           JR-RIG-017 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        017 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 17
+    heading: Elbow and forearm rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 3b526895dc1c7c5e9c56fc5a07c80b65cb2f92a13c289f626490cb87d7015c44
+    mediaSha256: b54a3a5b25d19d8553cc308da47ab26b9b82e88ef94cb77a0099fa5ab2b1c933
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-017
+    printedReference: 'SOURCE: PDF 1, P. 30; PDF 2, PP. 16–19'
+    relatedSourcePanels:
+    - asset-p030
+    - model-p016
+    - model-p017
+    - model-p018
+    - model-p019
+- id: rig-p018
+  group: source-rig-p018
+  image: media/rig-p018.avif
+  caption: Wrist and palm rig
+  notes:
+    action: Rigging and Skinning · page 18
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      PLAYER | JR-RIG-018                                                          SOURCE: PDF 1, P. 30; PDF 2, PP. 16–19
+
+
+                                             Wrist and palm rig
+
+      Define the short hand base and palm from the exact wrist marker. Fingers branch from fitted
+      knuckles; palm remains a stable prop and vine reference.
+
+
+                   Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                            FRONT • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        DEF-hand.R                       DEF-forearm.R | (0.417,0,0.896) → (0.446,0,0.816)
+
+        SOCKET-hand.R                    DEF-hand.R | (0.446,0,0.816) → (0.446,0.04,0.816)
+
+        Hand gauge                       Wrist-to-middle tip .190 m; palm .085 m proposed
+
+        Rotation test                    Wrist flex/extend ±60°; deviation ±25° proposed
+
+        Contact                          Palm-local socket; fit surface normal to actual grip
+
+
+
+                                           Blender construction workflow
+
+        01 Place                         Align palm in A-pose forearm direction; keep separate digit base offsets.
+                                         Fit exact Y depth to hand mesh.
+
+        02 Skin                          Weight palm core to hand, blend wrist into forearm. Keep thumb web and
+                                         knuckle rings separately adjustable.
+
+        03 Test                          Check fist/curl/open, vine grip .06–.10 m diameter, banana stalk .035 m;
+                                         no wrist twisting or prop intersection.
+
+
+       Source boundary                                            Acceptance gate
+       0.19 m hand and five digits are source; palm               Wrist and finger controls remain independent;
+       length and socket depth are proposed.                      held object stable without changing hand size.
+
+
+
+
+           JR-RIG-018 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        018 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 18
+    heading: Wrist and palm rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 22168454499e4b3d35da33110577ecf4a4e33a1916554cd1115171e6fb119b37
+    mediaSha256: 81aa06a9635b7a320d92a4a7c417b3d845a5cbaf8e38fe0749a9284f085a8154
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-018
+    printedReference: 'SOURCE: PDF 1, P. 30; PDF 2, PP. 16–19'
+    relatedSourcePanels:
+    - asset-p030
+    - model-p016
+    - model-p017
+    - model-p018
+    - model-p019
+- id: rig-p019
+  group: source-rig-p019
+  image: media/rig-p019.avif
+  caption: Finger and thumb rig
+  notes:
+    action: Rigging and Skinning · page 19
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      PLAYER | JR-RIG-019                                                           SOURCE: PDF 1, P. 30; PDF 2, PP. 16–19
+
+
+                                          Finger and thumb rig
+
+      Place individual finger chains from four knuckle bases and an opposable thumb. All digits retain
+      real articulation and the existing five-digit mesh.
+
+
+                   Existing source design                                  Rig construction schematic
+
+
+
+
+                                                                              TOP • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                       Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Four finger chains               Index .100; middle .105; ring .096; little .075 m (proposal)
+
+        Segment proportions              Proximal / middle / distal = .45 / .32 / .23 of each length
+
+        Thumb                            .070 m nominal; palm/metacarpal + two phalanges; .35/.37/.28
+
+        Finger base                      From palm tip Y offsets +.028,+.009,−.010,−.027 m; mirror X
+
+        Test range                       MCP 0–90°, PIP 0–110°, DIP 0–80°; thumb opposition fitted
+
+
+
+                                           Blender construction workflow
+
+        01 Build                         Use finger lengths and ratios in A-pose direction. Thumb base wrist
+                                         +(.042 sin20°, .035, −.042 cos20°); thumb segments angle toward palm.
+
+        02 Control                       FK per digit; optional curl and spread properties. Separate thumb
+                                         opposition. Nail/distal weights follow last phalanx.
+
+        03 Test                          Compare flat hand, curled grip and clenched pose on actual vine/stalk.
+                                         Adjust knuckle offsets to measured mesh.
+
+
+       Source boundary                                             Acceptance gate
+       Source hand length .19 m; all individual digit              Five independent digits, middle tip .19 m
+       measurements and rotation test ranges are                   nominal from wrist, no self-intersection or fused
+       proposed fits.                                              skin.
+
+
+
+           JR-RIG-019 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                         019 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 19
+    heading: Finger and thumb rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 4a207ca324203e9d128b4bb9b0d985bfabd1bb47cb4121d63ac95d8ec5896904
+    mediaSha256: 0552c5b6c14d947cc9166abd334587aca15a18910f257ae61eb69958cb2d12d3
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-019
+    printedReference: 'SOURCE: PDF 1, P. 30; PDF 2, PP. 16–19'
+    relatedSourcePanels:
+    - asset-p030
+    - model-p016
+    - model-p017
+    - model-p018
+    - model-p019
+- id: rig-p020
+  group: source-rig-p020
+  image: media/rig-p020.avif
+  caption: Arm IK/FK controls
+  notes:
+    action: Rigging and Skinning · page 20
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      PLAYER | JR-RIG-020                                                           SOURCE: PDF 1, P. 30; PDF 2, PP. 16–19
+
+
+                                            Arm IK/FK controls
+
+      Provide two-chain IK per arm with a wrist endpoint and elbow pole. Preserve source lengths and
+      support actual vine/prop contacts without stretching.
+
+
+                   Existing source design                                  Rig construction schematic
+
+
+
+
+                                                                              SIDE • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                       Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        CTRL-hand_ik.R                   ROOT-motion | (0.417,0,0.896) → (0.417,0.07,0.896)
+
+        CTRL-elbow_pole.R                ROOT-motion | (0.321,-0.28,1.159) → (0.321,-0.23,1.159)
+
+        Mechanism                        MCH-upper_arm/forearm IK and FK copy rest chains; chain count2
+
+        Switch                           arm_ik.R/L =0 FK, 1 IK; FK base full, IK blend
+
+        Pole                             Rearward .28 m initial Y offset; fit bend plane, no singularity
+
+
+
+                                           Blender construction workflow
+
+        01 Build                         Copy exact two bones to separate MCH IK/FK chains. IK target wrist not
+                                         fingertip; disable stretch. Set pole angle against actual rest plane.
+
+        02 Drive                         FK chain from rotations; IK chain from endpoint/pole. Copy FK full
+                                         influence, IK at switch. Snap transforms at switch.
+
+        03 Validate                      Test both arm modes at ground carry and canopy reach. Recompute pole
+                                         if neutral chain collinear; keep independent hand rotation.
+
+
+       Source boundary                                             Acceptance gate
+       New IK controls are authoring decisions; source             Endpoint error ≤2 mm and no visible switch
+       canopy reach and limb dimensions remain                     pop; pose test with actual rig later.
+       unchanged.
+
+
+
+           JR-RIG-020 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                         020 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 20
+    heading: Arm IK/FK controls
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 966f83fb4a2ddb6008429951d9370202b19f6009ed31dfa0ed90784bdfa6786d
+    mediaSha256: b6a0dc327ba2a6ade3e1dde329b2ca82c72f189dbda684a4b2ef3afc788dc1a4
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-020
+    printedReference: 'SOURCE: PDF 1, P. 30; PDF 2, PP. 16–19'
+    relatedSourcePanels:
+    - asset-p030
+    - model-p016
+    - model-p017
+    - model-p018
+    - model-p019

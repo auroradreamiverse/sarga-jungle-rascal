@@ -1,0 +1,428 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-rabbit-rescue-clips
+  title: Rabbit — Rescue Clips
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: rabbit
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: rescue-clips
+  description: Jungle Rascal design reference for Rabbit — Rescue Clips.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Rabbit — Rescue Clips.
+  tags:
+  - jungle-rascal
+  - rescue-clips
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p115
+  title: Rabbit seated animation
+  parent: null
+  description: Animation · page 115
+- id: source-animation-p116
+  title: Rabbit rescue and lifting
+  parent: null
+  description: Animation · page 116
+- id: source-animation-p117
+  title: Rabbit forearm carry pose
+  parent: null
+  description: Animation · page 117
+- id: source-animation-p118
+  title: Rabbit facial and ear animation
+  parent: null
+  description: Animation · page 118
+panels:
+- id: animation-p115
+  group: source-animation-p115
+  image: media/animation-p115.avif
+  caption: Rabbit seated animation
+  notes:
+    action: Animation · page 115
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      RESCUE ANIMALS | JR-ANM-115                                                                     Asset 43; Rig 71–75
+
+
+                                      Rabbit seated animation
+
+      Maintain the original seated rabbit with restrained breathing and ear adjustment.
+
+
+                Existing design reference                                    Timing & control intent
+
+                                                                    Proposed local idle loop; stationary
+                                                                    opening pose.
+
+
+
+
+                                                                    Author an individual Action with the source rig.
+                                                                    Preview contact targets, evaluated meshes and
+                                                                    envelope at the actual motor trajectory.
+                Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                      0%                                      50%                                  100%
+
+
+
+
+                     Seat                                  Breathe                                 Seat
+
+                   Feet set                              Chest moves                               Repeat
+
+
+
+                                                    Animation contract
+
+        Size                           .20 × .13 × .30 m seated including ears
+
+
+        Ears                           .10 × .035 m; no scale change
+
+
+        Paws                           Front .048/.027, hind .075/.035 m
+
+
+        Root                           Floor contact, no drift or hopping
+
+
+
+
+       Acceptance gate                                           Design boundary
+       Seat and paw contacts stable; exact silhouette            Source seated and rescue staging govern;
+       unchanged.                                                ongoing carry after opening is not defined.
+
+
+
+
+       JR-ANM-115 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                 115 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 115
+    heading: Rabbit seated animation
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: dd85bbfa9a20d0a0697bec27004e035f29c4924b5ce1964ea85babbe82555a91
+    mediaSha256: 00bec9ca1422562c6c79533d9d2e5a14757ce3e7a5632fed3cebf0d376b8f642
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-115
+    printedReference: Asset 43; Rig 71–75
+    relatedSourcePanels:
+    - asset-p043
+    - rig-p071
+    - rig-p072
+    - rig-p073
+    - rig-p074
+    - rig-p075
+- id: animation-p116
+  group: source-animation-p116
+  image: media/animation-p116.avif
+  caption: Rabbit rescue and lifting
+  notes:
+    action: Animation · page 116
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      RESCUE ANIMALS | JR-ANM-116                                                                Asset 43; Rig 71–75, 98
+
+
+                                       Rabbit rescue and lifting
+
+      Lift the rabbit using hero support surfaces, not its ears or tail. Fold paws into the approved tuck.
+
+
+                 Existing design reference                                   Timing & control intent
+
+                                                                   Contact → support → lift → attach.
+
+
+
+
+                                                                   Author an individual Action with the source rig.
+                                                                   Preview contact targets, evaluated meshes and
+                                                                   envelope at the actual motor trajectory.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                  0%                             35%                        70%                       100%
+
+
+
+
+                 Seat                         Support                       Lift                      Carry
+
+                On floor                    Hands placed               Body supported                 Socket
+
+
+
+                                                     Animation contract
+
+        Start                           Feet (.011,8,.204) m
+
+
+        Support                         Hero hands under chest/hind body
+
+
+        Tuck                            .22 × .14 × .28 m; retain original scale
+
+
+        Socket                          Pelvis (−.20,.24,1.14), yaw+30°
+
+
+
+
+       Acceptance gate                                            Design boundary
+       No hand penetration; transfer preserves world              Source seated and rescue staging govern;
+       pose and real support.                                     ongoing carry after opening is not defined.
+
+
+
+
+       JR-ANM-116 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                               116 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 116
+    heading: Rabbit rescue and lifting
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 00310707e7811740f5e82f5454ca82995223ab6aaac53252929ff2b1868d8b2e
+    mediaSha256: cbed9b21b09aac062c5df646a209325932b17c867ff2ddc0f352a0eca895051a
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-116
+    printedReference: Asset 43; Rig 71–75, 98
+    relatedSourcePanels:
+    - asset-p043
+    - rig-p071
+    - rig-p072
+    - rig-p073
+    - rig-p074
+    - rig-p075
+    - rig-p098
+- id: animation-p117
+  group: source-animation-p117
+  image: media/animation-p117.avif
+  caption: Rabbit forearm carry pose
+  notes:
+    action: Animation · page 117
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      RESCUE ANIMALS | JR-ANM-117                                                                  Asset 43; Rig 71–75, 98
+
+
+                                     Rabbit forearm carry pose
+
+      Hold the tucked rabbit on the anatomical-left forearm in the approved rescue stage.
+
+
+                 Existing design reference                                    Timing & control intent
+
+                                                                     Attachment after lift; local breathing
+                                                                     only.
+
+
+
+
+                                                                     Author an individual Action with the source rig.
+                                                                     Preview contact targets, evaluated meshes and
+                                                                     envelope at the actual motor trajectory.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                       0%                                     50%                                   100%
+
+
+
+
+                     Settle                                   Hold                                 Stable
+
+                    Forearm                               Supported                                No drift
+
+
+
+                                                     Animation contract
+
+        Pelvis                          Local (−.20,.24,1.14), yaw+30°
+
+
+        Envelope                        .22/.14/.28 m, tucked
+
+
+        Support                         Body rests on forearm; hand controls keep contact
+
+
+        Carry                           Duration beyond source opening not defined
+
+
+
+
+       Acceptance gate                                           Design boundary
+       No floating tail/ears; socket follows actual hero         Source seated and rescue staging govern;
+       forearm.                                                  ongoing carry after opening is not defined.
+
+
+
+
+       JR-ANM-117 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                   117 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 117
+    heading: Rabbit forearm carry pose
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: f07ecd28a0beadef8156494a7f450b4c625b786570966c65bad72f64e84ee5c5
+    mediaSha256: b8cefd4abb9642432863298b1ac4d1ffe205b277bfe18a0151331d07efeb7829
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-117
+    printedReference: Asset 43; Rig 71–75, 98
+    relatedSourcePanels:
+    - asset-p043
+    - rig-p071
+    - rig-p072
+    - rig-p073
+    - rig-p074
+    - rig-p075
+    - rig-p098
+- id: animation-p118
+  group: source-animation-p118
+  image: media/animation-p118.avif
+  caption: Rabbit facial and ear animation
+  notes:
+    action: Animation · page 118
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      RESCUE ANIMALS | JR-ANM-118                                                                       Asset 43; Rig 71–75
+
+
+                              Rabbit facial and ear animation
+
+      Animate the rabbit’s original eyelids, small facial movement and soft ears in seated or supported
+      poses.
+
+                Existing design reference                                      Timing & control intent
+
+                                                                      Local secondary layer; no root
+                                                                      displacement.
+
+
+
+
+                                                                      Author an individual Action with the source rig.
+                                                                      Preview contact targets, evaluated meshes and
+                                                                      envelope at the actual motor trajectory.
+                Source artwork • design identity only
+
+
+                             Key poses and event sequence | normalized phase
+
+                      0%                                      50%                                    100%
+
+
+
+
+                     Alert                                    Blink                                  Relax
+
+                    Ears up                               Soft ears                                  Settle
+
+
+
+                                                    Animation contract
+
+        Head                           .096/.09/.09 m
+
+
+        Ears                           .10/.035 m; base constrained to skull
+
+
+        Tail                           Ø.045 m; body-following
+
+
+        Expression                     No redesign; blink without altering eye spacing
+
+
+
+
+       Acceptance gate                                            Design boundary
+       No disconnected ear base or changed geometry.              Source seated and rescue staging govern;
+                                                                  ongoing carry after opening is not defined.
+
+
+
+
+       JR-ANM-118 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                   118 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 118
+    heading: Rabbit facial and ear animation
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 24c23ba3168f10ec5ea93d0315218d23eee56babf2b67fa6e5806987f0220a11
+    mediaSha256: 81530f65045587382088c1d6435fa960fb158a24696076bb5aae5231f4c38403
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-118
+    printedReference: Asset 43; Rig 71–75
+    relatedSourcePanels:
+    - asset-p043
+    - rig-p071
+    - rig-p072
+    - rig-p073
+    - rig-p074
+    - rig-p075

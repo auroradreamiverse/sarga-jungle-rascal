@@ -1,0 +1,147 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-body-unreal-integration
+  title: Hero Body — Body mesh and skin material integration
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: body
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: unreal-integration
+  description: Jungle Rascal design reference for Hero Body — Body mesh and skin material integration.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Body — Body mesh and skin material integration.
+  tags:
+  - jungle-rascal
+  - unreal-integration
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-integration-p018
+  title: Body mesh and skin material integration
+  parent: null
+  description: Game Asset Export and Integration · page 18
+panels:
+- id: integration-p018
+  group: source-integration-p018
+  image: media/integration-p018.avif
+  caption: Body mesh and skin material integration
+  notes:
+    action: Game Asset Export and Integration · page 18
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      PLAYER | JR-INT-018                                                               P1 30,35; P2 16–19; P3 18; P4 12–24,29; P6 14
+
+
+
+                         Body mesh and skin material integration
+
+      Integrate this exact hero component into the canonical skeletal assembly. Preserve the source
+      identity and material/rig bindings; a part-specific reimport must not move any other component.
+
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-CHR-HERO-BODY-01
+
+
+                                                                               EXCHANGE
+                                                                               Reviewed skinned component
+
+
+                                                                               UE HERO
+                                                                               Canonical SK + correct slot
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock                         Height180 cm; shoulder145, hip97, knee52, ankle9 cm; arm lengths31/28;
+                                             leg45/43; hand19 and foot27×11 cm.
+
+         Export / import                     Export skinned body with authored normals, UVs and weights; P6 16k/8k/4k
+                                             triangle ceilings. No second standalone body runtime render.
+
+         Material                            Skin #BB754B, roughness .48, metallic0; 2048² authoring→1024² trial; use
+                                             source skin slot.
+
+         Pose / attachment                   DEF pelvis/spine/limbs/digits; actual hand/sole support; test run, jump,
+                                             crouch, slide, roll, climb.
+
+
+
+                                                    Build and integration workflow
+
+        01 Resolve                                        02 Integrate                        03 Replay
+        Select exact component and                        Use canonical skeleton/slot         Check source pose and all
+        existing source mesh revision.                    mapping; compare rest               relevant in-game extreme poses.
+                                                          geometry.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Same body size, identity and contact; no joint                      Proposed implementation; actual asset export,
+        collapse or duplicate skin mesh.                                    import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-018 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX skeletal mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               018 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 18
+    heading: Body mesh and skin material integration
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: fe374b44d9b76cbf106ae729828a4092ea5410df07c536dc2c885589b1fa136b
+    mediaSha256: 917a5021e72adbb18810ddfd492bf003a92905d3caad1d4bc736deb733bfda57
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-018
+    printedReference: P1 30,35; P2 16–19; P3 18; P4 12–24,29; P6 14
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-skeletal-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p030
+    - asset-p035
+    - material-p018
+    - model-p016
+    - model-p017
+    - model-p018
+    - model-p019
+    - optimization-p014
+    - rig-p012
+    - rig-p013
+    - rig-p014
+    - rig-p015
+    - rig-p016
+    - rig-p017
+    - rig-p018
+    - rig-p019
+    - rig-p020
+    - rig-p021
+    - rig-p022
+    - rig-p023
+    - rig-p024
+    - rig-p029

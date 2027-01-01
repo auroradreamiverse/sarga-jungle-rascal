@@ -1,0 +1,121 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-canopy-connectors-directional-rig-integration
+  title: Canopy Connectors — Canopy lateral connections
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track.canopy
+    id: connectors
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: directional-rig-integration
+  description: Jungle Rascal design reference for Canopy Connectors — Canopy lateral connections.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Canopy Connectors — Canopy lateral connections.
+  tags:
+  - jungle-rascal
+  - directional-rig-integration
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p094
+  title: Canopy lateral connections
+  parent: null
+  description: Rigging and Skinning · page 94
+panels:
+- id: rig-p094
+  group: source-rig-p094
+  image: media/rig-p094.avif
+  caption: Canopy lateral connections
+  notes:
+    action: Rigging and Skinning · page 94
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      TRACK RIG INTEGRATION | JR-RIG-094                                              SOURCE: PDF 1, P. 22; PDF 2 / PDF 3
+
+
+                                    Canopy lateral connections
+
+      Use four separate forward-directed branches; lateral intent is accepted before entry and
+      handholds remain physically continuous.
+
+
+                   Existing source design                                 Rig construction schematic
+
+                                                                                    Branch entry A/C
+
+                                                                            Follow directed Hermite curve
+
+                                                                            Alternate contact spacing .45
+
+                                                                            Rejoin B/D with tangent match
+
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        LC branches                      L→C Y4–14; C→L Y16–26
+
+        CR branches                      C→R Y7–17; R→C Y18–27
+
+        Guide                            PDF1 pp.22–23 exact cubic Hermite X/H + grade Z
+
+        Holds                            .45 m arc spacing; ±.15 lateral; no teleport or reverse
+
+        Reserve                          Pivot gap≥1.43 − trunk .45 − sweep .625 = .355
+
+
+
+                                           Blender construction workflow
+
+        01 Route                         Use exact endpoint/tangent pairs on source pages; sample continuous
+                                         branch by arc.
+
+        02 Pose                          Hold support hand while new hand reaches branch; align body with
+                                         tangent; leave main path only at entry.
+
+        03 Test                          All four transitions, preserve derivative and seam continuity, no dropped
+                                         hand contact.
+
+
+       Source boundary                                            Acceptance gate
+       PDF 1 pp.22–23 define exact branch endpoints,              Actual grip reach within hero arm limits; no
+       derivatives and directions.                                reversal, no generated shortcut.
+
+
+
+
+           JR-RIG-094 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        094 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 94
+    heading: Canopy lateral connections
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 69e6dfcc7d173ac6d0ad15f3c630f4f3f5dc54df8bbe3fdb6e4921bccde53ede
+    mediaSha256: ef0835920adba10ad5432d7d63d59016a60cf64b88d4ee6a81ecb8f90c9d4c9c
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-094
+    printedReference: 'SOURCE: PDF 1, P. 22; PDF 2 / PDF 3'
+    relatedSourcePanels:
+    - asset-p022

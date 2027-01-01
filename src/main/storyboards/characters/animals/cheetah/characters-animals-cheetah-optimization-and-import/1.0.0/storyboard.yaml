@@ -1,0 +1,451 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-cheetah-optimization-and-import
+  title: Cheetah — Optimization And Import
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: cheetah
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: optimization-and-import
+  description: Jungle Rascal design reference for Cheetah — Optimization And Import.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Cheetah — Optimization And Import.
+  tags:
+  - jungle-rascal
+  - optimization-and-import
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p026
+  title: Cheetah - geometry, materials and LODs
+  parent: null
+  description: Game Asset Optimization · page 26
+- id: source-optimization-p027
+  title: Cheetah - rig, animation and collision optimization
+  parent: null
+  description: Game Asset Optimization · page 27
+- id: source-integration-p030
+  title: Cheetah - skeletal mesh, materials and LOD import
+  parent: null
+  description: Game Asset Export and Integration · page 30
+- id: source-integration-p031
+  title: Cheetah - skeleton, animations and collision integration
+  parent: null
+  description: Game Asset Export and Integration · page 31
+panels:
+- id: optimization-p026
+  group: source-optimization-p026
+  image: media/optimization-p026.avif
+  caption: Cheetah - geometry, materials and LODs
+  notes:
+    action: Game Asset Optimization · page 26
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      CHEETAH | JR-OPT-026                                                                      P1 37; P2–3 32–33; P4 40–44
+
+
+
+                     Cheetah - geometry, materials and LODs
+
+      Optimize the original cheetah (CHE) as a ground pursuer. Preserve its source profile, scale,
+      materials and role, especially silhouette at the actual opening/chase camera.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                              Proposed triangle ceilings
+                                                                     LOD0                                       18,000
+
+
+                                                                     LOD1                                        9,000
+
+
+                                                                     LOD2                                        4,500
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                      triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Identity / bounds             Shoulder .80, ear .96; nose-to-tail base1.35; tail .72; chase 2.70/.85/1.15 m.
+
+
+        Mesh reduction                Preserve spots, flexible spine, scapula, paw/toe silhouette and tapered tail;
+                                      simplify flank interior.
+
+        Texture / sections            2048² coat + 1024² head/paws → 1024² + 512² trial; ≤3 sections.
+
+
+        LOD gate                      Proposed triangle ceilings per rendered animal, not measured. Keep near
+                                      LOD if visibility, silhouette or critical markings degrade.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Measure                               02 Derive                           03 Compare
+        Record actual evaluated source           Create role-specific lower meshes   Inspect source views, all moving
+        triangles, sections and bound;           and mapped surface detail; keep     poses and full visible silhouette.
+        retain high-detail master.               material IDs.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       CHE: Gallop, turns and canopy underpass retain              Proposed production budgets; actual meshes,
+       actual paw contact and 2.70 m sweep.                        device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-026 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                               026 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 26
+    heading: Cheetah - geometry, materials and LODs
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 4086a5d6ca18785130d5813adb75a961275e260ba16bb62c0507f06120970774
+    mediaSha256: 9209f7a047f0d3b52146d0436a1d004cdde389f424ad2891b8cef01a74fc8175
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-026
+    printedReference: P1 37; P2–3 32–33; P4 40–44
+    relatedSourcePanels:
+    - asset-p037
+    - rig-p040
+    - rig-p041
+    - rig-p042
+    - rig-p043
+    - rig-p044
+- id: optimization-p027
+  group: source-optimization-p027
+  image: media/optimization-p027.avif
+  caption: Cheetah - rig, animation and collision optimization
+  notes:
+    action: Game Asset Optimization · page 27
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      CHEETAH | JR-OPT-027                                                                         P1 37; P4 40–44; P5 87–91
+
+
+
+          Cheetah - rig, animation and collision optimization
+
+      Optimize the evaluated motion and separate collision/attachment representation for cheetah,
+      without changing the existing ground pursuer role, actual support, opening sequence or terminal
+      outcomes.
+
+                 Existing design reference                                  Budget / measurement plan
+
+                                                                      PRESERVE
+                                                                      Bind, chain and source socket
+
+
+                                                                      DERIVE
+                                                                      Baked evaluated motion
+
+
+                                                                      COMPARE
+                                                                      Contact, envelope and phase
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source rig                    Fore joints .72/.45/.18/.07; hind .70/.47/.20; tail six .12 links; paws
+                                      .145×.095.
+
+        Motion / support              Keep spine/scapula flexion, IK paws and tail chain; no shortening or
+                                      deformation loss.
+
+        Optimization                  Proposed max 4 normalized influences/vertex; remove redundant keys only
+                                      after actual fitted rig tests. Preserve required joints and evaluated bounds.
+
+        Collision / stage             Shoulder .80, ear .96; nose-to-tail base1.35; tail .72; chase 2.70/.85/1.15 m.
+
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Fit                                   02 Reduce                            03 Sweep
+        Check skeleton lengths,                  Bake derived movement, test key      Compare real paths, actual
+        constraints, source pose/profile         reduction; keep necessary            contact frames, actor role and
+        and attachment anchors.                  support and query geometry.          collision outcome.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       Gallop, turns and canopy underpass retain actual            No actual rig or clips available. Numerical bounds
+       paw contact and 2.70 m sweep.                               inherited; optimization targets await measured
+                                                                   validation.
+
+
+
+        JR-OPT-027 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                  027 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 27
+    heading: Cheetah - rig, animation and collision optimization
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: a99f8127af2c7f124ece35e0062ef8cb6a275fab51ec9e3edeed52c1ee32631e
+    mediaSha256: 96218ec0793fc4490e205696e95e491e352cd89ab6de26e12f238f5b90c6276d
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-027
+    printedReference: P1 37; P4 40–44; P5 87–91
+    relatedSourcePanels:
+    - animation-p087
+    - animation-p088
+    - animation-p089
+    - animation-p090
+    - animation-p091
+    - asset-p037
+    - rig-p040
+    - rig-p041
+    - rig-p042
+    - rig-p043
+    - rig-p044
+- id: integration-p030
+  group: source-integration-p030
+  image: media/integration-p030.avif
+  caption: Cheetah - skeletal mesh, materials and LOD import
+  notes:
+    action: Game Asset Export and Integration · page 30
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      CHEETAH | JR-INT-030                                                                         P1 37; P2–3 32–33; P4 40–44; P6 26
+
+
+
+           Cheetah - skeletal mesh, materials and LOD import
+
+      Import the original cheetah as a species-specific canonical Skeletal Mesh. Its source role is ground
+      pursuer; keep its silhouette, anatomy, material identities and skeleton distinct.
+
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-ANI-CHE-01
+
+
+                                                                               EXPORT
+                                                                               JR_ANI_CHE_01.fbx
+
+
+                                                                               UE SKELETAL
+                                                                               SK_JR_ANI_CHE_01
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock                         Shoulder .80, ear .96; nose-to-tail base1.35; tail .72; chase 2.70/.85/1.15 m.
+
+
+         Mesh and LOD                        SK_JR_ANI_CHE_01; explicit LOD0/1/2 proposed 18,000/9,000/4,500 triangles;
+                                             exact bind, original UVs, no mirrored scale.
+
+         Material / maps                     2048² coat + 1024² head/paws → 1024² + 512² trial; ≤3 sections.
+
+
+         Import                              Create canonical species SKEL once; preserve source reference pose, slot
+                                             names and weight map. Use separate physics and gameplay proxy.
+
+
+
+                                                    Build and integration workflow
+
+        01 Stage                                          02 Import                            03 Compare
+        Select species render + required                  Bind canonical SKEL, assign          Inspect source turnaround and
+        rig, verify source proportions.                   source MIs and exact LOD files.      deformed silhouettes at each
+                                                                                               LOD.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Gallop, turns and canopy underpass retain actual                    Proposed implementation; actual asset export,
+        paw contact and 2.70 m sweep.                                       import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-030 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX skeletal mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               030 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 30
+    heading: Cheetah - skeletal mesh, materials and LOD import
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 53437fea0a00e5626b4d2eb51ed287ed7a0d6c4df9a92613bee35e03f7366055
+    mediaSha256: f14a55b4f8de81e81f6d5db3fa40d2fc62b80e22005a1f1c18c2f151351b0887
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-030
+    printedReference: P1 37; P2–3 32–33; P4 40–44; P6 26
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-skeletal-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p037
+    - optimization-p026
+    - rig-p040
+    - rig-p041
+    - rig-p042
+    - rig-p043
+    - rig-p044
+- id: integration-p031
+  group: source-integration-p031
+  image: media/integration-p031.avif
+  caption: Cheetah - skeleton, animations and collision integration
+  notes:
+    action: Game Asset Export and Integration · page 31
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      CHEETAH | JR-INT-031                                                                           P1 37; P4 40–44; P5 87–91; P6 27
+
+
+
+        Cheetah - skeleton, animations and collision integration
+
+      Connect the existing cheetah deform skeleton and animation clips to a species-specific UE
+      animation and contact adapter. Import animation-only files on the canonical SKEL; preserve
+      actual gameplay support.
+
+                    Existing design reference                                                 Integration flow
+
+                                                                               SKELETON
+                                                                               SKEL_JR_ANI_CHE_01
+
+
+                                                                               CLIPS
+                                                                               Species actions and event map
+
+
+                                                                               RUNTIME
+                                                                               Actual contacts / proxy / role
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Rig lock                            Fore joints .72/.45/.18/.07; hind .70/.47/.20; tail six .12 links; paws
+                                             .145×.095.
+
+         Clip package                        Gallop, spine/tail, turns, underpass, capture; one evaluated clip/file;
+                                             normalized phase, motor owns route displacement.
+
+         Runtime role                        Same pursuer; paws and flexible spine evaluated at all contacts.
+
+
+         Physics / attachment                Keep spine/scapula flexion, IK paws and tail chain; no shortening or
+                                             deformation loss.
+
+
+
+                                                    Build and integration workflow
+
+        01 Import                                         02 Connect                           03 Replay
+        Use compatible species skeleton;                  Apply approved ABP states, fitted    Run source role and every
+        compare bind and clip frame                       proxy and required                   support/contact case, verify
+        range.                                            contact/attachment targets.          event and pose.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Gallop, turns and canopy underpass retain actual                    Proposed implementation; actual asset export,
+        paw contact and 2.70 m sweep.                                       import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-031 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX animation pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               031 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 31
+    heading: Cheetah - skeleton, animations and collision integration
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: ae7ee67489dde42c97ee074c3338942089d5c1518bc65d839a8c157e91041821
+    mediaSha256: 2df900ce674066cf5477352db2d923ad49149d30d27a2f545954818f57c45acd
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-031
+    printedReference: P1 37; P4 40–44; P5 87–91; P6 27
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-animation-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - animation-p087
+    - animation-p088
+    - animation-p089
+    - animation-p090
+    - animation-p091
+    - asset-p037
+    - optimization-p027
+    - rig-p040
+    - rig-p041
+    - rig-p042
+    - rig-p043
+    - rig-p044

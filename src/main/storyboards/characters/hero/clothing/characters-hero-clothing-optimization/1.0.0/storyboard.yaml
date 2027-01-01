@@ -1,0 +1,231 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-clothing-optimization
+  title: Hero Clothing — Optimization
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: clothing
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: optimization
+  description: Jungle Rascal design reference for Hero Clothing — Optimization.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Clothing — Optimization.
+  tags:
+  - jungle-rascal
+  - optimization
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p017
+  title: Olive shorts optimization
+  parent: null
+  description: Game Asset Optimization · page 17
+- id: source-optimization-p018
+  title: Orange sash optimization
+  parent: null
+  description: Game Asset Optimization · page 18
+panels:
+- id: optimization-p017
+  group: source-optimization-p017
+  image: media/optimization-p017.avif
+  caption: Olive shorts optimization
+  notes:
+    action: Game Asset Optimization · page 17
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      PLAYER | JR-OPT-017                                                             P1 33; P2 25; P3 23, 28; P4 30; P5 68
+
+
+
+                                       Olive shorts optimization
+
+      Preserve the olive wrapped shorts, waist fold and cuffs in extreme joint movement. Reduce
+      interior fabric geometry and bake fine wrinkles; keep measured outline.
+
+
+                Existing design reference                                  Budget / measurement plan
+
+                                                                            Proposed triangle ceilings
+                                                                    LOD0                                         3,000
+
+
+                                                                    LOD1                                         1,500
+
+
+                                                                    LOD2                                           750
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                    triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source lock                   Waistband Z1.10 m; cuffs Z.72 m; source olive cloth, 1–2 mm weave.
+
+
+        Geometry                      Preserve pelvis/thigh bend loops, outer fold and cuffs. Remove only fully
+                                      occluded interior detail after pose tests.
+
+        Texture / slots               2048² authoring; 1024² proposed runtime; one garment section,
+                                      normal/roughness weave retained.
+
+        Deformation /                 Transfer pelvis/thigh weights and corrective shapes; no closed mesh holes
+        collision                     through crouch/roll/climb.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Mark                                  02 Reduce                         03 Pose
+        Lock waistband, cuff rings and           Retopo inner broad panels and     Check squeeze in slide, roll,
+        fold outline.                            bake wrinkle detail.              ascent and sprint.
+
+
+
+
+       Acceptance gate                                            Design boundary
+       No body clipping, changed silhouette, exposed              Proposed production budgets; actual meshes,
+       gaps or fabric stretch artifacts.                          device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-017 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                               017 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 17
+    heading: Olive shorts optimization
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 3a15584fb0c70295cbf635824bded71ff94c84a7fdf66aed59bcc1f7256d689c
+    mediaSha256: 2822bb3f6e0fd201574a82fb4c8a59d35ba6e583d41818a82c1fc2fb98915d62
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-017
+    printedReference: P1 33; P2 25; P3 23, 28; P4 30; P5 68
+    relatedSourcePanels:
+    - animation-p068
+    - asset-p033
+    - material-p023
+    - material-p028
+    - model-p025
+    - rig-p030
+- id: optimization-p018
+  group: source-optimization-p018
+  image: media/optimization-p018.avif
+  caption: Orange sash optimization
+  notes:
+    action: Game Asset Optimization · page 18
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      PLAYER | JR-OPT-018                                                              P1 33–34; P2 26; P3 24; P4 31; P5 69
+
+
+
+                                       Orange sash optimization
+
+      Retain the anatomical-left orange sash knot and two tails. Simplify nonmoving folds, keep support
+      attachment and controlled tail deformation.
+
+
+                Existing design reference                                  Budget / measurement plan
+
+                                                                            Proposed triangle ceilings
+                                                                    LOD0                                            600
+
+
+                                                                    LOD1                                            300
+
+
+                                                                    LOD2                                            150
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                     triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source lock                   Source left knot; tail lengths .18/.24 m; original orange fabric and weave.
+
+
+        Geometry                      Preserve tail profile, knot and bend segments; bake minor wrinkles instead of
+                                      unnecessary layers.
+
+        Texture / slots               1024² authoring; 512² runtime proposal; one cloth section; share compatible
+                                      cloth detail without changing orange tint.
+
+        Deformation /                 Keep tail FK/attachment chain; evaluate full sweep with bag and vine. Not a
+        collision                     gameplay collider.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Lock                                  02 Reduce                          03 Test
+        Check knot and both tail lengths.        Keep bend edges, reduce hidden     Check running, roll and hanging
+                                                 knot interior.                     swing bounds.
+
+
+
+
+       Acceptance gate                                            Design boundary
+       Both tail lengths and side exact; no knot drift or         Proposed production budgets; actual meshes,
+       intersecting hand/leg.                                     device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-018 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                               018 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 18
+    heading: Orange sash optimization
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 3192aee2cc481b934885ec2a3ee23952ef2177700f45bbdedabb7dbee6e7f333
+    mediaSha256: d145bd12a286008704807c10a1b2132acc57cb6581e9e8c2f5407f7979a51db2
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-018
+    printedReference: P1 33–34; P2 26; P3 24; P4 31; P5 69
+    relatedSourcePanels:
+    - animation-p069
+    - asset-p033
+    - asset-p034
+    - material-p024
+    - model-p026
+    - rig-p031

@@ -1,0 +1,121 @@
+---
+schemaVersion: 3
+metadata:
+  id: encounters-banana-grab-rig-integration
+  title: Banana Grab — Banana Grab — Gorilla
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.encounters
+    id: banana-grab
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: rig-integration
+  description: Jungle Rascal design reference for Banana Grab — Banana Grab — Gorilla.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Banana Grab — Banana Grab — Gorilla.
+  tags:
+  - jungle-rascal
+  - rig-integration
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p101
+  title: Banana Grab — Gorilla
+  parent: null
+  description: Rigging and Skinning · page 101
+panels:
+- id: rig-p101
+  group: source-rig-p101
+  image: media/rig-p101.avif
+  caption: Banana Grab — Gorilla
+  notes:
+    action: Rigging and Skinning · page 101
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      ENCOUNTER RIG INTEGRATION | JR-RIG-101                                 SOURCE: PDF 1, P. 70; PDF 2, opening assets
+
+
+                                         Banana Grab — Gorilla
+
+      Grip one B01 bunch by the shared stalk; the other bunch and food mat remain in place. Gorilla is
+      the permanent ground pursuer.
+
+
+                   Existing source design                                 Rig construction schematic
+
+                                                                                  Two B01 on leaf mat
+
+                                                                                     One stalk grasp
+
+                                                                                 Left-hand grip socket
+
+                                                                                  Same gorilla pursuer
+
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        HERO / GOR                       H (−1.45,8.14,.209) yaw+90; GOR (.40,5,.12) yaw0
+
+        Pile / grabbed B01               (−2.15,8,.384) / (−2.15,8.14,.669); bunch yaw−90
+
+        Grip                             (−.27,.24,1.20); stalk Ø.035, free L .050
+
+        Bunch                            8 bananas; W/D/H .26/.16/.29; nominal X−.40
+
+        RUN / CHASE                      (.20,25,.05) / (−.55,20,−.10); yaw0
+
+
+
+                                           Blender construction workflow
+
+        01 Stage                         Two bunches on P01; static one Y−.14, movable +.14; use separate roots.
+
+
+        02 Attach                        Align left hand to stalk centre using digit curl; B01 hanging −Z, preserve
+                                         grip transform.
+
+        03 Handoff                       Blend to R/P, same GOR, sweep2×1.55×1.75; ongoing carry undecided.
+
+
+
+       Source boundary                                            Acceptance gate
+       FWD-01 reserved unpopulated opening; same                  Single movable bunch, no extra fruit mechanic
+       selected pursuer for entire run. Stage markers not         or clipping.
+       tuned gap; ongoing carry undecided where stated.
+
+
+
+           JR-RIG-101 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        101 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 101
+    heading: Banana Grab — Gorilla
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 78bb9aa9c54e510058f4e4452f092c510dc903cdc04a282031b7e36e39db242d
+    mediaSha256: 17dd22b6b035d74c0e0201e7264bf74f58d6463e88fb44ba22668a887a64fbb4
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-101
+    printedReference: 'SOURCE: PDF 1, P. 70; PDF 2, opening assets'
+    relatedSourcePanels:
+    - asset-p070

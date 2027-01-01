@@ -1,0 +1,143 @@
+---
+schemaVersion: 3
+metadata:
+  id: game-pursuit-and-collisions-spawning-collisions-and-pursuit
+  title: Pursuit And Collisions — Spawning Collisions And Pursuit
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.game
+    id: pursuit-and-collisions
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: spawning-collisions-and-pursuit
+  description: Jungle Rascal design reference for Pursuit And Collisions — Spawning Collisions And Pursuit.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Pursuit And Collisions — Spawning Collisions And Pursuit.
+  tags:
+  - jungle-rascal
+  - spawning-collisions-and-pursuit
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1440
+      height: 1018
+    aspect_ratio: 1440:1018
+groups:
+- id: source-architecture-p014
+  title: Gameplay Runtime | Obstacle spawning and collision resolution
+  parent: null
+  description: System Architecture · page 14
+- id: source-architecture-p015
+  title: Gameplay Runtime | Pursuer controller
+  parent: null
+  description: System Architecture · page 15
+panels:
+- id: architecture-p014
+  group: source-architecture-p014
+  image: media/architecture-p014.avif
+  caption: Gameplay Runtime | Obstacle spawning and collision resolution
+  notes:
+    action: System Architecture · page 14
+    caption: |2
+       JUNGLE
+       RASCAL
+                          Jungle Rascal
+                           System Architecture • Technical design proposal
+
+
+
+
+        Gameplay Runtime | Obstacle spawning and collision resolution
+
+      A chunk declares static hazards and time-dependent moving animals. Collision uses swept volumes, not visible mesh contact alone.
+
+
+
+
+        Spawn / activate                                     Query / sweep                                              Resolve
+        Static trunks and branches plus                      Spatial broad phase → swept runner                         Valid terminal collision triggers Capture
+        deer/elephant travel profiles attached to            capsule/shape vs active hazard collision                   once. Nonblocking decoration is ignored.
+        route anchors.                                       volumes.
+
+
+
+
+        Crossing and head-on animals                                                       Fairness and QA
+        Use authored crossing or opposing splines with entry/exit bounds. Test             Validate obstacle visibility, reaction distance, action clearance and all
+        arrival times against runner speed and reachable alternate paths.                  three paths before activation. Animation hitboxes must match logical
+                                                                                           hazard extent.
+
+
+
+       Obstacle collision ends the run as defined in the concept; no health or extra lives inferred.
+
+
+      JUNGLE RASCAL / TECHNICAL DESIGN                             Proposed architecture • 23 December 2026                                                        14 / 37
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: architecture
+    page: 14
+    heading: Gameplay Runtime | Obstacle spawning and collision resolution
+    pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
+    renderedRgbSha256: 49f551988407199deb7f42372a08d38ed8b8e9bcf5df21be8083668118b942b6
+    mediaSha256: b79504e8f82d31b56ae69cea102cd4525923301b5d240a1c3c59bc3fb6c326c2
+    avifQuality: 60
+    pixelWidth: 1440
+    pixelHeight: 1018
+- id: architecture-p015
+  group: source-architecture-p015
+  image: media/architecture-p015.avif
+  caption: Gameplay Runtime | Pursuer controller
+  notes:
+    action: System Architecture · page 15
+    caption: |2
+       JUNGLE
+       RASCAL
+                          Jungle Rascal
+                          System Architecture • Technical design proposal
+
+
+
+
+        Gameplay Runtime | Pursuer controller
+
+      One logical pursuer is created with the selected opening and remains associated with the run until capture.
+
+
+
+
+        Follow                                               Track below canopy                                        Capture presentation
+        Track runner progress via the ground route           Use ground projection without climbing the                On terminal event, use the same
+        graph; select connected edges and update             vines. Keep locomotion and camera                         encounter's capture sequence; stop all
+        gap.                                                 presentation independent.                                 simulation mutations.
+
+
+
+
+        Agent abstraction                                                                  Catch policy
+        PursuerDef provides locomotion type, movement envelope, animation                  The confirmed terminal case is an obstacle collision followed by playful
+        and capture sequence. Chaser AI must not spawn hazards or modify                   capture. Independent catch-by-distance behavior is not established;
+        player resources.                                                                  keep it disabled until approved.
+
+
+
+       Do not silently substitute a different animal on canopy entry, capture or retry.
+
+
+      JUNGLE RASCAL / TECHNICAL DESIGN                             Proposed architecture • 23 December 2026                                                     15 / 37
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: architecture
+    page: 15
+    heading: Gameplay Runtime | Pursuer controller
+    pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
+    renderedRgbSha256: 7bdd3d2313abb434c273f5c089eba744ae4bfeba2c0b2350fac8d147d44e32f9
+    mediaSha256: d0ab329a91521a9a80597290a6e6990815573d021ebe094bc7315285213c46af
+    avifQuality: 60
+    pixelWidth: 1440
+    pixelHeight: 1018

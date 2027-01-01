@@ -1,0 +1,319 @@
+---
+schemaVersion: 3
+metadata:
+  id: effects-pickups-and-jump-animation
+  title: Pickups And Jump — Animation
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.effects
+    id: pickups-and-jump
+    version: 1.0.0
+  type: sarga.storyboard.visual-effects-design
+  aspect: animation
+  description: Jungle Rascal design reference for Pickups And Jump — Animation.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Pickups And Jump — Animation.
+  tags:
+  - jungle-rascal
+  - animation
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p129
+  title: Fruit pickup effect animation
+  parent: null
+  description: Animation · page 129
+- id: source-animation-p130
+  title: Leapleaf pickup effect animation
+  parent: null
+  description: Animation · page 130
+- id: source-animation-p131
+  title: Enhanced jump effect animation
+  parent: null
+  description: Animation · page 131
+panels:
+- id: animation-p129
+  group: source-animation-p129
+  image: media/animation-p129.avif
+  caption: Fruit pickup effect animation
+  notes:
+    action: Animation · page 129
+    caption: |2
+                                         3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                         JUNGLE RASCAL
+      ENVIRONMENT & EFFECTS | JR-ANM-129                                                         Asset 56, 72; Rig 88, 104
+
+
+                                   Fruit pickup effect animation
+
+      Emit the existing six-dot F01 burst only when the simulation confirms the R01 or Y01 pickup.
+
+
+                  Existing design reference                                     Timing & control intent
+
+                                                                    Source F01 lifetime .25 s; radius .30 m.
+
+
+
+
+                                                                    Create F01 emitter animation or preview Action
+                                                                    with source scale and fade; instantiate on
+                                                                    confirmed event.
+                  Source artwork • design identity only
+
+
+                              Key poses and event sequence | normalized phase
+
+                   0%                             30%                         70%                         100%
+
+
+
+
+                Confirm                          Burst                        Fade                       Remove
+
+               Fruit centre                     Six dots                   Opacity falls                 No residue
+
+
+
+                                                      Animation contract
+
+        Origin                           Former fruit centre captured before removal
+
+
+        Dots                             6, diameter .020 m; radius .30 m
+
+
+        Appearance                       Tint #F5CE6B; fade across .25 s
+
+
+        Authority                        One successful pickup; no collision/query or additional score
+
+
+
+
+       Acceptance gate                                            Design boundary
+       No effect on failed pickup; source fruit centre            Cosmetic lifetime only; no change to collectible
+       accurate, no duplicate spawn.                              value or gameplay.
+
+
+
+
+       JR-ANM-129 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                    129 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 129
+    heading: Fruit pickup effect animation
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 7b1c1ea8b1a4bd927bb2dc13d2dcac79128626400e18fcf60ee58ec88913fd55
+    mediaSha256: e09c8bddf994bbb49ada6e04b8f587a8c3232fad74ac242e24fbed39dd230f8e
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-129
+    printedReference: Asset 56, 72; Rig 88, 104
+    relatedSourcePanels:
+    - asset-p056
+    - asset-p072
+    - rig-p088
+    - rig-p104
+- id: animation-p130
+  group: source-animation-p130
+  image: media/animation-p130.avif
+  caption: Leapleaf pickup effect animation
+  notes:
+    action: Animation · page 130
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      ENVIRONMENT & EFFECTS | JR-ANM-130                                                       Asset 58, 72; Rig 89, 104
+
+
+                              Leapleaf pickup effect animation
+
+      Show the approved H01 pulse at the confirmed plant base. No effects activate for the four
+      reserved herb concepts.
+
+                 Existing design reference                                    Timing & control intent
+
+                                                                   Source lifetime .40 s; maximum radius
+                                                                   .45 m.
+
+
+
+
+                                                                   Preview emission from actual base transform;
+                                                                   remove target H01 only on success.
+
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                  0%                             35%                       75%                        100%
+
+
+
+
+                Confirm                        Expand                      Fade                     Remove
+
+             Plant base                          Pulse                   Tint fades                    End
+
+
+
+                                                     Animation contract
+
+        Origin                          H01 former plant base (ground/canopy actual anchor)
+
+
+        Pulse                           Radius .45 m, lifetime .40 s
+
+
+        Appearance                      #D6E34B; no permanent floating icon
+
+
+        Exclusion                       H02–H05 disabled; no query/collider
+
+
+
+
+       Acceptance gate                                            Design boundary
+       No effect at centre instead of base, no reserved           Pulse time does not define active effect duration
+       herb activation, no repeated pulse.                        or stacking.
+
+
+
+
+       JR-ANM-130 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                               130 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 130
+    heading: Leapleaf pickup effect animation
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: d8e25240952c536d26b374af1ccfbe3055af86f7ab9a3798878650b899fd9f93
+    mediaSha256: 10941cdc7f258636e1c10f7c29d556f6ce850aafe91fb6ca818d2f8a01619d52
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-130
+    printedReference: Asset 58, 72; Rig 89, 104
+    relatedSourcePanels:
+    - asset-p058
+    - asset-p072
+    - rig-p089
+    - rig-p104
+- id: animation-p131
+  group: source-animation-p131
+  image: media/animation-p131.avif
+  caption: Enhanced jump effect animation
+  notes:
+    action: Animation · page 131
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      ENVIRONMENT & EFFECTS | JR-ANM-131                                                         Asset 58, 72; Rig 103
+
+
+                              Enhanced jump effect animation
+
+      Render the short J01 foot accent only on an actual enhanced jump, not the Leapleaf pickup or
+      ordinary jump.
+
+                 Existing design reference                                   Timing & control intent
+
+                                                                 Source lifetime .30 s; arc length ≤.50
+                                                                 m.
+
+
+
+
+                                                                 Use exact foot socket transforms from evaluated
+                                                                 rig; preview effects at measured launch position.
+
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                 0%                              35%                       75%                       100%
+
+
+
+
+               Launch                            Arc                       Fade                      Clear
+
+               Confirmed                     Foot sockets                 Airborne                   End
+
+
+
+                                                     Animation contract
+
+        Origin                          Actual evaluated foot sockets at confirmed enhanced launch
+
+
+        Arc                             Maximum length .50 m; lifetime .30 s
+
+
+        Appearance                      Tint #D6E34B; no collider/query
+
+
+        Gate                            Enhanced launch confirmed; ordinary jump no J01
+
+
+
+
+       Acceptance gate                                          Design boundary
+       Correct socket tracking, exactly once; no J01 on         Cosmetic accent only: no boost magnitude,
+       normal jump or H01 pickup.                               duration or input defined.
+
+
+
+
+       JR-ANM-131 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                             131 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 131
+    heading: Enhanced jump effect animation
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 60769bc880ba45c2ce6196d051e030e2c6d71f6f61b91ba7c7a964ea7350ec17
+    mediaSha256: 3815208e767d05b6f7500c1283ce1f3c1cf410b9e0057329ad84e3d40138e1a8
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-131
+    printedReference: Asset 58, 72; Rig 103
+    relatedSourcePanels:
+    - asset-p058
+    - asset-p072
+    - rig-p103

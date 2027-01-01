@@ -1,0 +1,150 @@
+---
+schemaVersion: 3
+metadata:
+  id: game-input-and-movement-unreal-movement-synchronization
+  title: Input And Movement — Player movement, route and animation synchronization
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.game
+    id: input-and-movement
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: unreal-movement-synchronization
+  description: Jungle Rascal design reference for Input And Movement — Player movement, route and animation synchronization.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Input And Movement — Player movement, route and animation synchronization.
+  tags:
+  - jungle-rascal
+  - unreal-movement-synchronization
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-integration-p123
+  title: Player movement, route and animation synchronization
+  parent: null
+  description: Game Asset Export and Integration · page 123
+panels:
+- id: integration-p123
+  group: source-integration-p123
+  image: media/integration-p123.avif
+  caption: Player movement, route and animation synchronization
+  notes:
+    action: Game Asset Export and Integration · page 123
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      GAME INTEGRATION | JR-INT-123                                                          PA 9,11–13; P1 5–26; P5 136; P6 112–113
+
+
+
+        Player movement, route and animation synchronization
+
+      Keep one authoritative player motor. Inputs request valid actions against the current authored
+      route; the animation Blueprint renders the accepted state and actual contact targets.
+
+
+                    Existing design reference                                                Integration flow
+
+                                                                              INPUT
+                                                                              Left/right, jump, slide, roll intent
+
+
+                                                                              MOTOR
+                                                                              Edge / progress / accepted action
+
+
+                                                                              ABP + CAMERA
+                                                                              State, phase, actual support
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Runtime state                       RunContext + edgeId, distance along edge, lateral offset, traversal mode,
+                                             configured speed/action and actual support. World transform from source graph.
+
+         Arbitration                         Accept neighbour connector only in valid entry window; jump/slide/roll only when
+                                             validated; ascent/descent automatic. Roll gesture/durations/chaining remain open.
+
+         Collision                           Use exact source envelopes; restore standing only when swept clear. Jump
+                                             modifier only approved Leapleaf; no extra root motion or immunity.
+
+         Presentation                        ABP samples accepted state/phase, IK target and actual event; camera follows
+                                             accepted route. Input and camera must not mutate progress independently.
+
+
+
+                                                    Build and integration workflow
+
+        01 Bind                                           02 Connect                           03 Replay
+        Map approved input actions to                     Use accepted state, graph            Check start inputs, all actions,
+        motor intent, not direct mesh                     transform, collision and             curves, branches and canopy
+        translation.                                      animation interfaces.                transitions.
+
+
+
+
+        Acceptance gate                                                    Design boundary
+        Exact same route/clearance and event results; no                   Proposed implementation; actual asset export,
+        arbitrary lane switch or teleport.                                 import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-123 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • Animation Blueprints (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               123 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 123
+    heading: Player movement, route and animation synchronization
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: bb796dec9d812303bf7582ed8efec0f6ac8ada816d158477e09acfbca62951a3
+    mediaSha256: 0e169fccddc82e0e9bcb30133d44dfebbbf34411f37df8da1b0ff7fc559e0ce5
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-123
+    printedReference: PA 9,11–13; P1 5–26; P5 136; P6 112–113
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/animation-blueprints-in-unreal-engine
+    relatedSourcePanels:
+    - animation-p136
+    - asset-p005
+    - asset-p006
+    - asset-p007
+    - asset-p008
+    - asset-p009
+    - asset-p010
+    - asset-p011
+    - asset-p012
+    - asset-p013
+    - asset-p014
+    - asset-p015
+    - asset-p016
+    - asset-p017
+    - asset-p018
+    - asset-p019
+    - asset-p020
+    - asset-p021
+    - asset-p022
+    - asset-p023
+    - asset-p024
+    - asset-p025
+    - asset-p026
+    - optimization-p112
+    - optimization-p113

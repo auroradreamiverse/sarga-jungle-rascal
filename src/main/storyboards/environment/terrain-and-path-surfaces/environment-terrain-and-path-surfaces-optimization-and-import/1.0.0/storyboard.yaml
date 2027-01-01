@@ -1,0 +1,441 @@
+---
+schemaVersion: 3
+metadata:
+  id: environment-terrain-and-path-surfaces-optimization-and-import
+  title: Terrain And Path Surfaces — Optimization And Import
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.environment
+    id: terrain-and-path-surfaces
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import
+  description: Jungle Rascal design reference for Terrain And Path Surfaces — Optimization And Import.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Terrain And Path Surfaces — Optimization And Import.
+  tags:
+  - jungle-rascal
+  - optimization-and-import
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p059
+  title: Flush ground surface detail D04
+  parent: null
+  description: Game Asset Optimization · page 59
+- id: source-optimization-p060
+  title: Forest terrain and path surfaces
+  parent: null
+  description: Game Asset Optimization · page 60
+- id: source-integration-p063
+  title: Flush ground surface detail D04
+  parent: null
+  description: Game Asset Export and Integration · page 63
+- id: source-integration-p064
+  title: Forest terrain, scenic stones and path materials
+  parent: null
+  description: Game Asset Export and Integration · page 64
+panels:
+- id: optimization-p059
+  group: source-optimization-p059
+  image: media/optimization-p059.avif
+  caption: Flush ground surface detail D04
+  notes:
+    action: Game Asset Optimization · page 59
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      ENVIRONMENT | JR-OPT-059                                                                    P1 53–54; P2 80; P3 80,97
+
+
+
+                               Flush ground surface detail D04
+
+      D04 is a flush material and normal treatment on the existing terrain, not another mesh or collision
+      object. Reuse soil, moss and litter map inputs while protecting the authored grade.
+
+
+                Existing design reference                                  Budget / measurement plan
+
+                                                                      SOURCE
+                                                                      1 × 1 m sample; H = 0
+
+
+                                                                      DERIVE
+                                                                      Shared atlas / blend mask
+
+
+                                                                      CHECK
+                                                                      No separate mesh or collider
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Geometry                      0 additional triangles and 0 separate collision shapes; no displacement or
+                                      positive physical relief.
+
+        Texture                       Reuse packed earth and litter atlas 1024² authoring; trial 512² detail mip. No
+                                      dedicated per-instance map.
+
+        Shader                        Blend embedded root, leaf and moss colours through existing material;
+                                      measure shader cost against base terrain.
+
+        Clearance                     Preserve standard source grade, route and seam continuity; no altered
+                                      ground normal used by motor.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Bake                                  02 Blend                            03 Verify
+        Prepare reusable flush                   Apply the existing terrain          Inspect actual grade, terrain
+        normal/albedo detail, clean              material and path mask, no shell    collision and mip transitions.
+        borders.                                 overlap.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       Zero added physical height; no seam, flicker or             Proposed production budgets; actual meshes,
+       collision changes.                                          device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-059 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                               059 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 59
+    heading: Flush ground surface detail D04
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 646aaf0f0c9412f54d25971933181c6fc668439e05c0f99a3e8732fc7fd580ee
+    mediaSha256: 5ec18d0f8329b736ca0cafec7887012b1656b78f715f88ff73f897fbd6c49f87
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-059
+    printedReference: P1 53–54; P2 80; P3 80,97
+    relatedSourcePanels:
+    - asset-p053
+    - asset-p054
+    - material-p080
+    - material-p097
+    - model-p080
+- id: optimization-p060
+  group: source-optimization-p060
+  image: media/optimization-p060.avif
+  caption: Forest terrain and path surfaces
+  notes:
+    action: Game Asset Optimization · page 60
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      ENVIRONMENT | JR-OPT-060                                                                  P1 5–6,54; P2 6,81; P3 97–98
+
+
+
+                               Forest terrain and path surfaces
+
+      Preserve the source geometry envelope and visual identity. Derive lower-cost render meshes
+      without changing the existing placement, path topology, contacts or collider.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                                Proposed triangle ceilings
+                                                                     LOD0                                       12,000
+
+
+                                                                     LOD1                                         6,000
+
+
+                                                                     LOD2                                         3,000
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                      triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source lock                   30×18 m; 2.40 m usable paths. Grade Y0/5/10/15/20/25/30 →
+                                      Z0/.12/.25/.10/−.10/.05/0.
+
+        Render reduction              Per base render shell; include substrate, not props. Adaptive visual mesh,
+                                      exact source curve and seam; collision independent.
+
+        Material / draw cost          One blended terrain material trial; soil #8B6645, moss #456548, substrate
+                                      #6D5235; tile/mask reuse.
+
+        Clearance                     Smoothstep grades; seam Z0 flat tangent; ST01 .60×.45×.35 outside routes
+                                      only.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Measure                               02 Derive                            03 Validate
+        Record evaluated triangles,              Create reduced mesh, share           Test actual route and grip
+        sections, texture residency and          existing maps and compare            volume; record per-LOD count
+        full wind bounds.                        silhouettes. Preserve pivot.         and screen coverage.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       No grade or edge movement, duplicate face or                Proposed production budgets; actual meshes,
+       new collision hazard.                                       device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-060 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                060 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 60
+    heading: Forest terrain and path surfaces
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 4c5ad42dcfc7fb58fcdb353543286d0d1f49ca4feaf300612027bf2495a43da5
+    mediaSha256: 859ed34ef607734634688004874829e94784ec72993a9081d7e7290fbba53139
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-060
+    printedReference: P1 5–6,54; P2 6,81; P3 97–98
+    relatedSourcePanels:
+    - asset-p005
+    - asset-p006
+    - asset-p054
+    - material-p097
+    - material-p098
+    - model-p006
+    - model-p081
+- id: integration-p063
+  group: source-integration-p063
+  image: media/integration-p063.avif
+  caption: Flush ground surface detail D04
+  notes:
+    action: Game Asset Export and Integration · page 63
+    caption: |2
+                              3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                 JUNGLE RASCAL
+      ENVIRONMENT | JR-INT-063                                                                         P1 53–54; P2 80; P3 80,97; P6 59
+
+
+
+                                     Flush ground surface detail D04
+
+      Import the D04 treatment as material inputs on the existing terrain surface, not another raised
+      mesh. Blend leaf, moss and embedded root detail without changing physical grade.
+
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-ENV-LIT-D04
+
+
+                                                                               UE MATERIAL
+                                                                               Shared soil + normal / mask
+
+
+                                                                               TERRAIN
+                                                                               No separate collision
+            Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock                          1×1 m reference patch; physical raised H0. No mesh displacement or
+                                              separate collision.
+
+         Map package                          Lossless soil/litter colour, normal and blend mask from source maps; P6 trial
+                                              atlas 1024²→512² detail mip.
+
+         Material instance                    Apply source soil/moss/litter variant to exact terrain mask; UV/scale match
+                                              adjacent module. No floating overlay or z-fighting.
+
+         Runtime                              No new static mesh actor for D04; physical grade and collision are base
+                                              terrain. Check source terrain at every LOD.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                          02 Import                            03 Check
+        Save map IDs and channel                           Create textures and source           Compare seams, near/far mip,
+        packing/colour encoding.                           material layer/instance.             slope and actual foot collision.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Zero additional physical height or collider; no                     Proposed implementation; actual asset export,
+        seam artifact.                                                      import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-063 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • Texture asset editor (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                                 063 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 63
+    heading: Flush ground surface detail D04
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 3d539ac4f35d8c0797fbfbb4e0ebf2d9c3fe04abbcefbdfd072c6866493cc5bc
+    mediaSha256: 3e977606889e15840549a22bf63a456f0dcef4249a44fab6c7357390ee2da782
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-063
+    printedReference: P1 53–54; P2 80; P3 80,97; P6 59
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/texture-asset-editor-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p053
+    - asset-p054
+    - material-p080
+    - material-p097
+    - model-p080
+    - optimization-p059
+- id: integration-p064
+  group: source-integration-p064
+  image: media/integration-p064.avif
+  caption: Forest terrain, scenic stones and path materials
+  notes:
+    action: Game Asset Export and Integration · page 64
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      ENVIRONMENT | JR-INT-064                                                                P1 5–6,54; P2 6,81; P3 97–98; P6 60–61
+
+
+
+               Forest terrain, scenic stones and path materials
+
+      Import the continuous terrain shell and independent scenic stone asset. Preserve exact ground
+      grade and material zone boundaries without importing a new route obstacle.
+
+
+                    Existing design reference                                              Integration flow
+
+                                                                              SOURCE
+                                                                              JR-ENV-TRN + TRN-ST01
+
+
+                                                                              UE STATIC
+                                                                              Terrain shell + separate stone
+
+
+                                                                              MATERIAL
+                                                                              Soil / moss / substrate
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Terrain                              30×18 m / 3000×1800 cm; grade
+                                              Y0/5/10/15/20/25/30→Z0/.12/.25/.10/−.10/.05/0 m; smoothstep.
+
+         Geometry                             Shell 12k/6k/3k proposed; keep seam vertices and independent stable
+                                              support. ST01 .60×.45×.35 m, scenic, ≤300/150/75 trial.
+
+         Materials                            JR-MAT-SOIL-01 #8B6645, MOSS-01 #456548, EARTH-01 #6D5235; reusable
+                                              terrain blend mask, D04 flush.
+
+         Placement                            Import terrain local entry O, stable grade collider; stone outside all
+                                              route/pursuit envelopes. No added hazard or doubled floor.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                           03 Verify
+        Separate terrain, stone and                       Assign terrain mask and shared      Measure station heights and
+        grade support, exact local seam.                  stone material; explicit LODs.      seam tangent; sweep playable
+                                                                                              routes.
+
+
+
+
+        Acceptance gate                                                    Design boundary
+        Terrain grade, path width, sockets and material                    Proposed implementation; actual asset export,
+        continuity unchanged; stone scenic only.                           import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-064 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               064 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 64
+    heading: Forest terrain, scenic stones and path materials
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 98df5a64fba6fda1668b06f027617158198c2109df41972b3dd7e8885be598f5
+    mediaSha256: 7bca5c9735667fd14ac7f4eac60e81ecb5f6ee6bc0210fd51ab60496f722d90b
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-064
+    printedReference: P1 5–6,54; P2 6,81; P3 97–98; P6 60–61
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p005
+    - asset-p006
+    - asset-p054
+    - material-p097
+    - material-p098
+    - model-p006
+    - model-p081
+    - optimization-p060
+    - optimization-p061

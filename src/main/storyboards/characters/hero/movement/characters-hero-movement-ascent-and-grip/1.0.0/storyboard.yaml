@@ -1,0 +1,515 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-movement-ascent-and-grip
+  title: Hero Movement — Ascent And Grip
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: movement
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: ascent-and-grip
+  description: Jungle Rascal design reference for Hero Movement — Ascent And Grip.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Movement — Ascent And Grip.
+  tags:
+  - jungle-rascal
+  - ascent-and-grip
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p039
+  title: Canopy ascent approach
+  parent: null
+  description: Animation · page 39
+- id: source-animation-p040
+  title: Initial vine grip
+  parent: null
+  description: Animation · page 40
+- id: source-animation-p041
+  title: Automatic climbing cycle
+  parent: null
+  description: Animation · page 41
+- id: source-animation-p042
+  title: Climb-to-hang transition
+  parent: null
+  description: Animation · page 42
+- id: source-animation-p043
+  title: Hanging reference pose
+  parent: null
+  description: Animation · page 43
+panels:
+- id: animation-p039
+  group: source-animation-p039
+  image: media/animation-p039.avif
+  caption: Canopy ascent approach
+  notes:
+    action: Animation · page 39
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      CANOPY MOVEMENT | JR-ANM-039                                                                  Asset 20–21; Rig 92–93
+
+
+                                       Canopy ascent approach
+
+      Approach the automatic ascent on the existing ground lane, keeping the run cycle until the
+      ascent entry is accepted.
+
+                Existing design reference                                     Timing & control intent
+
+                                                                    ASC entry Y3–6; motor event changes
+                                                                    state.
+
+
+
+
+                                                                    Create a dedicated Action or transition strip; key
+                                                                    evaluated contact IK and body pose. Preview
+                                                                    against the exact route and costume.
+                Source artwork • design identity only
+
+
+                           Key poses and event sequence | normalized phase
+
+                      0%                                      50%                                   100%
+
+
+
+
+                  Approach                                Reach up                                  Entry
+
+                Ground support                           Eyes on grip                            First support
+
+
+
+                                                    Animation contract
+
+        Track                          30 × 18 m; +Y forward; ground seam Z0
+
+
+        Route                          Same lane; Y3–6 approach, entry H2.25 m
+
+
+        Hands                          Reach actual V01 surface; no early snap
+
+
+        Legs                           Run until real support transfer
+
+
+
+
+       Acceptance gate                                           Design boundary
+       No foot slide or premature suspension; entry              Existing source route and rig dimensions govern;
+       pose reaches first handle without stretch.                phase guides are proposed. Motor owns
+                                                                 progress, eligibility and collisions.
+
+
+
+       JR-ANM-039 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                  039 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 39
+    heading: Canopy ascent approach
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 1b1421bc8617ce90ef3441cfdc79c0b10ff05a739d352776d1f38ffe7757457d
+    mediaSha256: e2b147f05c4ab94f1b5fb506c753a4cfbeb2c86c853aec9e843d262d30fe220a
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-039
+    printedReference: Asset 20–21; Rig 92–93
+    relatedSourcePanels:
+    - asset-p020
+    - asset-p021
+    - rig-p092
+    - rig-p093
+- id: animation-p040
+  group: source-animation-p040
+  image: media/animation-p040.avif
+  caption: Initial vine grip
+  notes:
+    action: Animation · page 40
+    caption: |2
+                                         3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                         JUNGLE RASCAL
+      CANOPY MOVEMENT | JR-ANM-040                                                                 Asset 20–21; Rig 92–93
+
+
+                                                   Initial vine grip
+
+      Grip the first load-bearing vine at its actual surface before lifting the hero out of the running pose.
+
+
+                 Existing design reference                                    Timing & control intent
+
+                                                                    Contact gate: first fixed hand, then
+                                                                    weight transfer.
+
+
+
+
+                                                                    Create a dedicated Action or transition strip; key
+                                                                    evaluated contact IK and body pose. Preview
+                                                                    against the exact route and costume.
+                  Source artwork • design identity only
+
+
+                             Key poses and event sequence | normalized phase
+
+                  0%                              35%                        70%                        100%
+
+
+
+
+                 Reach                            Grip                      Load                        Climb
+
+                Hand free                   Surface contact              Foot support                 Grip locked
+
+
+
+                                                      Animation contract
+
+        Vine                             V01 Ø.06–.10 m; static grip centerline
+
+
+        Hands                            IK target on vine surface, fingers wrap
+
+
+        Entry                            Y6; H2.25 above local grade
+
+
+        Transfer                         Foot support retained until hand fixed
+
+
+
+
+       Acceptance gate                                             Design boundary
+       Finger contact matches vine diameter; no                    Existing source route and rig dimensions govern;
+       snapping or hand release without support.                   phase guides are proposed. Motor owns
+                                                                   progress, eligibility and collisions.
+
+
+
+       JR-ANM-040 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                 040 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 40
+    heading: Initial vine grip
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: bfb7901dfb52fcc24da7e47f24cbbaf4bf492c98633637e21f818d51256be432
+    mediaSha256: 30f589b9e6c87ad950a7e783a920b815f9146ef2669fa1e28ee4f8607036154f
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-040
+    printedReference: Asset 20–21; Rig 92–93
+    relatedSourcePanels:
+    - asset-p020
+    - asset-p021
+    - rig-p092
+    - rig-p093
+- id: animation-p041
+  group: source-animation-p041
+  image: media/animation-p041.avif
+  caption: Automatic climbing cycle
+  notes:
+    action: Animation · page 41
+    caption: |2
+                                         3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                         JUNGLE RASCAL
+      CANOPY MOVEMENT | JR-ANM-041                                                                 Asset 20–21; Rig 92–93
+
+
+                                       Automatic climbing cycle
+
+      Climb the authored ascent profile with alternate hand support and coordinated foot tucks.
+
+
+                  Existing design reference                                   Timing & control intent
+
+                                                                    Follow ASC profile stations; cycle
+                                                                    phase by contact progress.
+
+
+
+
+                                                                    Create a dedicated Action or transition strip; key
+                                                                    evaluated contact IK and body pose. Preview
+                                                                    against the exact route and costume.
+                  Source artwork • design identity only
+
+
+                              Key poses and event sequence | normalized phase
+
+                   0%                             33%                       67%                         100%
+
+
+
+
+               Left grip                     Right reach                  Both grip                   Right grip
+
+               Support left                   Reach ahead                  Transfer                     Repeat
+
+
+
+                                                      Animation contract
+
+        Profile                          Y6/9/12/16: H2.25/3.50/5.20/6.00 m
+
+
+        Exit                             Y20/25/30: H6.00 m; lane offset returns to 0
+
+
+        Grip                             Use real handle spacing; no limb stretch
+
+
+        Body                             Pelvis follows reach; feet remain within clearance
+
+
+
+
+       Acceptance gate                                            Design boundary
+       All stations traversable; support continuous and           Existing source route and rig dimensions govern;
+       feet do not penetrate trunks.                              phase guides are proposed. Motor owns
+                                                                  progress, eligibility and collisions.
+
+
+
+       JR-ANM-041 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                 041 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 41
+    heading: Automatic climbing cycle
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: d9ffdfaad04ea59eadd79b932bac0d33054f0f4049c6a573a1a1d9cb44abc9d5
+    mediaSha256: 3ba7704a56b5b205e83ac311a22f5738503e0087d45b894aa942e1a8dcc75114
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-041
+    printedReference: Asset 20–21; Rig 92–93
+    relatedSourcePanels:
+    - asset-p020
+    - asset-p021
+    - rig-p092
+    - rig-p093
+- id: animation-p042
+  group: source-animation-p042
+  image: media/animation-p042.avif
+  caption: Climb-to-hang transition
+  notes:
+    action: Animation · page 42
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      CANOPY MOVEMENT | JR-ANM-042                                                              Asset 20–21; Rig 92–93
+
+
+                                      Climb-to-hang transition
+
+      Blend the climbing pose into a fully suspended canopy traversal at the actual top grip.
+
+
+                Existing design reference                                  Timing & control intent
+
+                                                                 At source H6.00 grip route; hand
+                                                                 support remains locked.
+
+
+
+
+                                                                 Create a dedicated Action or transition strip; key
+                                                                 evaluated contact IK and body pose. Preview
+                                                                 against the exact route and costume.
+                Source artwork • design identity only
+
+
+                           Key poses and event sequence | normalized phase
+
+                 0%                             35%                       70%                        100%
+
+
+
+
+               Climb                        Top reach                   Transfer                     Hang
+
+               One grip                     New handle                  Both fixed                Move forward
+
+
+
+                                                    Animation contract
+
+        Root                           Align to canopy grip route, not a hard height snap
+
+
+        Grip                           Same support until next hand firmly fixed
+
+
+        Body                           Uncurl knees gradually; hanging envelope 2.25 m
+
+
+        Exit                           C seam remains Z6.00 and lane X−5/0/+5
+
+
+
+
+       Acceptance gate                                          Design boundary
+       No drop, teleport or sudden leg extension                Existing source route and rig dimensions govern;
+       through lower foliage.                                   phase guides are proposed. Motor owns
+                                                                progress, eligibility and collisions.
+
+
+
+       JR-ANM-042 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                              042 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 42
+    heading: Climb-to-hang transition
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: b36fbe25795f503995e1239fffdb2ec2f66a0ae18d5972d407c3c333ee80e33f
+    mediaSha256: ddf8d2e3f81ff9585c650541b2f8f08185a0d651ca6a031805587ad2e64b9b9a
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-042
+    printedReference: Asset 20–21; Rig 92–93
+    relatedSourcePanels:
+    - asset-p020
+    - asset-p021
+    - rig-p092
+    - rig-p093
+- id: animation-p043
+  group: source-animation-p043
+  image: media/animation-p043.avif
+  caption: Hanging reference pose
+  notes:
+    action: Animation · page 43
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      CANOPY MOVEMENT | JR-ANM-043                                                                          Asset 21; Rig 93
+
+
+                                       Hanging reference pose
+
+      Define the original suspended hero reference with reachable hand contacts and knees clear of the
+      track.
+
+                Existing design reference                                      Timing & control intent
+
+                                                                     Single reference pose; no standalone
+                                                                     gameplay stop.
+
+
+
+
+                                                                     Create a dedicated Action or transition strip; key
+                                                                     evaluated contact IK and body pose. Preview
+                                                                     against the exact route and costume.
+                Source artwork • design identity only
+
+
+                           Key poses and event sequence | normalized phase
+
+                     Ref                                      Fit                                    Lock
+
+
+
+
+                  Two grips                             Elbow solve                              Check legs
+
+                 Neutral load                             No stretch                               Clear floor
+
+
+
+                                                    Animation contract
+
+        Grip                           CAN main H5.90–6.15; source actual vine surfaces
+
+
+        Envelope                       Grip-to-feet 2.25 m; feet H≥3.65 nominal
+
+
+        Sweep                          Radius .625 m; account for satchel and sash
+
+
+        Arms                           Upper/forearm .31/.28 m; fitted joint limits
+
+
+
+
+       Acceptance gate                                              Design boundary
+       Both palms seated; no shoulder dislocation, bag              Existing source route and rig dimensions govern;
+       overlap or excessive reach.                                  phase guides are proposed. Motor owns
+                                                                    progress, eligibility and collisions.
+
+
+
+       JR-ANM-043 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                      043 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 43
+    heading: Hanging reference pose
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: a16d257d7861412fe9a558cfbd2c59a1956ce0e6a4b93a05b027098fefec32f4
+    mediaSha256: f9a2fb7766e197717e63d53879595b590df61563f41d343755f24af00149a71f
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-043
+    printedReference: Asset 21; Rig 93
+    relatedSourcePanels:
+    - asset-p021
+    - rig-p093

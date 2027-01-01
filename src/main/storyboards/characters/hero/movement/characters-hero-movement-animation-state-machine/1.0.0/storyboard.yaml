@@ -1,0 +1,151 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-movement-animation-state-machine
+  title: Hero Movement — Complete hero animation state machine
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: movement
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: animation-state-machine
+  description: Jungle Rascal design reference for Hero Movement — Complete hero animation state machine.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Movement — Complete hero animation state machine.
+  tags:
+  - jungle-rascal
+  - animation-state-machine
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p136
+  title: Complete hero animation state machine
+  parent: null
+  description: Animation · page 136
+panels:
+- id: animation-p136
+  group: source-animation-p136
+  image: media/animation-p136.avif
+  caption: Complete hero animation state machine
+  notes:
+    action: Animation · page 136
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      INTEGRATION & VALIDATION | JR-ANM-136                                                Concept 2–19; Arch 11–14; Rig 90–95
+
+
+                     Complete hero animation state machine
+
+      Define the full hero presentation state graph from opening through endless movement, terminal
+      result and restart. Motor eligibility governs all transitions.
+
+                 Existing design reference                                       Timing & control intent
+
+                                                                      OPEN → RUN; RUN ↔ validated ground
+                                                                      actions; ASC → CAN → DSC → RUN.
+
+
+
+
+                                                                      Use explicit state graph with evaluated animation
+                                                                      clips, contact durations, phase and transition
+                                                                      conditions.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+
+           OPENING                    RUN                     ASC                    CAN                    DSC
+
+
+
+                                                                 DSC → RUN after supported ground contact
+           JUMP / SLIDE / ROLL ↔ RUN               Valid motor gate
+
+
+          Any active state                Terminal capture                     Result                  Try Again / OPEN
+
+
+
+                                                     Animation contract
+
+        Ground                          RUN→JUMP/SLIDE/ROLL→RUN; connector intent changes actual route
+
+
+        Canopy                          RUN→ASC→CAN→DSC→RUN; support and ground gates
+
+
+        Pickup                          Confirmed F01/H01 side events; enhanced jump only as motor permits
+
+
+        Terminal                        Any active state→terminal→result→Try Again→opening
+
+
+
+
+       Acceptance gate                                               Design boundary
+       All paths have valid exits; invalid input rejected;           State names are implementation schema; exact
+       terminal has no outgoing gameplay action.                     input mapping, effect duration and blending
+                                                                     remain open.
+
+
+
+       JR-ANM-136 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                       136 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 136
+    heading: Complete hero animation state machine
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: d2ea15bef8e417067cc86e216ef3062d5f7e5276027ca26c84cd68690fbb0533
+    mediaSha256: d20f0179e8e5de53583be8d2c3a879b8cfdba19076db88f65afa06aaa191cfe3
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-136
+    printedReference: Concept 2–19; Arch 11–14; Rig 90–95
+    relatedSourcePanels:
+    - architecture-p011
+    - architecture-p012
+    - architecture-p013
+    - architecture-p014
+    - concept-p002
+    - concept-p003
+    - concept-p004
+    - concept-p005
+    - concept-p006
+    - concept-p007
+    - concept-p008
+    - concept-p009
+    - concept-p010
+    - concept-p011
+    - concept-p012
+    - concept-p013
+    - concept-p014
+    - concept-p015
+    - concept-p016
+    - concept-p017
+    - concept-p018
+    - concept-p019
+    - rig-p090
+    - rig-p091
+    - rig-p092
+    - rig-p093
+    - rig-p094
+    - rig-p095

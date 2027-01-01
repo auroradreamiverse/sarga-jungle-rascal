@@ -1,0 +1,401 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-canopy-vine-network-geometry-and-seams
+  title: Vine Network — Geometry And Seams
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track.canopy
+    id: vine-network
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: geometry-and-seams
+  description: Jungle Rascal design reference for Vine Network — Geometry And Seams.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Vine Network — Geometry And Seams.
+  tags:
+  - jungle-rascal
+  - geometry-and-seams
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p021
+  title: Standard connected canopy section
+  parent: null
+  description: Asset Design and Specification · page 21
+- id: source-asset-p050
+  title: Connected overhead vine mesh
+  parent: null
+  description: Asset Design and Specification · page 50
+- id: source-model-p105
+  title: Standard canopy travel module
+  parent: null
+  description: 3D-Modeling · page 105
+- id: source-model-p108
+  title: Complete connected overhead vine mesh
+  parent: null
+  description: 3D-Modeling · page 108
+panels:
+- id: asset-p021
+  group: source-asset-p021
+  image: media/asset-p021.avif
+  caption: Standard connected canopy section
+  notes:
+    action: Asset Design and Specification · page 21
+    caption: |2
+                                              3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                              JUNGLE RASCAL
+      TRACK | JR-TRK-CAN-01                                                                              PROPOSED ASSET DESIGN
+
+
+                                Standard connected canopy section
+
+      One irregular tree-supported vine network contains three connected hand-over-hand travel areas.
+      Independent ground paths continue below; grip guides follow organic curves.
+
+
+                         One natural connected vine network • plan and visual reference
+                                                                         CONCEPT REF. • beneath the connected mesh
+                            L        C    R
+
+                                                      Dark: grip
+                                                      guides
+                                                      Blue
+                                                      arrows:
+                                                      links
+                                                      Pale: other
+                                                      vines
+
+
+           30.00 m
+
+
+
+
+                                                                       Natural curves, branches and irregular intersections. Do
+                                                                       not model three parallel suspended ropes. Connect
+                            L      C      R                            adjacent areas with real, graspable links (pages 22–23).
+                                18.00 m
+
+
+
+                         Main grip construction stations • X and height above local ground
+
+                     Y           0             5                10              15            20            25            30
+
+           X left               -5.00         -5.70            -4.60           -5.50         -4.45         -5.65         -5.00
+
+         X centre               +0.00         +0.50            -0.60          +0.65          -0.40        +0.15         +0.00
+
+          X right               +5.00         +4.50           +5.75           +4.65         +5.50         +4.70         +5.00
+
+           H left               6.00          6.12             5.95            6.10          5.90          6.05          6.00
+
+         H centre               6.00          5.95             6.10            5.92          6.15          5.95          6.00
+
+          H right               6.00          6.05             5.92            6.12          5.97          6.07          6.00
+
+       Smoothstep each 5 m span for X and H. Lower grip contact Z=page-6 Z(Y)+H. H ≥ 5.90 m; nominal hanging feet ≥
+       3.65 m above ground. Both canopy seams use row-4 C sockets.
+
+
+
+       Grip and vine construction                                            Support and headroom
+       Actual irregular vines Ø 0.06–0.10 m; proposed                        Reuse page-20 trees at Y=9,22. Keep
+       alternating handholds ≤0.50 m arc step, ≤0.20                         hanging and pursuit envelopes clear. Test
+       m lateral offset. Test grip reach and meshes.                         tall hazards before placing beneath canopy.
+
+
+                             JR-TRK-CAN-01 • G+C → G+C • 30 × 18 m • 6.00 m seam grip
+
+
+       Aurora Dreamiverse • Blender production reference                                                                  21 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 21
+    heading: Standard connected canopy section
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 22d3d14c75548bcf90510c21910120da4b0a28735c7f3548ef1c1f957b2c7562
+    mediaSha256: cbf9ad71b01ee5a24e7eae8be9c3ebd33005479cf3abbffd1c40d1216404b3bc
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TRK-CAN-01
+    printedReference: PROPOSED ASSET DESIGN
+- id: asset-p050
+  group: source-asset-p050
+  image: media/asset-p050.avif
+  caption: Connected overhead vine mesh
+  notes:
+    action: Asset Design and Specification · page 50
+    caption: |2
+                                        3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                        JUNGLE RASCAL
+      ENVIRONMENT | JR-ENV-MSH                                                               PROPOSED CANOPY ASSET
+
+
+                                Connected overhead vine mesh
+
+      One interconnected canopy mesh spans the 30 × 18 m CAN module. Build three longitudinal grip
+      guides and four continuous directed lateral links; decorative vines do not create extra playable routes.
+
+
+                       Authored grip network and natural vine mesh appearance
+
+                  L        C        R
+       30 m
+
+
+
+
+                                                 SHAPE REFERENCE: irregular interwoven lianas, support growth
+        0m                                       and exposed grips. The plotted guide graph—not this illustrative
+                  L        C        R            perspective—defines the exact route geometry.
+                 PLAN • +Y upward
+
+
+
+                               Construction contract • all distances in metres
+
+                 Guide / feature                Target                 Guide / feature                Target
+
+                  L→C interval Y                 4–14                  C→L interval Y                 16–26
+
+                 C→R interval Y                  7–17                  R→C interval Y                 18–27
+
+              Main H range / seam           5.90–6.15 / 6.00         Min hanging feet H                3.65
+
+              Link grip step / offset        0.45 / ±0.15               Grip vine Ø                  0.06–0.10
+
+              Trunk radius / sweep r          0.45 / 0.625         Min pivot gap / reserve          1.43 / 0.355
+
+
+
+       Mesh assembly                                            Seam and clearance
+       Dark = main guides; blue = directed links; brown         Keep C_IN/OUT at X=−5,0,+5, Z=6; support
+       = support pivots. Use exact pp. 21–23 curves, p.         Y pairs L 9/22, C 7/24, R 12/22. No tall
+       49 vine profiles and separate grip metadata.             animal under occupied canopy by default.
+
+
+
+        JR-ENV-MSH-01 • Three main guides + four directed links • One connected assembly
+
+
+       Aurora Dreamiverse • Blender production reference                                                      50 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 50
+    heading: Connected overhead vine mesh
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 9e37b4eff9570961fa264424d20743e5de41dfe53d33b43f7ec9a361e2f2283a
+    mediaSha256: 12c9d3bdd0189edd8560d7484e3382e763c8055458c2daa2b0b7ed50d47b1059
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ENV-MSH
+    printedReference: PROPOSED CANOPY ASSET
+- id: model-p105
+  group: source-model-p105
+  image: media/model-p105.avif
+  caption: Standard canopy travel module
+  notes:
+    action: 3D-Modeling · page 105
+    caption: |2
+                                         3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                         JUNGLE RASCAL
+      ADVANCED TRACK ASSEMBLY | JR-MDL-105                                                                SOURCE: PDF 1, P. 21
+
+
+                               Standard canopy travel module
+
+      Construct three longitudinal irregular grip guides on the same continuous terrain. The complete
+      canopy needs the directed lateral joins in the next two rows.
+
+
+                               Standard canopy • longitudinal grip geometry
+                                                                           Metric construction targets
+
+                                                                            Feature                            Source target
+
+                                                                            Module / ports                 30×18 / G+C→G+C
+
+                                                                            Y stations                     0/5/10/15/20/25/30
+
+                                                                            Main H range                          5.90–6.15 m
+
+                                                                            Entry/exit grip H                          6.00 m
+
+        +Y                                                Grip guides       Grip Ø                                  .06–.10 m
+
+                                                                            Handhold arc step                         ≤.50 m
+
+                                                                            Hand lateral offset                       ≤.20 m
+                         L           C          R
+               Three guides form one planned network                        Hanging feet min                           3.65 m
+                     Not three isolated parallel ropes.
+
+
+
+                        Blender modeling workflow • mesh construction and fit
+
+         01 Source guide curves Use p.21 seven X and height stations on L/C/R. Smoothstep X,H per 5 m; lower
+                                contact Z=grade+H, no art-driven displacement.
+
+         02 Vines and grips           Sweep tapered V01 stock Ø.06–.10; keep contact curve on underside. Place
+                                      alternating grip controls ≤.50 arc step, ≤.20 lateral offset.
+
+         03 Source support            Use final p.22 tree Y overrides L9/22,C7/24,R12/22 and signed X offsets2.15.
+                                      Keep nonplayable lianas independent of route IDs.
+
+         04 Seam and height           Match every C_IN/OUT at X−5,0,+5, Z6 and ground sockets. Keep hanging
+                                      feet≥3.65 above grade; verify full animated body later.
+
+
+
+
+       Modeling contract                                                Verification performed
+       Use p.21 X and H arrays exactly. Three main                      Blender three sampled centreline meshes;
+       longitudinal guides alone are insufficient;                      exact C seam frames; sampled H extrema
+       rows106–108 add physical forward links and                       5.90/6.15 with 3.65 nominal feet above grade.
+       unify canopy. Ground pursuer remains on soil.
+
+
+       Animated ostrich H2.50 leaves 1.15 m static nominal              Longitudinal guide fixtures; not full vine mesh.
+       reserve.
+
+
+                        JR-MDL-105 • JR-TRK-CAN-01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                      105 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 105
+    heading: Standard canopy travel module
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 440b9bdb43ef2b5c30a46497d84aa3a26037a957961240917ca401207a818e58
+    mediaSha256: 002b472b828d9730a7e5ffde408fc4c4f2d98151264161b000c381b2a1f12ae5
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-105
+    printedReference: 'SOURCE: PDF 1, P. 21'
+    relatedSourcePanels:
+    - asset-p021
+- id: model-p108
+  group: source-model-p108
+  image: media/model-p108.avif
+  caption: Complete connected overhead vine mesh
+  notes:
+    action: 3D-Modeling · page 108
+    caption: |2
+                                         3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                         JUNGLE RASCAL
+      ADVANCED TRACK ASSEMBLY | JR-MDL-108                                                             SOURCE: PDF 1, P. 50
+
+
+                     Complete connected overhead vine mesh
+
+      Build one tree-supported interconnected vine assembly, with three main guides and four real
+      directed lateral branches. Decorative lianas must never introduce additional playable routes.
+
+
+                                   Canopy mesh • all seven connected guides
+                                                                          Metric construction targets
+
+                                                                           Feature                           Source target
+
+                                                                           Main longitudinal guides                       3
+
+                                                                           Directed lateral links                         4
+
+                                                                           LC / CL Y                           4–14 / 16–26
+
+                                                                           CR / RC Y                           7–17 / 18–27
+
+        +Y                                               Grip guides       Grip Ø                                 .06–.10 m
+
+                                                                           Trunk / body sweep r                 .45 / .625 m
+
+                                                                           Min pivot distance                      ≥1.43 m
+                           L         C          R
+       One connected route graph and matching vine geometry                Static reserve                          ≥.355 m
+             Tree support and decorative growth remain editable.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+         01 Guide network              Combine exact pp.21–23 curves (rows105–107). Split main guide at each join,
+                                       weld guide vertex identity. Keep four distinct directed route edges.
+
+         02 Tube geometry              Sweep V01 lower-contact profile with parallel-transport rings; build actual
+                                       branch joins using controlled union/retopology, no loose rope ends at joins.
+
+         03 Tree supports              Place M01 pivots L9/22,C7/24,R12/22 at ground X±2.15. Keep trunk r≤.45;
+                                       reserve .625 player sweep and min .355 margin.
+
+         04 Hand-off                   Add nonplayable V02/V03 and foliage only outside sweeps. Preserve
+                                       3×C_IN/OUT at X−5/0/+5, Z6; keep ground shell and chase independent.
+
+
+
+
+       Modeling contract                                               Verification performed
+       One connected assembly, not three suspended                     Blender welded guide graph fixture: 7 curves,
+       ropes. Main H5.90–6.15, hanging feet≥3.65; no                   one connected component, exact junctions;
+       tall animal under occupied canopy by default.                   min sampled pivot gap1.439 m (reserve .364).
+       Keep grip metadata distinct.                                    Tube sample only.
+
+
+       No automatic extra travel links from crossing scenery.          Final merged vine surface and full body sweeps
+                                                                       pending.
+
+
+                         JR-MDL-108 • JR-ENV-MSH-01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                    108 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 108
+    heading: Complete connected overhead vine mesh
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 4041e426373d7cfb8a0dc98a6b1bc14973d68a83322ffaed02c0d7309cd40d37
+    mediaSha256: a9edb021f22ff5d01c484d27cddcba67dc0b7d6d48aea8088cb13f357d46f347
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-108
+    printedReference: 'SOURCE: PDF 1, P. 50'
+    relatedSourcePanels:
+    - asset-p050

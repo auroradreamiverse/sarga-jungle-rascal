@@ -1,0 +1,127 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-canopy-connectors-centre-to-right-materials
+  title: Canopy Connector Centre To Right — Centre–right canopy connections
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track.canopy.connectors
+    id: centre-to-right
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials
+  description: Jungle Rascal design reference for Canopy Connector Centre To Right — Centre–right canopy connections.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Canopy Connector Centre To Right — Centre–right canopy connections.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p115
+  title: Centre–right canopy connections
+  parent: null
+  description: Materials and Texturing · page 115
+panels:
+- id: material-p115
+  group: source-material-p115
+  image: media/material-p115.avif
+  caption: Centre–right canopy connections
+  notes:
+    action: Materials and Texturing · page 115
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                      JUNGLE RASCAL
+      TRACK MATERIAL ASSEMBLY | JR-TEX-115                                          SOURCE: PDF 1, P. 23; PDF 2, P. 107
+
+
+                            Centre–right canopy connections
+
+      Apply matching natural vine surfaces to the two separately authored forward centre/right
+      branches. Maintain real physical guide continuity.
+
+
+             Source appearance reference                                     Construction schematic
+
+                                                                                             V01 grip
+
+                                                                                             Lateral link
+
+                                                                                             Foliage zone
+
+
+
+
+                                                                                         Plan / +Y up
+                                                                                         Diagram only
+              Inherited illustration / model schematic
+                                                                               Diagram • proposed workflow
+
+
+
+                                                   Technical settings
+        Ground                     Shared soil/moss/substrate; row 97
+
+        Grip material              V01 stem/bark row 67; exposed contact mask
+
+        Support and leaves         M01 row 60; V02/03 rows 68–69, foliage 50–53
+
+        Guide fit                  C→R Y7–17; R→C Y18–27
+
+        Interface                  G+C→G+C; Hermite guide joins
+
+
+
+                                          Blender construction workflow
+
+        01 Material assignment Use bare woody V01 on actual contact curves, V02 on wraps, V03 decorative
+                                       shoots only. Match M01 bark and source natural foliage, not rope colour code.
+
+
+        02 Grip continuity             Use identical V01 surface with grain along both true arcs and blend at joins;
+                                       preserve base contact colour, continuity and actual handhold geometry.
+
+
+        03 Clearance                   Retain p.22 support placement, sampled pivot-guide gap ≥1.43 m; trunk
+                                       radius .45 and sweep .625 m. No decorative shoot enters grasp/body.
+
+
+
+       Source requirement                                         Acceptance
+       p.23 actual forward branch endpoints and                   Check all joins and ≥.355 m sampled reserve,
+       derivatives; same seam sockets.                            bare grip and no painted arrow or fake
+                                                                  diagonal route.
+
+
+
+               JR-TEX-115 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                                115 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 115
+    heading: Centre–right canopy connections
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 41a1644f257a1d599322c6743168bd68c9e317f7ce9053502a48529c4748c179
+    mediaSha256: 2f1d650b74334ed5d27fe0fae7ee6308f972e7ff3c6971f4357b5d3c800dfca0
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-115
+    printedReference: 'SOURCE: PDF 1, P. 23; PDF 2, P. 107'
+    relatedSourcePanels:
+    - asset-p023
+    - model-p107

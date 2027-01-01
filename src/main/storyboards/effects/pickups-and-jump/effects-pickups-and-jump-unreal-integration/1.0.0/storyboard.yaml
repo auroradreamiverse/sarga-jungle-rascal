@@ -1,0 +1,442 @@
+---
+schemaVersion: 3
+metadata:
+  id: effects-pickups-and-jump-unreal-integration
+  title: Pickups And Jump — Unreal Integration
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.effects
+    id: pickups-and-jump
+    version: 1.0.0
+  type: sarga.storyboard.visual-effects-design
+  aspect: unreal-integration
+  description: Jungle Rascal design reference for Pickups And Jump — Unreal Integration.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Pickups And Jump — Unreal Integration.
+  tags:
+  - jungle-rascal
+  - unreal-integration
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-integration-p112
+  title: Fruit pickup burst F01
+  parent: null
+  description: Game Asset Export and Integration · page 112
+- id: source-integration-p113
+  title: Leapleaf pickup pulse H01
+  parent: null
+  description: Game Asset Export and Integration · page 113
+- id: source-integration-p114
+  title: Enhanced jump accent J01
+  parent: null
+  description: Game Asset Export and Integration · page 114
+- id: source-integration-p115
+  title: Niagara effects, pooling and event integration
+  parent: null
+  description: Game Asset Export and Integration · page 115
+panels:
+- id: integration-p112
+  group: source-integration-p112
+  image: media/integration-p112.avif
+  caption: Fruit pickup burst F01
+  notes:
+    action: Game Asset Export and Integration · page 112
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      LIGHTING AND EFFECTS | JR-INT-112                                                            P1 72; P3 130; P4 104; P5 129; P6 108
+
+
+
+                                                 Fruit pickup burst F01
+
+      Integrate the established cosmetic effect as a reusable Unreal Niagara system or equivalent
+      validated presentation component. Its origin and trigger come from authoritative events, not
+      collision or new gameplay logic.
+
+                    Existing design reference                                                  Integration flow
+
+                                                                                  SOURCE
+                                                                                  JR-FX-COL-F01
+
+
+                                                                                  NIAGARA
+                                                                                  Parameterised visual system
+
+
+                                                                                  EVENT
+                                                                                  Confirmed origin + lifetime
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock                         Radius30 cm, 6 dots Ø2 cm; .25 s; #F5CE6B.
+
+
+         Trigger / origin                    Once at former fruit centre after confirmed R01/Y01 pickup; not before event.
+
+
+         UE asset                            NS_JR_FX_COL_F01; ≤12 triangles/burst, shared 128–256² sprite trial;
+                                             preserve the removed fruit origin.
+
+         Reset / budget                      No physics collision or query. Use source lifetime and pooled instances; clear
+                                             old event ID, origin, age and material state.
+
+
+
+                                                    Build and integration workflow
+
+        01 Build                                             02 Bind                              03 Replay
+        Set source colour, count/size and                    Use actual event and converted       Check repeated events, seams,
+        duration as Niagara parameters.                      local/world origin; no gameplay      reset, alpha coverage and count.
+                                                             authority.
+
+
+
+
+        Acceptance gate                                                        Design boundary
+        Exactly one fade per valid fruit pickup; no                            Proposed implementation; actual asset export,
+        duplicate when pooled.                                                 import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-112 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • Niagara overview (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                                  112 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 112
+    heading: Fruit pickup burst F01
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 7d042cbb8fb542d1ffd529d7410e2e16d6ad83e57d30cd7679049b82faac2b92
+    mediaSha256: 4a1cb03110edaeacb5e10cb3f5c21ccb635061dc3cfe4fa4794cbab2a3d068b8
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-112
+    printedReference: P1 72; P3 130; P4 104; P5 129; P6 108
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/overview-of-niagara-effects-for-unreal-engine
+    relatedSourcePanels:
+    - animation-p129
+    - asset-p072
+    - material-p130
+    - optimization-p108
+    - rig-p104
+- id: integration-p113
+  group: source-integration-p113
+  image: media/integration-p113.avif
+  caption: Leapleaf pickup pulse H01
+  notes:
+    action: Game Asset Export and Integration · page 113
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      LIGHTING AND EFFECTS | JR-INT-113                                                            P1 72; P3 131; P4 104; P5 130; P6 109
+
+
+
+                                            Leapleaf pickup pulse H01
+
+      Integrate the established cosmetic effect as a reusable Unreal Niagara system or equivalent
+      validated presentation component. Its origin and trigger come from authoritative events, not
+      collision or new gameplay logic.
+
+                    Existing design reference                                                  Integration flow
+
+                                                                                  SOURCE
+                                                                                  JR-FX-COL-H01
+
+
+                                                                                  NIAGARA
+                                                                                  Parameterised visual system
+
+
+                                                                                  EVENT
+                                                                                  Confirmed origin + lifetime
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock                         Radius45 cm, visual life .40s; tint #D6E34B.
+
+
+         Trigger / origin                    Once at actual H01 plant base after confirmed pickup; not ability duration.
+
+
+         UE asset                            NS_JR_FX_COL_H01; trial≤32 triangles and shared 256² atlas, no permanent
+                                             icon.
+
+         Reset / budget                      No physics collision or query. Use source lifetime and pooled instances; clear
+                                             old event ID, origin, age and material state.
+
+
+
+                                                    Build and integration workflow
+
+        01 Build                                             02 Bind                              03 Replay
+        Set source colour, count/size and                    Use actual event and converted       Check repeated events, seams,
+        duration as Niagara parameters.                      local/world origin; no gameplay      reset, alpha coverage and count.
+                                                             authority.
+
+
+
+
+        Acceptance gate                                                        Design boundary
+        Pulse origin/base exact, no enabled reserved                           Proposed implementation; actual asset export,
+        herbs or gameplay change.                                              import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-113 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • Niagara overview (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                                  113 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 113
+    heading: Leapleaf pickup pulse H01
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: bf56572ce8f4f55333473fd451f593e6d65034fc6cf6b344fd3f72329903b8ee
+    mediaSha256: 4cb38a9eb126df4029b877f8c0a4769633a98070d5434a7d82be338c36d51d57
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-113
+    printedReference: P1 72; P3 131; P4 104; P5 130; P6 109
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/overview-of-niagara-effects-for-unreal-engine
+    relatedSourcePanels:
+    - animation-p130
+    - asset-p072
+    - material-p131
+    - optimization-p109
+    - rig-p104
+- id: integration-p114
+  group: source-integration-p114
+  image: media/integration-p114.avif
+  caption: Enhanced jump accent J01
+  notes:
+    action: Game Asset Export and Integration · page 114
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      LIGHTING AND EFFECTS | JR-INT-114                                                            P1 72; P3 132; P4 103; P5 131; P6 110
+
+
+
+                                            Enhanced jump accent J01
+
+      Integrate the established cosmetic effect as a reusable Unreal Niagara system or equivalent
+      validated presentation component. Its origin and trigger come from authoritative events, not
+      collision or new gameplay logic.
+
+                    Existing design reference                                                  Integration flow
+
+                                                                                  SOURCE
+                                                                                  JR-FX-COL-J01
+
+
+                                                                                  NIAGARA
+                                                                                  Parameterised visual system
+
+
+                                                                                  EVENT
+                                                                                  Confirmed origin + lifetime
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock                         Arc length max50 cm, life .30s, tint #D6E34B.
+
+
+         Trigger / origin                    Actual confirmed enhanced launch at foot sockets; no ordinary jump accent.
+
+
+         UE asset                            NS_JR_FX_COL_J01; trial ≤32 triangles/arc; share pulse texture; exact foot
+                                             origin.
+
+         Reset / budget                      No physics collision or query. Use source lifetime and pooled instances; clear
+                                             old event ID, origin, age and material state.
+
+
+
+                                                    Build and integration workflow
+
+        01 Build                                             02 Bind                              03 Replay
+        Set source colour, count/size and                    Use actual event and converted       Check repeated events, seams,
+        duration as Niagara parameters.                      local/world origin; no gameplay      reset, alpha coverage and count.
+                                                             authority.
+
+
+
+
+        Acceptance gate                                                        Design boundary
+        Only enhanced jump event triggers; no inferred                         Proposed implementation; actual asset export,
+        boost duration or extra physics.                                       import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-114 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • Niagara overview (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                                  114 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 114
+    heading: Enhanced jump accent J01
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 981c16cb97e5d6dc47ee1caee6068a885810a3914163884f57d6a7c7868a1748
+    mediaSha256: 9af3b8ac787d586f65f920bfac1c6fc6b1f829f750960834d63769b7cb3b1e91
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-114
+    printedReference: P1 72; P3 132; P4 103; P5 131; P6 110
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/overview-of-niagara-effects-for-unreal-engine
+    relatedSourcePanels:
+    - animation-p131
+    - asset-p072
+    - material-p132
+    - optimization-p110
+    - rig-p103
+- id: integration-p115
+  group: source-integration-p115
+  image: media/integration-p115.avif
+  caption: Niagara effects, pooling and event integration
+  notes:
+    action: Game Asset Export and Integration · page 115
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      LIGHTING AND EFFECTS | JR-INT-115                                                              P1 71–72; P5 129–132,141; P6 111
+
+
+
+                  Niagara effects, pooling and event integration
+
+      Use shared Niagara presentation systems with separate source IDs and explicit confirmed-event
+      parameters. Pool by system and reset visual state; never allow presentation budget reductions to
+      change gameplay.
+
+                    Existing design reference                                                   Integration flow
+
+                                                                                 EVENT
+                                                                                 Authoritative ID + exact origin
+
+
+                                                                                 SYSTEM
+                                                                                 Shared emitter / parameter map
+
+
+                                                                                 RECYCLE
+                                                                                 Expire and clear old state
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Systems                             D01/A01/F01/H01/J01; distinct event types/colour/lifetime and source origin,
+                                             shared atlas/mesh only where validated.
+
+         Pooling                             Prewarm actual peak +20% trial; pooled component reset age, event ID,
+                                             transform, attachment, parameters and active flag. Ambient A01 limit6/module.
+
+         Budget                              P6 trial FX ≤2 ms GPU p95 combined; measure alpha coverage, sorting,
+                                             overdraw and active particle count at maximum valid events.
+
+         Event gate                          Ground foot contact, confirmed fruit/herb pickup and enhanced launch; one
+                                             presentation record per event, no new query or collision.
+
+
+
+                                                    Build and integration workflow
+
+        01 Configure                                         02 Bind                             03 Profile
+        Create parameterised systems                         Adapter accepts confirmed event     Replay repeated and concurrent
+        and shared maps, record source                       ID and origin; pool state reset.    events, seams and Try Again.
+        IDs.
+
+
+
+
+        Acceptance gate                                                        Design boundary
+        No duplicated/missed visual event, stale                               Proposed implementation; actual asset export,
+        component or altered gameplay; device cost                             import and engine-side validation pending.
+        pending.
+
+
+
+                                   JR-INT-115 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • Niagara overview (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               115 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 115
+    heading: Niagara effects, pooling and event integration
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 3824e7a252c081ded9feb1f454ae9712261e1f56ec02658efd17e46962c5ef43
+    mediaSha256: 748ea9ba86ae8bb768a0d1d415619207ed5fd031a9d055cfd6c6ef5c0260de46
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-115
+    printedReference: P1 71–72; P5 129–132,141; P6 111
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/overview-of-niagara-effects-for-unreal-engine
+    relatedSourcePanels:
+    - animation-p129
+    - animation-p130
+    - animation-p131
+    - animation-p132
+    - animation-p141
+    - asset-p071
+    - asset-p072
+    - optimization-p111

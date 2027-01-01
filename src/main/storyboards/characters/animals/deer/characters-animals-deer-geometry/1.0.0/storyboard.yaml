@@ -1,0 +1,294 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-deer-geometry
+  title: Deer — Geometry
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: deer
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: geometry
+  description: Jungle Rascal design reference for Deer — Geometry.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Deer — Geometry.
+  tags:
+  - jungle-rascal
+  - geometry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p042
+  title: Deer design
+  parent: null
+  description: Asset Design and Specification · page 42
+- id: source-model-p042
+  title: Deer body and limb blockout
+  parent: null
+  description: 3D-Modeling · page 42
+- id: source-model-p043
+  title: Deer head, antlers, hooves and tail
+  parent: null
+  description: 3D-Modeling · page 43
+panels:
+- id: asset-p042
+  group: source-asset-p042
+  image: media/asset-p042.avif
+  caption: Deer design
+  notes:
+    action: Asset Design and Specification · page 42
+    caption: |2
+                                        3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                       JUNGLE RASCAL
+      ANIMALS | JR-ANI-DEE-01                                                             PROPOSED ANIMAL STANDARD
+
+
+                                                  Deer design
+
+      Ground-route obstacle (Game Concept p. 10), not a pursuer. Match the original spotted stag:
+      warm chestnut coat, pale underside, slender legs, alert ears and compact branching antlers.
+
+
+                       Neutral standing turnaround • front, right side and rear
+
+
+
+
+                 FRONT                                    RIGHT PROFILE                               REAR
+
+
+                               Proposed metric blockout • metres, +Y forward
+                     Feature                     Target                     Feature                     Target
+             Shoulder / antler-tip Z           1.10 / 1.72           Neutral overall L × W           1.65 × 0.65
+               Nose-to-tail base L                1.47              Short tail centreline L              0.18
+         Fore shoulder / elbow / carpus Z   1.00 / 0.67 / 0.33        Hip / stifle / hock Z        0.97 / 0.65 / 0.33
+                Antler span / rise             0.60 / 0.28         Antler main tips per side               3
+              Chest W × vertical D            0.39 × 0.43                 Hoof L × W                 0.11 × 0.075
+            Reserved animated L/W/H         2.00 / 1.00 / 1.80    Crossing turn radius (p. 18)           3.10
+
+
+
+       Anatomy and appearance                                    Track obstacle contract
+       Chital-inspired stag; cloven hooves, three tips           Articulate gait, neck, ears and tail; rigid antlers
+       per antler, discrete white spots. Coat                    follow head. Validate walking/trotting, turns
+       #AA713A, spots #E8DCBD, antlers #805638.                  and reserved page 17–18 sweep; not a chaser.
+
+
+
+          JR-ANI-DEE-01 • 1.10 m shoulder height • 2.00 × 1.00 × 1.80 m hazard envelope
+
+
+       Aurora Dreamiverse • Blender production reference                                                        42 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 42
+    heading: Deer design
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 1a706a8d43ba4e72bd1fef9a4dc5500e4ba46a42d1535d3983ef1d2ee0749020
+    mediaSha256: 0aeb9df1199eae2a29ca56d2a72193767f5ea04a4b017794813dfa8a1c00150b
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANI-DEE-01
+    printedReference: PROPOSED ANIMAL STANDARD
+- id: model-p042
+  group: source-model-p042
+  image: media/model-p042.avif
+  caption: Deer body and limb blockout
+  notes:
+    action: 3D-Modeling · page 42
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                        JUNGLE RASCAL
+      ANIMAL MODELING | JR-MDL-042                                                                   SOURCE: PDF 1, P. 42
+
+
+                                  Deer body and limb blockout
+
+      Model the original slender chital-inspired stag as a ground route obstacle. Preserve body length,
+      chest cross-section and the correct stance of four slender limbs.
+
+
+                             Original spotted stag turnaround • neutral stance
+                                                                       Metric construction targets
+
+                                                                         Feature                           Source target
+
+                                                                         Shoulder / tip Z                    1.10 / 1.72 m
+
+                                                                         Neutral L × W                      1.65 × 0.65 m
+
+                                                                         Nose-to-tail base L                        1.47 m
+
+                                                                         Tail centreline L                          0.18 m
+
+                                                                         Chest W × vert. D                  0.39 × 0.43 m
+
+                                                                         Fore joints Z                   1.00/0.67/0.33 m
+
+                                                                         Hind joints Z                   0.97/0.65/0.33 m
+
+                                                                         Animated L/W/H                  2.00/1.00/1.80 m
+
+                                                                         Crossing turn R                            3.10 m
+                       Front / right profile / rear
+              Antlers set overall height; body remains slender.
+
+
+
+                        Blender modeling workflow • mesh construction and fit
+
+         01 Torso blockout             Mirror the slender barrel, chest W0.39 and vertical D0.43 m. Set shoulder top at
+                                       Z1.10, neck raised and nose-to-tail base distance 1.47 m.
+
+         02 Fore limb flow             Fit shoulder/elbow/carpus at Z1.00/0.67/0.33. Add loop rings around narrow
+                                       joints; preserve leg taper and cloven hoof attachment.
+
+         03 Hind limb flow             Fit hip/stifle/hock at Z0.97/0.65/0.33. Model bent hind silhouette, haunches and
+                                       ankle; preserve short tail and 0.65 m neutral overall width.
+
+         04 Motion reserve             Keep antler top Z1.72 and complete animated L2.00/W1.00/H1.80 m. Reserve
+                                       3.10 m crossing radius; no chase or canopy use.
+
+
+
+
+       Modeling contract                                            Verification performed
+       Ground-route obstacle only; preserve slender                 Blender neutral gauge 1.65×0.65×1.72 m,
+       original spotted silhouette. Defer coat spots to             chest W/D0.39/0.43, six joint markers and
+       texture, not separate meshes. Keep neck, tail,               shoulder/antler height. Guide lengths 1.47 +
+       limbs and ears deformable; rigid antlers follow              0.18 = 1.65 m. Path clearance 1.40 m.
+       head.
+
+       Follow source pp. 17–18 for turns and placement.             Static guides; running and turn fit untested.
+
+
+
+                                   JR-MDL-042 • JR-ANI-DEE-01 • Body geometry
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                  042 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 42
+    heading: Deer body and limb blockout
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: a371eacbe37e245bab48d7c851053726ddbbfe3696d596a573d4dc724d40cbcc
+    mediaSha256: 09408d8a9bbc61217ff0631bfd6855af301d1f451e9301e404a540037af5fc34
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-042
+    printedReference: 'SOURCE: PDF 1, P. 42'
+    relatedSourcePanels:
+    - asset-p042
+- id: model-p043
+  group: source-model-p043
+  image: media/model-p043.avif
+  caption: Deer head, antlers, hooves and tail
+  notes:
+    action: 3D-Modeling · page 43
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                         JUNGLE RASCAL
+      ANIMAL MODELING | JR-MDL-043                                                                      SOURCE: PDF 1, P. 42
+
+
+                            Deer head, antlers, hooves and tail
+
+      Create the original alert stag head, ears, branching antlers and cloven hooves. Use the specified
+      three main antler tips per side even where the artwork suggests extras.
+
+
+                            Original antler, muzzle and hoof • detail references
+                                                                         Metric construction targets
+
+                                                                          Feature                            Source target
+
+                                                                          Antler span / rise                   0.60 / 0.28 m
+
+                                                                          Antler tip Z                                 1.72 m
+
+                                                                          Main tips per side                               3
+
+                                                                          Hoof L × W                         0.11 × 0.075 m
+
+                                                                          Tail centreline L                            0.18 m
+
+                                                                          Neutral overall W                            0.65 m
+         Head / antlers            Muzzle               Cloven hoof
+                Front silhouette governs branch count
+                  Six main antler tips total; no extra tines.
+
+
+
+                          Blender modeling workflow • mesh construction and fit
+
+         01 Head and ears               Sculpt tapered muzzle, nostrils, eyelids and alert ears with deformable root
+                                        loops. Preserve the source expression; no invented head measurement.
+
+         02 Antler branching            Build mirrored curved tapered branch cages from skull, three terminal tines per
+                                        side. Set full span 0.60 m, rise 0.28 m and highest tip Z1.72.
+
+         03 Hoof geometry               Model each 0.11×0.075 m cloven hoof with two toe shells and a central cleft;
+                                        keep grounded sole surfaces and blend ankle to hoof collar.
+
+         04 Short tail                  Sweep a taper along 0.18 m tail centreline. Keep a pale underside region; check
+                                        antlers remain rigid to skull and ears/tail can flex independently.
+
+
+
+
+       Modeling contract                                              Verification performed
+       Chestnut #AA713A, spots #E8DCBD, antlers                       Blender mirrored antler branch guide: six
+       #805638. Use defined metric count instead of                   endpoints, 0.60 m span, 0.28 m rise, tip Z1.72;
+       any extra tines in the reference image. Keep                   checked separate hoof L/W gauge and 0.18 m
+       0.65 m overall neutral width, not 0.60 m antler                tail guide.
+       span.
+
+       Fur, spots and antler texture follow PDF 3.                    Antler sample is a guide, not final sculpture.
+
+
+
+                                   JR-MDL-043 • JR-ANI-DEE-01 • Detail geometry
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                     043 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 43
+    heading: Deer head, antlers, hooves and tail
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 9726bd8d75893cfa15853a4deb01f79525ea636fedbe725ccb83f0a67164d97b
+    mediaSha256: 87e3886775fbcf0d68f1b11b1c57f4e59db38804b388131dcc57a0b4d686e503
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-043
+    printedReference: 'SOURCE: PDF 1, P. 42'
+    relatedSourcePanels:
+    - asset-p042

@@ -1,0 +1,85 @@
+---
+schemaVersion: 3
+metadata:
+  id: game-pickups-and-effects-effect-engine
+  title: Pickups And Effects — Gameplay Runtime | Collectibles and herb-effect engine
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.game
+    id: pickups-and-effects
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: effect-engine
+  description: Jungle Rascal design reference for Pickups And Effects — Gameplay Runtime | Collectibles and herb-effect engine.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Pickups And Effects — Gameplay Runtime | Collectibles and herb-effect engine.
+  tags:
+  - jungle-rascal
+  - effect-engine
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1440
+      height: 1018
+    aspect_ratio: 1440:1018
+groups:
+- id: source-architecture-p016
+  title: Gameplay Runtime | Collectibles and herb-effect engine
+  parent: null
+  description: System Architecture · page 16
+panels:
+- id: architecture-p016
+  group: source-architecture-p016
+  image: media/architecture-p016.avif
+  caption: Gameplay Runtime | Collectibles and herb-effect engine
+  notes:
+    action: System Architecture · page 16
+    caption: |2
+       JUNGLE
+       RASCAL
+                          Jungle Rascal
+                          System Architecture • Technical design proposal
+
+
+
+
+        Gameplay Runtime | Collectibles and herb-effect engine
+
+      Fruit and herb spawn IDs are unique per run. Collectible triggers emit events to the run inventory, not directly to a profile.
+
+
+
+
+        Pickup trigger                                        Effect registry                                           Expire / reset
+        Identify runId + chunkIndex + spawnId.                Fruit increments run count. Herb resolves                 Apply configured timing/stacking policy;
+        Check unconsumed and reachable; emit                  an approved effect definition; high-jump                  remove modifiers on expiry or run end.
+        PickupCollected.                                      modifies motor.
+
+
+
+
+        Content contract                                                                    Unconfirmed effects
+        PickupDef: ID, kind, anchor, logical collision volume, presentation and             Other herb ideas and fruit-to-currency conversion stay disabled until
+        effect ID. EffectDef: target parameter, operation, lifetime and stack               approved. Store only run-scoped counts in the baseline.
+        policy.
+
+
+
+       Counts, jump multipliers, activation and duration are configuration values; no progression or economy invented.
+
+
+      JUNGLE RASCAL / TECHNICAL DESIGN                              Proposed architecture • 23 December 2026                                                        16 / 37
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: architecture
+    page: 16
+    heading: Gameplay Runtime | Collectibles and herb-effect engine
+    pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
+    renderedRgbSha256: 0c77217e93185a4a6c7bc382a5db0bc6cbb7ccbf66e0c3eb8b41b8b357427655
+    mediaSha256: 4502e832776f09fdb1df87d07ba0a5ed6760cafdd5a9e50018379ea6ea19afd7
+    avifQuality: 60
+    pixelWidth: 1440
+    pixelHeight: 1018

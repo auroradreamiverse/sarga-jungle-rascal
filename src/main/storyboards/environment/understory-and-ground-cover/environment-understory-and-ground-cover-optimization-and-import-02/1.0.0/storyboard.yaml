@@ -1,0 +1,652 @@
+---
+schemaVersion: 3
+metadata:
+  id: environment-understory-and-ground-cover-optimization-and-import-02
+  title: Understory And Ground Cover — Optimization And Import · Part 2
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.environment
+    id: understory-and-ground-cover
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import/part-2
+  description: Jungle Rascal design reference for Understory And Ground Cover — Optimization And Import · Part 2.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Understory And Ground Cover — Optimization And Import · Part 2.
+  tags:
+  - jungle-rascal
+  - optimization-and-import
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-integration-p057
+  title: Bush and shrub variants S01–S04
+  parent: null
+  description: Game Asset Export and Integration · page 57
+- id: source-integration-p058
+  title: Feather and sword ferns G01–G02
+  parent: null
+  description: Game Asset Export and Integration · page 58
+- id: source-integration-p059
+  title: Broadleaf plants and groundcover G03–G04
+  parent: null
+  description: Game Asset Export and Integration · page 59
+- id: source-integration-p060
+  title: Grass clumps D01
+  parent: null
+  description: Game Asset Export and Integration · page 60
+- id: source-integration-p061
+  title: Moss cushions D02
+  parent: null
+  description: Game Asset Export and Integration · page 61
+- id: source-integration-p062
+  title: Dry leaf litter D03
+  parent: null
+  description: Game Asset Export and Integration · page 62
+panels:
+- id: integration-p057
+  group: source-integration-p057
+  image: media/integration-p057.avif
+  caption: Bush and shrub variants S01–S04
+  notes:
+    action: Game Asset Export and Integration · page 57
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      ENVIRONMENT | JR-INT-057                                                                          P1 51; P2 69–72; P3 70–73; P6 53
+
+
+
+                                   Bush and shrub variants S01–S04
+
+      Import the exact authored environment variant as reusable UE geometry, with its source pivot,
+      material map and route role. Keep static visuals separate from gameplay anchors and collision.
+
+
+                    Existing design reference                                                  Integration flow
+
+                                                                                SOURCE
+                                                                                JR-ENV-SHR-S01–S04
+
+
+                                                                                IMPORT
+                                                                                SM_JR_ENV_SHR_S01…S04
+
+
+                                                                                ASSEMBLE
+                                                                                Module-local placement / LOD
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source (m)                           S01 H/Ø .45/.60, S02 .90/1.10, S03 .60/.95, S04 .55/.70. Root radii
+                                              .12/.20/.16/.14.
+
+         Mesh / maps                          ≤600/300/150 each; shared 512² leaf/stem; preserve bronze #774B39 for
+                                              S04.
+
+         Placement / role                     Use foliage instances outside route/pursuit volumes incl. sway; no new
+                                              collider, no collectible cues; distinct muted S04 colour.
+
+         UE contract                          Use approved static FBX profile and explicit LOD import; registry maps source variant to
+                                              SM_JR_ENV_SHR_S01…S04. Preserve origin, UV and exact material identity.
+
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                              03 Place
+        Select each variant and its                       Assign canonical mesh, explicit        Convert exact local transforms;
+        intended collision proxy only;                    LODs and shared material               check source bounds and
+        retain local pivot.                               instances.                             clearance.
+
+
+
+
+        Acceptance gate                                                      Design boundary
+        No additional hazard collider or accidental pickup                   Proposed implementation; actual asset export,
+        appearance.                                                          import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-057 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                                   057 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 57
+    heading: Bush and shrub variants S01–S04
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: b4f551466b9e22cdc48bffade0ba09950b6f2e5d203bf65567be0850dfa1ae87
+    mediaSha256: 52f36fbfe690f89ec4743164b43596974c4ce4292aa59e93da3292e2869e12d0
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-057
+    printedReference: P1 51; P2 69–72; P3 70–73; P6 53
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p051
+    - material-p070
+    - material-p071
+    - material-p072
+    - material-p073
+    - model-p069
+    - model-p070
+    - model-p071
+    - model-p072
+    - optimization-p053
+- id: integration-p058
+  group: source-integration-p058
+  image: media/integration-p058.avif
+  caption: Feather and sword ferns G01–G02
+  notes:
+    action: Game Asset Export and Integration · page 58
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      ENVIRONMENT | JR-INT-058                                                                          P1 52; P2 73–74; P3 74–75; P6 54
+
+
+
+                                   Feather and sword ferns G01–G02
+
+      Import the exact authored environment variant as reusable UE geometry, with its source pivot,
+      material map and route role. Keep static visuals separate from gameplay anchors and collision.
+
+
+                    Existing design reference                                                  Integration flow
+
+                                                                                SOURCE
+                                                                                JR-ENV-GRV-G01/G02
+
+
+                                                                                IMPORT
+                                                                                SM_JR_ENV_GRV_G01/G02
+
+
+                                                                                ASSEMBLE
+                                                                                Module-local placement / LOD
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source (m)                           G01 H/Ø .28/.48 and 7–9 fronds; G02 .50/.90 and 9–12 fronds.
+
+
+         Mesh / maps                          ≤500/250/125 each; shared 512² leaf/stem; preserve frond counts and tips.
+
+
+         Placement / role                     Instance two distinct fern silhouettes at actual crown origin. Full wind bounds
+                                              and .10 m path reserve; no collision or query.
+
+         UE contract                          Use approved static FBX profile and explicit LOD import; registry maps source variant to
+                                              SM_JR_ENV_GRV_G01/G02. Preserve origin, UV and exact material identity.
+
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                              03 Place
+        Select each variant and its                       Assign canonical mesh, explicit        Convert exact local transforms;
+        intended collision proxy only;                    LODs and shared material               check source bounds and
+        retain local pivot.                               instances.                             clearance.
+
+
+
+
+        Acceptance gate                                                      Design boundary
+        No lost frond outline or route intrusion; no                         Proposed implementation; actual asset export,
+        collectible cues.                                                    import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-058 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                                   058 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 58
+    heading: Feather and sword ferns G01–G02
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 70c32a90ac5f1bd352747d44aa98d1f32ac34f0bb2c35bd906615a5850dbffe6
+    mediaSha256: 6766844f23216770ab76df2d1af68634bdd4625f297649ba0b4876c9e50e5394
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-058
+    printedReference: P1 52; P2 73–74; P3 74–75; P6 54
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p052
+    - material-p074
+    - material-p075
+    - model-p073
+    - model-p074
+    - optimization-p054
+- id: integration-p059
+  group: source-integration-p059
+  image: media/integration-p059.avif
+  caption: Broadleaf plants and groundcover G03–G04
+  notes:
+    action: Game Asset Export and Integration · page 59
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      ENVIRONMENT | JR-INT-059                                                                          P1 52; P2 75–76; P3 76–77; P6 55
+
+
+
+                     Broadleaf plants and groundcover G03–G04
+
+      Import the exact authored environment variant as reusable UE geometry, with its source pivot,
+      material map and route role. Keep static visuals separate from gameplay anchors and collision.
+
+
+                    Existing design reference                                                  Integration flow
+
+                                                                                SOURCE
+                                                                                JR-ENV-GRV-G03/G04
+
+
+                                                                                IMPORT
+                                                                                SM_JR_ENV_GRV_G03/G04
+
+
+                                                                                ASSEMBLE
+                                                                                Module-local placement / LOD
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source (m)                           G03 H/Ø .22/.40, 5–7 leaves .16×.085; G04 .60×.45×.10, leaves .035×.020.
+
+
+         Mesh / maps                          ≤240/120/60 each; shared leaf/stem maps; retain silhouette and source
+                                              footprints.
+
+         Placement / role                     Separate G03 low broadleaf and G04 creeping groundcover; decorative
+                                              instances in tested pockets, not raised trail hazard.
+
+         UE contract                          Use approved static FBX profile and explicit LOD import; registry maps source variant to
+                                              SM_JR_ENV_GRV_G03/G04. Preserve origin, UV and exact material identity.
+
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                              03 Place
+        Select each variant and its                       Assign canonical mesh, explicit        Convert exact local transforms;
+        intended collision proxy only;                    LODs and shared material               check source bounds and
+        retain local pivot.                               instances.                             clearance.
+
+
+
+
+        Acceptance gate                                                      Design boundary
+        No raised trip hazard or false collectible marker.                   Proposed implementation; actual asset export,
+                                                                             import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-059 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                                   059 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 59
+    heading: Broadleaf plants and groundcover G03–G04
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 526d97f41206a83bf04e5f1a682165f422abbadb57b53c7fc064473957421937
+    mediaSha256: 56477d3d53497fb543da996b2f09628cceb3154597adc4c485155bf2a2c7d5dd
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-059
+    printedReference: P1 52; P2 75–76; P3 76–77; P6 55
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p052
+    - material-p076
+    - material-p077
+    - model-p075
+    - model-p076
+    - optimization-p055
+- id: integration-p060
+  group: source-integration-p060
+  image: media/integration-p060.avif
+  caption: Grass clumps D01
+  notes:
+    action: Game Asset Export and Integration · page 60
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      ENVIRONMENT | JR-INT-060                                                                             P1 53; P2 77; P3 78; P6 56
+
+
+
+                                                        Grass clumps D01
+
+      Import the exact authored environment variant as reusable UE geometry, with its source pivot,
+      material map and route role. Keep static visuals separate from gameplay anchors and collision.
+
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-ENV-LIT-D01
+
+
+                                                                               IMPORT
+                                                                               SM_JR_ENV_LIT_D01
+
+
+                                                                               ASSEMBLE
+                                                                               Module-local placement / LOD
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source (m)                           H.25/Ø.30, root r.08; 12–18 blades .28×.012 m.
+
+
+         Mesh / maps                          72/36/18 triangles per clump; 512² grass texture; one compatible section;
+                                              compare alpha overdraw.
+
+         Placement / role                     Base-centre pivot; foliage component grouped by module/visibility cell, no
+                                              grass collider. Include full wind envelope.
+
+         UE contract                          Use approved static FBX profile and explicit LOD import; registry maps source
+                                              variant to SM_JR_ENV_LIT_D01. Preserve origin, UV and exact material identity.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                             03 Place
+        Select each variant and its                       Assign canonical mesh, explicit       Convert exact local transforms;
+        intended collision proxy only;                    LODs and shared material              check source bounds and
+        retain local pivot.                               instances.                            clearance.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        No dense screen overdraw or visible change to                       Proposed implementation; actual asset export,
+        usable routes.                                                      import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-060 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               060 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 60
+    heading: Grass clumps D01
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: d0a4f37250defbf414cc5c267a6c76d66b40888b388043a6a35a9866f54550a1
+    mediaSha256: 53e866a7f4e57202a1444cd1e44ec287d170a1510c074e7b2deb0d0d2c68b170
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-060
+    printedReference: P1 53; P2 77; P3 78; P6 56
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p053
+    - material-p078
+    - model-p077
+    - optimization-p056
+- id: integration-p061
+  group: source-integration-p061
+  image: media/integration-p061.avif
+  caption: Moss cushions D02
+  notes:
+    action: Game Asset Export and Integration · page 61
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      ENVIRONMENT | JR-INT-061                                                                             P1 53; P2 78; P3 79; P6 57
+
+
+
+                                                       Moss cushions D02
+
+      Import the exact authored environment variant as reusable UE geometry, with its source pivot,
+      material map and route role. Keep static visuals separate from gameplay anchors and collision.
+
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-ENV-LIT-D02
+
+
+                                                                               IMPORT
+                                                                               SM_JR_ENV_LIT_D02
+
+
+                                                                               ASSEMBLE
+                                                                               Module-local placement / LOD
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source (m)                           D02 .60×.45×.035 m; tip thickness≤.005; origin base centre.
+
+
+         Mesh / maps                          96/48/24 per cushion; reuse moss maps, use flush mask at distance only if
+                                              equivalent.
+
+         Placement / role                     Fit moss cushion to actual root/bark/earth, outside routes; no extra collider.
+                                              D04 is the only flush trail detail.
+
+         UE contract                          Use approved static FBX profile and explicit LOD import; registry maps source
+                                              variant to SM_JR_ENV_LIT_D02. Preserve origin, UV and exact material identity.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                             03 Place
+        Select each variant and its                       Assign canonical mesh, explicit       Convert exact local transforms;
+        intended collision proxy only;                    LODs and shared material              check source bounds and
+        retain local pivot.                               instances.                            clearance.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        No raised geometry inside paths or expanded                         Proposed implementation; actual asset export,
+        support extent.                                                     import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-061 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               061 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 61
+    heading: Moss cushions D02
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: a8e7099843c052eb76a1fc2ceafe2b478f677fb7fc4e0d37783d6f842a465372
+    mediaSha256: 3d2851e909e037cc0ebc171d46e8ce332b2d69fe27d02faa45b42310616abead
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-061
+    printedReference: P1 53; P2 78; P3 79; P6 57
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p053
+    - material-p079
+    - model-p078
+    - optimization-p057
+- id: integration-p062
+  group: source-integration-p062
+  image: media/integration-p062.avif
+  caption: Dry leaf litter D03
+  notes:
+    action: Game Asset Export and Integration · page 62
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      ENVIRONMENT | JR-INT-062                                                                             P1 53; P2 79; P3 80; P6 58
+
+
+
+                                                        Dry leaf litter D03
+
+      Import the exact authored environment variant as reusable UE geometry, with its source pivot,
+      material map and route role. Keep static visuals separate from gameplay anchors and collision.
+
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-ENV-LIT-D03
+
+
+                                                                               IMPORT
+                                                                               SM_JR_ENV_LIT_D03
+
+
+                                                                               ASSEMBLE
+                                                                               Module-local placement / LOD
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source (m)                           D03 .70×.55×.025 m; 18–28 leaves, L.08–.15/W.035–.070.
+
+
+         Mesh / maps                          168/84/42 per scatter; atlas1024²→512² trial; preserve leaf arrangement.
+
+
+         Placement / role                     Independent curled litter cluster with base pivot; instance outside trails, no
+                                              collider. Trail detail uses D04 material.
+
+         UE contract                          Use approved static FBX profile and explicit LOD import; registry maps source
+                                              variant to SM_JR_ENV_LIT_D03. Preserve origin, UV and exact material identity.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                             03 Place
+        Select each variant and its                       Assign canonical mesh, explicit       Convert exact local transforms;
+        intended collision proxy only;                    LODs and shared material              check source bounds and
+        retain local pivot.                               instances.                            clearance.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        No added collider, floating leaves, or changed trail                Proposed implementation; actual asset export,
+        clearance.                                                          import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-062 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               062 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 62
+    heading: Dry leaf litter D03
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 57576ad96f204a2fd8265bd49172344295db400b7fe4b2a87f2de9f312171327
+    mediaSha256: 4c297a45d74e72e2145adaeb3620fa57c7e781497412d15fa5d5061162a8c80d
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-062
+    printedReference: P1 53; P2 79; P3 80; P6 58
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p053
+    - material-p080
+    - model-p079
+    - optimization-p058

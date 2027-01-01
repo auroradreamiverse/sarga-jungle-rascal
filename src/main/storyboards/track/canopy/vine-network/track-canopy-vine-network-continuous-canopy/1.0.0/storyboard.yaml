@@ -1,0 +1,145 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-canopy-vine-network-continuous-canopy
+  title: Vine Network — Continuous Canopy
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track.canopy
+    id: vine-network
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: continuous-canopy
+  description: Jungle Rascal design reference for Vine Network — Continuous Canopy.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Vine Network — Continuous Canopy.
+  tags:
+  - jungle-rascal
+  - continuous-canopy
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-concept-p013
+  title: The Connected Vine Mesh
+  parent: null
+  description: Game Requirements · page 13
+- id: source-concept-p014
+  title: Continuous Movement on the Mesh
+  parent: null
+  description: Game Requirements · page 14
+panels:
+- id: concept-p013
+  group: source-concept-p013
+  image: media/concept-p013.avif
+  caption: The Connected Vine Mesh
+  notes:
+    action: Game Requirements · page 13
+    caption: |2
+                                                    GAME CONCEPT
+
+
+
+
+                        JUNGLE RASCAL
+                                   The Connected Vine Mesh
+
+      Some tree groups support broad, naturally connected vine sections. Within these canopy
+       areas, the runner travels beneath one irregular network above the separate forest paths.
+
+
+
+
+                            Rear view: the runner moves away beneath a connected vine mesh.
+
+         CONNECTED NATURAL VINES                      ONE NATURAL NETWORK. Vines curve, branch and
+                                                      cross between different trees. Irregular lateral and
+                                                      diagonal connections join the overhead travel areas into
+                                                      one network.
+                                                      THREE CONNECTED ROUTES. Left, centre and
+                                                      right remain travel areas within the same mesh.
+                                                      Cross-connections let the runner change position while
+                                                      continuing forward.
+                                                      SUPPORTED BY THE TREES. Trunks and branches
+                                                      support each canopy section. Ordinary forest growth
+                                                      continues around it, with independent natural paths
+         Left          Centre       Right
+                                                      visible below.
+
+
+                       One natural vine network connects the canopy travel areas.
+
+
+       Jungle Rascal                                 Game concept                                        13
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: concept
+    page: 13
+    heading: The Connected Vine Mesh
+    pdfSha256: fa519b7929ebbaaab15caa4d2dbcde32bbf4ff1c4fe4e96477e42d85729ed15e
+    renderedRgbSha256: 981641b0f5fe3c58b30ee861db5dbe8b58f8822a6f3d3643f7bc52eadda9e452
+    mediaSha256: a1408f35b6e53ce05a5eb8a93756b911cc1b0c2dae0be46413e153d992294b25
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+- id: concept-p014
+  group: source-concept-p014
+  image: media/concept-p014.avif
+  caption: Continuous Movement on the Mesh
+  notes:
+    action: Game Requirements · page 14
+    caption: |2
+                                                     GAME CONCEPT
+
+
+
+
+                        JUNGLE RASCAL
+                          Continuous Movement on the Mesh
+
+       Canopy travel keeps the runner moving forward through the forest. Continuous hand-over-hand
+            movement carries him beneath the connected vines throughout an overhead section.
+
+
+
+
+                            Rear view: continuous hand-over-hand travel away from the viewer.
+
+
+            CONTINUOUS                        CONNECTED HAND                          BENEATH THE VINES
+             PROGRESS                            CONTACT
+                                                                                    The body travels below the
+      Forward movement continues           The hands move through                   network, with its natural
+      beneath the vines.                   nearby connected vines while             cross-connections providing
+      Hand-over-hand motion                the body stays below the                 the route for the character's
+      carries the character through        mesh. The overhead route
+                                                                                    hands as the forest passes
+      the canopy section as part of        continues ahead between
+                                                                                    beneath.
+      the same chase.                      supporting trees.
+
+
+
+                The movement continues; the canopy changes how the character travels.
+
+
+        Jungle Rascal                                 Game concept                                          14
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: concept
+    page: 14
+    heading: Continuous Movement on the Mesh
+    pdfSha256: fa519b7929ebbaaab15caa4d2dbcde32bbf4ff1c4fe4e96477e42d85729ed15e
+    renderedRgbSha256: 7cdd6efc1714caed9e61165ffcfffc30f026b1cd52d66d73793767d41c8a2b75
+    mediaSha256: 2901961df921232beb1919c102ebda0aee1d04ef1ec85bf918e376703f838c31
+    avifQuality: 80
+    pixelWidth: 1018
+    pixelHeight: 1440

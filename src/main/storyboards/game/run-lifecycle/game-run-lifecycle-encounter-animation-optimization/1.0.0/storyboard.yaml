@@ -1,0 +1,147 @@
+---
+schemaVersion: 3
+metadata:
+  id: game-run-lifecycle-encounter-animation-optimization
+  title: Run Lifecycle — Encounter animation and attachment optimization
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.game
+    id: run-lifecycle
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: encounter-animation-optimization
+  description: Jungle Rascal design reference for Run Lifecycle — Encounter animation and attachment optimization.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Run Lifecycle — Encounter animation and attachment optimization.
+  tags:
+  - jungle-rascal
+  - encounter-animation-optimization
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p116
+  title: Encounter animation and attachment optimization
+  parent: null
+  description: Game Asset Optimization · page 116
+panels:
+- id: optimization-p116
+  group: source-optimization-p116
+  image: media/optimization-p116.avif
+  caption: Encounter animation and attachment optimization
+  notes:
+    action: Game Asset Optimization · page 116
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      ANIMATION OPTIMIZATION | JR-OPT-116                                    P1 66–70; P4 97–101; P5 72–81,123–125,140–141
+
+
+
+          Encounter animation and attachment optimization
+
+      Optimize the five staged opening clips using shared hero action foundations where valid while
+      retaining each distinct actor pairing, prop transfer, support and event ownership.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                      STAGE
+                                                                      Original encounter markers
+
+
+                                                                      TRANSFER
+                                                                      Exact attachment event
+
+
+                                                                      HANDOFF
+                                                                      Same actor to running state
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Five pairings                 Egg/OST, Rabbit/CHE, Honey/BEA, Monkey/PYT, Banana/GOR. Preserve every
+                                      original hero and animal stage transform.
+
+        Reduction                     Reference evaluated 30 fps bake; reduce only free channels within .005 m /
+                                      .5° trial; keep support and attach/detach events unchanged.
+
+        Reuse                         Share identical base skeleton/pose data; unique encounter clips and
+                                      attachment transforms remain distinct. No animation-only motor changes.
+
+        Lifetime                      Keep opening asset and necessary prop support until valid handoff; ongoing
+                                      carry undecided. Reset all attachments and event IDs on Try Again.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Record                                02 Derive                           03 Replay
+        Capture original stage, exact            Reduce redundant free tracks;       Check selected encounter, actual
+        grab/rescue transfer and running         prewarm all active assets before    support, same pursuer and clean
+        handoff events.                          opening.                            reset.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       No swapped actors, detached prop, doubled event             Proposed production budgets; actual meshes,
+       or teleport; no new carry rule.                             device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-116 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                               116 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 116
+    heading: Encounter animation and attachment optimization
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: c3fc2c0525cbf3b9a7163906aad071801bb75c6624dba59cd4e691ab61ec070f
+    mediaSha256: 05b88dfdbd05751f631e8b5efd02ad0e5f27d43d7fecdcc1bf4ea0b679e37918
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-116
+    printedReference: P1 66–70; P4 97–101; P5 72–81,123–125,140–141
+    relatedSourcePanels:
+    - animation-p072
+    - animation-p073
+    - animation-p074
+    - animation-p075
+    - animation-p076
+    - animation-p077
+    - animation-p078
+    - animation-p079
+    - animation-p080
+    - animation-p081
+    - animation-p123
+    - animation-p124
+    - animation-p125
+    - animation-p140
+    - animation-p141
+    - asset-p066
+    - asset-p067
+    - asset-p068
+    - asset-p069
+    - asset-p070
+    - rig-p097
+    - rig-p098
+    - rig-p099
+    - rig-p100
+    - rig-p101

@@ -1,0 +1,131 @@
+---
+schemaVersion: 3
+metadata:
+  id: game-pursuit-and-collisions-unreal-pursuer-synchronization
+  title: Pursuit And Collisions — Pursuing animal movement and route synchronization
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.game
+    id: pursuit-and-collisions
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: unreal-pursuer-synchronization
+  description: Jungle Rascal design reference for Pursuit And Collisions — Pursuing animal movement and route synchronization.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Pursuit And Collisions — Pursuing animal movement and route synchronization.
+  tags:
+  - jungle-rascal
+  - unreal-pursuer-synchronization
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-integration-p124
+  title: Pursuing animal movement and route synchronization
+  parent: null
+  description: Game Asset Export and Integration · page 124
+panels:
+- id: integration-p124
+  group: source-integration-p124
+  image: media/integration-p124.avif
+  caption: Pursuing animal movement and route synchronization
+  notes:
+    action: Game Asset Export and Integration · page 124
+    caption: |2
+                         3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                          JUNGLE RASCAL
+      GAME INTEGRATION | JR-INT-124                                                PA 8,13–15; P1 26,66–70; P5 137; P6 94,114
+
+
+
+       Pursuing animal movement and route synchronization
+
+      Use the same selected ground pursuer for the entire run. Connect its species-specific movement
+      and animation to the physically reachable ground graph while the hero may move above on
+      vines.
+
+                 Existing design reference                                           Integration flow
+
+                                                                        ENCOUNTER
+                                                                        One locked pursuer ID
+
+
+                                                                        GROUND GRAPH
+                                                                        Reachable edges + progress
+
+
+                                                                        POSE
+                                                                        Species gait / contact / capture
+          Existing source art / schematic; not an engine capture
+
+
+
+                       Export / import contract | implementation and source lock
+
+        Selection                       EncounterDef binds OST/CHE/BEA/PYT/GOR as selected by the opening; no
+                                        substitution. ELE/DEE moving obstacles only.
+
+        Route                           Use physical source ground routes and directed links; map canopy forward
+                                        progress to reachable ground point. Never climb or teleport to the hero.
+
+        Path history                    Python 4 m arc, 39 guides, preserve necessary history across retired seam;
+                                        other species own actual paw/hoof/knuckle contact and sweep.
+
+        Terminal                        On confirmed obstacle collision, same pursuer plays existing playful capture; stop
+                                        simulation mutations. Independent catch-by-distance disabled until approved.
+
+
+
+                                              Build and integration workflow
+
+        01 Instantiate                             02 Follow                            03 Test
+        Create selected pursuer from               Use reachable ground graph,          Replay late canopy
+        original EncounterDef, canonical           actual movement bounds and           branch/descent, turns, capture
+        skeletal mesh and ABP.                     actor identity.                      and new run reset.
+
+
+
+
+       Acceptance gate                                               Design boundary
+       No replacement, impossible route, hidden collision            Proposed implementation; actual asset export,
+       change or invented capture rule.                              import and engine-side validation pending.
+
+
+
+
+                              JR-INT-124 • Specification • Import / gameplay tests pending
+
+
+       Aurora Dreamiverse • Blender-to-Unreal integration specification                                         124 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 124
+    heading: Pursuing animal movement and route synchronization
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 6ce4e2681808ad733a8c08fc471d1c123dfc65fcd67b8a340d820f9664c452fd
+    mediaSha256: 829e1855e3a53a4e0580204e1ac2efd34de4055d44b5ef2c38a2faf8bed0cd80
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-124
+    printedReference: PA 8,13–15; P1 26,66–70; P5 137; P6 94,114
+    relatedSourcePanels:
+    - animation-p137
+    - asset-p026
+    - asset-p066
+    - asset-p067
+    - asset-p068
+    - asset-p069
+    - asset-p070
+    - optimization-p094
+    - optimization-p114

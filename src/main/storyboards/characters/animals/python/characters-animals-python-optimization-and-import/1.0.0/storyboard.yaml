@@ -1,0 +1,449 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-python-optimization-and-import
+  title: Python — Optimization And Import
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: python
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: optimization-and-import
+  description: Jungle Rascal design reference for Python — Optimization And Import.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Python — Optimization And Import.
+  tags:
+  - jungle-rascal
+  - optimization-and-import
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p030
+  title: Python - geometry, materials and LODs
+  parent: null
+  description: Game Asset Optimization · page 30
+- id: source-optimization-p031
+  title: Python - segmented rig, slithering and collision optimization
+  parent: null
+  description: Game Asset Optimization · page 31
+- id: source-integration-p034
+  title: Python - skeletal mesh, materials and LOD import
+  parent: null
+  description: Game Asset Export and Integration · page 34
+- id: source-integration-p035
+  title: Python - segmented skeleton and slithering system integration
+  parent: null
+  description: Game Asset Export and Integration · page 35
+panels:
+- id: optimization-p030
+  group: source-optimization-p030
+  image: media/optimization-p030.avif
+  caption: Python - geometry, materials and LODs
+  notes:
+    action: Game Asset Optimization · page 30
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      PYTHON | JR-OPT-030                                                                       P1 39; P2–3 36–37; P4 50–54
+
+
+
+                       Python - geometry, materials and LODs
+
+      Optimize the original python (PYT) as a ground pursuer. Preserve its source profile, scale,
+      materials and role, especially silhouette at the actual opening/chase camera.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                              Proposed triangle ceilings
+                                                                     LOD0                                       12,000
+
+
+                                                                     LOD1                                        6,000
+
+
+                                                                     LOD2                                        3,000
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                      triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Identity / bounds             4.00 m total arc; head .26/.19/.12; sweep W1.40/H.65; centreline ±.56.
+
+
+        Mesh reduction                Reduce longitudinal rings only where source arc curvature and tapered
+                                      silhouette are maintained; retain head and scales.
+
+        Texture / sections            2048² longitudinal scale map + 1024² head → 1024² + 512² trial; ≤2
+                                      sections.
+
+        LOD gate                      Proposed triangle ceilings per rendered animal, not measured. Keep near
+                                      LOD if visibility, silhouette or critical markings degrade.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Measure                               02 Derive                           03 Compare
+        Record actual evaluated source           Create role-specific lower meshes   Inspect source views, all moving
+        triangles, sections and bound;           and mapped surface detail; keep     poses and full visible silhouette.
+        retain high-detail master.               material IDs.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       PYT: Arc-length, head/tail history, route turns and         Proposed production budgets; actual meshes,
+       actual swept width/H verified; no tail cut.                 device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-030 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                               030 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 30
+    heading: Python - geometry, materials and LODs
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: abed9e75d3cdbbe08f1be79da9c05692c2ba985b565d8f542adba9dea5c2a6e5
+    mediaSha256: 091caa9a3bbefe9a8e58bfdd101fe29e49f48e7fee61f631105a0dd51d635b9a
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-030
+    printedReference: P1 39; P2–3 36–37; P4 50–54
+    relatedSourcePanels:
+    - asset-p039
+    - rig-p050
+    - rig-p051
+    - rig-p052
+    - rig-p053
+    - rig-p054
+- id: optimization-p031
+  group: source-optimization-p031
+  image: media/optimization-p031.avif
+  caption: Python - segmented rig, slithering and collision optimization
+  notes:
+    action: Game Asset Optimization · page 31
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      PYTHON | JR-OPT-031                                                                      P1 39; P4 50–54; P5 97–101
+
+
+       Python - segmented rig, slithering and collision optimization
+
+      Optimize the evaluated motion and separate collision/attachment representation for python,
+      without changing the existing ground pursuer role, actual support, opening sequence or terminal
+      outcomes.
+
+                 Existing design reference                                Budget / measurement plan
+
+                                                                     PRESERVE
+                                                                     Bind, chain and source socket
+
+
+                                                                     DERIVE
+                                                                     Baked evaluated motion
+
+
+                                                                     COMPARE
+                                                                     Contact, envelope and phase
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source rig                    39 body guides; ≤.10 m sample step; 4 m arc; taper diameter
+                                      .14/.22/.28/.26/.12/.015 at source stations.
+
+        Motion / support              Never decimate guide chain or path history just for render LOD; continuous
+                                      body collision representation.
+
+        Optimization                  Proposed max 4 normalized influences/vertex; remove redundant keys only
+                                      after actual fitted rig tests. Preserve required joints and evaluated bounds.
+
+        Collision / stage             4.00 m total arc; head .26/.19/.12; sweep W1.40/H.65; centreline ±.56.
+
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Fit                                   02 Reduce                          03 Sweep
+        Check skeleton lengths,                  Bake derived movement, test key    Compare real paths, actual
+        constraints, source pose/profile         reduction; keep necessary          contact frames, actor role and
+        and attachment anchors.                  support and query geometry.        collision outcome.
+
+
+
+
+       Acceptance gate                                            Design boundary
+       Arc-length, head/tail history, route turns and             No actual rig or clips available. Numerical bounds
+       actual swept width/H verified; no tail cut.                inherited; optimization targets await measured
+                                                                  validation.
+
+
+
+        JR-OPT-031 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                             031 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 31
+    heading: Python - segmented rig, slithering and collision optimization
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 170d016ecc6ba399f1af68c6de59deb9bd7b0b4b55520bfc54a51388b2765989
+    mediaSha256: dd5e5960d03355322839f267a24f22baa1a621ad45be05fbee503ca1260ac2fb
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-031
+    printedReference: P1 39; P4 50–54; P5 97–101
+    relatedSourcePanels:
+    - animation-p097
+    - animation-p098
+    - animation-p099
+    - animation-p100
+    - animation-p101
+    - asset-p039
+    - rig-p050
+    - rig-p051
+    - rig-p052
+    - rig-p053
+    - rig-p054
+- id: integration-p034
+  group: source-integration-p034
+  image: media/integration-p034.avif
+  caption: Python - skeletal mesh, materials and LOD import
+  notes:
+    action: Game Asset Export and Integration · page 34
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      PYTHON | JR-INT-034                                                                          P1 39; P2–3 36–37; P4 50–54; P6 30
+
+
+
+             Python - skeletal mesh, materials and LOD import
+
+      Import the original python as a species-specific canonical Skeletal Mesh. Its source role is ground
+      pursuer; keep its silhouette, anatomy, material identities and skeleton distinct.
+
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-ANI-PYT-01
+
+
+                                                                               EXPORT
+                                                                               JR_ANI_PYT_01.fbx
+
+
+                                                                               UE SKELETAL
+                                                                               SK_JR_ANI_PYT_01
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock                         4.00 m total arc; head .26/.19/.12; sweep W1.40/H.65; centreline ±.56.
+
+
+         Mesh and LOD                        SK_JR_ANI_PYT_01; explicit LOD0/1/2 proposed 12,000/6,000/3,000 triangles;
+                                             exact bind, original UVs, no mirrored scale.
+
+         Material / maps                     2048² longitudinal scale map + 1024² head → 1024² + 512² trial; ≤2
+                                             sections.
+
+         Import                              Create canonical species SKEL once; preserve source reference pose, slot
+                                             names and weight map. Use separate physics and gameplay proxy.
+
+
+
+                                                    Build and integration workflow
+
+        01 Stage                                          02 Import                            03 Compare
+        Select species render + required                  Bind canonical SKEL, assign          Inspect source turnaround and
+        rig, verify source proportions.                   source MIs and exact LOD files.      deformed silhouettes at each
+                                                                                               LOD.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Arc-length, head/tail history, route turns and                      Proposed implementation; actual asset export,
+        actual swept width/H verified; no tail cut.                         import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-034 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX skeletal mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               034 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 34
+    heading: Python - skeletal mesh, materials and LOD import
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 7c3df94971b00410dc8a8f55bb3a98622d91f8a0b86936f27e5ec8a311a6e037
+    mediaSha256: 39bf062a8722359b052fe7df8b4ad11d410b87ebc6fd1763f2abd11633a8e400
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-034
+    printedReference: P1 39; P2–3 36–37; P4 50–54; P6 30
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-skeletal-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p039
+    - optimization-p030
+    - rig-p050
+    - rig-p051
+    - rig-p052
+    - rig-p053
+    - rig-p054
+- id: integration-p035
+  group: source-integration-p035
+  image: media/integration-p035.avif
+  caption: Python - segmented skeleton and slithering system integration
+  notes:
+    action: Game Asset Export and Integration · page 35
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      PYTHON | JR-INT-035                                                                           P1 39; P4 50–54; P5 97–101; P6 31
+
+
+        Python - segmented skeleton and slithering system integration
+
+      Connect the existing python deform skeleton and animation clips to a species-specific UE
+      animation and contact adapter. Import animation-only files on the canonical SKEL; preserve
+      actual gameplay support.
+
+                    Existing design reference                                                 Integration flow
+
+                                                                               SKELETON
+                                                                               SKEL_JR_ANI_PYT_01
+
+
+                                                                               CLIPS
+                                                                               Species actions and event map
+
+
+                                                                               RUNTIME
+                                                                               Actual contacts / proxy / role
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Rig lock                            39 body guides; ≤.10 m sample step; 4 m arc; taper diameter
+                                             .14/.22/.28/.26/.12/.015 at source stations.
+
+         Clip package                        Slither, head/tail, curved path, underpass, capture; one evaluated clip/file;
+                                             normalized phase, motor owns route displacement.
+
+         Runtime role                        Maintain 4 m arc, 39 guides and route history; use evaluated tail support.
+
+
+         Physics / attachment                Never decimate guide chain or path history just for render LOD; continuous
+                                             body collision representation.
+
+
+
+                                                    Build and integration workflow
+
+        01 Import                                         02 Connect                           03 Replay
+        Use compatible species skeleton;                  Apply approved ABP states, fitted    Run source role and every
+        compare bind and clip frame                       proxy and required                   support/contact case, verify
+        range.                                            contact/attachment targets.          event and pose.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Arc-length, head/tail history, route turns and                      Proposed implementation; actual asset export,
+        actual swept width/H verified; no tail cut.                         import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-035 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX animation pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               035 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 35
+    heading: Python - segmented skeleton and slithering system integration
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 1f29a5b5d68c7085e62c4782af27a96969e60509ed0d0f4a9bc3783c106f24bf
+    mediaSha256: 498410f8e4b3b357ef3af03a1b11247c0f61237834a574a503c14b8336ea2601
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-035
+    printedReference: P1 39; P4 50–54; P5 97–101; P6 31
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-animation-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - animation-p097
+    - animation-p098
+    - animation-p099
+    - animation-p100
+    - animation-p101
+    - asset-p039
+    - optimization-p031
+    - rig-p050
+    - rig-p051
+    - rig-p052
+    - rig-p053
+    - rig-p054

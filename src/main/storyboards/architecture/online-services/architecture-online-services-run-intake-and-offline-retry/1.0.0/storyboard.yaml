@@ -1,0 +1,213 @@
+---
+schemaVersion: 3
+metadata:
+  id: architecture-online-services-run-intake-and-offline-retry
+  title: Online Services — Run Intake And Offline Retry
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.architecture
+    id: online-services
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: run-intake-and-offline-retry
+  description: Jungle Rascal design reference for Online Services — Run Intake And Offline Retry.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Online Services — Run Intake And Offline Retry.
+  tags:
+  - jungle-rascal
+  - run-intake-and-offline-retry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1440
+      height: 1018
+    aspect_ratio: 1440:1018
+groups:
+- id: source-architecture-p026
+  title: Online Services | Run intake and trust classification
+  parent: null
+  description: System Architecture · page 26
+- id: source-architecture-p027
+  title: Online Services | Run result request and receipt
+  parent: null
+  description: System Architecture · page 27
+- id: source-architecture-p028
+  title: Online Services | Offline queue and idempotent retry
+  parent: null
+  description: System Architecture · page 28
+panels:
+- id: architecture-p026
+  group: source-architecture-p026
+  image: media/architecture-p026.avif
+  caption: Online Services | Run intake and trust classification
+  notes:
+    action: System Architecture · page 26
+    caption: |2
+       JUNGLE
+       RASCAL
+                          Jungle Rascal
+                           System Architecture • Technical design proposal
+
+
+
+
+        Online Services | Run intake and trust classification
+
+      A local result can be synchronized as a self-reported record. A valid API request is not proof of the gameplay outcome.
+
+
+
+
+        Received                                              Validate                                                   Classify and store
+        Authenticated subject (if enabled), runId,            Schema and ownership; supported tuple;                     Accepted-unverified personal record,
+        versions, seed, summary and optional                  bounds on logical values; duplicate or                     rejected malformed record, or
+        evidence.                                             conflicting payload check.                                 pending-verification if future verifier exists.
+
+
+
+
+        Integrity boundary                                                                   Future verified challenge
+        Client cannot set trusted score, grant currency, or decide public rank.              If needed, server issues challenge ID, seed, rules and expiry; validate
+        Absence of impossible values is not proof of an honest run.                          bounded input trace in versioned abstract simulation. A replay system
+                                                                                             needs separate approval and tests.
+
+
+
+       No competitive leaderboard or server-authoritative gameplay is assumed. Baseline cloud result is explicitly unverified.
+
+
+      JUNGLE RASCAL / TECHNICAL DESIGN                               Proposed architecture • 23 December 2026                                                        26 / 37
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: architecture
+    page: 26
+    heading: Online Services | Run intake and trust classification
+    pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
+    renderedRgbSha256: c8352d6fecf2573e5fe2890508bf9bd0be3adafc8c1e4ea3e975bf844734ce5f
+    mediaSha256: f46d1858794f95c2e86b49059eb5fce6139f0d4b75ac6009ac69b3a7280c8d69
+    avifQuality: 60
+    pixelWidth: 1440
+    pixelHeight: 1018
+- id: architecture-p027
+  group: source-architecture-p027
+  image: media/architecture-p027.avif
+  caption: Online Services | Run result request and receipt
+  notes:
+    action: System Architecture · page 27
+    caption: |2
+       JUNGLE
+       RASCAL
+                          Jungle Rascal
+                          System Architecture • Technical design proposal
+
+
+
+
+        Online Services | Run result request and receipt
+
+      The stable run ID and canonical payload hash make transport retries safe; the server decides final storage status.
+
+
+
+        POST /v1/runs                                                                    Response (proposed)
+        runId: UUID                                                                       receiptId: opaque ID
+        manifestId, buildId, contentId, rulesVersion                                      runId: same UUID
+        seed, encounterId                                                                 status: accepted_unverified
+        elapsedTicks, distanceMm                                                          profileRevision: integer (if changed)
+        fruitCount, herbsById                                                             serverReceivedAt: UTC
+        terminalReason, terminalTick                                                      duplicate: boolean
+        Idempotency-Key: runId                                                            error.code: on rejection
+
+
+
+
+        Units and bounds                                                                 Identity
+        Schema defines integer bounds, enums, payload size and compatible                Derive account ID from verified access token, not request payload.
+        manifest/version tuple; tick rate is tied to rulesVersion.                       Server canonicalizes the payload and persists its hash; clients may not
+                                                                                         override trust status.
+
+
+
+       An example contract, not an implemented API; reject unsupported or conflicting versions without silently changing the reported run.
+
+
+      JUNGLE RASCAL / TECHNICAL DESIGN                           Proposed architecture • 23 December 2026                                                    27 / 37
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: architecture
+    page: 27
+    heading: Online Services | Run result request and receipt
+    pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
+    renderedRgbSha256: 192f4232fdf2652da7c0c9ebe696d1cf9c6747d08e5f3e41fb49d81fba318846
+    mediaSha256: 1e597e79aaee80155676c14de036b5a52cdc371df50e1780e8b0e3306a2248bd
+    avifQuality: 60
+    pixelWidth: 1440
+    pixelHeight: 1018
+- id: architecture-p028
+  group: source-architecture-p028
+  image: media/architecture-p028.avif
+  caption: Online Services | Offline queue and idempotent retry
+  notes:
+    action: System Architecture · page 28
+    caption: |2
+       JUNGLE
+       RASCAL
+                           Jungle Rascal
+                           System Architecture • Technical design proposal
+
+
+
+
+        Online Services | Offline queue and idempotent retry
+
+      Persist a summary and its pending submission atomically. Keep it until the server returns a durable receipt or permanent rejection.
+
+
+
+                  Game client                               Local outbox                                    Run intake API                              SQL store
+
+                               Commit result + pending job
+
+                                                                       POST stable runId + canonical payload
+
+                                                                                                                     Unique (accountId, runId), hash + receipt
+
+                                                                                                                       Commit receipt; existing same hash →
+                                                                                                                                  same receipt
+                                                                         Return committed status / receipt
+
+                          Mark acknowledged only after durable local
+                                          update
+
+
+
+
+        Retry                                                                                     Lost response
+        For timeout/transient failure, retry with exponential backoff and jitter;                 If commit succeeded but response was lost, retry returns recorded
+        respect Retry-After. Reauth on expired session; stop on permanent                         receipt, not a second run. Different hash for the same key returns
+        schema/ownership rejection.                                                               conflict.
+
+
+
+       Never discard the queue solely because the phone is offline, the application restarts or the next run begins.
+
+
+      JUNGLE RASCAL / TECHNICAL DESIGN                                    Proposed architecture • 23 December 2026                                                     28 / 37
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: architecture
+    page: 28
+    heading: Online Services | Offline queue and idempotent retry
+    pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
+    renderedRgbSha256: f2c01684df28d1be7da398280aa24407448a9fae2cda0b2646f7040aa3c333f5
+    mediaSha256: d6ad71986d5a91526ce68aa1918940ffcc9f4010e95249cf0d3aa72b22eea6be
+    avifQuality: 60
+    pixelWidth: 1440
+    pixelHeight: 1018

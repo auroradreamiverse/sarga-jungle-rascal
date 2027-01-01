@@ -1,0 +1,215 @@
+---
+schemaVersion: 3
+metadata:
+  id: collectibles-host-plants-materials
+  title: Host Plants — Materials
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.collectibles
+    id: host-plants
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: materials
+  description: Jungle Rascal design reference for Host Plants — Materials.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Host Plants — Materials.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p084
+  title: Ground fruit host G01
+  parent: null
+  description: Materials and Texturing · page 84
+- id: source-material-p085
+  title: Canopy fruit host C01
+  parent: null
+  description: Materials and Texturing · page 85
+panels:
+- id: material-p084
+  group: source-material-p084
+  image: media/material-p084.avif
+  caption: Ground fruit host G01
+  notes:
+    action: Materials and Texturing · page 84
+    caption: |2
+                               3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                         JUNGLE RASCAL
+      COLLECTIBLE MATERIALS | JR-TEX-084                                                  SOURCE: PDF 1, P. 57; PDF 2, P. 84
+
+
+                                           Ground fruit host G01
+
+      G01 is the living ground host supporting either red or golden fruit. Reuse existing ordinary plant
+      materials and keep the whole fruit separate and visible.
+
+
+                  Original asset appearance                                 Proposed texture-map study
+
+
+
+                                                                     Leaf upper      Underside         Stem            Bark
+                                                                      #355B28         #65763D         #58613A        #603A2A
+
+
+
+
+                                                                       Base colour          Roughness              Normal
+                  Source art • not final texture pixels
+                                                                         Procedural study only; author final maps separately.
+
+
+
+                                           Surface construction parameters
+        Material slots                C04 leaf 50; stem; bark 48; fruit 82/83 separate
+        Roughness / metallic          0.60 proposed / 0 proposed
+        UV / map size                 Shared leaf and bark tile; shoot UV (proposal)
+        Maps and channels             BC, R, N; leaf, stem and attach regions
+        Shader proposal               Shared foliage and bark; no glow
+
+
+
+                                             Blender construction workflow
+
+         01 Host shader                  Reuse #355B28 leaf and #65763D underside, #58613A shoot and
+                                         #603A2A woody bark. Use ordinary green not herb veins.
+
+
+         02 Fruit connection             Keep material across 1.10 m soft lateral shoot and stalk-tip attachment;
+                                         ensure visible join for either fruit without baking fruit into host.
+
+
+         03 Fit                          Ground root offset 1.85 m, fruit offset .75 m; host rigid footprint and full
+                                         clearance stay unchanged. Pickup removes only fruit.
+
+
+
+       Source requirement                                           Acceptance
+       p.57 G01 H1.40, stem Ø.08, root radius .50,                  Check red/gold with host, empty host after
+       rigid foliage Ø1.00 m; fruit centre H1.10.                   pickup and route reserve .15 m; no visual fruit
+                                                                    residue.
+
+
+
+                  JR-TEX-084 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                       084 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 84
+    heading: Ground fruit host G01
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: f5b77489e3237b18da116a95af075d24134aef7f3eee2cfaa0f279a113722bd6
+    mediaSha256: f222bbe7227276fe6542ee086def2519859b4f971e5be76ef130d14c2a2fa5d1
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-084
+    printedReference: 'SOURCE: PDF 1, P. 57; PDF 2, P. 84'
+    relatedSourcePanels:
+    - asset-p057
+    - model-p084
+- id: material-p085
+  group: source-material-p085
+  image: media/material-p085.avif
+  caption: Canopy fruit host C01
+  notes:
+    action: Materials and Texturing · page 85
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      COLLECTIBLE MATERIALS | JR-TEX-085                                                SOURCE: PDF 1, P. 57; PDF 2, P. 85
+
+
+                                         Canopy fruit host C01
+
+      C01 canopy host is a living branch with a hanging shoot supporting either whole fruit. Maintain
+      natural bark and leaf colour without blocking the grasp route.
+
+
+               Original asset appearance                                  Proposed texture-map study
+
+
+
+                                                                       Bark        Leaf upper     Underside          Stem
+                                                                    #603A2A         #355B28        #65763D         #58613A
+
+
+
+
+                                                                     Base colour          Roughness              Normal
+                Source art • not final texture pixels
+                                                                       Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Bark 48; leaf 50; shoot 67; fruit separate
+        Roughness / metallic        0.65 proposed / 0 proposed
+        UV / map size               Shared bark / leaf; axial hanging shoot (proposal)
+        Maps and channels           BC, R, N; stem/leaf masks
+        Shader proposal             Shared bark/foliage; no emission
+
+
+
+                                           Blender construction workflow
+
+        01 Host slots                  Assign existing bark, foliage and #58613A stem. Keep hanging shoot
+                                       colour continuous along actual peduncle; do not make a new climb vine.
+
+
+        02 Attachment                  Retain fruit stem tip at relative Z−.46 (R01)/−.45 (Y01). Validate the
+                                       hanging shoot reaches either attached fruit without a painted join.
+
+
+        03 Readability                 Keep fruit visible near assigned side anchor, branch and foliage clear of
+                                       hand/body sweep. Remove fruit only, keep host materials intact.
+
+
+
+       Source requirement                                         Acceptance
+       p.57 branch .80×Ø.16, anchor X1.15/Z+.35,                  Compare both varieties and empty host
+       fruit X.70/Z−.55, shoot L.95–1.10 m.                       against canopy; no extra grasp marker,
+                                                                  clipping or altered grip route.
+
+
+
+                JR-TEX-085 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                     085 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 85
+    heading: Canopy fruit host C01
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 0799be18226bba5cf4e913748342d097894886d8a0c198f961667fdedee3eff5
+    mediaSha256: 288c6749fc89dee66254d5b5e5b604d827f2dd1339687df33ec26224a54e82a8
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-085
+    printedReference: 'SOURCE: PDF 1, P. 57; PDF 2, P. 85'
+    relatedSourcePanels:
+    - asset-p057
+    - model-p085

@@ -1,0 +1,210 @@
+---
+schemaVersion: 3
+metadata:
+  id: collectibles-herbs-timefern-geometry
+  title: Timefern — Geometry
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.collectibles.herbs
+    id: timefern
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: geometry
+  description: Jungle Rascal design reference for Timefern — Geometry.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Timefern — Geometry.
+  tags:
+  - jungle-rascal
+  - geometry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p060
+  title: Timefern — slow motion
+  parent: null
+  description: Asset Design and Specification · page 60
+- id: source-model-p088
+  title: Timefern candidate herb geometry
+  parent: null
+  description: 3D-Modeling · page 88
+panels:
+- id: asset-p060
+  group: source-asset-p060
+  image: media/asset-p060.avif
+  caption: Timefern — slow motion
+  notes:
+    action: Asset Design and Specification · page 60
+    caption: |2
+                                      3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                      JUNGLE RASCAL
+      COLLECTIBLES | JR-COL-HRB-H03                                          CANDIDATE • EFFECT NOT APPROVED
+
+
+                                      Timefern — slow motion
+
+      Game Concept p. 12 proposes a slow-motion herb that slows forward movement and moving
+      animals while the chase continues. The plant and effect both remain proposals for review.
+
+
+                       Timefern • cool blue-green pinnate fronds and silver tips
+
+
+
+
+               FRONT                   RIGHT PROFILE                 REAR                      FROND DETAIL
+
+
+
+                   Proposed metric blockout • metres; canopy Z relative to grip
+
+                    Feature                    Target                  Feature                       Target
+
+            Plant H / foliage Ø max           0.34 / 0.38         Root crown radius                    0.06
+
+              Central frond L × W            0.29 × 0.11           Side frond L × W                0.24 × 0.10
+
+              Frond count target                 7–9                 Leaflet L × W                0.035 × 0.015
+
+               Main stem max Ø                  0.012         Pick-up centre above base                0.17
+
+           Candidate ground base H               0.63          Target centre H (if used)               0.80
+
+           Candidate canopy base Z              −0.82          Target centre Z (if used)              −0.65
+
+               Root crown origin           Host attachment    Runtime spawn eligibility              Disabled
+
+
+
+
+       Shape and material targets                            Candidate contract only
+       Use a taller central pinnate frond, asymmetric        Fit a nonblocking rooted plant to a host only for
+       arching side fronds and paired rounded                prototype review. Heights show compatibility,
+       scalloped leaflets. Match the upper-right             not assignment to H01 anchors. Slow motion,
+       concept herb using cool blue-green leaves,            time scale, duration, affected objects and all
+       silvery tips and muted green lower fronds.            animation changes need approval. No spawn
+       Unlike p. 52 ferns, cool colours define identity.     or gameplay activation.
+
+       Leaf #4C817A; silver tip #A7BDB1; stem #526E46.       No substitution for Leapleaf or normal fruit.
+
+
+
+          JR-COL-HRB-H03 • Proposed only • Exclude from the active herb generation pool
+
+
+       Aurora Dreamiverse • Blender production reference                                                      60 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 60
+    heading: Timefern — slow motion
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: ce06f80a03f341ce558324859f6517fd5bbe4c1a78eee53c8e5d844ffc84e40e
+    mediaSha256: 1e42e37428d14c898c700aa42b94a7ea50e30614de5a1944c48d0c8f0686c1ab
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-COL-HRB-H03
+    printedReference: CANDIDATE • EFFECT NOT APPROVED
+- id: model-p088
+  group: source-model-p088
+  image: media/model-p088.avif
+  caption: Timefern candidate herb geometry
+  notes:
+    action: 3D-Modeling · page 88
+    caption: |2
+                                         3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                          JUNGLE RASCAL
+      FRUIT AND HERB MODELING | JR-MDL-088                                                              SOURCE: PDF 1, P. 60
+
+
+                             Timefern candidate herb geometry
+
+      Create the cool blue-green pinnate fern with silver tips as a separate review candidate. Keep
+      slow-motion gameplay and spawning disabled until approval.
+
+
+                                           Timefern • pinnate frond topology
+                                                                            Metric construction targets
+
+                                                                             Feature                        Source target
+
+                                                                             H / foliage Ø                      .34 / .38 m
+
+                                                                             Crown radius / stem Ø           .06 / ≤.012 m
+
+                                                                             Central frond L × W               .29 × .11 m
+
+                                                                             Side frond L × W                  .24 × .10 m
+
+                                                                             Leaflet L × W                   .035 × .015 m
+                                                         Pickup centre       Frond count                               7–9
+
+                                                                             Centre above base                       .17 m
+        Crown pivot
+                 Frond scaffold with paired leaflets                         Candidate base H / Z             .63 / −.82 m
+                      Runtime spawn eligibility: disabled.
+
+
+
+                          Blender modeling workflow • mesh construction and fit
+
+         01 Frond strip                 Build editable central rachis L.29/W envelope .11 and side fronds L.24/W.10;
+                                        arch side profiles naturally.
+
+         02 Leaflets                    Use paired rounded scalloped .035×.015 m blade meshes along rachis, taper
+                                        towards tip. Preserve 7–9 fronds total.
+
+         03 Crown fit                   Assemble at radius .06 crown, primary stems Ø≤.012; fit H.34/Ø.38. Mark
+                                        silver-tip and cool blue-green regions.
+
+         04 Review pose                 Set centre Z+.17; candidate base .63 or −.82 gives centre .80/−.65; no H01
+                                        anchor assignment or gameplay changes.
+
+
+
+
+       Modeling contract                                                 Verification performed
+       Leaf #4C817A; silver #A7BDB1; stem                                Blender eight frond gauges, central/side sizes
+       #526E46. Distinguish from ordinary forest                         and paired leaflet guide measured;
+       ferns. Time scale, duration, objects and                          crown/height and pickup reference positions
+       animation changes all require approval.                           checked.
+
+
+       Runtime spawn disabled.                                           Candidate geometry fixture only.
+
+
+
+                         JR-MDL-088 • JR-COL-HRB-H03 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                   088 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 88
+    heading: Timefern candidate herb geometry
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 91bcbad1095daa93709cd61aaad0cb8b70079a3ad9fa3103a21cff92643539df
+    mediaSha256: 19521941a78d4b56729f493ec0ce5a940cd535549537b7af7ed9ac59a4e7caf1
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-088
+    printedReference: 'SOURCE: PDF 1, P. 60'
+    relatedSourcePanels:
+    - asset-p060

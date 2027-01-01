@@ -1,0 +1,692 @@
+---
+schemaVersion: 3
+metadata:
+  id: production-unreal-integration-export-and-import-standards-02
+  title: Unreal Integration — Export And Import Standards · Part 2
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.production
+    id: unreal-integration
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: export-and-import-standards/part-2
+  description: Jungle Rascal design reference for Unreal Integration — Export And Import Standards · Part 2.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Unreal Integration — Export And Import Standards · Part 2.
+  tags:
+  - jungle-rascal
+  - export-and-import-standards
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-integration-p007
+  title: Export formats and compatibility
+  parent: null
+  description: Game Asset Export and Integration · page 7
+- id: source-integration-p008
+  title: Static mesh export and import settings
+  parent: null
+  description: Game Asset Export and Integration · page 8
+- id: source-integration-p009
+  title: Skeletal mesh export and import settings
+  parent: null
+  description: Game Asset Export and Integration · page 9
+- id: source-integration-p010
+  title: Skeleton, bone hierarchy and socket transfer
+  parent: null
+  description: Game Asset Export and Integration · page 10
+- id: source-integration-p011
+  title: Animation export and import settings
+  parent: null
+  description: Game Asset Export and Integration · page 11
+- id: source-integration-p012
+  title: Material and texture export settings
+  parent: null
+  description: Game Asset Export and Integration · page 12
+panels:
+- id: integration-p007
+  group: source-integration-p007
+  image: media/integration-p007.avif
+  caption: Export formats and compatibility
+  notes:
+    action: Game Asset Export and Integration · page 7
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      STANDARDS | JR-INT-007                                                                 P2 122; P3 135; P4 108; P5 144; P6 125
+
+
+
+                                    Export formats and compatibility
+
+      Choose a portable, auditable integration package. FBX is the initial exchange candidate for render
+      meshes, skeletons and animation; texture files and structured metadata travel separately.
+
+
+                    Existing design reference                                              Integration flow
+
+                                                                              AUTHORING
+                                                                              Versioned .blend masters
+
+
+                                                                              EXCHANGE
+                                                                              .fbx + lossless maps + .json
+
+
+                                                                              TARGET
+                                                                              Reviewed UE .uasset references
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         FBX                                  Epic documents FBX 2020.2 importer compatibility. Blender exporter output
+                                              must pass an actual smoke test; do not claim identical FBX SDK version.
+
+         Textures                             Use lossless PNG/TGA for suitable maps, EXR where high range is required by
+                                              source; separate colour/data channel metadata; keep authoring masters.
+
+         Metadata                             Proposed JSON: schema/rev, sourceId, source axes/units, exact local
+                                              transforms, typed anchors, curve stations and material slots.
+
+         Version gate                         Pin installed Blender and UE versions, importer path (legacy/Interchange),
+                                              plugins and tested profile. No unsupported features inferred.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export sample                                  02 Import sample                   03 Approve
+        Static axis fixture, skinned test                 Compare scale, UV/normal,          Lock supported format settings
+        and one animation clip.                           skeleton names, animation          after actual pass; archive logs.
+                                                          timing.
+
+
+
+
+        Acceptance gate                                                    Design boundary
+        One validated compatibility profile per actual                     Proposed pipeline settings; pin installed Blender/UE
+        installed tool pair; fallback only after equivalent                versions and validate on real assets.
+        evidence.
+
+
+
+                                   JR-INT-007 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX content pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                             007 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 7
+    heading: Export formats and compatibility
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 6355cbda8606734eb738544f5c8e78c6f8643be2144ee883f4c06c2c2a51bf1e
+    mediaSha256: b6c04034452f1f772b3d5c4fcf9a5eed0d43b4cc8824c79740b765b03fa21204
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-007
+    printedReference: P2 122; P3 135; P4 108; P5 144; P6 125
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-content-pipeline
+    relatedSourcePanels:
+    - animation-p144
+    - material-p135
+    - model-p122
+    - optimization-p125
+    - rig-p108
+- id: integration-p008
+  group: source-integration-p008
+  image: media/integration-p008.avif
+  caption: Static mesh export and import settings
+  notes:
+    action: Game Asset Export and Integration · page 8
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      STANDARDS | JR-INT-008                                                                                      P2 4–6,121; P6 4–10
+
+
+
+                           Static mesh export and import settings
+
+      Export one logical static render asset with its approved LODs and separately named collision
+      where applicable. Import consistent geometry, UVs and shading without auto-generated
+      duplicates.
+
+                    Existing design reference                                                 Integration flow
+
+                                                                               BLENDER
+                                                                               Selected evaluated mesh / proxies
+
+
+                                                                               FBX
+                                                                               Local origin, UV, normals, slots
+
+
+                                                                               UE STATIC
+                                                                               SM asset + LODs + material IDs
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Export profile                      Proposed selected mesh + required Empty/socket; evaluated modifiers,
+                                             triangulate derivative, preserve UVs/normals/material slots; animation off.
+
+         Import profile                      Static mesh, combine off for independent assets; scale 1 after fixture; choose
+                                             import normals/tangents or recompute only after matched bake test.
+
+         Collision/LOD                       Disable automatic collision when authoritative proxy supplied. Import each
+                                             LOD explicitly or verified LOD group; no auto replacement of source topology.
+
+         Materials                           Disable auto-create duplicated materials/textures when using registry; assign
+                                             approved material instances manually or scripted by slot.
+
+
+
+                                                    Build and integration workflow
+
+        01 Stage                                          02 Import                            03 Match
+        Check origin, bounds, transforms,                 Use audited profile; inspect mesh    Compare source triangles,
+        UVs and collision names.                          editor render and collision.         sections, pivot and exact seam
+                                                                                               points.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Geometry, material slot mapping, normals and                        Proposed pipeline settings; pin installed Blender/UE
+        pivot survive; collision only as designed.                          versions and validate on real assets.
+
+
+
+
+                                   JR-INT-008 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX import options (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               008 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 8
+    heading: Static mesh export and import settings
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 49aabbc8b56f03f9de39fe04ac5333e3bffcd8d90c13fb8e69f261a35434efca
+    mediaSha256: 5b748d1cd309075d35f73a666c34697189dffaf1dbb2c1d3487e8c234fa3fad3
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-008
+    printedReference: P2 4–6,121; P6 4–10
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-import-options-reference-in-unreal-engine
+    relatedSourcePanels:
+    - model-p004
+    - model-p005
+    - model-p006
+    - model-p121
+    - optimization-p004
+    - optimization-p005
+    - optimization-p006
+    - optimization-p007
+    - optimization-p008
+    - optimization-p009
+    - optimization-p010
+- id: integration-p009
+  group: source-integration-p009
+  image: media/integration-p009.avif
+  caption: Skeletal mesh export and import settings
+  notes:
+    action: Game Asset Export and Integration · page 9
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      STANDARDS | JR-INT-009                                                                                P4 1–9,105–108; P6 11,21
+
+
+
+                        Skeletal mesh export and import settings
+
+      Export a deform-ready skeletal mesh package. Keep the approved skeleton and bind pose
+      authoritative; Blender control rigs remain editable in the source, not a second runtime skeleton.
+
+
+                    Existing design reference                                                  Integration flow
+
+                                                                               BLENDER
+                                                                               Mesh + DEF chain + baked pose
+
+
+                                                                               FBX
+                                                                               Bind / skin / morph where approved
+
+
+                                                                               UE SKELETAL
+                                                                               SK + SKEL + physics reference
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Export                              Select mesh and required deform rig/root/socket bones only; exclude controls,
+                                             leaf bones disabled if fixture validates; preserve normalized weights.
+
+         Import                              Skeletal Mesh on; Import Mesh on; create canonical Skeleton for first
+                                             approved family only. For updates target exact compatible Skeleton.
+
+         Ref pose                            Do not replace skeleton reference pose or use animation first frame as bind
+                                             pose; import morph targets only for specified working facial controls.
+
+         Physics                             Physics Asset proposed explicit fit; no automatic proxy accepted without
+                                             shape/clearance test. Assign established materials and individual LODs.
+
+
+
+                                                    Build and integration workflow
+
+        01 Bind audit                                     02 Import                             03 Pose compare
+        Compare bone IDs, parent                          Reject hierarchy/scale changes or     Inspect extremes, cloth, hands,
+        matrices, skin influences and rest                extra roots; bind canonical asset.    contacts and local socket
+        pose.                                                                                   transforms.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Same source skeleton and deformation after                          Proposed pipeline settings; pin installed Blender/UE
+        import; zero new unintended root/leaf bones.                        versions and validate on real assets.
+
+
+
+
+                                   JR-INT-009 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX skeletal mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               009 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 9
+    heading: Skeletal mesh export and import settings
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: dcd24d97b52f76638f7793ddcd76b39ec8bf7c7f3e7a248e0c26646e1d409f45
+    mediaSha256: 92d42e9359a30c9e1db8427e771a255b732ec6281d5b22c35cd3be0602e1620f
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-009
+    printedReference: P4 1–9,105–108; P6 11,21
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-skeletal-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - optimization-p011
+    - optimization-p021
+    - rig-p001
+    - rig-p002
+    - rig-p003
+    - rig-p004
+    - rig-p005
+    - rig-p006
+    - rig-p007
+    - rig-p008
+    - rig-p009
+    - rig-p105
+    - rig-p106
+    - rig-p107
+    - rig-p108
+- id: integration-p010
+  group: source-integration-p010
+  image: media/integration-p010.avif
+  caption: Skeleton, bone hierarchy and socket transfer
+  notes:
+    action: Game Asset Export and Integration · page 10
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      STANDARDS | JR-INT-010                                                                             P4 1–9,105–108; P6 11,124
+
+
+
+                   Skeleton, bone hierarchy and socket transfer
+
+      Define a deterministic crosswalk for the existing deform skeletons and attachment targets.
+      Transfer source controls as evaluated motion, and map required attachment sockets without
+      inventing new anatomy.
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               DEF bones + named attachment frames
+
+
+                                                                               EXPORT
+                                                                               Bind hierarchy + socket metadata
+
+
+                                                                               UNREAL
+                                                                               Canonical Skeleton + exact sockets
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Hierarchy                           Keep parent order, local rest matrices, bind pose, identities, required root
+                                             and all deform/support chains. Verify source model units.
+
+         Control rigs                        Bake evaluated constraints, IK/FK and helper effects to runtime deform
+                                             tracks; source rig control structure stays in Blender.
+
+         Sockets                             Define actual named grip, foot, hand, bag, prop and carry targets on correct
+                                             parent bone/local transform. Recreate from manifest where FBX cannot transfer.
+
+         Reimport                            Compare exact bone names, parent and rest transforms before using existing SKEL.
+                                             Explicit approval for structural changes; no auto-remap based on names only.
+
+
+
+                                                    Build and integration workflow
+
+        01 Catalogue                                      02 Transfer                         03 Animate
+        Record every source bone and                      Import skeletal mesh; build         Compare socket world transforms
+        socket transform; parent IDs.                     sockets from validated local        under source and imported
+                                                          frames.                             poses.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        No missing hierarchy, mirrored hand, unsupported                    Proposed pipeline settings; pin installed Blender/UE
+        prop, root drift or changed contact.                                versions and validate on real assets.
+
+
+
+
+                                   JR-INT-010 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX skeletal mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                             010 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 10
+    heading: Skeleton, bone hierarchy and socket transfer
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 57c4843ce139315991a8fb81b8877fde7b86b9f1425a14a51606f33c619e5a5b
+    mediaSha256: 05fadb94e00cae41ca7a92388307c6afb23daa0176581a8e96d07b72c102aede
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-010
+    printedReference: P4 1–9,105–108; P6 11,124
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-skeletal-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - optimization-p011
+    - optimization-p124
+    - rig-p001
+    - rig-p002
+    - rig-p003
+    - rig-p004
+    - rig-p005
+    - rig-p006
+    - rig-p007
+    - rig-p008
+    - rig-p009
+    - rig-p105
+    - rig-p106
+    - rig-p107
+    - rig-p108
+- id: integration-p011
+  group: source-integration-p011
+  image: media/integration-p011.avif
+  caption: Animation export and import settings
+  notes:
+    action: Game Asset Export and Integration · page 11
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      STANDARDS | JR-INT-011                                                                                P5 3–8,141–144; P6 112–116
+
+
+
+                             Animation export and import settings
+
+      Export per-action evaluated clips using the established animation phase and source event table.
+      Runtime route motor, not the presentation clip, owns translation unless a staged motion is
+      explicitly defined.
+
+                    Existing design reference                                                 Integration flow
+
+                                                                               ACTION
+                                                                               Baked evaluated tracks
+
+
+                                                                               FBX CLIP
+                                                                               One action / named skeleton
+
+
+                                                                               UE SEQUENCE
+                                                                               Animation + event sidecar
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Timing                              30 fps authoring trial; normalized phase and actual clip duration recorded; no duplicate
+                                             closing key in loop playback. Actual gameplay duration remains configured.
+
+
+         Export                              One approved action/clip per FBX; bake constraints, key all necessary deform
+                                             tracks; no extra idle or NLA clips. Preserve source root reference.
+
+         Import                              Animation only, Import Mesh off, target matching Skeleton; preserve source
+                                             sampling time and curves; compression tested vs source.
+
+         Events                              Recreate phase/marker map as validated notifies or runtime event adapters;
+                                             authoritative contact/pickup events are not animation guesses.
+
+
+
+                                                    Build and integration workflow
+
+        01 Bake                                           02 Import                              03 Replay
+        Store source action ID, fps,                      Verify frame/range and canonical       Compare root trajectory, loop
+        range, loop flag and event phase.                 skeleton.                              seam, pose extrema and exact
+                                                                                                 events.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        No accidental speed change, duplicate event,                        Proposed pipeline settings; pin installed Blender/UE
+        wrong skeleton, root drift or contact error.                        versions and validate on real assets.
+
+
+
+
+                                   JR-INT-011 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX animation pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                                   011 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 11
+    heading: Animation export and import settings
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: de3c54cfc901d09c0322bd48828ebe63ae21ef626f21d61162f51da82971b631
+    mediaSha256: eebf37b820b4edd68ea84d2929f783e5e5ed169750546fc01c67fbc008ad4850
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-011
+    printedReference: P5 3–8,141–144; P6 112–116
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-animation-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - animation-p003
+    - animation-p004
+    - animation-p005
+    - animation-p006
+    - animation-p007
+    - animation-p008
+    - animation-p141
+    - animation-p142
+    - animation-p143
+    - animation-p144
+    - optimization-p112
+    - optimization-p113
+    - optimization-p114
+    - optimization-p115
+    - optimization-p116
+- id: integration-p012
+  group: source-integration-p012
+  image: media/integration-p012.avif
+  caption: Material and texture export settings
+  notes:
+    action: Game Asset Export and Integration · page 12
+    caption: |2
+                              3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                 JUNGLE RASCAL
+      STANDARDS | JR-INT-012                                                                               P3 1–8,133–135; P6 7–9,118
+
+
+
+                                Material and texture export settings
+
+      Transfer material intent and lossless maps, not a blind copy of Blender shader graphs. Rebuild the
+      validated source look in Unreal with a stable shared-material registry.
+
+
+                    Existing design reference                                                Integration flow
+
+                                                                                MAPS
+                                                                                Colour / normal / scalar data
+
+
+                                                                                UE TEXTURES
+                                                                                Correct colour and compression
+
+
+                                                                                UE MATERIALS
+                                                                                Master + source-ID instances
+            Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Export maps                          Preserve source maps and UV scale. Base colour/emissive colour use appropriate
+                                              colour encoding; normal, roughness, metallic, AO and masks use linear data.
+
+         Import                               sRGB on for colour as appropriate; off for normal/scalar data; normal-map
+                                              compression, test green-channel orientation with source bake.
+
+         Material                             Source surface parameters, alpha/cutout and channels in manifest; map slots
+                                              to reviewed material instances. No auto substitution of PBR graph.
+
+         Budget                               Use PDF6 proposed runtime sizes, mips and shared textures only after visual
+                                              comparisons. Measure actual cooked format/residency.
+
+
+
+                                                     Build and integration workflow
+
+        01 Bake                                            02 Import                           03 Match
+        Record map names, encoding,                        Configure texture settings and      Compare colour, normal
+        packing channels and material                      master graphs; assign slot map.     direction, masks, UVs, scale and
+        IDs.                                                                                   alpha.
+
+
+
+
+        Acceptance gate                                                      Design boundary
+        No swapped roughness/metallic, gamma error,                          Proposed pipeline settings; pin installed Blender/UE
+        inverted normal or missing material.                                 versions and validate on real assets.
+
+
+
+
+                                   JR-INT-012 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • Texture asset editor (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               012 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 12
+    heading: Material and texture export settings
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 174ac239f3a07dacf45aea8c6d7b2ccb133754197e2ee166a0eb57be40ffa48e
+    mediaSha256: 743f9fb3fea761db895dbb7104632401f508f35016eaa862b6f9cbe7e5b32c3e
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-012
+    printedReference: P3 1–8,133–135; P6 7–9,118
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/texture-asset-editor-in-unreal-engine
+    relatedSourcePanels:
+    - material-p001
+    - material-p002
+    - material-p003
+    - material-p004
+    - material-p005
+    - material-p006
+    - material-p007
+    - material-p008
+    - material-p133
+    - material-p134
+    - material-p135
+    - optimization-p007
+    - optimization-p008
+    - optimization-p009
+    - optimization-p118

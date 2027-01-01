@@ -1,0 +1,121 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-canopy-ascent-rig-integration
+  title: Ascent — Automatic canopy ascent
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track.canopy
+    id: ascent
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: rig-integration
+  description: Jungle Rascal design reference for Ascent — Automatic canopy ascent.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Ascent — Automatic canopy ascent.
+  tags:
+  - jungle-rascal
+  - rig-integration
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p092
+  title: Automatic canopy ascent
+  parent: null
+  description: Rigging and Skinning · page 92
+panels:
+- id: rig-p092
+  group: source-rig-p092
+  image: media/rig-p092.avif
+  caption: Automatic canopy ascent
+  notes:
+    action: Rigging and Skinning · page 92
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      TRACK RIG INTEGRATION | JR-RIG-092                                                  SOURCE: PDF 1, P. 20; PDF 2 / PDF 3
+
+
+                                      Automatic canopy ascent
+
+      Follow authored rising grip surface from Y6 at reachable height to canopy Y30. Ground pursuit
+      remains on its continuous route.
+
+
+                   Existing source design                                     Rig construction schematic
+
+                                                                                     Ground approach Y3–6
+
+                                                                                      Contact H2.25 at Y6
+
+                                                                                         Rise H3.50/5.20
+
+                                                                                       Grip H6 at Y16→30
+
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                          Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Guide stations Y                 6 / 9 / 12 / 16 / 20 / 25 / 30
+
+        H above grade                    2.25 / 3.50 / 5.20 / 6 / 6 / 6 / 6
+
+        Offset from path                 .75/.65/.35/0/0/0/0; L/C−X, R+X
+
+        Contact                          Alternate holds ≤.50 arc step, ≤.20 lateral; real V01 surface
+
+        Exit                             C_OUT X−5/0/+5, Y30, Z6; G ports unchanged
+
+
+
+                                           Blender construction workflow
+
+        01 Approach                      At Y3–6 align hand targets to first actual grip; solve reach and contact
+                                         before lifting feet.
+
+        02 Climb                         Set root based on contact path and arm reach; blend supported climb into
+                                         hanging fixture.
+
+        03 Test                          Compare all 3 lanes, low holds and pursuer sweep; no teleport or mid-air
+                                         latch.
+
+
+       Source boundary                                               Acceptance gate
+       Source route coordinates, dimensions and                      Hand contact maintained and fits 2.25 m reach;
+       connectivity govern. Controls are rig integration             source ascent profile unchanged.
+       proposals; no new gameplay or motion timing.
+
+
+
+           JR-RIG-092 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                            092 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 92
+    heading: Automatic canopy ascent
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 4bedcb446e59919121c576e2bd0b1157510399446605e8e275ca50083a472b41
+    mediaSha256: a41b32c59c2e682840c9b4e7c1a19c04701643618bcfb570d5cb2dcb92faa303
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-092
+    printedReference: 'SOURCE: PDF 1, P. 20; PDF 2 / PDF 3'
+    relatedSourcePanels:
+    - asset-p020

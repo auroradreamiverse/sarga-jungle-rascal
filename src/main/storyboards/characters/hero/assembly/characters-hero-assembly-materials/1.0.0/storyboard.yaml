@@ -1,0 +1,219 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-assembly-materials
+  title: Hero Assembly — Materials
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: assembly
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: materials
+  description: Jungle Rascal design reference for Hero Assembly — Materials.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Assembly — Materials.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p035
+  title: Skin, hair and clothing material references
+  parent: null
+  description: Asset Design and Specification · page 35
+- id: source-material-p029
+  title: Complete hero material assembly
+  parent: null
+  description: Materials and Texturing · page 29
+panels:
+- id: asset-p035
+  group: source-asset-p035
+  image: media/asset-p035.avif
+  caption: Skin, hair and clothing material references
+  notes:
+    action: Asset Design and Specification · page 35
+    caption: |2
+                                           3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                          JUNGLE RASCAL
+      PLAYER | JR-CHR-HERO-MAT-01                                                               PROPOSED MATERIAL STANDARD
+
+
+                   Skin, hair and clothing material references
+
+      Use one consistent hero palette across all costume and facial assets. These sRGB reference colours
+      and surface targets guide the later material and texture production; they are not final shader maps.
+
+
+           Skin, hair and eyes • face reference                           Fabric and accessories • costume reference
+
+
+
+
+       Warm brown skin, dark sculpted curls, brown eyes                       Olive cloth, orange sash, saddle tan, brass
+
+
+
+                         Player material palette • proposed sRGB and PBR values
+
+                Material                sRGB base         Rough.       Metal.                 Texture / finish target
+
+        Skin                              #BB754B           0.48          0        Soft matte; subtle pore detail
+
+        Lips / warm accents               #92533C           0.48          0        Natural hue variation; no baked shadow
+
+        Hair / brows                      #302218           0.36          0        Warm strand accents #71503B
+
+        Beard / moustache                 #2B211B           0.46          0        Fine sculpted strand direction
+
+        Olive shorts                      #687132           0.78          0        Woven matte; subtle 1–2 mm weave
+
+        Orange sash                       #C97722           0.78          0        Soft folds; subtle 1–2 mm weave
+
+        Tan leather                       #B17B42           0.56          0        Fine grain; stitched edges, 4 mm pitch
+
+        Brass fasteners                   #B78B42           0.28          1        Muted polish; gentle edge wear
+                                       #56331F
+        Iris / sclera                                     0.40/0.33       0        Brown iris, warm off-white sclera
+                                       #F4E9D1
+
+        Roughness and metallic are unitless 0–1 targets; colour swatches are unlit, not sampled from rendered highlights.
+
+
+
+       Surface construction                                              Texture and lighting checks
+       Keep skin, hair, cloth, leather, brass and eye                    Base colour in sRGB; roughness, metal and
+       material slots distinct. Use subtle skin colour                   normal data as non-colour. Compare under
+       variation and nonmetallic dielectric                              neutral light, shade and warm jungle light.
+       surfaces. Cornea is clear; iris and sclera                        Avoid baked directional highlights.
+       beneath.
+
+
+           JR-CHR-HERO-MAT-01 • Appearance references • PBR texture production follows
+
+
+       Aurora Dreamiverse • Blender production reference                                                                    35 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 35
+    heading: Skin, hair and clothing material references
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 4473e979284f49cdeca4fea237c5158a035d1ecb4f910fa30884dc4646a2b867
+    mediaSha256: 7614d6c935f85288869b289e79fe7ce15e287c91356c79fb0c981f10dfa10a29
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-CHR-HERO-MAT-01
+    printedReference: PROPOSED MATERIAL STANDARD
+- id: material-p029
+  group: source-material-p029
+  image: media/material-p029.avif
+  caption: Complete hero material assembly
+  notes:
+    action: Materials and Texturing · page 29
+    caption: |2
+                              3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      PLAYER MATERIALS | JR-TEX-029                                               SOURCE: PDF 1, PP. 29–35; PDF 2, P. 29
+
+
+                             Complete hero material assembly
+
+      Assemble every hero surface using the original costume and face identity. Compare the complete
+      layered material assignments with the 1.80 m hero master turnaround.
+
+
+               Source appearance reference                                   Construction schematic
+
+
+
+
+                                                                         Skin              Hair               Cloth
+
+
+
+
+                                                                         Sash            Leather              Brass
+               Inherited illustration / model schematic
+                                                                                Diagram • proposed workflow
+
+
+
+                                                    Technical settings
+        Body / lips                 Skin #BB754B / accents #92533C
+
+        Hair / facial hair          #302218 / #2B211B; accents #71503B
+
+        Clothing / sash             #687132 / #C97722
+
+        Strap / bag / brass         #B17B42 / #B78B42
+
+        Eyes                        #56331F iris / #F4E9D1 sclera; clear cornea
+
+
+
+                                           Blender construction workflow
+
+        01 Assemble                     Assign rows 18–27 to existing mesh slots; compare front, profile and rear.
+                                        Skin, eyes, hair, cloth, leather and metal remain separate.
+
+
+        02 Identity                     Preserve bare chest/feet, olive shorts, left hip orange knot, left shoulder
+                                        → right hip tan strap and empty satchel. No encounter prop on master.
+
+
+        03 Test                         Review neutral, shade and warm light with common camera/exposure; retain
+                                        measured 1.80 m stature and 1.865 m hair limit. Rig deformation in PDF 4.
+
+
+
+       Source requirement                                          Acceptance
+       All palette and roughness/metallic targets                  Verify all slots present, correct anatomical
+       follow p.35. Model proportions and                          orientation, no visual seam or baked highlight
+       independent attachments remain as PDF 2.                    mismatch; record approval after asset
+                                                                   implementation.
+
+
+               JR-TEX-029 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                                 029 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 29
+    heading: Complete hero material assembly
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: f171395d860b92efe851e8664ad99427d570465749db4ea9040c669dd905d99a
+    mediaSha256: bbaa98e0909f8dd159f34204b2cb672d1dfb55a797623a7e32998d841312115f
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-029
+    printedReference: 'SOURCE: PDF 1, PP. 29–35; PDF 2, P. 29'
+    relatedSourcePanels:
+    - asset-p029
+    - asset-p030
+    - asset-p031
+    - asset-p032
+    - asset-p033
+    - asset-p034
+    - asset-p035
+    - model-p029

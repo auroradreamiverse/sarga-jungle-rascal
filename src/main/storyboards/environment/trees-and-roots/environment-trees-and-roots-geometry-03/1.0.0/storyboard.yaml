@@ -1,0 +1,124 @@
+---
+schemaVersion: 3
+metadata:
+  id: environment-trees-and-roots-geometry-03
+  title: Trees And Roots — Geometry · Part 3
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.environment
+    id: trees-and-roots
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: geometry/part-3
+  description: Jungle Rascal design reference for Trees And Roots — Geometry · Part 3.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Trees And Roots — Geometry · Part 3.
+  tags:
+  - jungle-rascal
+  - geometry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-model-p061
+  title: Small jungle sapling
+  parent: null
+  description: 3D-Modeling · page 61
+panels:
+- id: model-p061
+  group: source-model-p061
+  image: media/model-p061.avif
+  caption: Small jungle sapling
+  notes:
+    action: 3D-Modeling · page 61
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                         JUNGLE RASCAL
+      ENVIRONMENT MODELING | JR-MDL-061                                                                SOURCE: PDF 1, P. 46
+
+
+                                             Small jungle sapling
+
+      Construct the small narrow-stem sapling with sparse individual branch sprays. Preserve its
+      measurable envelope and keep it outside every playable route.
+
+
+                          Original tree • measured geometry and foliage envelope
+                                                                         Metric construction targets
+
+                                                                          Feature                            Source target
+
+                                                                          Height                                     3.80 m
+
+                                                                          Trunk Ø at Z1.30                           0.22 m
+
+                                                                          Root Ø max                                 0.48 m
+
+                                                                          Crown Ø max                                1.45 m
+        H 3.8 m                                     Crown Ø 1.45 m
+                                                                          Lowest major limb Z                        1.30 m
+        Ø 0.22 at Z1.30
+                                                 Major limb Z 1.3 m
+                                                                          Pivot                         Trunk base on grade
+        Root Ø 0.48 m
+                    R02 sapling flare / linked crown
+              Schematic not a replacement for source artwork.
+
+
+
+                          Blender modeling workflow • mesh construction and fit
+
+         01 Trunk cage                  Build curved tapering trunk Ø0.22 at Z1.30, with total tree H3.80. Use a simple
+                                        ring cage and gradual taper; preserve natural crook.
+
+         02 Root join                   Integrate R02 Ø0.48 roots, tip burial 0.10 m. Root flare height not specified;
+                                        keep below lower stem and conform to grade.
+
+         03 Branch / crown              Lowest major branch Z1.30; attach C03 tips and selected C02 sprays, with whole
+                                        crown Ø1.45 m. Reserve all foliage sway in footprint.
+
+         04 Placement fit               Test root radius≤0.24 and crown radius≤0.725 m against actual
+                                        route/pursuit/connector volumes. Do not rely on visible stem alone.
+
+
+
+
+       Modeling contract                                              Verification performed
+       Scenic sapling, not a pickable herb or fruit                   Blender ring/gauge check at Z1.30: trunk
+       host. Avoid oversized leaves and maintain                      Ø0.22 m; root Ø0.48, crown Ø1.45, total height
+       source green/bark/moss regions.                                3.80 and major limb Z1.30 m. All target bounds
+                                                                      retained.
+
+
+       Material detail follows PDF 3.                                 Metric geometry fixtures only; actual tree fit pending.
+
+
+
+                          JR-MDL-061 • JR-ENV-TRE-M03 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                    061 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 61
+    heading: Small jungle sapling
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 5804407ab0ce32f76e424d1124afc3ef114920d72bc34de332bdf982a8e2fbc5
+    mediaSha256: ba3983c2f6bf8b82710c256773b2a3601def3b293c4a9a71fab6c04e36d3fec9
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-061
+    printedReference: 'SOURCE: PDF 1, P. 46'
+    relatedSourcePanels:
+    - asset-p046

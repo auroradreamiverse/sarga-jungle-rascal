@@ -1,0 +1,605 @@
+---
+schemaVersion: 3
+metadata:
+  id: environment-understory-and-ground-cover-geometry-02
+  title: Understory And Ground Cover — Geometry · Part 2
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.environment
+    id: understory-and-ground-cover
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: geometry/part-2
+  description: Jungle Rascal design reference for Understory And Ground Cover — Geometry · Part 2.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Understory And Ground Cover — Geometry · Part 2.
+  tags:
+  - jungle-rascal
+  - geometry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-model-p072
+  title: Muted bronze accent shrub
+  parent: null
+  description: 3D-Modeling · page 72
+- id: source-model-p073
+  title: Low feather fern
+  parent: null
+  description: 3D-Modeling · page 73
+- id: source-model-p074
+  title: Upright sword fern
+  parent: null
+  description: 3D-Modeling · page 74
+- id: source-model-p075
+  title: Small broadleaf ground plant
+  parent: null
+  description: 3D-Modeling · page 75
+- id: source-model-p076
+  title: Creeping groundcover plant
+  parent: null
+  description: 3D-Modeling · page 76
+- id: source-model-p077
+  title: Grass clump geometry
+  parent: null
+  description: 3D-Modeling · page 77
+panels:
+- id: model-p072
+  group: source-model-p072
+  image: media/model-p072.avif
+  caption: Muted bronze accent shrub
+  notes:
+    action: 3D-Modeling · page 72
+    caption: |2
+                                         3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                          JUNGLE RASCAL
+      ENVIRONMENT MODELING | JR-MDL-072                                                                   SOURCE: PDF 1, P. 51
+
+
+                                      Muted bronze accent shrub
+
+      Create the muted bronze-red accent shrub with narrow spear-shaped leaves. Its non-emissive
+      colour and geometry must remain distinguishable from collectible herbs.
+
+
+                         Original shrub • full sway and root placement schematic
+                                                                            Metric construction targets
+
+                                                                             Feature                           Source target
+
+                                                                             H / max Ø                           0.55 / 0.70 m
+
+                                                                             Leaf L × W                       0.180 × 0.045 m
+
+                                                                             Root radius                               0.14 m
+
+                                                                             Edge reserve                              0.10 m
+        H 0.55 m                                        Envelope Ø 0.7
+                                                                             Pocket W min (calc.)                      0.90 m
+
+                                                                             Origin                        Stem base on grade
+        Root r 0.14                                 Full sway included
+                Bounded foliage with stem-base origin
+             Diagram is illustrative; dimensions include full sway.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+         01 Stem cage                   Sweep several stems from root radius0.14 m; use branching stems with irregular
+                                        height and strong central shoots. Stem base is on grade.
+
+         02 Leaf topology               Build narrow tapered blades L0.18/W0.045 m with subtle curve and central vein.
+                                        Use distinct muted bronze leaf region and green stems.
+
+         03 Assemble / fit              Keep H0.55/Ø0.70 m including wind; layer narrow leaves outward. No bright
+                                        gold, pickup icon, fruit, flower or emissive shape.
+
+         04 Pocket check                Derived pocket width 0.90 m (0.70+2×0.10) and tested route clearance. Avoid
+                                        interaction anchors; no collectible behaviour.
+
+
+
+
+       Modeling contract                                                 Verification performed
+       Decorative vegetation only. Leaf #355B28 /                        Blender shrub gauge H0.55/Ø0.70, root
+       #456548; bronze #774B39 for S04 only. Keep                        radius0.14; leaf cage L0.180/W0.045 and
+       all foliage, roots and sway outside usable trails,                pocket width 0.90 m checked.
+       pursuit, connector and grip volumes. No new
+       hazard collider.
+
+       No fruits, flowers or pickup markers.                             Leaf and extent fixtures; full assembled sway pending.
+
+
+
+                         JR-MDL-072 • JR-ENV-SHR-S04 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                       072 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 72
+    heading: Muted bronze accent shrub
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 52ee7a7cc45d6b4504353bf276f63c24e59c874d7481691761139a35527d1f73
+    mediaSha256: 59e596dd31ee678e8169854a399e201b50613bf7fbb12947f22661b84120a595
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-072
+    printedReference: 'SOURCE: PDF 1, P. 51'
+    relatedSourcePanels:
+    - asset-p051
+- id: model-p073
+  group: source-model-p073
+  image: media/model-p073.avif
+  caption: Low feather fern
+  notes:
+    action: 3D-Modeling · page 73
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                         JUNGLE RASCAL
+      ENVIRONMENT MODELING | JR-MDL-073                                                                  SOURCE: PDF 1, P. 52
+
+
+                                                  Low feather fern
+
+      Create the low feather fern from a curved rachis and paired tapered leaflets. Retain the natural
+      green decorative silhouette and the exact frond count range.
+
+
+                           Original fern • rachis and paired leaflet construction
+                                                                            Metric construction targets
+
+                                                                             Feature                          Source target
+
+                                                                             H / max Ø                          0.28 / 0.48 m
+
+                                                                             Frond L × W                       0.32 × 0.09 m
+
+                                                                             Frond count                                 7–9
+
+                                                                             Root radius                               0.06 m
+        Rachis
+                                                                             Edge reserve                              0.10 m
+
+                                                                             Origin                          Crown on grade
+                                             Paired tapering leaflets
+                                                                             Pocket min (calc.)                        0.68 m
+                  Curved fronds linked around crown
+         Individual frond topology follows native curve and leaf mesh.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+         01 Frond guide                 Draw a curved rachis with frond L0.32 m; paired tapered leaflets create total
+                                        W0.09 m. Build single leaflets with a centreline ridge.
+
+         02 Leaflet layout              Link leaflet pairs along each curved rachis; taper their size toward tip and
+                                        preserve spacing. No uniform flat plane silhouette.
+
+         03 Crown layout                Instance 7–9 fronds around crown on grade, with varying inclination. Limit root
+                                        r0.06, overall H0.28/Ø0.48 m including sway.
+
+         04 Placement fit               Check entire frond wind sweep and root extent, edge reserve 0.10 m; derived
+                                        minimum pocket width 0.68 m. Reject path or grip intrusion.
+
+
+
+
+       Modeling contract                                                 Verification performed
+       Fern #5C7835, leaves #355B28, tips                                Blender frond L/W0.32/0.09 sample, 7–9
+       #7E984A. Ground vegetation only, distinct                         allowed count (8 guide instances),
+       from ability herbs. No collectible anchor,                        H/Ø0.28/0.48, root r0.06 and edge reserve.
+       collision hazard or leaf intrusion into playable
+       space.
+
+       Preserve natural foliage silhouette.                              Static guide; complete frond wind sweep not tested.
+
+
+
+                         JR-MDL-073 • JR-ENV-GRV-G01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                     073 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 73
+    heading: Low feather fern
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: c645c2ad8add1237e12cfcc3ba39c0e3ed30b876c5a2b9a51dba85e9af17586d
+    mediaSha256: 172eb3301bf17e26eafb20672023f3495cd5bc79ff9a8b90295cd341bf2b1a26
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-073
+    printedReference: 'SOURCE: PDF 1, P. 52'
+    relatedSourcePanels:
+    - asset-p052
+- id: model-p074
+  group: source-model-p074
+  image: media/model-p074.avif
+  caption: Upright sword fern
+  notes:
+    action: 3D-Modeling · page 74
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                         JUNGLE RASCAL
+      ENVIRONMENT MODELING | JR-MDL-074                                                                  SOURCE: PDF 1, P. 52
+
+
+                                               Upright sword fern
+
+      Create the taller sword fern with longer arching fronds and paired leaflets. Retain the natural
+      green decorative silhouette and the exact frond count range.
+
+
+                           Original fern • rachis and paired leaflet construction
+                                                                            Metric construction targets
+
+                                                                             Feature                          Source target
+
+                                                                             H / max Ø                          0.50 / 0.90 m
+
+                                                                             Frond L × W                       0.55 × 0.15 m
+
+                                                                             Frond count                                9–12
+
+                                                                             Root radius                               0.10 m
+        Rachis
+                                                                             Edge reserve                              0.10 m
+
+                                                                             Origin                          Crown on grade
+                                             Paired tapering leaflets
+                                                                             Pocket min (calc.)                        1.10 m
+                  Curved fronds linked around crown
+         Individual frond topology follows native curve and leaf mesh.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+         01 Frond guide                 Draw a curved rachis with frond L0.55 m; paired tapered leaflets create total
+                                        W0.15 m. Build single leaflets with a centreline ridge.
+
+         02 Leaflet layout              Link leaflet pairs along each curved rachis; taper their size toward tip and
+                                        preserve spacing. No uniform flat plane silhouette.
+
+         03 Crown layout                Instance 9–12 fronds around crown on grade, with varying inclination. Limit root
+                                        r0.10, overall H0.50/Ø0.90 m including sway.
+
+         04 Placement fit               Check entire frond wind sweep and root extent, edge reserve 0.10 m; derived
+                                        minimum pocket width 1.10 m. Reject path or grip intrusion.
+
+
+
+
+       Modeling contract                                                 Verification performed
+       Fern #5C7835, leaves #355B28, tips                                Blender frond L/W0.55/0.15 sample, 9–12
+       #7E984A. Ground vegetation only, distinct                         allowed count (10 guide instances),
+       from ability herbs. No collectible anchor,                        H/Ø0.50/0.90, root r0.10 and edge reserve.
+       collision hazard or leaf intrusion into playable
+       space.
+
+       Preserve natural foliage silhouette.                              Static guide; complete frond wind sweep not tested.
+
+
+
+                         JR-MDL-074 • JR-ENV-GRV-G02 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                     074 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 74
+    heading: Upright sword fern
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 562953b9a2459f8e49e0153326ded23748009981ed357d67ed7377caafe24b6f
+    mediaSha256: 19a48f139fd0836a783d0d9ed93067f95585b6ebbf9c471b794730d9457ec62c
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-074
+    printedReference: 'SOURCE: PDF 1, P. 52'
+    relatedSourcePanels:
+    - asset-p052
+- id: model-p075
+  group: source-model-p075
+  image: media/model-p075.avif
+  caption: Small broadleaf ground plant
+  notes:
+    action: 3D-Modeling · page 75
+    caption: |2
+                                         3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                          JUNGLE RASCAL
+      ENVIRONMENT MODELING | JR-MDL-075                                                                 SOURCE: PDF 1, P. 52
+
+
+                                   Small broadleaf ground plant
+
+      Create the compact ground plant with five to seven simple glossy leaves from a single low crown.
+      Keep it distinct from fruit hosts and collectible ability herbs.
+
+
+                                Original broadleaf plant • leaf and crown layout
+                                                                           Metric construction targets
+
+                                                                            Feature                          Source target
+
+                                                                            H / max Ø                          0.22 / 0.40 m
+
+                                                                            Leaf L × W                       0.16 × 0.085 m
+
+                                                                            Leaf count                                  5–7
+
+                                                                            Root radius                              0.05 m
+        H 0.22 m                                       Envelope Ø 0.4
+                                                                            Edge reserve                             0.10 m
+
+                                                                            Origin                           Crown on grade
+        Root r 0.05                                Full sway included
+                      5–7 broad blades around crown
+                      Leave room for wind and local grade.
+
+
+
+                          Blender modeling workflow • mesh construction and fit
+
+         01 Crown                       Create small root/crown cage radius0.05 m at grade; use tapering petioles with
+                                        varied orientation, no woody trunk.
+
+         02 Leaf topology               Build leaf mesh L0.16/W0.085 m with simple elliptical blade, central vein,
+                                        curvature and pointed tip; retain broad glossy silhouette.
+
+         03 Leaf count                  Instance five to seven leaves at petiole anchors; tilt outer leaves lower and
+                                        centre leaves upward. Overall H≤0.22 and Ø≤0.40 m incl. wind.
+
+         04 Pocket fit                  Check full evaluated foliage and roots; 0.10 m reserve from route boundary.
+                                        Derived pocket width 0.60 m; no interaction or new hazard.
+
+
+
+
+       Modeling contract                                                Verification performed
+       Natural leaf #355B28 and tip #7E984A. Do not                     Blender six linked leaf gauges L0.16/W0.085,
+       add fruit, glowing features, ability icon or                     allowed count 5–7; crown root r0.05;
+       pickup behaviour. Keep all leaves outside trail                  H0.22/Ø0.40 and 0.60 m pocket width
+       and grip envelopes.                                              checked.
+
+
+       Decorative ground plant only.                                    Static sample only; natural leaf deformation pending.
+
+
+
+                          JR-MDL-075 • JR-ENV-GRV-G03 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                     075 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 75
+    heading: Small broadleaf ground plant
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 0309d2755714b6e48446ce5af4c53ec31bae5e963ca73bf6469168264c125cb2
+    mediaSha256: 50eb0d2a31431cb0489e3d0c9fff7384da31db71f99a8617883c41f4ce875179
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-075
+    printedReference: 'SOURCE: PDF 1, P. 52'
+    relatedSourcePanels:
+    - asset-p052
+- id: model-p076
+  group: source-model-p076
+  image: media/model-p076.avif
+  caption: Creeping groundcover plant
+  notes:
+    action: 3D-Modeling · page 76
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                        JUNGLE RASCAL
+      ENVIRONMENT MODELING | JR-MDL-076                                                                  SOURCE: PDF 1, P. 52
+
+
+                                   Creeping groundcover plant
+
+      Model creeping stems with small leaves spreading horizontally on local grade. Preserve the thin
+      groundcover profile outside all usable trail surfaces.
+
+
+                                 Original creeping plant • stem branch layout
+                                                                            Metric construction targets
+
+                                                                             Feature                          Source target
+
+                                                                             L×W×H                          .60 × .45 × .10 m
+
+                                                                             Leaf L × W                        .035 × .020 m
+
+                                                                             Edge reserve                             0.10 m
+
+                                                                             Origin                           Crown on grade
+
+                                                                             Role                                 Decorative
+
+        Base attachment                        Linked leaf / tip units
+
+             Low spread, not an overlapping terrain plane
+              Conform stem and leaf positions to terrain grade.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+         01 Stem path                  Create low irregular branching Bezier curves spreading from crown. Keep
+                                       maximum L0.60/W0.45 m; conform stems to sampled local grade.
+
+         02 Miniature leaves           Model small L0.035/W0.020 m blades with tapered outline and subtle camber.
+                                       Link pairs on short petioles; keep native blade dimensions.
+
+         03 Low canopy                 Keep entire plant H≤0.10 m including sway. Adjust stem tilt and leaf rotation;
+                                       keep no duplicate terrain or buried floating planes.
+
+         04 Fit checks                 Reserve 0.10 m at trail edge around full evaluated L/W footprint; avoid all
+                                       connector and pursuit volumes. No collider or interaction anchor.
+
+
+
+
+       Modeling contract                                                 Verification performed
+       Creeper is decorative foliage and not a flush                     Blender L/W/H0.60/0.45/0.10 envelope,
+       path material. Natural leaves #355B28 and                         L0.035/W0.020 leaf cage and linked leaf
+       subtle tips #7E984A. Never use inside playable                    fixtures checked; crown origin assigned.
+       corridor even though it is low.
+
+
+       Flush detail inside trails uses D04 only.                         Sample branch layout; actual grade fit pending.
+
+
+
+                        JR-MDL-076 • JR-ENV-GRV-G04 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                     076 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 76
+    heading: Creeping groundcover plant
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: e5991e677f46dbe0ba264490b0b388c51766fd0390f39dba22f5e4b10df3afe9
+    mediaSha256: 0f2d33a296269bc006934105da2077e4129e38fd73f4d39b63ccb8449b853476
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-076
+    printedReference: 'SOURCE: PDF 1, P. 52'
+    relatedSourcePanels:
+    - asset-p052
+- id: model-p077
+  group: source-model-p077
+  image: media/model-p077.avif
+  caption: Grass clump geometry
+  notes:
+    action: 3D-Modeling · page 77
+    caption: |2
+                                     3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT MODELING | JR-MDL-077                                                             SOURCE: PDF 1, P. 53
+
+
+                                        Grass clump geometry
+
+      Build the grass clump from tapered blades that arch outward. The 12–18 blade count and exact
+      root and sway envelopes prevent intrusion into usable trails.
+
+
+                             Original grass clump • tapered blade construction
+                                                                        Metric construction targets
+
+                                                                         Feature                         Source target
+
+                                                                         H / max Ø                         0.25 / 0.30 m
+
+                                                                         Blade L × W                     0.28 × 0.012 m
+
+                                                                         Blade count                               12–18
+
+                                                                         Root radius                               0.08 m
+        Tapered blade rows
+                                                                         Edge reserve                              0.10 m
+
+                                                                         Origin                     Base centre on grade
+                                                       Root centre
+                  Blade length is not vertical height
+              Use bent blades inside complete sway envelope.
+
+
+
+                        Blender modeling workflow • mesh construction and fit
+
+         01 Blade cage               Model taper strip L0.28/W0.012 m along a curved blade centreline; use paired
+                                     edge loops, narrow apex and slight transverse fold.
+
+         02 Curved blades            Use bend variation and linked blade instances; rotate around base centre within
+                                     root radius0.08 m. Preserve 12–18 blades per clump.
+
+         03 Envelope fit             Set complete H0.25/Ø0.30 m incl. wind. Curve the 0.28 m blades to fit lower
+                                     vertical height, not shorten the blade arc.
+
+         04 Ground fit               Place outside usable trail, pursuit and connector volumes with 0.10 m edge
+                                     reserve; conform base to local grade and no added hazard collider.
+
+
+
+
+       Modeling contract                                             Verification performed
+       Grass #65763D. Keep natural tapered blade                     Blender 15 blade guide instances, blade
+       shape and low profile. This is decorative                     L0.28/W0.012 sample, root radius0.08 and
+       physical geometry; material-only D04 applies                  H0.25/Ø0.30 gauge. 0.50 m pocket width
+       inside usable routes.                                         derived from edge reserve.
+
+
+       No geometry within playable corridor.                         Blade sample only; full wind sweep pending.
+
+
+
+                        JR-MDL-077 • JR-ENV-LIT-D01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                 077 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 77
+    heading: Grass clump geometry
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: aacdfdd255c7f2ba9cef269db5740265c28409f1b9d0f495d4c50438b0afc36b
+    mediaSha256: c39193e237703f732cd52dfb95ec9c7068b95d5cdacbc887de122ac3d209d2e0
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-077
+    printedReference: 'SOURCE: PDF 1, P. 53'
+    relatedSourcePanels:
+    - asset-p053

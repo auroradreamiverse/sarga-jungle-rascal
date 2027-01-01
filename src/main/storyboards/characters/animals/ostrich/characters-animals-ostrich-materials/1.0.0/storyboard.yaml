@@ -1,0 +1,215 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-ostrich-materials
+  title: Ostrich — Materials
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: ostrich
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: materials
+  description: Jungle Rascal design reference for Ostrich — Materials.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Ostrich — Materials.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p030
+  title: Ostrich body and feathers
+  parent: null
+  description: Materials and Texturing · page 30
+- id: source-material-p031
+  title: Ostrich head, neck and legs
+  parent: null
+  description: Materials and Texturing · page 31
+panels:
+- id: material-p030
+  group: source-material-p030
+  image: media/material-p030.avif
+  caption: Ostrich body and feathers
+  notes:
+    action: Materials and Texturing · page 30
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ANIMAL MATERIALS | JR-TEX-030                                                   SOURCE: PDF 1, P. 36; PDF 2, P. 30
+
+
+                                     Ostrich body and feathers
+
+      JR-ANI-OST-01 retains layered dark body feathers with cream wings and tail accents. Match the
+      original expressive ostrich, not a random real-world coat.
+
+
+               Original asset appearance                                 Proposed texture-map study
+
+
+
+                                                                            Body                         Feathers
+                                                                          #44342A                        #E1C7A4
+
+
+
+
+                                                                    Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                     Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Body plumage; folded wings; tail/crest feathers
+        Roughness / metallic        0.68 proposed / 0 proposed
+        UV / map size               Unique body + feather strips / 2048² (proposal)
+        Maps and channels           BC, R, N, linear feather/cream region mask
+        Shader proposal             Principled feather surface; directional normal and sheen
+
+
+
+                                           Blender construction workflow
+
+        01 Feather regions             Paint dark body #44342A and cream wings/tail #E1C7A4 on separate
+                                       material zones. Keep layered feather geometry and cream crest.
+
+
+        02 Detail flow                 Orient fine barb normal along each feather length, seams beneath overlapping
+                                       rows. Use subtle roughness variation; avoid unnecessary transparent cards.
+
+
+        03 Assembly                    Keep folded wing/tail materials distinct and match source height/sweep.
+                                       Test diffuse shading so body is readable against jungle shadows.
+
+
+
+       Source requirement                                         Acceptance
+       p.36 dark feather body and cream accents with              Check front/profile/rear, consistent feather
+       2.40 m nominal height; animated chase height               direction, separate wing/tail slots and no bright
+       2.50 m. No geometric wing expansion.                       painted glare.
+
+
+
+                JR-TEX-030 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                   030 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 30
+    heading: Ostrich body and feathers
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: fb8e2b76de3c36044e581153dd635465f0ae1dea5d80b12e481d7ea5bbc74788
+    mediaSha256: cddb5746363f49292eeaf501669412906f0e6f90a339dc08ff0822d4e5f16b1d
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-030
+    printedReference: 'SOURCE: PDF 1, P. 36; PDF 2, P. 30'
+    relatedSourcePanels:
+    - asset-p036
+    - model-p030
+- id: material-p031
+  group: source-material-p031
+  image: media/material-p031.avif
+  caption: Ostrich head, neck and legs
+  notes:
+    action: Materials and Texturing · page 31
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ANIMAL MATERIALS | JR-TEX-031                                                      SOURCE: PDF 1, P. 36; PDF 2, P. 31
+
+
+                                   Ostrich head, neck and legs
+
+      The pale long neck, cream crest, coral-pink legs, orange beak and two toes per foot distinguish
+      the same ostrich. Preserve separate skin and feather regions.
+
+
+               Original asset appearance                                   Proposed texture-map study
+
+
+
+                                                                          Neck             Beak / legs             Crest
+                                                                         #D8AC97            #D88166              #E1C7A4
+
+
+
+
+                                                                    Base colour            Roughness              Normal
+                Source art • not final texture pixels
+                                                                        Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Neck, beak, legs/toes, crest, eyes
+        Roughness / metallic        0.55 proposed / 0 proposed
+        UV / map size               Unique head/neck + legs / 1024² (proposal)
+        Maps and channels           BC, R, N; region masks; eye slots
+        Shader proposal             Dielectric skin/beak; clear eye surface proposal
+
+
+
+                                           Blender construction workflow
+
+        01 Skin                        Use #D8AC97 neck and #D88166 beak/legs; directional small scale
+                                       detail on legs and gentle neck texture. No additional hue identity.
+
+
+        02 Facial regions              Keep cream crest #E1C7A4 and separate eye, pupil and beak slots. Eye
+                                       colour follows source illustration; no exact new iris swatch claimed.
+
+
+        03 UV seams                    Use rear neck seam; orient scale detail down leg and toe. Review beak
+                                       transition and neck feathers; texture stretch checked during articulation.
+
+
+
+       Source requirement                                         Acceptance
+       p.36 0.13×0.11 m beak, two toes per foot,                  Inspect leg/neck seam at full body scale,
+       exact inherited neck and beak/leg colors.                  smooth skin-to-plumage boundary and intact
+                                                                  eye/beak materials.
+
+
+
+                JR-TEX-031 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                      031 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 31
+    heading: Ostrich head, neck and legs
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: d5853eee2692bd87c29b7efebacf8d109a005b1371c016e899b626da309881bc
+    mediaSha256: b4ac8919c86018722ce3181743733c83874afa697953af7ef39daf27ad189740
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-031
+    printedReference: 'SOURCE: PDF 1, P. 36; PDF 2, P. 31'
+    relatedSourcePanels:
+    - asset-p036
+    - model-p031

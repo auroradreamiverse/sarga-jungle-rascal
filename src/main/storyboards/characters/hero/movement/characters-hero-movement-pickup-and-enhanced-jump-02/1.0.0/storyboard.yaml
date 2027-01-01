@@ -1,0 +1,124 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-movement-pickup-and-enhanced-jump-02
+  title: Hero Movement — Pickup And Enhanced Jump · Part 2
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: movement
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: pickup-and-enhanced-jump/part-2
+  description: Jungle Rascal design reference for Hero Movement — Pickup And Enhanced Jump · Part 2.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Movement — Pickup And Enhanced Jump · Part 2.
+  tags:
+  - jungle-rascal
+  - pickup-and-enhanced-jump
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p065
+  title: Enhanced jump landing and recovery
+  parent: null
+  description: Animation · page 65
+panels:
+- id: animation-p065
+  group: source-animation-p065
+  image: media/animation-p065.avif
+  caption: Enhanced jump landing and recovery
+  notes:
+    action: Animation · page 65
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      PICKUPS AND ENHANCED JUMP | JR-ANM-065                                                         Asset 58; Rig 90, 103
+
+
+                        Enhanced jump landing and recovery
+
+      Absorb the actual landing from the enhanced jump and return to existing running contacts.
+
+
+                Existing design reference                                     Timing & control intent
+
+                                                                    Landing event from motor; recovery
+                                                                    keyed to actual stance.
+
+
+
+
+                                                                    Create a dedicated Action or transition strip; key
+                                                                    evaluated contact IK and body pose. Preview
+                                                                    against the exact route and costume.
+                Source artwork • design identity only
+
+
+                           Key poses and event sequence | normalized phase
+
+                     70%                                      85%                                  100%
+
+
+
+
+                   Prepare                                Contact                                   Run
+
+                   Feet aim                                Absorb                                  Resume
+
+
+
+                                                    Animation contract
+
+        Legs                           Ground IK on actual supported sole targets
+
+
+        Body                           Knee/hip absorption; no torso scale
+
+
+        FX                             D01 only real foot contact; J01 already ended
+
+
+        Loop                           Match outgoing foot to run contact
+
+
+
+
+       Acceptance gate                                          Design boundary
+       No double landing event, clipping or invented            Pickup confirmation belongs to gameplay. No
+       recovery penalty.                                        new effect value, duration, stacking rule or
+                                                                gesture is defined.
+
+
+
+       JR-ANM-065 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                 065 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 65
+    heading: Enhanced jump landing and recovery
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 4d644bec6424b1e322d32ab51f58b9c1dd92898d88bbbe5852b3ded4ed3b54fc
+    mediaSha256: 7c7798a056cf19e20318f0cb6982b8e400bf4ce14164d8991587c95af6598158
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-065
+    printedReference: Asset 58; Rig 90, 103
+    relatedSourcePanels:
+    - asset-p058
+    - rig-p090
+    - rig-p103

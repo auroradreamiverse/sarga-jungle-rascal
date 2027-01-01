@@ -1,0 +1,309 @@
+---
+schemaVersion: 3
+metadata:
+  id: environment-vines-and-foliage-vine-materials
+  title: Vines And Foliage — Vine Materials
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.environment
+    id: vines-and-foliage
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: vine-materials
+  description: Jungle Rascal design reference for Vines And Foliage — Vine Materials.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Vines And Foliage — Vine Materials.
+  tags:
+  - jungle-rascal
+  - vine-materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p067
+  title: Graspable vine V01
+  parent: null
+  description: Materials and Texturing · page 67
+- id: source-material-p068
+  title: Tree vine wrap V02
+  parent: null
+  description: Materials and Texturing · page 68
+- id: source-material-p069
+  title: Decorative vine V03
+  parent: null
+  description: Materials and Texturing · page 69
+panels:
+- id: material-p067
+  group: source-material-p067
+  image: media/material-p067.avif
+  caption: Graspable vine V01
+  notes:
+    action: Materials and Texturing · page 67
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT MATERIALS | JR-TEX-067                                               SOURCE: PDF 1, P. 49; PDF 2, P. 66
+
+
+                                            Graspable vine V01
+
+      V01 is the woody grip stock that follows authored climb, canopy and descent surfaces. Make bare
+      reachable lower/outward contact readable without adding painted route cues.
+
+
+               Original asset appearance                                 Proposed texture-map study
+
+
+
+                                                                        Stem                 Bark               Leaves
+                                                                       #58613A             #603A2A              #456548
+
+
+
+
+                                                                     Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                      Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              JR-MAT-VINE-V01; bare grip and moss mask
+        Roughness / metallic        0.72 proposed / 0 proposed
+        UV / map size               1.50 m stock length UV / 1024² (proposal)
+        Maps and channels           BC, R, N; grip-region mask
+        Shader proposal             Principled woody stem; no displacement
+
+
+
+                                           Blender construction workflow
+
+        01 Stem grain                  Use #58613A stems with #603A2A woody bark along axial V; maintain
+                                       metric grain across joined stock sections.
+
+
+        02 Grip mask                   Keep the lower/outward hand-contact surface bare; paint no thick moss,
+                                       foliage, forks or knots over grasp volumes. Use physical guide metadata
+                                       separately.
+
+        03 Joins                       Match normal and colour along all segment ends; at grip stations retain
+                                       authored contact surface and exact offset. Reuse in ASC/CAN/DSC.
+
+
+
+       Source requirement                                         Acceptance
+       p.49 V01 Ø.06–.10, nominal .08, stock L1.50 m.             Check seam continuity, exposed grips, and no
+       Grip step ≤.50, offset ≤.20 m.                             new hand contacts or changed cross-section.
+
+
+
+
+                JR-TEX-067 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                    067 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 67
+    heading: Graspable vine V01
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 5d810f7966dcab183bdf78b56f0d475c3abd953ba1c2cc70cfa18249f4d9c79a
+    mediaSha256: b475fdc140cfc766e99fc022923a30286b79c594990e1a598810056bde10bf44
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-067
+    printedReference: 'SOURCE: PDF 1, P. 49; PDF 2, P. 66'
+    relatedSourcePanels:
+    - asset-p049
+    - model-p066
+- id: material-p068
+  group: source-material-p068
+  image: media/material-p068.avif
+  caption: Tree vine wrap V02
+  notes:
+    action: Materials and Texturing · page 68
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT MATERIALS | JR-TEX-068                                             SOURCE: PDF 1, P. 49; PDF 2, P. 67
+
+
+                                            Tree vine wrap V02
+
+      V02 is a woody decorative wrap hugging M01 support trunk. It uses the same natural vine palette,
+      and cannot become an additional route.
+
+
+               Original asset appearance                                 Proposed texture-map study
+
+
+
+                                                                        Stem               Bark               Leaves
+                                                                       #58613A           #603A2A              #456548
+
+
+
+
+                                                                   Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                    Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              V01 stem; shared bark and V03 leaf
+        Roughness / metallic        0.75 proposed / 0 proposed
+        UV / map size               Longitudinal wrap UV / reuse V01 (proposal)
+        Maps and channels           BC, R, N; wrap/bark contact mask
+        Shader proposal             Matte woody wrap; no displacement
+
+
+
+                                           Blender construction workflow
+
+        01 Wrap UV                     Run UV V along helical V02 stem and maintain metre scale. Reuse V01
+                                       stem material without marking wrap as graspable.
+
+
+        02 Contact                     Use subtle contact colour from existing geometry, not painted heavy
+                                       bands. Keep moss and foliage confined to permitted wrap surface.
+
+
+        03 Diameter                    Preserve Ø.025–.05 m stem and total M01 trunk+wrap Ø≤.90 m. Do not
+                                       let material add forks or thick relief.
+
+
+
+       Source requirement                                        Acceptance
+       p.49 V02 wrap Ø.025–.05 m; M01 combined                   Inspect wrap joins, bark separation and full
+       trunk+wrap Ø≤.90 m.                                       grip sweep; no added usable route.
+
+
+
+
+                JR-TEX-068 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                  068 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 68
+    heading: Tree vine wrap V02
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 92c72f341419480cd298999e73d06fda8bda8516b1fa4529e301f572dadbf983
+    mediaSha256: fd76e3bd0c643b00757ec31d31c2839b8a7b70bd262d2d5a72177239c5255670
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-068
+    printedReference: 'SOURCE: PDF 1, P. 49; PDF 2, P. 67'
+    relatedSourcePanels:
+    - asset-p049
+    - model-p067
+- id: material-p069
+  group: source-material-p069
+  image: media/material-p069.avif
+  caption: Decorative vine V03
+  notes:
+    action: Materials and Texturing · page 69
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT MATERIALS | JR-TEX-069                                                SOURCE: PDF 1, P. 49; PDF 2, P. 68
+
+
+                                            Decorative vine V03
+
+      V03 is the small leafy side shoot on vines, distinct from reachable V01 contact surfaces. Preserve
+      ordinary green foliage with no extra path definition.
+
+
+               Original asset appearance                                   Proposed texture-map study
+
+
+
+                                                                         Leaves               Stem                Bark
+                                                                        #456548             #58613A             #603A2A
+
+
+
+
+                                                                       Base colour        Roughness              Normal
+                Source art • not final texture pixels
+                                                                       Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Leaf V03; stem V01; branch bark
+        Roughness / metallic        0.60 proposed / 0 proposed
+        UV / map size               Unique shoot leaf / reuse V01 (proposal)
+        Maps and channels           BC, R, N; leaf vein / stem masks
+        Shader proposal             Matte stem; leaf shader proposal
+
+
+
+                                           Blender construction workflow
+
+        01 Leaf                        Keep #456548 natural leaf colour and modest midrib, petiole-to-tip UV.
+                                       Do not add fruit or bright pickup marking.
+
+
+        02 Stem                        Use #58613A stem and #603A2A branch bark detail as appropriate.
+                                       Orient UV along each thin branch and preserve actual taper.
+
+
+        03 Clearances                  Retain side-shoot dimensions within decorative zone; keep leaves, knots
+                                       and forks out of hand/body/foot sweeps and guide seams.
+
+
+
+       Source requirement                                        Acceptance
+       p.49 shoot Ø.012–.025, leaf .15×.075, shoot               Check stem joins, leaf front/back and clearance
+       L.35 m; decorative only.                                  from grips; no misleading additional climb
+                                                                 surface.
+
+
+
+                JR-TEX-069 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                     069 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 69
+    heading: Decorative vine V03
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 63331a0e784527ac1be015fea2287b77c17a8f4fd73ae18dd42771e8be49f9a5
+    mediaSha256: 65ab86c8d35c26d5123b276c56f569455d30f90ade0c0fda498862d5fc3fbacf
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-069
+    printedReference: 'SOURCE: PDF 1, P. 49; PDF 2, P. 68'
+    relatedSourcePanels:
+    - asset-p049
+    - model-p068

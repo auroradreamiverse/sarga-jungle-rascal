@@ -1,0 +1,210 @@
+---
+schemaVersion: 3
+metadata:
+  id: collectibles-herbs-lureleaf-geometry
+  title: Lureleaf — Geometry
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.collectibles.herbs
+    id: lureleaf
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: geometry
+  description: Jungle Rascal design reference for Lureleaf — Geometry.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Lureleaf — Geometry.
+  tags:
+  - jungle-rascal
+  - geometry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p059
+  title: Lureleaf — fruit attraction
+  parent: null
+  description: Asset Design and Specification · page 59
+- id: source-model-p087
+  title: Lureleaf candidate herb geometry
+  parent: null
+  description: 3D-Modeling · page 87
+panels:
+- id: asset-p059
+  group: source-asset-p059
+  image: media/asset-p059.avif
+  caption: Lureleaf — fruit attraction
+  notes:
+    action: Asset Design and Specification · page 59
+    caption: |2
+                                       3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                       JUNGLE RASCAL
+      COLLECTIBLES | JR-COL-HRB-H02                                          CANDIDATE • EFFECT NOT APPROVED
+
+
+                                   Lureleaf — fruit attraction
+
+      Game Concept p. 12 proposes a fruit-attraction herb that draws nearby collectible fruits toward the
+      runner while preserving the chosen route. The plant and effect both remain proposals for review.
+
+
+                     Lureleaf • compact teal rosette and heart-shaped leaf detail
+
+
+
+
+               FRONT                   RIGHT PROFILE                 REAR                       LEAF DETAIL
+
+
+
+                    Proposed metric blockout • metres; canopy Z relative to grip
+
+                    Feature                    Target                  Feature                       Target
+
+             Plant H / foliage Ø max          0.28 / 0.34         Root crown radius                    0.06
+
+            Mature heart leaf L × W         0.155 × 0.120           New leaf L × W                 0.08 × 0.04
+
+               Mature leaf count                 6–8            Upright new leaf count                  2
+
+               Main stem max Ø                  0.025         Pick-up centre above base                0.14
+
+            Candidate ground base H              0.66          Target centre H (if used)               0.80
+
+            Candidate canopy base Z             −0.79          Target centre Z (if used)              −0.65
+
+               Root crown origin           Host attachment    Runtime spawn eligibility              Disabled
+
+
+
+
+       Shape and material targets                            Candidate contract only
+       Low clustered broad heart leaves, softly              Fit a nonblocking rooted plant to a host only for
+       cupped and downward tipped, with a pair of            prototype review. Heights show compatibility
+       younger upright leaves. Match the top-centre          with the H01 envelope, not assignment to its
+       concept herb, using a distinct teal body and          anchors. Fruit attraction, range, speed,
+       restrained darker vein relief. No flower, fruit or    route/query changes and duration require
+       permanent glow.                                       approval. No spawn or gameplay activation.
+
+       Leaf #2C7771; vein #245A56; new leaf #82A74B.         No substitution for Leapleaf or normal fruit.
+
+
+
+          JR-COL-HRB-H02 • Proposed only • Exclude from the active herb generation pool
+
+
+       Aurora Dreamiverse • Blender production reference                                                      59 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 59
+    heading: Lureleaf — fruit attraction
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: a2cb487d87d9ba10a29ae8973662e8305f32c8529f3987bc46cdb62ab31245bd
+    mediaSha256: 33381b20d45c4dd922c29c8df57f8dfad4e1edddd42e9c23613b73da5cd185d0
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-COL-HRB-H02
+    printedReference: CANDIDATE • EFFECT NOT APPROVED
+- id: model-p087
+  group: source-model-p087
+  image: media/model-p087.avif
+  caption: Lureleaf candidate herb geometry
+  notes:
+    action: 3D-Modeling · page 87
+    caption: |2
+                                         3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                          JUNGLE RASCAL
+      FRUIT AND HERB MODELING | JR-MDL-087                                                               SOURCE: PDF 1, P. 59
+
+
+                              Lureleaf candidate herb geometry
+
+      Model the low teal heart-leaf rosette for design review only. The fruit-attraction effect and plant
+      remain unapproved; do not activate or assign production spawn anchors.
+
+
+                                      Lureleaf • broad heart leaves and crown
+                                                                            Metric construction targets
+
+                                                                             Feature                          Source target
+
+                                                                             H / foliage Ø                        .28 / .34 m
+
+                                                                             Crown radius / stem Ø             .06 / ≤.025 m
+
+                                                                             Mature leaf L × W                 .155 × .120 m
+
+                                                                             New leaf L × W                      .08 × .04 m
+
+                                                                             Mature / new leaves                       6–8 / 2
+                                                         Pickup centre       Centre above base                          .14 m
+
+                                                                             Candidate base H / Z                .66 / −.79 m
+        Crown pivot
+                  Review-only candidate geometry                             Runtime spawning                         Disabled
+                      Runtime spawn eligibility: disabled.
+
+
+
+                          Blender modeling workflow • mesh construction and fit
+
+         01 Heart leaf                  Model soft cupped broad heart-shaped cage with centre notch, tapered tip and
+                                        bent outer rim; mature L.155/W.120.
+
+         02 Rosette                     Place 6–8 mature leaves and 2 upright young .08×.04 m leaves around crown
+                                        radius .06; stem Ø≤.025. Fit H.28/Ø.34.
+
+         03 Leaf regions                Assign teal body/darker vein and young green material slots; no permanent
+                                        glow, fruit or flower. Keep edit meshes separate.
+
+         04 Review host                 Set local centre Z+.14; candidate base .66 ground or −.79 canopy gives
+                                        compatible centre .80/−.65. No H01 anchor assignment.
+
+
+
+
+       Modeling contract                                                 Verification performed
+       Leaf #2C7771; vein #245A56; new leaf                              Blender seven mature + two young leaf
+       #82A74B. Candidate only, no attraction                            fixtures; exact blade gauges and crown
+       range/speed, query changes, duration or                           envelope, centre/base arithmetic checked.
+       generation until explicit approval.                               Candidate spawn flag false.
+
+
+       Keep excluded from active herb generation.                        Review fixture only; no runtime behaviour.
+
+
+
+                         JR-MDL-087 • JR-COL-HRB-H02 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                     087 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 87
+    heading: Lureleaf candidate herb geometry
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 14f21a4eac7546676afd4a91f4a002aac54d464329d443e79b4e90208baf7539
+    mediaSha256: 0fabcca824c988e591f192a15b25e79a6f024a64d8f37635ffdf14c516315e52
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-087
+    printedReference: 'SOURCE: PDF 1, P. 59'
+    relatedSourcePanels:
+    - asset-p059

@@ -1,0 +1,619 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-movement-slide-and-roll
+  title: Hero Movement — Slide And Roll
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: movement
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: slide-and-roll
+  description: Jungle Rascal design reference for Hero Movement — Slide And Roll.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Movement — Slide And Roll.
+  tags:
+  - jungle-rascal
+  - slide-and-roll
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p028
+  title: Feet-first slide entry
+  parent: null
+  description: Animation · page 28
+- id: source-animation-p029
+  title: Feet-first slide movement
+  parent: null
+  description: Animation · page 29
+- id: source-animation-p030
+  title: Slide recovery
+  parent: null
+  description: Animation · page 30
+- id: source-animation-p031
+  title: Forward roll entry
+  parent: null
+  description: Animation · page 31
+- id: source-animation-p032
+  title: Forward roll rotation
+  parent: null
+  description: Animation · page 32
+- id: source-animation-p033
+  title: Forward roll recovery
+  parent: null
+  description: Animation · page 33
+panels:
+- id: animation-p028
+  group: source-animation-p028
+  image: media/animation-p028.avif
+  caption: Feet-first slide entry
+  notes:
+    action: Animation · page 28
+    caption: |2
+                                         3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                         JUNGLE RASCAL
+      HERO GROUND MOVEMENT | JR-ANM-028                                                  Concept 8–9; Asset 16; Rig 34, 91
+
+
+                                             Feet-first slide entry
+
+      Lower quickly from a running stance into a feet-first slide after the confirmed downward swipe is
+      accepted.
+
+                Existing design reference                                     Timing & control intent
+
+                                                                    Proposed slide 0–25%; duration tuned
+                                                                    separately
+
+
+
+
+                                                                    Create the named Action or pose strip. Key
+                                                                    ROOT-motion reference, CTRL targets and matching
+                                                                    FK; evaluate DEF chains and full costume.
+                  Source artwork • design identity only
+
+
+                             Key poses and event sequence | normalized phase
+
+                        0%                                    12%                                   25%
+
+
+
+
+                       Run                                Lower hips                             Feet first
+
+                   Motor accepts                            Knees flex                           Low profile
+
+
+
+                                                      Animation contract
+
+        Pose                             Feet forward, pelvis low, torso supported/reclined
+
+
+        Control                          Lower through IK stance, release into slide support
+
+
+        Envelope                         Slide body H≤.65 m; branch A underside .85 m
+
+
+        Collider                         Motor changes shape only after valid state; no visual-only immunity
+
+
+
+
+       Acceptance gate                                             Design boundary
+       Feet-first profile achieved before entering                 Existing design and rig dimensions govern;
+       branch; entire costume clears.                              phases are proposed normalized authoring
+                                                                   guides. No gameplay timing or speed is fixed.
+
+
+
+       JR-ANM-028 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                    028 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 28
+    heading: Feet-first slide entry
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: f01ea86e49c8f1b1a182158293a0c6f77d10ea2b1906a17601bfa1e43a8426af
+    mediaSha256: 2b78f0609681eb789c622eb20ff7b29b532de6e630f1696510f3f75a775f271a
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-028
+    printedReference: Concept 8–9; Asset 16; Rig 34, 91
+    relatedSourcePanels:
+    - asset-p016
+    - concept-p008
+    - concept-p009
+    - rig-p034
+    - rig-p091
+- id: animation-p029
+  group: source-animation-p029
+  image: media/animation-p029.avif
+  caption: Feet-first slide movement
+  notes:
+    action: Animation · page 29
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      HERO GROUND MOVEMENT | JR-ANM-029                                                  Concept 8–9; Asset 16; Rig 34, 91
+
+
+                                     Feet-first slide movement
+
+      Maintain the original feet-first slide under a suitable branch. Feet lead the direction of forward
+      travel with the torso visibly low.
+
+                Existing design reference                                    Timing & control intent
+
+                                                                    Proposed 25–75%; hold/contact while
+                                                                    motor follows path
+
+
+
+
+                                                                    Create the named Action or pose strip. Key
+                                                                    ROOT-motion reference, CTRL targets and matching
+                                                                    FK; evaluate DEF chains and full costume.
+                Source artwork • design identity only
+
+
+                           Key poses and event sequence | normalized phase
+
+                     25%                                      50%                                   75%
+
+
+
+
+                  Low entry                             Under branch                             Exit clear
+
+                   Feet lead                              Torso low                               Stay low
+
+
+
+                                                    Animation contract
+
+        Envelope                       Source H .65 m; minimum clearance .80 m; A underside .85
+
+
+        Root                           Motor forwards; body low, no rotation into roll
+
+
+        Arms                           Near body for balance; no hands through ground
+
+
+        Costume                        Bag, sash, strap remain inside measured full sweep
+
+
+
+
+       Acceptance gate                                           Design boundary
+       No raised head/hand clipping while under                  Existing design and rig dimensions govern;
+       obstruction; do not restore standing shape                phases are proposed normalized authoring
+       early.                                                    guides. No gameplay timing or speed is fixed.
+
+
+
+       JR-ANM-029 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                   029 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 29
+    heading: Feet-first slide movement
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 15daef155312270acd381454ea72e13e243f48f6ef5e0ee05a96c2d3634ff97a
+    mediaSha256: 40ba9ad21bf20b2f14049e0f7fe933bfb60e09c1bf12d993c04d8ae09cf8e0df
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-029
+    printedReference: Concept 8–9; Asset 16; Rig 34, 91
+    relatedSourcePanels:
+    - asset-p016
+    - concept-p008
+    - concept-p009
+    - rig-p034
+    - rig-p091
+- id: animation-p030
+  group: source-animation-p030
+  image: media/animation-p030.avif
+  caption: Slide recovery
+  notes:
+    action: Animation · page 30
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      HERO GROUND MOVEMENT | JR-ANM-030                                                 Concept 8–9; Asset 16; Rig 34, 91
+
+
+                                                  Slide recovery
+
+      Once the branch is clear, return from the low feet-first position to running without stopping the
+      chase.
+
+                Existing design reference                                    Timing & control intent
+
+                                                                    Proposed 75–100%; restore height only
+                                                                    after verified clearance
+
+
+
+
+                                                                    Create the named Action or pose strip. Key
+                                                                    ROOT-motion reference, CTRL targets and matching
+                                                                    FK; evaluate DEF chains and full costume.
+                Source artwork • design identity only
+
+
+                           Key poses and event sequence | normalized phase
+
+                     75%                                      88%                                 100%
+
+
+
+
+                  Slide exit                             Plant feet                                Run
+
+                   Stay low                             Weight transfer                        Resume gait
+
+
+
+                                                    Animation contract
+
+        Gate                           Entire body and bag beyond obstacle; ground clearance valid
+
+
+        Legs                           Bring feet under pelvis; match foot IK support
+
+
+        Torso                          Rise to run posture smoothly, no abrupt spine extension
+
+
+        Motor                          Restore run collider after clearance; match locomotion phase
+
+
+
+
+       Acceptance gate                                           Design boundary
+       No pop or standing under branch; movement                 Existing design and rig dimensions govern;
+       and foot contact continuous.                              phases are proposed normalized authoring
+                                                                 guides. No gameplay timing or speed is fixed.
+
+
+
+       JR-ANM-030 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                  030 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 30
+    heading: Slide recovery
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: b7a86a14ef104cc9cd55009ffd37c26836846fb3d2122ccb23fe5e8416e2488c
+    mediaSha256: 28d310dc03f94b51fdae603356052f22bfb975b113abc64d4ebb7328431afd60
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-030
+    printedReference: Concept 8–9; Asset 16; Rig 34, 91
+    relatedSourcePanels:
+    - asset-p016
+    - concept-p008
+    - concept-p009
+    - rig-p034
+    - rig-p091
+- id: animation-p031
+  group: source-animation-p031
+  image: media/animation-p031.avif
+  caption: Forward roll entry
+  notes:
+    action: Animation · page 31
+    caption: |2
+                                         3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                         JUNGLE RASCAL
+      HERO GROUND MOVEMENT | JR-ANM-031                                                   Concept 8–9; Asset 16; Rig 34, 91
+
+
+                                                Forward roll entry
+
+      Bend from running into a tucked forward roll. Head tucks and shoulders lower; do not slide
+      feet-first.
+
+                Existing design reference                                     Timing & control intent
+
+                                                                     Proposed roll 0–25%
+
+
+
+
+                                                                     Create the named Action or pose strip. Key
+                                                                     ROOT-motion reference, CTRL targets and matching
+                                                                     FK; evaluate DEF chains and full costume.
+                  Source artwork • design identity only
+
+
+                             Key poses and event sequence | normalized phase
+
+                        0%                                    12%                                    25%
+
+
+
+
+                       Run                                    Bend                                 Tucked
+
+                  Motor accepts                             Head tucks                           Rounded back
+
+
+
+                                                      Animation contract
+
+        Pose                             Flex pelvis/spine, chin tucked, knees close to chest
+
+
+        Contact                          Transfer support from feet to safe rounded shoulder/back
+
+
+        Envelope                         Roll H≤1.05 m; B underside1.25 m
+
+
+        Control                          FK tuck with protected neck; collision owned by motor
+
+
+
+
+       Acceptance gate                                             Design boundary
+       No head-first impact or limb penetrating terrain;           Forward roll is a distinct confirmed action; input
+       full costume low before branch.                             gesture and gameplay duration remain open. No
+                                                                   new controls or immunity.
+
+
+
+       JR-ANM-031 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                  031 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 31
+    heading: Forward roll entry
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 764cdb7a1c35413a253d1d5c1564864020eb8102c4c4d49e2277624e91ebe057
+    mediaSha256: d8b6912a9822a53f897d455cfdfc870ed3c953bb20ac66ac825da6a950e8940f
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-031
+    printedReference: Concept 8–9; Asset 16; Rig 34, 91
+    relatedSourcePanels:
+    - asset-p016
+    - concept-p008
+    - concept-p009
+    - rig-p034
+    - rig-p091
+- id: animation-p032
+  group: source-animation-p032
+  image: media/animation-p032.avif
+  caption: Forward roll rotation
+  notes:
+    action: Animation · page 32
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      HERO GROUND MOVEMENT | JR-ANM-032                                                 Concept 8–9; Asset 16; Rig 34, 91
+
+
+                                          Forward roll rotation
+
+      Rotate over the rounded back with tucked head and limbs. Maintain forward progress along the
+      existing path.
+
+                Existing design reference                                    Timing & control intent
+
+                                                                    Proposed 25–75%; one complete
+                                                                    forward roll action
+
+
+
+
+                                                                    Create the named Action or pose strip. Key
+                                                                    ROOT-motion reference, CTRL targets and matching
+                                                                    FK; evaluate DEF chains and full costume.
+                Source artwork • design identity only
+
+
+                           Key poses and event sequence | normalized phase
+
+                     25%                                      50%                                  75%
+
+
+
+
+                   Shoulder                               Back roll                          Feet approach
+
+                 Head tucked                            Rounded back                          Return support
+
+
+
+                                                    Animation contract
+
+        Rotation                       One smooth forward rotation in route-local sagittal plane
+
+
+        Contacts                       Shoulder/back then feet; neck never used as support
+
+
+        Sweep                          Roll H1.05 m; minimum1.20 m; branch B1.25
+
+
+        Root                           Motor advances along route; local torso/limbs animate rotation
+
+
+
+
+       Acceptance gate                                          Design boundary
+       No backward rotation, head penetration or bag            Forward roll is a distinct confirmed action; input
+       clipping; check entire swept roll.                       gesture and gameplay duration remain open. No
+                                                                new controls or immunity.
+
+
+
+       JR-ANM-032 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                032 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 32
+    heading: Forward roll rotation
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: f5c5ec36516814ebd213d655b7e73d0c73e1cffd78fa8d3d961740e46b04af36
+    mediaSha256: c8c2e02d341d391f275a769110a53ae656b31a65078a345d7d8f8f9eb8f3a578
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-032
+    printedReference: Concept 8–9; Asset 16; Rig 34, 91
+    relatedSourcePanels:
+    - asset-p016
+    - concept-p008
+    - concept-p009
+    - rig-p034
+    - rig-p091
+- id: animation-p033
+  group: source-animation-p033
+  image: media/animation-p033.avif
+  caption: Forward roll recovery
+  notes:
+    action: Animation · page 33
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      HERO GROUND MOVEMENT | JR-ANM-033                                                   Concept 8–9; Asset 16; Rig 34, 91
+
+
+                                          Forward roll recovery
+
+      Unfold the tucked body as both feet return to support. Blend directly into the next valid running
+      phase.
+
+                Existing design reference                                      Timing & control intent
+
+                                                                      Proposed 75–100%
+
+
+
+
+                                                                      Create the named Action or pose strip. Key
+                                                                      ROOT-motion reference, CTRL targets and matching
+                                                                      FK; evaluate DEF chains and full costume.
+                Source artwork • design identity only
+
+
+                           Key poses and event sequence | normalized phase
+
+                     75%                                      87%                                   100%
+
+
+
+
+                 Tucked exit                                  Plant                                  Run
+
+                Feet near grade                           Raise head                             Match phase
+
+
+
+                                                    Animation contract
+
+        Feet                           Snap IK target to actual sole at contact
+
+
+        Spine                          Uncurl gradually, stabilize gaze
+
+
+        Clearance                      Restore standing height only beyond B branch
+
+
+        State                          Motor permits RUN; carry no artificial immunity
+
+
+
+
+       Acceptance gate                                            Design boundary
+       No pop at recovery, support before torso rise, no          Forward roll is a distinct confirmed action; input
+       clipping branch.                                           gesture and gameplay duration remain open. No
+                                                                  new controls or immunity.
+
+
+
+       JR-ANM-033 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                  033 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 33
+    heading: Forward roll recovery
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 6dc6e062518e659dfa77a30ef64b193616db4d54a3eb0228877ce28c79bd81a2
+    mediaSha256: 3da205447a90a26a1ed9580fb2408c7178a49ff7101441abe3a0a61e1fbf9683
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-033
+    printedReference: Concept 8–9; Asset 16; Rig 34, 91
+    relatedSourcePanels:
+    - asset-p016
+    - concept-p008
+    - concept-p009
+    - rig-p034
+    - rig-p091

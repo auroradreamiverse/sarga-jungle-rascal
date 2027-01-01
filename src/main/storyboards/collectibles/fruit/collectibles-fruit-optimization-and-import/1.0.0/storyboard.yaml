@@ -1,0 +1,433 @@
+---
+schemaVersion: 3
+metadata:
+  id: collectibles-fruit-optimization-and-import
+  title: Fruit — Optimization And Import
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.collectibles
+    id: fruit
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: optimization-and-import
+  description: Jungle Rascal design reference for Fruit — Optimization And Import.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Fruit — Optimization And Import.
+  tags:
+  - jungle-rascal
+  - optimization-and-import
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p062
+  title: Red fruit R01
+  parent: null
+  description: Game Asset Optimization · page 62
+- id: source-optimization-p063
+  title: Yellow fruit Y01
+  parent: null
+  description: Game Asset Optimization · page 63
+- id: source-integration-p066
+  title: Red fruit R01
+  parent: null
+  description: Game Asset Export and Integration · page 66
+- id: source-integration-p067
+  title: Yellow fruit Y01
+  parent: null
+  description: Game Asset Export and Integration · page 67
+panels:
+- id: optimization-p062
+  group: source-optimization-p062
+  image: media/optimization-p062.avif
+  caption: Red fruit R01
+  notes:
+    action: Game Asset Optimization · page 62
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      COLLECTIBLES | JR-OPT-062                                                                      P1 56–57; P2 82; P3 82
+
+
+
+                                                     Red fruit R01
+
+      Optimize the original collectible or attachment geometry while preserving its exact visible
+      identity, attachment, query centre and current design-defined behaviour.
+
+
+                Existing design reference                                  Budget / measurement plan
+
+                                                                             Proposed triangle ceilings
+                                                                    LOD0                                             240
+
+
+                                                                    LOD1                                             120
+
+
+                                                                    LOD2                                              60
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                     triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source identity               Body H.110/Ø.120; stem L.035/Ø.012; total H.145; R01 #BE342C.
+
+
+        Geometry                      Include stalk in per-fruit cap; preserve dimple, centre pivot and upper tip.
+
+
+        Materials                     512² authoring →256–512² trial; shared stalk; one section if visual
+                                      equivalence.
+
+        Gameplay lock                 Ground centre H1.10/X.75; canopy below grip .55/X.70. Radius XY .85,
+                                      vertical ±.45.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Measure                               02 Derive                          03 Test
+        Record exact asset dimensions,           Reduce hidden details, preserve    Inspect pickup at all visible
+        triangle count, pivot, attachment        silhouette and attachment          distances; replay query
+        and texture bytes.                       surfaces.                          acceptance independently of
+                                                                                    mesh LOD.
+
+
+
+       Acceptance gate                                             Design boundary
+       Remove just collected fruit; attached stem and              Proposed production budgets; actual meshes,
+       host remain correct.                                        device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-062 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                               062 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 62
+    heading: Red fruit R01
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 4ca101eeb8a7ed716b179a8937d70cd1a5c6ec15276f3cfe241a52a8a5d03535
+    mediaSha256: d9485a4238615a7e7092f2f36221052a21b9f76825fdb2da66e74ae4e2fb3226
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-062
+    printedReference: P1 56–57; P2 82; P3 82
+    relatedSourcePanels:
+    - asset-p056
+    - asset-p057
+    - material-p082
+    - model-p082
+- id: optimization-p063
+  group: source-optimization-p063
+  image: media/optimization-p063.avif
+  caption: Yellow fruit Y01
+  notes:
+    action: Game Asset Optimization · page 63
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      COLLECTIBLES | JR-OPT-063                                                                      P1 56–57; P2 83; P3 83
+
+
+
+                                                  Yellow fruit Y01
+
+      Optimize the original collectible or attachment geometry while preserving its exact visible
+      identity, attachment, query centre and current design-defined behaviour.
+
+
+                Existing design reference                                  Budget / measurement plan
+
+                                                                             Proposed triangle ceilings
+                                                                    LOD0                                            240
+
+
+                                                                    LOD1                                            120
+
+
+                                                                    LOD2                                             60
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                     triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source identity               Source golden fruit Y01 body H.140/Ø.120; stem L.030/Ø.010; total .170;
+                                      #E5AA28.
+
+        Geometry                      Preserve oval silhouette and stem-tip location; include stalk.
+
+
+        Materials                     512² authoring →256–512² trial; shared stalk; preserve amber underside.
+
+
+        Gameplay lock                 Same query and anchor rules as R01; no unique score or power.
+
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Measure                               02 Derive                          03 Test
+        Record exact asset dimensions,           Reduce hidden details, preserve    Inspect pickup at all visible
+        triangle count, pivot, attachment        silhouette and attachment          distances; replay query
+        and texture bytes.                       surfaces.                          acceptance independently of
+                                                                                    mesh LOD.
+
+
+
+       Acceptance gate                                             Design boundary
+       No altered fruit size, colour, harvest position or          Proposed production budgets; actual meshes,
+       behaviour.                                                  device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-063 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                               063 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 63
+    heading: Yellow fruit Y01
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 63c685ad2db2adf6cdae496ed30326c0b32d93bef4ca2dbacfd58bce52601446
+    mediaSha256: a7b71215a0f156dc441e7ae5baff299b4e4a806be18030519214e42a39bc568c
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-063
+    printedReference: P1 56–57; P2 83; P3 83
+    relatedSourcePanels:
+    - asset-p056
+    - asset-p057
+    - material-p083
+    - model-p083
+- id: integration-p066
+  group: source-integration-p066
+  image: media/integration-p066.avif
+  caption: Red fruit R01
+  notes:
+    action: Game Asset Export and Integration · page 66
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      COLLECTIBLES | JR-INT-066                                                                        P1 56–57; P2 82; P3 82; P6 62
+
+
+
+                                                              Red fruit R01
+
+      Import this exact source collectible or host using independent visual meshes, attachment
+      metadata and a separate query contract. Collection state cannot be inferred from rendering.
+
+
+                    Existing design reference                                                Integration flow
+
+                                                                                SOURCE
+                                                                                JR-COL-FRT-R01
+
+
+                                                                                UE ASSET
+                                                                                Canonical mesh + slot map
+
+
+                                                                                RUNTIME
+                                                                                Typed anchor / query or host
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock                          Round red body H.110/Ø.120 m, stem .035/.012; total H.145; body pivot at
+                                              centre.
+
+         Mesh / maps                          SM_JR_COL_FRT_R01; LOD 240/120/60; 512²→256–512² trial; #BE342C,
+                                              separate stalk.
+
+         Anchor / role                        Attach exact stalk tip to G01/C01 host. Ground centre H1.10/X.75; canopy .55
+                                              below grip/X.70. Query radius .85 XY ±.45 Z.
+
+         UE integration                       Registry references one asset ID per variant. Attach using converted local
+                                              transforms; separate nonblocking query and occurrence state.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                            03 Assemble
+        Stage mesh, material IDs, exact                   Assign explicit LOD files and        Place at validated source anchor,
+        pivot and attachment transforms.                  reviewed texture slots.              replay query or host retention.
+
+
+
+
+        Acceptance gate                                                      Design boundary
+        Collect once; remove only target fruit, retain host;                 Proposed implementation; actual asset export,
+        no fruit-specific power.                                             import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-066 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                              066 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 66
+    heading: Red fruit R01
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: c76f9c4226d6e4e8174b4aed28fa2120aaf163c0eca0fb82de0ceef2103e9bb4
+    mediaSha256: 53c33704ee9c01a1d3b1c305011259d1cceb039d2165d90558466e8467f7783c
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-066
+    printedReference: P1 56–57; P2 82; P3 82; P6 62
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p056
+    - asset-p057
+    - material-p082
+    - model-p082
+    - optimization-p062
+- id: integration-p067
+  group: source-integration-p067
+  image: media/integration-p067.avif
+  caption: Yellow fruit Y01
+  notes:
+    action: Game Asset Export and Integration · page 67
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      COLLECTIBLES | JR-INT-067                                                                        P1 56–57; P2 83; P3 83; P6 63
+
+
+
+                                                           Yellow fruit Y01
+
+      Import this exact source collectible or host using independent visual meshes, attachment
+      metadata and a separate query contract. Collection state cannot be inferred from rendering.
+
+
+                    Existing design reference                                                Integration flow
+
+                                                                                SOURCE
+                                                                                JR-COL-FRT-Y01
+
+
+                                                                                UE ASSET
+                                                                                Canonical mesh + slot map
+
+
+                                                                                RUNTIME
+                                                                                Typed anchor / query or host
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock                          Source golden fruit H.140/Ø.120 m, stem .030/.010; total .170; body pivot.
+
+
+         Mesh / maps                          SM_JR_COL_FRT_Y01; LOD240/120/60; 512²→256–512² trial; #E5AA28 with
+                                              amber underside.
+
+         Anchor / role                        Same query and host rules as R01. Preserve distinct stem length and exact
+                                              tip attachment; no separate reward logic.
+
+         UE integration                       Registry references one asset ID per variant. Attach using converted local
+                                              transforms; separate nonblocking query and occurrence state.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                            03 Assemble
+        Stage mesh, material IDs, exact                   Assign explicit LOD files and        Place at validated source anchor,
+        pivot and attachment transforms.                  reviewed texture slots.              replay query or host retention.
+
+
+
+
+        Acceptance gate                                                      Design boundary
+        Identical collection role, distinct source colour and                Proposed implementation; actual asset export,
+        shape; host retained.                                                import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-067 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                              067 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 67
+    heading: Yellow fruit Y01
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 50156b01a757487557cc24ba144650b88cf8ee40cb7f208f00df4b38d17faf41
+    mediaSha256: 9b0352a760a03d832fe8c14845bcbe8f74610239b2169ac8b3f1f3c366edeaae
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-067
+    printedReference: P1 56–57; P2 83; P3 83; P6 63
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p056
+    - asset-p057
+    - material-p083
+    - model-p083
+    - optimization-p063

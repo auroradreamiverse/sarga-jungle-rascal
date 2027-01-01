@@ -1,0 +1,232 @@
+---
+schemaVersion: 3
+metadata:
+  id: game-route-generation-unreal-streaming-and-blueprints
+  title: Route Generation — Unreal Streaming And Blueprints
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.game
+    id: route-generation
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: unreal-streaming-and-blueprints
+  description: Jungle Rascal design reference for Route Generation — Unreal Streaming And Blueprints.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Route Generation — Unreal Streaming And Blueprints.
+  tags:
+  - jungle-rascal
+  - unreal-streaming-and-blueprints
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-integration-p121
+  title: Track module Blueprints and asset references
+  parent: null
+  description: Game Asset Export and Integration · page 121
+- id: source-integration-p122
+  title: Endless track generation, streaming and recycling
+  parent: null
+  description: Game Asset Export and Integration · page 122
+panels:
+- id: integration-p121
+  group: source-integration-p121
+  image: media/integration-p121.avif
+  caption: Track module Blueprints and asset references
+  notes:
+    action: Game Asset Export and Integration · page 121
+    caption: |2
+                         3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                          JUNGLE RASCAL
+      GAME INTEGRATION | JR-INT-121                                                 P1 4,27–28; P2 112–113; PA 9–10; P6 95–96
+
+
+
+               Track module Blueprints and asset references
+
+      Build one reusable module actor interface driven by immutable authored data, not a bespoke
+      Blueprint for every placement. Instances retain unique occurrence identity and reference the
+      canonical shared assets.
+
+                 Existing design reference                                           Integration flow
+
+                                                                        DATA
+                                                                        DA ChunkDef / source IDs
+
+
+                                                                        ACTOR
+                                                                        BP_TrackModule instance
+
+
+                                                                        PUBLISH
+                                                                        Ready graph + physical support
+          Existing source art / schematic; not an engine capture
+
+
+
+                       Export / import contract | implementation and source lock
+
+        Proposed schema                 ChunkDef: id/version, entry/exit G/C frames, ground/grip edges, collision refs,
+                                        canopy links, typed spawn anchors, asset IDs, difficulty tags from approved rules.
+
+        Actor composition               Shell SM, independent collision/support, route/anchor components, instance
+                                        groups and hazard/pickup refs. Mesh slots from asset registry.
+
+        Instance state                  Run ID + chunk index, transform, ready flag, active actor/pickup record,
+                                        reference owners; no mutable source template.
+
+        Activation                      Validate graph, exact bounds, seams and complete dependency readiness
+                                        before publishing. Retire only after all users clear.
+
+
+
+                                              Build and integration workflow
+
+        01 Implement                               02 Instantiate                       03 Validate
+        Define data schema and module              Build all planned source             Run seam/route matrix, asset
+        constructor; resolve required              templates and exact local            queries and lifecycle checks.
+        references.                                placement.
+
+
+
+
+       Acceptance gate                                               Design boundary
+       One exact source template per variant, no                     Proposed implementation; actual asset export,
+       duplicated assets, broken dependency or illegal               import and engine-side validation pending.
+       path.
+
+
+
+                              JR-INT-121 • Specification • Import / gameplay tests pending
+
+
+       Aurora Dreamiverse • Blender-to-Unreal integration specification                                         121 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 121
+    heading: Track module Blueprints and asset references
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 5da697470dfdeadd6bd9449df754ffdf98c6589414074cd6868905cddb32f8b0
+    mediaSha256: e0dffedd7010a3c2f894dc08172f55e90c1362392a467338e8835230ac577f97
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-121
+    printedReference: P1 4,27–28; P2 112–113; PA 9–10; P6 95–96
+    relatedSourcePanels:
+    - asset-p004
+    - asset-p027
+    - asset-p028
+    - model-p112
+    - model-p113
+    - optimization-p095
+    - optimization-p096
+- id: integration-p122
+  group: source-integration-p122
+  image: media/integration-p122.avif
+  caption: Endless track generation, streaming and recycling
+  notes:
+    action: Game Asset Export and Integration · page 122
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                               JUNGLE RASCAL
+      GAME INTEGRATION | JR-INT-122                                                                    PA 8–10,18; P1 28; P6 96,117,123
+
+
+
+            Endless track generation, streaming and recycling
+
+      Separate deterministic route planning from asynchronous asset loading. Keep enough validated
+      geometry ahead of travel and retire modules only after the hero and same pursuer are safely
+      beyond them.
+
+                    Existing design reference                                                  Integration flow
+
+                                                                                PLAN
+                                                                                Seed + chunk index + legal signature
+
+
+                                                                                ASYNC READY
+                                                                                Render / collision / graph
+
+
+                                                                                ACTIVATE / RETIRE
+                                                                                Safe occurrence lifecycle
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Selection                           Use source seed, chunk index and compatible G/C signatures + reachability.
+                                             Candidate includes hazard/pickup markers and reaction checks.
+
+         Look-ahead                          D ≥ maximum speed × worst measured load time + reaction and safety margins.
+                                             Compute in compatible length/time units, not a fixed guessed number.
+
+         Async                               Proposed soft asset references and load handle; stage complete runtime module
+                                             before ready. Retain active references, python tail history and supports.
+
+         Failure                             Use prevalidated safe continuation or safe pause if none ready. Release pooled
+                                             resources only after all actor/query/support references clear; no synchronous tick load.
+
+
+
+
+                                                   Build and integration workflow
+
+        01 Construct                                     02 Instrument                           03 Stress
+        Connect planner, soft-reference                  Record                                  Test slow loads, long runs, curves
+        loader and staged actor factory.                 request/ready/activate/retire,          and all legal signatures.
+                                                         loaded distance and actor
+                                                         references.
+
+
+
+        Acceptance gate                                                     Design boundary
+        No unloaded movement, route dead end, stale                         Proposed implementation; actual asset export,
+        pool state or unbounded growth.                                     import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-122 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • Asynchronous asset loading (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                                   122 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 122
+    heading: Endless track generation, streaming and recycling
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: b5cec068c90337eaf0edde62cb311648c03ea71ff7aa6d0738a6d888ac35428b
+    mediaSha256: 914ff61664ad1c619fb8956ae53ac355b4ee6ec68841dcac5019f25739e71ac5
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-122
+    printedReference: PA 8–10,18; P1 28; P6 96,117,123
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/asynchronous-asset-loading-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p028
+    - optimization-p096
+    - optimization-p117
+    - optimization-p123

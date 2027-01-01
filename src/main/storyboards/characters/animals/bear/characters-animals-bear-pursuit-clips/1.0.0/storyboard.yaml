@@ -1,0 +1,535 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-bear-pursuit-clips
+  title: Bear — Pursuit Clips
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: bear
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: pursuit-clips
+  description: Jungle Rascal design reference for Bear — Pursuit Clips.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Bear — Pursuit Clips.
+  tags:
+  - jungle-rascal
+  - pursuit-clips
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p092
+  title: Bear running cycle
+  parent: null
+  description: Animation · page 92
+- id: source-animation-p093
+  title: Bear torso and paw movement
+  parent: null
+  description: Animation · page 93
+- id: source-animation-p094
+  title: Bear turning and path changes
+  parent: null
+  description: Animation · page 94
+- id: source-animation-p095
+  title: Bear canopy-underpass pursuit
+  parent: null
+  description: Animation · page 95
+- id: source-animation-p096
+  title: Bear capture sequence
+  parent: null
+  description: Animation · page 96
+panels:
+- id: animation-p092
+  group: source-animation-p092
+  image: media/animation-p092.avif
+  caption: Bear running cycle
+  notes:
+    action: Animation · page 92
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      BEAR PURSUIT | JR-ANM-092                                                                       Asset 38; Rig 45–49
+
+
+                                             Bear running cycle
+
+      A heavy grounded running gait with shoulder roll, paw load and brief transfer; avoid cartoon
+      bouncing.
+
+                Existing design reference                                    Timing & control intent
+
+                                                                    Normalized cycle; fit preview period to
+                                                                    measured motor travel.
+
+
+
+
+                                                                    Author an individual Action with the source rig.
+                                                                    Preview contact targets, evaluated meshes and
+                                                                    envelope at the actual motor trajectory.
+                Source artwork • design identity only
+
+
+                           Key poses and event sequence | normalized phase
+
+               0%                     25%                     50%                    75%                  100%
+
+
+
+
+          Fore load                Hind load              Transfer                Recover             Cycle repeat
+
+         Weight forward            Propulsion            Body follows            Next support           Match pose
+
+
+
+                                                    Animation contract
+
+        Rig landmarks                  Fore shoulder/elbow/wrist Z.89/.50/.17
+
+
+        Support                        Hip/stifle/hock .88/.55/.21; fore/hind paws .26/.18, .28/.17
+
+
+        Body                           Torso L1.25; stub tail .12; five digits each paw
+
+
+        Sweep                          2.45/1.35/1.45; ground motor, no double displacement
+
+
+
+
+       Acceptance gate                                           Design boundary
+       Run at least three repeats; retain full BEA               Proposed animation keys only; existing source
+       envelope, stable contact and continuous route.            actor, dimensions and gameplay roles remain
+                                                                 unchanged.
+
+
+
+       JR-ANM-092 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                092 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 92
+    heading: Bear running cycle
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 4243b0a0e0ff6aa44cf0eea18a68f972f22c12f20b82564043e64552677161fc
+    mediaSha256: 71da7089bab3401d02ac709d77d0a6bfe3f4f2262f023bc55cc42f7b6f103109
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-092
+    printedReference: Asset 38; Rig 45–49
+    relatedSourcePanels:
+    - asset-p038
+    - rig-p045
+    - rig-p046
+    - rig-p047
+    - rig-p048
+    - rig-p049
+- id: animation-p093
+  group: source-animation-p093
+  image: media/animation-p093.avif
+  caption: Bear torso and paw movement
+  notes:
+    action: Animation · page 93
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      BEAR PURSUIT | JR-ANM-093                                                                       Asset 38; Rig 45–49
+
+
+                                 Bear torso and paw movement
+
+      Transfer body weight over the supporting paws, emphasizing natural shoulder movement and
+      stable digit contact.
+
+                Existing design reference                                    Timing & control intent
+
+                                                                    Key local controls relative to evaluated
+                                                                    support phases.
+
+
+
+
+                                                                    Author an individual Action with the source rig.
+                                                                    Preview contact targets, evaluated meshes and
+                                                                    envelope at the actual motor trajectory.
+                Source artwork • design identity only
+
+
+                           Key poses and event sequence | normalized phase
+
+                      0%                                      50%                                  100%
+
+
+
+
+                  Fore load                              Hind load                               Next load
+
+                Shoulder drops                            Hip drives                               Match
+
+
+
+                                                    Animation contract
+
+        Torso                          L1.25; source shoulder H1.10
+
+
+        Fore paws                      .26 × .18 m; five toes
+
+
+        Hind paws                      .28 × .17 m; five toes
+
+
+        Tail                           .12 m; damped, no excessive sway
+
+
+
+
+       Acceptance gate                                           Design boundary
+       No mesh stretch, joint flips, contact drift or            Proposed animation keys only; existing source
+       silhouette change.                                        actor, dimensions and gameplay roles remain
+                                                                 unchanged.
+
+
+
+       JR-ANM-093 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                  093 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 93
+    heading: Bear torso and paw movement
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 9632a6e51e3c4f5f90e847e681d0fc66b27912725964af5fbff9e754eb133741
+    mediaSha256: 8c5ac66cb3da3eb3b7fe7db10447b238a0177d1428ccc4bd205c5615659ca4d6
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-093
+    printedReference: Asset 38; Rig 45–49
+    relatedSourcePanels:
+    - asset-p038
+    - rig-p045
+    - rig-p046
+    - rig-p047
+    - rig-p048
+    - rig-p049
+- id: animation-p094
+  group: source-animation-p094
+  image: media/animation-p094.avif
+  caption: Bear turning and path changes
+  notes:
+    action: Animation · page 94
+    caption: |2
+                                          3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                          JUNGLE RASCAL
+      BEAR PURSUIT | JR-ANM-094                                                              Asset 38; Rig 45–49; Asset 10–13
+
+
+                                  Bear turning and path changes
+
+      Bear follows the reachable ground route and existing connectors. Rotate continuously with the
+      tangent; preserve source anatomy and contact order.
+
+                   Existing design reference                                    Timing & control intent
+
+                                                                       Motor chooses valid ground link; keep
+                                                                       phase/history on merge.
+
+
+
+
+                                                                       Author an individual Action with the source rig.
+                                                                       Preview contact targets, evaluated meshes and
+                                                                       envelope at the actual motor trajectory.
+                   Source artwork • design identity only
+
+
+                               Key poses and event sequence | normalized phase
+
+                       Entry                                   Curve                                     Exit
+
+
+      L                                           L                                     L
+      C                                           C                                     C
+      R                                           R                                     R
+
+                   Current lane                             Connector                               New lane
+
+                      Approach                             Tangent follows                           Continue
+
+
+
+                                                       Animation contract
+
+           Sweep                          2.45/1.35/1.45; validate actual curved swept volume
+
+
+           Contact                        Hip/stifle/hock .88/.55/.21; fore/hind paws .26/.18, .28/.17
+
+
+           Body                           Torso L1.25; stub tail .12; five digits each paw
+
+
+           Route                          No jumping across paths or shortcuts; actual grade
+
+
+
+
+          Acceptance gate                                           Design boundary
+          BEA negotiates left/right connectors without              Proposed animation keys only; existing source
+          teleport, foot slide or clipping.                         actor, dimensions and gameplay roles remain
+                                                                    unchanged.
+
+
+
+       JR-ANM-094 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+          Aurora Dreamiverse • Blender animation specification                                                  094 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 94
+    heading: Bear turning and path changes
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 65aa66dd24a617fac0fba6131b39ca0d193e78af9b602fc8ff679ab2bc4b08cc
+    mediaSha256: e0cc220093a3dc4426b4b21718b85e4c2d617a7b485ca3dcc0a100ee2b626bb9
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-094
+    printedReference: Asset 38; Rig 45–49; Asset 10–13
+    relatedSourcePanels:
+    - asset-p010
+    - asset-p011
+    - asset-p012
+    - asset-p013
+    - asset-p038
+    - rig-p045
+    - rig-p046
+    - rig-p047
+    - rig-p048
+    - rig-p049
+- id: animation-p095
+  group: source-animation-p095
+  image: media/animation-p095.avif
+  caption: Bear canopy-underpass pursuit
+  notes:
+    action: Animation · page 95
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      BEAR PURSUIT | JR-ANM-095                                                           Asset 38; Rig 45–49; Asset 26
+
+
+                               Bear canopy-underpass pursuit
+
+      While the hero traverses canopy grips, bear continues only on the connected ground graph
+      below. No climbing or chaser switching.
+
+                Existing design reference                                  Timing & control intent
+
+                                                                 Preserve same actor and route
+                                                                 progress across ASC/CAN/DSC.
+
+
+
+
+                                                                 Author an individual Action with the source rig.
+                                                                 Preview contact targets, evaluated meshes and
+                                                                 envelope at the actual motor trajectory.
+                Source artwork • design identity only
+
+
+                           Key poses and event sequence | normalized phase
+
+                 ASC                            CAN                       DSC                         GND
+
+
+
+
+           Ground chase                     Underpass                   Follow                     Continue
+
+             Hero climbs                    Ground route             Hero descends                 Same actor
+
+
+
+                                                    Animation contract
+
+        Chase sweep                    2.45/1.35/1.45
+
+
+        Canopy                         Main grip H5.90–6.15; nominal foot H≥3.65
+
+
+        Route                          Reachable ground projection; ground graph remains continuous
+
+
+        Collision                      No catch from distance or height projection
+
+
+
+
+       Acceptance gate                                          Design boundary
+       BEA remains grounded; no foliage/branch                  Proposed animation keys only; existing source
+       penetration, false catch or actor switch.                actor, dimensions and gameplay roles remain
+                                                                unchanged.
+
+
+
+       JR-ANM-095 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                              095 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 95
+    heading: Bear canopy-underpass pursuit
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: a8ecd5d4784e0283ae4a404ab105cb6da905cc1184606f259e0b84af9d095a21
+    mediaSha256: bfc176c37bd5eda18c4918342cf0b2b1e6e44767feb8a1bb23e00f5cfc19b177
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-095
+    printedReference: Asset 38; Rig 45–49; Asset 26
+    relatedSourcePanels:
+    - asset-p026
+    - asset-p038
+    - rig-p045
+    - rig-p046
+    - rig-p047
+    - rig-p048
+    - rig-p049
+- id: animation-p096
+  group: source-animation-p096
+  image: media/animation-p096.avif
+  caption: Bear capture sequence
+  notes:
+    action: Animation · page 96
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      BEAR PURSUIT | JR-ANM-096                                                          Concept 18; Asset 38; Rig 45–49
+
+
+                                         Bear capture sequence
+
+      Present a playful nonviolent terminal reaction by the same bear once actual collision between the
+      runner and pursuer is confirmed.
+
+                 Existing design reference                                   Timing & control intent
+
+                                                                  Confirmed terminal event → pose →
+                                                                  result. Duration not fixed.
+
+
+
+
+                                                                  Author an individual Action with the source rig.
+                                                                  Preview contact targets, evaluated meshes and
+                                                                  envelope at the actual motor trajectory.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+               Collision                        React                       Hold                      Result
+
+
+
+
+            Confirmed                           Settle                Capture pose                  Transition
+
+               Motor ends                      No harm                    One event                  Terminal
+
+
+
+                                                     Animation contract
+
+        Actor                           BEA only; same selected pursuer
+
+
+        Contact                         Actual collision; no distance-based capture
+
+
+        Pose                            Stop locomotion, orient, hold expressive pose; no attacks
+
+
+        Result                          Freeze simulation; transition exactly once
+
+
+
+
+       Acceptance gate                                           Design boundary
+       No biting, striking, second collision, health rule        Capture outcome is confirmed; pose/staging is a
+       or change of pursuer.                                     nonviolent proposal, not an approved scripted
+                                                                 gesture.
+
+
+
+       JR-ANM-096 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                               096 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 96
+    heading: Bear capture sequence
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: f574a03a0054161e59f4aebcf1f9988c894bc5a01d60146a7c79815547537a59
+    mediaSha256: 8e630653ce6ce9d8958c30440623b75e211f846cfd34a51304668728fb23f999
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-096
+    printedReference: Concept 18; Asset 38; Rig 45–49
+    relatedSourcePanels:
+    - asset-p038
+    - concept-p018
+    - rig-p045
+    - rig-p046
+    - rig-p047
+    - rig-p048
+    - rig-p049

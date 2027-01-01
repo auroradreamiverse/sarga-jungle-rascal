@@ -1,0 +1,232 @@
+---
+schemaVersion: 3
+metadata:
+  id: collectibles-host-plants-optimization-and-import
+  title: Host Plants — Optimization And Import
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.collectibles
+    id: host-plants
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: optimization-and-import
+  description: Jungle Rascal design reference for Host Plants — Optimization And Import.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Host Plants — Optimization And Import.
+  tags:
+  - jungle-rascal
+  - optimization-and-import
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p064
+  title: Fruit-bearing host plants and attachments
+  parent: null
+  description: Game Asset Optimization · page 64
+- id: source-integration-p068
+  title: Fruit-bearing host plants and attachment sockets
+  parent: null
+  description: Game Asset Export and Integration · page 68
+panels:
+- id: optimization-p064
+  group: source-optimization-p064
+  image: media/optimization-p064.avif
+  caption: Fruit-bearing host plants and attachments
+  notes:
+    action: Game Asset Optimization · page 64
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      COLLECTIBLES | JR-OPT-064                                                                  P1 57; P2 84–85; P3 84–85
+
+
+
+                   Fruit-bearing host plants and attachments
+
+      Optimize the original collectible or attachment geometry while preserving its exact visible
+      identity, attachment, query centre and current design-defined behaviour.
+
+
+                Existing design reference                                  Budget / measurement plan
+
+                                                                             Proposed triangle ceilings
+                                                                    LOD0                                            800
+
+
+                                                                    LOD1                                            400
+
+
+                                                                    LOD2                                            200
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                     triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source identity               Ground host H1.40/stem Ø.08, root r.50, rigid foliage Ø1.00; canopy branch
+                                      L.80/Ø.16.
+
+        Geometry                      G01 host ≤800/400/200; C01 host ≤400/200/100. Fruit counted separately;
+                                      keep soft shoot and stalk socket.
+
+        Materials                     Use existing stem/leaf/bark maps; no dedicated texture per plant.
+
+
+        Gameplay lock                 Ground root X1.85 vs fruit .75; canopy anchor X1.15/Z+.35 vs fruit
+                                      X.70/Z−.55. No change to query.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Measure                               02 Derive                          03 Test
+        Record exact asset dimensions,           Reduce hidden details, preserve    Inspect pickup at all visible
+        triangle count, pivot, attachment        silhouette and attachment          distances; replay query
+        and texture bytes.                       surfaces.                          acceptance independently of
+                                                                                    mesh LOD.
+
+
+
+       Acceptance gate                                             Design boundary
+       Actual stem-tip joins; remove only selected fruit,          Proposed production budgets; actual meshes,
+       host remains.                                               device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-064 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                              064 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 64
+    heading: Fruit-bearing host plants and attachments
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 4fc46d8d5829424988c41b63bc5d877da28bbfc6637ea0330e91a03542dd5a5c
+    mediaSha256: 75779b2b15bcfeefac05ad5274d86e266535d4eb498bae5705839162beb0c01f
+    avifQuality: 80
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-064
+    printedReference: P1 57; P2 84–85; P3 84–85
+    relatedSourcePanels:
+    - asset-p057
+    - material-p084
+    - material-p085
+    - model-p084
+    - model-p085
+- id: integration-p068
+  group: source-integration-p068
+  image: media/integration-p068.avif
+  caption: Fruit-bearing host plants and attachment sockets
+  notes:
+    action: Game Asset Export and Integration · page 68
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      COLLECTIBLES | JR-INT-068                                                                      P1 57; P2 84–85; P3 84–85; P6 64
+
+
+
+             Fruit-bearing host plants and attachment sockets
+
+      Import this exact source collectible or host using independent visual meshes, attachment
+      metadata and a separate query contract. Collection state cannot be inferred from rendering.
+
+
+                    Existing design reference                                                Integration flow
+
+                                                                                SOURCE
+                                                                                JR-COL-HST-G01/C01
+
+
+                                                                                UE ASSET
+                                                                                Canonical mesh + slot map
+
+
+                                                                                RUNTIME
+                                                                                Typed anchor / query or host
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock                          G01 H1.40 m, root r.50, rigid foliage Ø1; C01 branch L.80/Ø.16.
+
+
+         Mesh / maps                          SM_JR_COL_HST_G01/C01; G01≤800/400/200, C01≤400/200/100; shared
+                                              bark/leaf/stem, fruit separate.
+
+         Anchor / role                        Ground root X1.85 vs fruit .75; canopy branch X1.15/Z+.35 vs fruit .70/−.55.
+                                              Tip socket local; host remains after pickup.
+
+         UE integration                       Registry references one asset ID per variant. Attach using converted local
+                                              transforms; separate nonblocking query and occurrence state.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                            03 Assemble
+        Stage mesh, material IDs, exact                   Assign explicit LOD files and        Place at validated source anchor,
+        pivot and attachment transforms.                  reviewed texture slots.              replay query or host retention.
+
+
+
+
+        Acceptance gate                                                      Design boundary
+        Exact stalk alignment, no solid intrusion, no                        Proposed implementation; actual asset export,
+        removed host.                                                        import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-068 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               068 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 68
+    heading: Fruit-bearing host plants and attachment sockets
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 323fcc8db4df06a479d58f33ade1de47c1c952b802dbd02ce7be803d08fa5fe7
+    mediaSha256: dcb278c8f92c125aecd222af402bf59f826941901da03a4d38320565d2428896
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-068
+    printedReference: P1 57; P2 84–85; P3 84–85; P6 64
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p057
+    - material-p084
+    - material-p085
+    - model-p084
+    - model-p085
+    - optimization-p064

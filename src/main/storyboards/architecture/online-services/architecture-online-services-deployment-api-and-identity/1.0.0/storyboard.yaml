@@ -1,0 +1,222 @@
+---
+schemaVersion: 3
+metadata:
+  id: architecture-online-services-deployment-api-and-identity
+  title: Online Services — Deployment API And Identity
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.architecture
+    id: online-services
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: deployment-api-and-identity
+  description: Jungle Rascal design reference for Online Services — Deployment API And Identity.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Online Services — Deployment API And Identity.
+  tags:
+  - jungle-rascal
+  - deployment-api-and-identity
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1440
+      height: 1018
+    aspect_ratio: 1440:1018
+groups:
+- id: source-architecture-p023
+  title: Online Services | Backend deployment topology
+  parent: null
+  description: System Architecture · page 23
+- id: source-architecture-p024
+  title: Online Services | API gateway and contracts
+  parent: null
+  description: System Architecture · page 24
+- id: source-architecture-p025
+  title: Online Services | Optional identity and profile ownership
+  parent: null
+  description: System Architecture · page 25
+panels:
+- id: architecture-p023
+  group: source-architecture-p023
+  image: media/architecture-p023.avif
+  caption: Online Services | Backend deployment topology
+  notes:
+    action: System Architecture · page 23
+    caption: |2
+       JUNGLE
+       RASCAL
+                           Jungle Rascal
+                           System Architecture • Technical design proposal
+
+
+
+
+        Online Services | Backend deployment topology
+
+      If online features are enabled, deploy a stateless HTTPS service with separate durable storage and asynchronous jobs. No per-run world server.
+
+                                                                              artifact fetch
+
+                     Installed clients                                   TLS entry / API                                      CDN / object origin
+             Local simulation + queued requests                  Rate limit • authentication • routing                      Immutable release artifacts
+
+
+
+
+                  Backend application                                     Worker process                                            Database
+          Release • identity (optional) • data intake         Outbox processing • validation • retention             Transactions • unique run IDs • revisioned
+                                                                                                                                      records
+
+                                                                         durable transactions
+
+
+
+        Initial implementation                                                            Traffic isolation
+        Proposed stack: Kotlin/JVM service (Spring Boot), PostgreSQL,                     Deliver large content objects through CDN/object storage where
+        containerized API and worker, TLS ingress, and object storage/CDN for             needed; API serves small contracts. Never expose the database
+        large files. No vendor selection yet.                                             directly to clients.
+
+
+
+       Online plane is optional: configuration/content distribution can operate without accounts, cloud scores or public rankings.
+
+
+      JUNGLE RASCAL / TECHNICAL DESIGN                            Proposed architecture • 23 December 2026                                                   23 / 37
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: architecture
+    page: 23
+    heading: Online Services | Backend deployment topology
+    pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
+    renderedRgbSha256: 553877195cf278d69a4b3fe21f63da036290c3585d4e7ec7679ba96a00d780c0
+    mediaSha256: a868e2a44539d66452fe4341b910161b1d2366136182133c5a0076787d11253d
+    avifQuality: 60
+    pixelWidth: 1440
+    pixelHeight: 1018
+- id: architecture-p024
+  group: source-architecture-p024
+  image: media/architecture-p024.avif
+  caption: Online Services | API gateway and contracts
+  notes:
+    action: System Architecture · page 24
+    caption: |2
+       JUNGLE
+       RASCAL
+                           Jungle Rascal
+                           System Architecture • Technical design proposal
+
+
+
+
+        Online Services | API gateway and contracts
+
+      Proposed versioned JSON/HTTPS interface. Add private endpoints only when the corresponding product feature is enabled.
+
+
+
+        GET /v1/bootstrap                   Public, cacheable release metadata by platform/build/channel; returns compatibility and manifest ID.
+
+
+        GET /v1/manifests/{id}              Immutable manifest metadata and artifact locations; client verifies signed manifest.
+
+
+        POST /v1/session                    Optional identity exchange; validate provider evidence and return short-lived scoped access token.
+
+
+        POST /v1/runs                       Optional authenticated cloud-run intake; stable runId and idempotency key, returns receipt + trust status.
+
+
+        GET /v1/profile                     Optional account-owned snapshot with revision; never accepts a player ID as authorization.
+
+
+
+
+        Request envelope                                                                    Failure semantics
+        API version, request ID, build/content/rules versions, authentication               400 invalid schema; 401/403 identity/scope; 409 conflicting
+        only for private routes. Validate schema, limits and ownership.                     replay/version; 429 retry policy; 5xx transient. Include
+                                                                                            machine-readable error code.
+
+
+
+       These are proposed endpoint names and semantics; no public ranking, purchases or multiplayer endpoints are introduced.
+
+
+      JUNGLE RASCAL / TECHNICAL DESIGN                              Proposed architecture • 23 December 2026                                              24 / 37
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: architecture
+    page: 24
+    heading: Online Services | API gateway and contracts
+    pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
+    renderedRgbSha256: d1b43b2f65bc6450f8233dc7f1ff4c89e27de28c36041428c76d1512388513c9
+    mediaSha256: f9c22a63fa881e39c77090f3dbacbc579bbeda7d1fa1a4fab26175b32f8e1609
+    avifQuality: 60
+    pixelWidth: 1440
+    pixelHeight: 1018
+- id: architecture-p025
+  group: source-architecture-p025
+  image: media/architecture-p025.avif
+  caption: Online Services | Optional identity and profile ownership
+  notes:
+    action: System Architecture · page 25
+    caption: |2
+       JUNGLE
+       RASCAL
+                          Jungle Rascal
+                          System Architecture • Technical design proposal
+
+
+
+
+        Online Services | Optional identity and profile ownership
+
+      Offline play needs no account. If cloud sync is approved, bind every private API call to a server-resolved subject.
+
+
+
+                    Client                             Identity module                              Identity provider                       Profile store
+
+                          Exchange approved provider proof
+
+                                                                 Validate proof, app audience, issuer and
+                                                                                   expiry
+                                                                              Verified subject
+
+                                                                                   Find or create subject's profile transactionally
+
+                                                                                             Internal account ID + revision
+
+                        Scoped access token / account snapshot
+
+
+
+
+        Guest/local boundary                                                               Token lifecycle
+        A local installation ID identifies storage on device, not a trusted                Store secrets via platform-secure storage; rotate/refresh token as
+        account. Guest migration would require explicit user consent and a                 required. Expired token delays queued sync; it does not stop local play.
+        defined merge policy.
+
+
+
+       Identity provider, sign-in UX, profile fields and cross-device support remain optional decisions.
+
+
+      JUNGLE RASCAL / TECHNICAL DESIGN                             Proposed architecture • 23 December 2026                                                     25 / 37
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: architecture
+    page: 25
+    heading: Online Services | Optional identity and profile ownership
+    pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
+    renderedRgbSha256: ad1d462776b61d0abeb6e51373d13b0d0d54c9a91198afe5745933a12380134f
+    mediaSha256: fab3b79283e669d66805158fe06ab146e769c1122a3ce76aedadbf49742e5d44
+    avifQuality: 60
+    pixelWidth: 1440
+    pixelHeight: 1018

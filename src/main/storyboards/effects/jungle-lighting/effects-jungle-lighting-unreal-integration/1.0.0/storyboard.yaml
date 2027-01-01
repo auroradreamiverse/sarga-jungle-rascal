@@ -1,0 +1,127 @@
+---
+schemaVersion: 3
+metadata:
+  id: effects-jungle-lighting-unreal-integration
+  title: Jungle Lighting — Environmental daylight, shadows and lighting
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.effects
+    id: jungle-lighting
+    version: 1.0.0
+  type: sarga.storyboard.visual-effects-design
+  aspect: unreal-integration
+  description: Jungle Rascal design reference for Jungle Lighting — Environmental daylight, shadows and lighting.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Jungle Lighting — Environmental daylight, shadows and lighting.
+  tags:
+  - jungle-rascal
+  - unreal-integration
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-integration-p109
+  title: Environmental daylight, shadows and lighting
+  parent: null
+  description: Game Asset Export and Integration · page 109
+panels:
+- id: integration-p109
+  group: source-integration-p109
+  image: media/integration-p109.avif
+  caption: Environmental daylight, shadows and lighting
+  notes:
+    action: Game Asset Export and Integration · page 109
+    caption: |2
+                         3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                          JUNGLE RASCAL
+      LIGHTING AND EFFECTS | JR-INT-109                                                            P1 71; P2 119; P3 127; P6 105
+
+
+
+               Environmental daylight, shadows and lighting
+
+      Create one world-space lighting look based on JR-FX-ENV-L01. Lighting does not follow module
+      rotation or turn every new module into a separate world light source.
+
+
+                 Existing design reference                                               Integration flow
+
+                                                                         SOURCE
+                                                                         L01 warm forest daylight
+
+
+                                                                         UE WORLD
+                                                                         Light / ambient / shadows
+
+
+                                                                         MODULES
+                                                                         Continuous shared illumination
+          Existing source art / schematic; not an engine capture
+
+
+
+                       Export / import contract | implementation and source lock
+
+        Look lock                       Direct 5200 K, sun elevation50°, source direction +X/+Y; ambient tint
+                                        #A8C6A7. Convert direction in world frame, no per-module yaw.
+
+        Implementation                  Proposed shared directional and ambient/skylight setup; choose baked/static/dynamic
+                                        settings only after target renderer and source look comparison.
+
+
+        Readability                     Shots must reveal route, hazards, hero/chaser and canopy grips. Foliage
+                                        shadow settings and material response checked at seams.
+
+        Budget                          PDF6 trial lighting/shadow GPU p95 ≤6 ms within total GPU25 ms; actual
+                                        device and render settings open.
+
+
+
+                                              Build and integration workflow
+
+        01 Configure                               02 Compare                             03 Profile
+        Build a shared UE lighting preset,         Check same camera, source art          Measure shadow and lighting
+        source colour/direction and                colour, grade and visibility across    passes on chosen device.
+        environment.                               modules.
+
+
+
+
+       Acceptance gate                                                Design boundary
+       No per-module light rotation, changed route                    Proposed implementation; actual asset export,
+       readability or unmeasured performance claim.                   import and engine-side validation pending.
+
+
+
+
+                              JR-INT-109 • Specification • Import / gameplay tests pending
+
+
+       Aurora Dreamiverse • Blender-to-Unreal integration specification                                            109 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 109
+    heading: Environmental daylight, shadows and lighting
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 4a20f4b3c7b73beb65cbae99c93b0f258a1721c2cfae6455aef2f30e8c300f16
+    mediaSha256: 6d29c271b888476e603952553c015bd0b46e36108d1006fb2afaa75d10ca8370
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-109
+    printedReference: P1 71; P2 119; P3 127; P6 105
+    relatedSourcePanels:
+    - asset-p071
+    - material-p127
+    - model-p119
+    - optimization-p105

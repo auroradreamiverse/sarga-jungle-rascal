@@ -1,0 +1,125 @@
+---
+schemaVersion: 3
+metadata:
+  id: game-route-generation-pooling-and-streaming
+  title: Route Generation — Endless track streaming and module pooling
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.game
+    id: route-generation
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: pooling-and-streaming
+  description: Jungle Rascal design reference for Route Generation — Endless track streaming and module pooling.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Route Generation — Endless track streaming and module pooling.
+  tags:
+  - jungle-rascal
+  - pooling-and-streaming
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p117
+  title: Endless track streaming and module pooling
+  parent: null
+  description: Game Asset Optimization · page 117
+panels:
+- id: optimization-p117
+  group: source-optimization-p117
+  image: media/optimization-p117.avif
+  caption: Endless track streaming and module pooling
+  notes:
+    action: Game Asset Optimization · page 117
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      RUNTIME RESOURCE MANAGEMENT | JR-OPT-117                                              PA 8–10; P1 28; P2 113; P5 138
+
+
+
+                Endless track streaming and module pooling
+
+      Keep the runtime endlessly assembling validated authored modules while reusing geometry and
+      occurrence records. Loaded look-ahead must cover actual worst-case asset load time and motor
+      reaction margin.
+
+                Existing design reference                                 Budget / measurement plan
+
+                                                                    PLAN
+                                                                    Seed + compatible chunk index
+
+
+                                                                    STAGE
+                                                                    Mesh + collision + anchors
+
+
+                                                                    RETIRE
+                                                                    After all references clear
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Look-ahead                    D ≥ vmax × worst measured load time + reaction and safety margins.
+                                      Choose count from actual module lengths/speeds, not arbitrary fixed count.
+
+        Atomic activation             Stage source mesh, collision, route graph and anchors together. No actor
+                                      enters unloaded region. Safe continuation or safe pause if unavailable.
+
+        Pooling                       Use shared immutable geometry/material refs; per occurrence unique
+                                      ID/transform/state. Retain hero, pursuer, grip/support and python tail history.
+
+        Budget                        Prewarm measured peak overlap +20% trial; track live/idle counts, resident
+                                      bytes and allocation churn; enforce no unbounded growth.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Instrument                            02 Stress                          03 Verify
+        Record request, ready, activate,         Measure peak speed and slowest     Confirm planned look-ahead and
+        retire and release timestamps.           loads, all valid seams incl.       memory plateau; reject invalid
+                                                 canopy transitions.                candidate safely.
+
+
+
+
+       Acceptance gate                                            Design boundary
+       No unloaded contact, lost route/actor, unbounded           Proposed production budgets; actual meshes,
+       allocations or state leakage.                              device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-117 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                              117 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 117
+    heading: Endless track streaming and module pooling
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: db5554385b7bbe4615d5f9e543c534c7ecc876b754da96476da37d8324852632
+    mediaSha256: c81343cb7ac1d47a0ace5a374c0f9a9328c64b92cf93a3ddcd71fa30d48ba4d2
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-117
+    printedReference: PA 8–10; P1 28; P2 113; P5 138
+    relatedSourcePanels:
+    - animation-p138
+    - asset-p028
+    - model-p113

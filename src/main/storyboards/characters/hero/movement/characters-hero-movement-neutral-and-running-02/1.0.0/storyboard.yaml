@@ -1,0 +1,127 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-movement-neutral-and-running-02
+  title: Hero Movement — Neutral And Running · Part 2
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: movement
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: neutral-and-running/part-2
+  description: Jungle Rascal design reference for Hero Movement — Neutral And Running · Part 2.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Movement — Neutral And Running · Part 2.
+  tags:
+  - jungle-rascal
+  - neutral-and-running
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p015
+  title: Hero running body movement
+  parent: null
+  description: Animation · page 15
+panels:
+- id: animation-p015
+  group: source-animation-p015
+  image: media/animation-p015.avif
+  caption: Hero running body movement
+  notes:
+    action: Animation · page 15
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      HERO GROUND MOVEMENT | JR-ANM-015                                                          Asset 30; Rig 12–15, 29
+
+
+                                 Hero running body movement
+
+      Coordinate pelvis bob, spine counter-rotation and shoulder sway to balance alternating leg
+      impulses.
+
+                 Existing design reference                                   Timing & control intent
+
+                                                                    One additive pose layer synchronized
+                                                                    to page 12; no extra trajectory
+
+
+
+
+                                                                    Create the named Action or pose strip. Key
+                                                                    ROOT-motion reference, CTRL targets and matching
+                                                                    FK; evaluate DEF chains and full costume.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+               0%                      25%                    50%                    75%                 100%
+
+
+
+
+         Compression                Extension            Compression               Extension            Repeat
+
+           Pelvis low                   Lift             Opposite side                Lift              Same root
+
+
+
+                                                     Animation contract
+
+        Pelvis                          Small vertical and transverse offset under support
+
+
+        Spine                           Spine.01/.02 and chest smooth counter-twist, no axial stretch
+
+
+        Head                            Look along route tangent; stabilize gaze
+
+
+        Costume                         Sash, strap and bag secondary channels follow evaluated body
+
+
+
+
+       Acceptance gate                                           Design boundary
+       Continuous chest/hip motion, stable head, no              Existing design and rig dimensions govern;
+       circumference or clothing distortion.                     phases are proposed normalized authoring
+                                                                 guides. No gameplay timing or speed is fixed.
+
+
+
+       JR-ANM-015 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                               015 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 15
+    heading: Hero running body movement
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 7f4fbc35a3ab9663d1a323efad06054da6f72d4571e3f3a299c5af4ac5cdb2c3
+    mediaSha256: fc6d45deff8048484a5f747ef2522414c71ab8b3282c9056c86417c41d4374cf
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-015
+    printedReference: Asset 30; Rig 12–15, 29
+    relatedSourcePanels:
+    - asset-p030
+    - rig-p012
+    - rig-p013
+    - rig-p014
+    - rig-p015
+    - rig-p029

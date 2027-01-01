@@ -1,0 +1,403 @@
+---
+schemaVersion: 3
+metadata:
+  id: environment-trees-and-roots-materials-02
+  title: Trees And Roots — Materials · Part 2
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.environment
+    id: trees-and-roots
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials/part-2
+  description: Jungle Rascal design reference for Trees And Roots — Materials · Part 2.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Trees And Roots — Materials · Part 2.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p059
+  title: Standing obstacle tree L03
+  parent: null
+  description: Materials and Texturing · page 59
+- id: source-material-p060
+  title: Canopy support tree M01
+  parent: null
+  description: Materials and Texturing · page 60
+- id: source-material-p061
+  title: Understory tree M02
+  parent: null
+  description: Materials and Texturing · page 61
+- id: source-material-p062
+  title: Sapling M03
+  parent: null
+  description: Materials and Texturing · page 62
+panels:
+- id: material-p059
+  group: source-material-p059
+  image: media/material-p059.avif
+  caption: Standing obstacle tree L03
+  notes:
+    action: Materials and Texturing · page 59
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT MATERIALS | JR-TEX-059                                               SOURCE: PDF 1, P. 45; PDF 2, P. 58
+
+
+                                    Standing obstacle tree L03
+
+      L03 is the measured standing-tree path obstacle. Use brown bark, mossy compact roots and a
+      readable trunk silhouette while preserving alternate routes.
+
+
+               Original asset appearance                                 Proposed texture-map study
+
+
+
+                                                                      Bark           Moss        Leaf upper      Underside
+                                                                    #603A2A        #456548        #355B28         #65763D
+
+
+
+
+                                                                     Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                      Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Bark 48; moss 11; foliage 50–53; R02 (55)
+        Roughness / metallic        0.83 bark / 0.55 leaf proposed / 0 proposed
+        UV / map size               Reuse bark metre tile + C04 leaf UV (proposal)
+        Maps and channels           BC, R, N; bark/moss and foliage masks
+        Shader proposal             Shared bark/leaf shaders; no displacement
+
+
+
+                                           Blender construction workflow
+
+        01 Trunk and roots             Map bark along vertical trunk, following limbs at forks. Assign R02 (55)
+                                       with continuous bark and moss at lower shelter.
+
+
+        02 Foliage                     Reuse the C01–C04 foliage hierarchy as appropriate to the modeled
+                                       crown. Preserve upper and underside tints; do not bake canopy shadows.
+
+
+        03 Asset assignment            Use restrained moss near grade; maintain distinct trunk silhouette in running
+                                       camera. No extra glowing warning stripe, raised bark or expanded root shape.
+
+
+
+       Source requirement                                         Acceptance
+       p.45 L03 H12.00, trunk Ø1.50, root Ø2.40,                  Check full obstacle envelope against p.14;
+       crown Ø5.80, lowest limb Z4.20 m.                          adjacent routes remain clear. Ensure bark
+                                                                  reads in shade with no extra collision.
+
+
+
+                JR-TEX-059 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                    059 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 59
+    heading: Standing obstacle tree L03
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 373f9133c64d06c64043fdb894c2fcf02264a2390abc8870f758d2873e22ddbd
+    mediaSha256: 321555a1e4ed6f5a1b3aa5dbcee2df804eb0776de7e5a2f440c1fb4a3eca7440
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-059
+    printedReference: 'SOURCE: PDF 1, P. 45; PDF 2, P. 58'
+    relatedSourcePanels:
+    - asset-p045
+    - model-p058
+- id: material-p060
+  group: source-material-p060
+  image: media/material-p060.avif
+  caption: Canopy support tree M01
+  notes:
+    action: Materials and Texturing · page 60
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT MATERIALS | JR-TEX-060                                              SOURCE: PDF 1, P. 46; PDF 2, P. 59
+
+
+                                     Canopy support tree M01
+
+      M01 supports the exact canopy grasp guides. Keep compact mossy roots and visually continuous
+      bark and wraps with no alteration of contact or clearance.
+
+
+               Original asset appearance                                Proposed texture-map study
+
+
+
+                                                                     Bark           Moss        Leaf upper      Underside
+                                                                   #603A2A        #456548        #355B28         #65763D
+
+
+
+
+                                                                    Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                     Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Bark 48; moss 11; foliage 50–53; R02 (55)
+        Roughness / metallic        0.83 bark / 0.55 leaf proposed / 0 proposed
+        UV / map size               Reuse bark metre tile + C04 leaf UV (proposal)
+        Maps and channels           BC, R, N; bark/moss and foliage masks
+        Shader proposal             Shared bark/leaf shaders; no displacement
+
+
+
+                                           Blender construction workflow
+
+        01 Trunk and roots             Map bark along vertical trunk, following limbs at forks. Assign R02 (55)
+                                       with continuous bark and moss at lower shelter.
+
+
+        02 Foliage                     Reuse the C01–C04 foliage hierarchy as appropriate to the modeled
+                                       crown. Preserve upper and underside tints; do not bake canopy shadows.
+
+
+        03 Asset assignment            Assign V02 wrap row 68 on existing wrap geometry. Total trunk+wrap Ø≤0.90
+                                       m above roots; keep shade/texture from hiding exposed graspable V01.
+
+
+
+       Source requirement                                        Acceptance
+       p.46 H10.50, trunk Ø.80, root Ø1.30, crown                Inspect grip side and M01 pivot; preserve
+       Ø4.20, lowest major limb Z7.00 m.                         sampled 0.355 m grip reserve and crown tips
+                                                                 ≥grip Z+0.30 m above guide.
+
+
+
+                JR-TEX-060 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                   060 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 60
+    heading: Canopy support tree M01
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 70279632346cb57db5590f23ed44066dfea3d7233d02458853da11d5a03ff2de
+    mediaSha256: 879f463198484b2e79f6c983ee4170d533a068849fab5884ede17fbcb99eb599
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-060
+    printedReference: 'SOURCE: PDF 1, P. 46; PDF 2, P. 59'
+    relatedSourcePanels:
+    - asset-p046
+    - model-p059
+- id: material-p061
+  group: source-material-p061
+  image: media/material-p061.avif
+  caption: Understory tree M02
+  notes:
+    action: Materials and Texturing · page 61
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT MATERIALS | JR-TEX-061                                              SOURCE: PDF 1, P. 46; PDF 2, P. 60
+
+
+                                          Understory tree M02
+
+      M02 is an understory tree placed only in tested decorative pockets. Use the same bark and
+      broadleaf system with a compact root and smaller branch grain.
+
+
+               Original asset appearance                                Proposed texture-map study
+
+
+
+                                                                     Bark           Moss        Leaf upper      Underside
+                                                                   #603A2A        #456548        #355B28         #65763D
+
+
+
+
+                                                                    Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                     Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Bark 48; moss 11; foliage 50–53; R02 (55)
+        Roughness / metallic        0.83 bark / 0.55 leaf proposed / 0 proposed
+        UV / map size               Reuse bark metre tile + C04 leaf UV (proposal)
+        Maps and channels           BC, R, N; bark/moss and foliage masks
+        Shader proposal             Shared bark/leaf shaders; no displacement
+
+
+
+                                           Blender construction workflow
+
+        01 Trunk and roots             Map bark along vertical trunk, following limbs at forks. Assign R02 (55)
+                                       with continuous bark and moss at lower shelter.
+
+
+        02 Foliage                     Reuse the C01–C04 foliage hierarchy as appropriate to the modeled
+                                       crown. Preserve upper and underside tints; do not bake canopy shadows.
+
+
+        03 Asset assignment            Use smaller branch-scale detail normal while preserving metric trunk
+                                       grain. Keep foliage variation understated and all sweep within pocket.
+
+
+
+       Source requirement                                        Acceptance
+       p.46 H7.50, trunk Ø.55, root Ø1.00, crown                 Verify crown colour and root seam; no
+       Ø3.20, lowest major limb Z3.20 m.                         branches, textures or foliage obscure
+                                                                 connectors, contact guides or pursuit.
+
+
+
+                JR-TEX-061 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                   061 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 61
+    heading: Understory tree M02
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 417fac35bee626261393898184105e93ad1709707b6d549fe8ce5f379ffbc43d
+    mediaSha256: acba149924e65ea937299021b78a3344a9691663b1001517ea6cb907450f7cfa
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-061
+    printedReference: 'SOURCE: PDF 1, P. 46; PDF 2, P. 60'
+    relatedSourcePanels:
+    - asset-p046
+    - model-p060
+- id: material-p062
+  group: source-material-p062
+  image: media/material-p062.avif
+  caption: Sapling M03
+  notes:
+    action: Materials and Texturing · page 62
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT MATERIALS | JR-TEX-062                                              SOURCE: PDF 1, P. 46; PDF 2, P. 61
+
+
+                                                    Sapling M03
+
+      M03 is the compact 3.80 m sapling with slender trunk and young foliage tips. Preserve the small
+      silhouette, muted natural hues and decorative status.
+
+
+               Original asset appearance                                Proposed texture-map study
+
+
+
+                                                                     Bark           Moss        Leaf upper      Underside
+                                                                   #603A2A        #456548        #355B28         #65763D
+
+
+
+
+                                                                    Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                     Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Bark 48; moss 11; foliage 50–53; R02 (55)
+        Roughness / metallic        0.83 bark / 0.55 leaf proposed / 0 proposed
+        UV / map size               Reuse bark metre tile + C04 leaf UV (proposal)
+        Maps and channels           BC, R, N; bark/moss and foliage masks
+        Shader proposal             Shared bark/leaf shaders; no displacement
+
+
+
+                                           Blender construction workflow
+
+        01 Trunk and roots             Map bark along vertical trunk, following limbs at forks. Assign R02 (55)
+                                       with continuous bark and moss at lower shelter.
+
+
+        02 Foliage                     Reuse the C01–C04 foliage hierarchy as appropriate to the modeled
+                                       crown. Preserve upper and underside tints; do not bake canopy shadows.
+
+
+        03 Asset assignment            Assign C03 tips on slender existing stems. Use fine bark at scale; moss only
+                                       near grade. Keep small pocket stable, no markers or added geometry.
+
+
+
+       Source requirement                                        Acceptance
+       p.46 H3.80, trunk Ø.22, root Ø.48, crown                  Check fine branches and tips at
+       Ø1.45, lowest limb Z1.30 m.                               running-camera distance; no fruit-like accents
+                                                                 or foliage entering any route sweep.
+
+
+
+                JR-TEX-062 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                   062 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 62
+    heading: Sapling M03
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: f2e3f1b6b61dbbc336fe61f3edce78dd478226efa616dc8f1ef01c46ebf2f08f
+    mediaSha256: 936ab5bba613132750eac6bd118a7317559f0bc578057fb3e58e59d3c4e57d51
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-062
+    printedReference: 'SOURCE: PDF 1, P. 46; PDF 2, P. 61'
+    relatedSourcePanels:
+    - asset-p046
+    - model-p061

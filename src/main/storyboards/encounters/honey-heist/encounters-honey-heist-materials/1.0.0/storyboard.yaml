@@ -1,0 +1,128 @@
+---
+schemaVersion: 3
+metadata:
+  id: encounters-honey-heist-materials
+  title: Honey Heist — Honey Heist — Bear
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.encounters
+    id: honey-heist
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: materials
+  description: Jungle Rascal design reference for Honey Heist — Honey Heist — Bear.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Honey Heist — Honey Heist — Bear.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p124
+  title: Honey Heist — Bear
+  parent: null
+  description: Materials and Texturing · page 124
+panels:
+- id: material-p124
+  group: source-material-p124
+  image: media/material-p124.avif
+  caption: Honey Heist — Bear
+  notes:
+    action: Materials and Texturing · page 124
+    caption: |2
+                               3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                        JUNGLE RASCAL
+      OPENING ENCOUNTER MATERIALS | JR-TEX-124                                        SOURCE: PDF 1, P. 68; PDF 2, P. 116
+
+
+                                             Honey Heist — Bear
+
+      Use the original compact tree-root stash and amber comb. Match the root to established
+      bark/moss and keep wax and honey highlights attached to the independent comb.
+
+
+             Source appearance reference                                      Construction schematic
+
+                                                                               MATERIAL INSTANCE FLOW
+
+
+                                                                                       Root + comb
+
+
+                                                                                 Same comb at forearm
+
+
+                                                                                 Same BEA-01 continues
+
+                                                                               World light + FWD-01 unchanged
+                Inherited illustration / model schematic
+                                                                                Diagram • proposed workflow
+
+
+
+                                                     Technical settings
+        Hero slots                   Rows 18–29; original satchel/strap
+
+        Bear slots                   Rows 34–35; body fur, muzzle/paws
+
+        Props                        HNY-H01 wax/liquid 93; HNY-S01 94
+
+        Scenic tree                  M02 row 61; bark/moss 48/11
+
+        Stage anchors                Stash (−2.40,8,.204); comb (−2.22,8,.424)
+
+
+
+                                            Blender construction workflow
+
+        01 Root continuity               Match M02 root and stash bark grain at hollow contact. Keep moss natural
+                                         and loose leaf floor; opening faces +X. Do not bake comb into hollow.
+
+
+        02 Grab surface                  Use actual wax cells and restrained liquid highlights. Preserve comb texture
+                                         and separate wax/liquid zones during left forearm/chest staged pose.
+
+
+        03 Handoff                       Same bear retains fur, face and paw materials. Keep stash fixed, no baked
+                                         grab shadow. Match opening soil to running module and world L01.
+
+
+
+       Source requirement                                           Acceptance
+       JR-ENC-03; comb is opening prop, not fruit.                  Review hollow empty and filled, cell
+       Carry after opening undecided; same bear                     readability, honey drip highlight and forearm
+       continues.                                                   contact; compare bear before/after handoff.
+
+
+
+                JR-TEX-124 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                                124 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 124
+    heading: Honey Heist — Bear
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 548be9b841bc3d94f04e6a7a57793a1dd56a5ede5b4d85cb9c25984657368b90
+    mediaSha256: e396772a81474a82f009c49c72f08c201f181a8a5d4c3d4d757d29bf266af036
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-124
+    printedReference: 'SOURCE: PDF 1, P. 68; PDF 2, P. 116'
+    relatedSourcePanels:
+    - asset-p068
+    - model-p116

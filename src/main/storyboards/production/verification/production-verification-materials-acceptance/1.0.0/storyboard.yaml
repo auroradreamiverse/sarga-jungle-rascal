@@ -1,0 +1,316 @@
+---
+schemaVersion: 3
+metadata:
+  id: production-verification-materials-acceptance
+  title: Verification — Materials Acceptance
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.production
+    id: verification
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: materials-acceptance
+  description: Jungle Rascal design reference for Verification — Materials Acceptance.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Verification — Materials Acceptance.
+  tags:
+  - jungle-rascal
+  - materials-acceptance
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p133
+  title: Complete material catalogue
+  parent: null
+  description: Materials and Texturing · page 133
+- id: source-material-p134
+  title: Visual consistency and seam validation
+  parent: null
+  description: Materials and Texturing · page 134
+- id: source-material-p135
+  title: Final tracker and production handoff
+  parent: null
+  description: Materials and Texturing · page 135
+panels:
+- id: material-p133
+  group: source-material-p133
+  image: media/material-p133.avif
+  caption: Complete material catalogue
+  notes:
+    action: Materials and Texturing · page 133
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                     JUNGLE RASCAL
+      FINAL VALIDATION | JR-TEX-133                                          SOURCE: PDF 1, P. 73; PDF 2, PP. 121–122
+
+
+                                Complete material catalogue
+
+      Use this row-indexed registry to find every specified surface, shared slot and material assignment.
+      Asset IDs remain the source design IDs; derived names refer to material authoring only.
+
+
+                                    Complete material assignment index
+
+        Family / row range            Material identities and assignments
+
+
+        Terrain · 10–17               JR-MAT-SOIL-01 / MOSS-01 / EARTH-01; R04 root and D04 litter flush blends.
+
+
+        Hero · 18–29                  JR-CHR-HERO-MAT-01; skin, eyes, hair, beard, olive shorts, sash, leather
+                                      strap/satchel and brass.
+
+        Animals · 30–47               OST 30–31; CHE 32–33; BEA 34–35; PYT 36–37; GOR 38–39; ELE 40–41; DEE
+                                      42–43; RAB 44–45; MON 46–47.
+
+        Environment · 48–69           JR-MAT-BARK-01 / WOOD-END-01 / FOL-C04 / VINE-V01; shared C01–04, roots
+                                      R01–03, trees L01–03/M01–03, W01–03, vines V01–03.
+
+        Environment · 70–81           Shrubs S01–04, groundcover G01–04, JR-MAT-GRASS-D01, MOSS-01,
+                                      LITTER-D03, ST01 stone.
+
+        Collectibles · 82–90          JR-MAT-FRT-R01 / FRT-Y01; hosts G01/C01; JR-MAT-HRB-H01; H02–05 reserved
+                                      only.
+
+        Opening props · 91–96         JR-MAT-EGG-E01; N01 nest; JR-MAT-HNY-WAX / HNY-LIQUID; S01 stash;
+                                      JR-MAT-BAN-PEEL; P01 mat.
+
+        Track · 97–121                Reuse terrain and asset slots; seven-guide canopy, ground links, anchors and
+                                      endless seams.
+
+        Encounters · 122–126          JR-ENC-01–05: original identity and prop slots, no additional material-driven
+                                      gameplay.
+
+        FX · 127–132                  JR-FX-ENV L01/D01/A01; JR-FX-COL F01/H01/J01; appearance only.
+
+
+
+
+                                       Authoring registry requirements
+
+         Material instance           Asset ID + slot + mat name + source page + revision; resolve each
+                                     linked surface.
+
+         Texture records             BC, R, M, N, optional AO/mask/alpha, colour space and measured UV
+                                     scale. Keep final budgets for PDF 6.
+
+         Version control             No .001 duplicates; preserve source maps and bake pairing. H02–05
+                                     prototype only.
+
+
+
+         JR-TEX-133 • Catalogue complete; production datablocks and maps still to be authored
+
+
+       Aurora Dreamiverse • Blender material production guide                                              133 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 133
+    heading: Complete material catalogue
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 103a911a6936367958d042f6deadc976057d90606301d0b94a3bab51ad904bcb
+    mediaSha256: 76f2d9ad3004b524be593fb0ecb2869d31f701146c7ef3d83beee16ea6ffeaca
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-133
+    printedReference: 'SOURCE: PDF 1, P. 73; PDF 2, PP. 121–122'
+    relatedSourcePanels:
+    - asset-p073
+    - model-p121
+    - model-p122
+- id: material-p134
+  group: source-material-p134
+  image: media/material-p134.avif
+  caption: Visual consistency and seam validation
+  notes:
+    action: Materials and Texturing · page 134
+    caption: |2
+                            3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                     JUNGLE RASCAL
+      FINAL VALIDATION | JR-TEX-134                                           SOURCE: PDF 1, P. 73; PDF 2, PP. 121–122
+
+
+                     Visual consistency and seam validation
+
+      Validate the full appearance specification against both source PDFs. The current review covers
+      documentation and proposed material workflows; actual Blender and Unreal appearance tests are
+      future gates.
+
+                              Acceptance gates — implementation pending
+
+        Gate                       Required production check
+
+
+        Source identity            Hero 1.80 m; left-shoulder/right-hip satchel strap; original animal/coat/prop
+                                   identities. Do not change silhouettes.
+
+        Metric mapping             1 BU = 1 m; 30 × 18 m modules, 2.40 m paths. World XY 2 m tile proposal; exact
+                                   local curves and masks.
+
+        Map integrity              sRGB base colour; linear data; correct normal convention, padding, no accidental
+                                   overlaps, baked lighting or projection bleed.
+
+        Ground joins               Compare all 64 ordered base pairs plus 240 m reference assembly (8 modules / 7
+                                   joins). Geometry tolerance ≤.01 m / .1°; match colour, weights and normals.
+
+        Canopy joins               G/G+C interface signatures, z 6 m grips, seven guide curves; match UV/grip mask
+                                   at joins. No foliage blocking contact.
+
+        Clearance                  R04/D04 flush; 3.65 m headroom vs ostrich animated 2.50 m leaves 1.15 m.
+                                   Elephant excluded below occupied canopy.
+
+        State changes              Five encounter identities, separate props, attached fruit removed only on pickup.
+                                   H02–05 disabled. FX no query/collision.
+
+        Light and export           L01 world-space constant across yaw; compare neutral and jungle light, validate
+                                   in engine, benchmark and set budgets in PDF 6.
+
+
+
+                                           Seam inspection schematic
+
+
+
+
+                    Accept: matched layers                                  Reject: colour / phase break
+
+
+
+       Source precedence                                         Validation scope
+       CAN tree pivots p.22 override p.21; p.36 ostrich          PDF 2 fixture checks verify geometry, not material
+       animated H2.50 m governs p.26. Keep                       renders. Validate material assets and actual
+       unresolved modeling fit choices for production.           gameplay separately; no engine QA claimed.
+
+
+        JR-TEX-134 • Document consistency checked; physical surface and runtime acceptance pending
+
+
+       Aurora Dreamiverse • Blender material production guide                                               134 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 134
+    heading: Visual consistency and seam validation
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: b7489ba2eebf3e3455508386c88737ac458a66c780cd1cd0b6381e9ae9c83654
+    mediaSha256: 68b70237524c684ad28ee2d2f900a1089993608886b8861334d4216669fd3e86
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-134
+    printedReference: 'SOURCE: PDF 1, P. 73; PDF 2, PP. 121–122'
+    relatedSourcePanels:
+    - asset-p073
+    - model-p121
+    - model-p122
+- id: material-p135
+  group: source-material-p135
+  image: media/material-p135.avif
+  caption: Final tracker and production handoff
+  notes:
+    action: Materials and Texturing · page 135
+    caption: |2
+                            3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                      JUNGLE RASCAL
+      FINAL VALIDATION | JR-TEX-135                                          SOURCE: PDF 1, P. 73; PDF 2, PP. 121–122
+
+
+                       Final tracker and production handoff
+
+      All 135 ordered material and texturing specifications are covered. This is the cumulative PDF 3 of
+      7; use the following tracker and the exact source references for Blender production.
+
+
+                                       Complete documentation tracker
+
+        Section                                                      PDF 3 rows                Complete
+
+        Production standards                                         1–9                       9/9
+
+        Terrain materials                                            10–17                     8/8
+
+        Hero materials                                               18–29                     12/12
+
+        Animal materials                                             30–47                     18/18
+
+        Environment materials                                        48–81                     34/34
+
+        Collectible materials                                        82–90                     9/9
+
+        Encounter prop materials                                     91–96                     6/6
+
+        Track material assembly                                      97–121                    25/25
+
+        Opening encounter materials                                  122–126                   5/5
+
+        Lighting and visual effects                                  127–132                   6/6
+
+        Final validation / handoff                                   133–135                   3/3
+
+        TOTAL                                                        1–135                     135/135
+
+
+
+                                     Production handoff • next documents
+
+        PDF 4 — Rigging               Define skeletons, controls, weights, constraints, sockets and deformable
+                                      surface behavior. Preserve source anatomy and materials.
+
+        PDF 5 — Animation             Define actual running, transitions, canopy grips and staged openings;
+                                      validate skin/cloth/animal maps during deformation.
+
+        PDF 6 — Optimization          Measure actual polygon/texture budgets, LODs, material instances,
+                                      collision and mobile performance.
+
+        PDF 7 — Integration           Blender → Unreal; validate colour-space, texture channels, normal
+                                      orientation, material rebuilds and world-space seams.
+
+
+       Status: documentation complete. Map studies and schematic illustrations are references; final production
+       textures, Blender material assets, rigs, animations and runtime tests remain to be built.
+
+
+          135 / 135 • Materials and Texturing guide complete • One cumulative illustrated PDF
+
+
+       Aurora Dreamiverse • Blender material production guide                                            135 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 135
+    heading: Final tracker and production handoff
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 4bb67fa4e59fde8322d96fa8de0b27c9d31ec3d4e595898b6249f94e6aa1f445
+    mediaSha256: e6c40e4af78e5f67cf03c97259c63e452acc3d4366c3aefacc523d5b357fbac0
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-135
+    printedReference: 'SOURCE: PDF 1, P. 73; PDF 2, PP. 121–122'
+    relatedSourcePanels:
+    - asset-p073
+    - model-p121
+    - model-p122

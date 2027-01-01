@@ -1,0 +1,441 @@
+---
+schemaVersion: 3
+metadata:
+  id: environment-vines-and-foliage-vine-optimization-and-import
+  title: Vines And Foliage — Vine Optimization And Import
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.environment
+    id: vines-and-foliage
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: vine-optimization-and-import
+  description: Jungle Rascal design reference for Vines And Foliage — Vine Optimization And Import.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Vines And Foliage — Vine Optimization And Import.
+  tags:
+  - jungle-rascal
+  - vine-optimization-and-import
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p047
+  title: Graspable vines V01
+  parent: null
+  description: Game Asset Optimization · page 47
+- id: source-optimization-p048
+  title: Tree-wrap and decorative vines V02–V03
+  parent: null
+  description: Game Asset Optimization · page 48
+- id: source-integration-p051
+  title: Graspable vines V01
+  parent: null
+  description: Game Asset Export and Integration · page 51
+- id: source-integration-p052
+  title: Tree-wrap and decorative vines V02–V03
+  parent: null
+  description: Game Asset Export and Integration · page 52
+panels:
+- id: optimization-p047
+  group: source-optimization-p047
+  image: media/optimization-p047.avif
+  caption: Graspable vines V01
+  notes:
+    action: Game Asset Optimization · page 47
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      ENVIRONMENT | JR-OPT-047                                                                     P1 20,25,49; P2 66; P3 67
+
+
+
+                                             Graspable vines V01
+
+      Preserve the source geometry envelope and visual identity. Derive lower-cost render meshes
+      without changing the existing placement, path topology, contacts or collider.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                                Proposed triangle ceilings
+                                                                     LOD0                                           240
+
+
+                                                                     LOD1                                           120
+
+
+                                                                     LOD2                                             60
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                      triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source lock                   V01 stock L1.50, Ø.06–.10 (nominal .08), grip arc step≤.50, lateral≤.20 m.
+
+
+        Render reduction              Per 1.50 m render stock; vary rings only between contact points; actual
+                                      surface retained, not centreline.
+
+        Material / draw cost          Share 1024² vine tile →512² trial; one stem section; join with UV continuity.
+
+
+        Clearance                     No shifted ASC/DSC guide; hold surface at Y6/Y24 H2.25; seam H6; clear
+                                      hanging volume.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Measure                               02 Derive                            03 Validate
+        Record evaluated triangles,              Create reduced mesh, share           Test actual route and grip
+        sections, texture residency and          existing maps and compare            volume; record per-LOD count
+        full wind bounds.                        silhouettes. Preserve pivot.         and screen coverage.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       Hands remain on the actual vine surface through             Proposed production budgets; actual meshes,
+       all LOD changes.                                            device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-047 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                047 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 47
+    heading: Graspable vines V01
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: a6de80b2048b9c2b498fc016437776bcb30523ed0ac385b63d6f26f3745f6496
+    mediaSha256: 2e9382f059cc5ae619c33fd48f31eb4427e50d2adce09e1c0961719986a97749
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-047
+    printedReference: P1 20,25,49; P2 66; P3 67
+    relatedSourcePanels:
+    - asset-p020
+    - asset-p025
+    - asset-p049
+    - material-p067
+    - model-p066
+- id: optimization-p048
+  group: source-optimization-p048
+  image: media/optimization-p048.avif
+  caption: Tree-wrap and decorative vines V02–V03
+  notes:
+    action: Game Asset Optimization · page 48
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      ENVIRONMENT | JR-OPT-048                                                                 P1 46,49; P2 67–68; P3 68–69
+
+
+
+                     Tree-wrap and decorative vines V02–V03
+
+      Preserve the source geometry envelope and visual identity. Derive lower-cost render meshes
+      without changing the existing placement, path topology, contacts or collider.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                                Proposed triangle ceilings
+                                                                     LOD0                                           240
+
+
+                                                                     LOD1                                           120
+
+
+                                                                     LOD2                                            60
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                      triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source lock                   V02 Ø.025–.05; V03 shoot Ø.012–.025, L.35, leaf .15×.075 m.
+
+
+        Render reduction              V02 per 1.50 m ≤240/120/60; V03 per shoot ≤100/50/25. Use shared stems
+                                      and leaf clusters.
+
+        Material / draw cost          Reuse V01 stem and C04 leaf maps; no extra per-instance textures.
+
+
+        Clearance                     M01 trunk plus wrap Ø≤.90; leaves/knots outside actual contact and sweep;
+                                      non-graspable.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Measure                               02 Derive                            03 Validate
+        Record evaluated triangles,              Create reduced mesh, share           Test actual route and grip
+        sections, texture residency and          existing maps and compare            volume; record per-LOD count
+        full wind bounds.                        silhouettes. Preserve pivot.         and screen coverage.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       No wrap creates additional grip route or expands            Proposed production budgets; actual meshes,
+       support collider.                                           device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-048 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                               048 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 48
+    heading: Tree-wrap and decorative vines V02–V03
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 2042b13da9020f8c7149c0a3f7437db282b60c987bdf4b6a959f9560e3dcb870
+    mediaSha256: a98f22171271cddfdda611dc319d8a1e2a98fe9e3682d84134ac5c754fe95ec1
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-048
+    printedReference: P1 46,49; P2 67–68; P3 68–69
+    relatedSourcePanels:
+    - asset-p046
+    - asset-p049
+    - material-p068
+    - material-p069
+    - model-p067
+    - model-p068
+- id: integration-p051
+  group: source-integration-p051
+  image: media/integration-p051.avif
+  caption: Graspable vines V01
+  notes:
+    action: Game Asset Export and Integration · page 51
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      ENVIRONMENT | JR-INT-051                                                                        P1 20,25,49; P2 66; P3 67; P6 47
+
+
+
+                                                     Graspable vines V01
+
+      Import the exact authored environment variant as reusable UE geometry, with its source pivot,
+      material map and route role. Keep static visuals separate from gameplay anchors and collision.
+
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-ENV-VIN-V01
+
+
+                                                                               IMPORT
+                                                                               SM_JR_ENV_VIN_V01
+
+
+                                                                               ASSEMBLE
+                                                                               Module-local placement / LOD
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source (m)                           V01 stock L1.50, Ø.06–.10 (nominal .08), grip arc step≤.50, lateral≤.20 m.
+
+
+         Mesh / maps                          240/120/60 triangles per stock, shared stem 1024²→512² trial; join UV and
+                                              normals.
+
+         Placement / role                     Import 1.50 m stock with exact local endpoints; generated module curve seats vine
+                                              surface on source guide. Sidecar grip targets authoritative, not tube centreline.
+
+         UE contract                          Use approved static FBX profile and explicit LOD import; registry maps source
+                                              variant to SM_JR_ENV_VIN_V01. Preserve origin, UV and exact material identity.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                             03 Place
+        Select each variant and its                       Assign canonical mesh, explicit       Convert exact local transforms;
+        intended collision proxy only;                    LODs and shared material              check source bounds and
+        retain local pivot.                               instances.                            clearance.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Hands remain on the actual vine surface through                     Proposed implementation; actual asset export,
+        all LOD changes.                                                    import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-051 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                                051 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 51
+    heading: Graspable vines V01
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 284e11b8b9a03b5e833a9b38f152e1ec004e3bbd08fc04eb45a67b388c757a08
+    mediaSha256: ce82af4eb1aa9ec9ff8780a95a38bb0e0c80d4041fde11f8b537e1a163eebd37
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-051
+    printedReference: P1 20,25,49; P2 66; P3 67; P6 47
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p020
+    - asset-p025
+    - asset-p049
+    - material-p067
+    - model-p066
+    - optimization-p047
+- id: integration-p052
+  group: source-integration-p052
+  image: media/integration-p052.avif
+  caption: Tree-wrap and decorative vines V02–V03
+  notes:
+    action: Game Asset Export and Integration · page 52
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      ENVIRONMENT | JR-INT-052                                                                   P1 46,49; P2 67–68; P3 68–69; P6 48
+
+
+
+                          Tree-wrap and decorative vines V02–V03
+
+      Import the exact authored environment variant as reusable UE geometry, with its source pivot,
+      material map and route role. Keep static visuals separate from gameplay anchors and collision.
+
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-ENV-VIN-V02/V03
+
+
+                                                                               IMPORT
+                                                                               SM_JR_ENV_VIN_V02/V03
+
+
+                                                                               ASSEMBLE
+                                                                               Module-local placement / LOD
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source (m)                           V02 Ø.025–.05; V03 shoot Ø.012–.025, L.35, leaf .15×.075 m.
+
+
+         Mesh / maps                          V02≤240/120/60 per 1.50 m; V03≤100/50/25 per shoot. Share V01 stem/C04
+                                              leaf.
+
+         Placement / role                     Wrap and shoots are decorative instances attached to source M01; cannot
+                                              create grip routes or enlarge solid support Ø.90 m.
+
+         UE contract                          Use approved static FBX profile and explicit LOD import; registry maps source
+                                              variant to SM_JR_ENV_VIN_V02/V03. Preserve origin, UV and exact material identity.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                           03 Place
+        Select each variant and its                       Assign canonical mesh, explicit     Convert exact local transforms;
+        intended collision proxy only;                    LODs and shared material            check source bounds and
+        retain local pivot.                               instances.                          clearance.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        No wrap creates additional grip route or expands                    Proposed implementation; actual asset export,
+        support collider.                                                   import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-052 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                              052 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 52
+    heading: Tree-wrap and decorative vines V02–V03
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 0f73d5755162ff929e0be51e7979d30a476d399dd05d925362d7e924f47af77f
+    mediaSha256: c7137a39389ac2f85c00559db30ea01fbb172da59fffc59779b163ec747b21d5
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-052
+    printedReference: P1 46,49; P2 67–68; P3 68–69; P6 48
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p046
+    - asset-p049
+    - material-p068
+    - material-p069
+    - model-p067
+    - model-p068
+    - optimization-p048

@@ -1,0 +1,637 @@
+---
+schemaVersion: 3
+metadata:
+  id: environment-understory-and-ground-cover-optimization-and-import
+  title: Understory And Ground Cover — Optimization And Import · Part 1
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.environment
+    id: understory-and-ground-cover
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import
+  description: Jungle Rascal design reference for Understory And Ground Cover — Optimization And Import · Part 1.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Understory And Ground Cover — Optimization And Import · Part 1.
+  tags:
+  - jungle-rascal
+  - optimization-and-import
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p053
+  title: Bush and shrub variants S01–S04
+  parent: null
+  description: Game Asset Optimization · page 53
+- id: source-optimization-p054
+  title: Feather and sword ferns G01–G02
+  parent: null
+  description: Game Asset Optimization · page 54
+- id: source-optimization-p055
+  title: Broadleaf plants and groundcover G03–G04
+  parent: null
+  description: Game Asset Optimization · page 55
+- id: source-optimization-p056
+  title: Grass clumps D01
+  parent: null
+  description: Game Asset Optimization · page 56
+- id: source-optimization-p057
+  title: Moss cushions D02
+  parent: null
+  description: Game Asset Optimization · page 57
+- id: source-optimization-p058
+  title: Dry leaf litter D03
+  parent: null
+  description: Game Asset Optimization · page 58
+panels:
+- id: optimization-p053
+  group: source-optimization-p053
+  image: media/optimization-p053.avif
+  caption: Bush and shrub variants S01–S04
+  notes:
+    action: Game Asset Optimization · page 53
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      ENVIRONMENT | JR-OPT-053                                                                    P1 51; P2 69–72; P3 70–73
+
+
+
+                             Bush and shrub variants S01–S04
+
+      Preserve the source geometry envelope and visual identity. Derive lower-cost render meshes
+      without changing the existing placement, path topology, contacts or collider.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                                Proposed triangle ceilings
+                                                                     LOD0                                           600
+
+
+                                                                     LOD1                                           300
+
+
+                                                                     LOD2                                           150
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                      triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source lock                   S01 H/Ø .45/.60, S02 .90/1.10, S03 .60/.95, S04 .55/.70. Root radii
+                                      .12/.20/.16/.14.
+
+        Render reduction              Each ≤600/300/150 aggregate; leaf profile per variant, remove internal
+                                      overlap only.
+
+        Material / draw cost          Shared 512² leaf and stem atlas; preserve S04 bronze #774B39, no fruit/herb
+                                      cues.
+
+        Clearance                     Edge reserve .10; min pockets S01 .80, S02 1.30; all sway outside corridors
+                                      and approaches.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Measure                               02 Derive                            03 Validate
+        Record evaluated triangles,              Create reduced mesh, share           Test actual route and grip
+        sections, texture residency and          existing maps and compare            volume; record per-LOD count
+        full wind bounds.                        silhouettes. Preserve pivot.         and screen coverage.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       No additional hazard collider or accidental pickup          Proposed production budgets; actual meshes,
+       appearance.                                                 device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-053 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                               053 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 53
+    heading: Bush and shrub variants S01–S04
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 98ee3fc0d68bf85f9c0e0285c32679d1ead0b8c20a89fbd3d5f91d6100a95567
+    mediaSha256: 0bb4fe7126d521f8151e32e3cc7badb065368f863a882734c89ab88d5c4c4601
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-053
+    printedReference: P1 51; P2 69–72; P3 70–73
+    relatedSourcePanels:
+    - asset-p051
+    - material-p070
+    - material-p071
+    - material-p072
+    - material-p073
+    - model-p069
+    - model-p070
+    - model-p071
+    - model-p072
+- id: optimization-p054
+  group: source-optimization-p054
+  image: media/optimization-p054.avif
+  caption: Feather and sword ferns G01–G02
+  notes:
+    action: Game Asset Optimization · page 54
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      ENVIRONMENT | JR-OPT-054                                                                    P1 52; P2 73–74; P3 74–75
+
+
+
+                             Feather and sword ferns G01–G02
+
+      Preserve the source geometry envelope and visual identity. Derive lower-cost render meshes
+      without changing the existing placement, path topology, contacts or collider.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                                Proposed triangle ceilings
+                                                                     LOD0                                           500
+
+
+                                                                     LOD1                                           250
+
+
+                                                                     LOD2                                           125
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                      triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source lock                   G01 H/Ø .28/.48 and 7–9 fronds; G02 .50/.90 and 9–12 fronds.
+
+
+        Render reduction              Per fern ≤500/250/125; retain rachis arc and frond silhouette; bake leaflet
+                                      interior.
+
+        Material / draw cost          Shared leaf 512² and stem atlas; compare fine cutout edges at distance.
+
+
+        Clearance                     Root r .06/.10; .10 m route-edge reserve incl. full sway.
+
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Measure                               02 Derive                            03 Validate
+        Record evaluated triangles,              Create reduced mesh, share           Test actual route and grip
+        sections, texture residency and          existing maps and compare            volume; record per-LOD count
+        full wind bounds.                        silhouettes. Preserve pivot.         and screen coverage.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       No lost frond outline or route intrusion; no                Proposed production budgets; actual meshes,
+       collectible cues.                                           device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-054 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                               054 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 54
+    heading: Feather and sword ferns G01–G02
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 5e004a5458099e6ec55c28999c23ce6b84c04ca0f75f779ae4cd5968e61bbaee
+    mediaSha256: 5f9d3569de46d6eab4b803c87b7e9f4493e20c282051dcb912abb1218732ffc1
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-054
+    printedReference: P1 52; P2 73–74; P3 74–75
+    relatedSourcePanels:
+    - asset-p052
+    - material-p074
+    - material-p075
+    - model-p073
+    - model-p074
+- id: optimization-p055
+  group: source-optimization-p055
+  image: media/optimization-p055.avif
+  caption: Broadleaf plants and groundcover G03–G04
+  notes:
+    action: Game Asset Optimization · page 55
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      ENVIRONMENT | JR-OPT-055                                                                    P1 52; P2 75–76; P3 76–77
+
+
+
+                  Broadleaf plants and groundcover G03–G04
+
+      Preserve the source geometry envelope and visual identity. Derive lower-cost render meshes
+      without changing the existing placement, path topology, contacts or collider.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                                Proposed triangle ceilings
+                                                                     LOD0                                           240
+
+
+                                                                     LOD1                                           120
+
+
+                                                                     LOD2                                            60
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                      triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source lock                   G03 H/Ø .22/.40, 5–7 leaves .16×.085; G04 .60×.45×.10, leaves .035×.020.
+
+
+        Render reduction              Each ≤240/120/60; preserve leaf shape and creeping outline; hide
+                                      subordinate interior geometry.
+
+        Material / draw cost          Shared leaf atlas and stem map; cluster instances only inside same visibility
+                                      cell.
+
+        Clearance                     G03 root r.05; .10 m reserve incl. sway; no herb markers.
+
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Measure                               02 Derive                            03 Validate
+        Record evaluated triangles,              Create reduced mesh, share           Test actual route and grip
+        sections, texture residency and          existing maps and compare            volume; record per-LOD count
+        full wind bounds.                        silhouettes. Preserve pivot.         and screen coverage.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       No raised trip hazard or false collectible marker.          Proposed production budgets; actual meshes,
+                                                                   device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-055 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                               055 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 55
+    heading: Broadleaf plants and groundcover G03–G04
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: f5f700a7c5013cefec2afcae9b68213a404bba33f16523ad8ed38f662bcb8290
+    mediaSha256: 5bd4c81f78d72b89d0972196b7a136bfbe83b160459968bcd49699df087801eb
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-055
+    printedReference: P1 52; P2 75–76; P3 76–77
+    relatedSourcePanels:
+    - asset-p052
+    - material-p076
+    - material-p077
+    - model-p075
+    - model-p076
+- id: optimization-p056
+  group: source-optimization-p056
+  image: media/optimization-p056.avif
+  caption: Grass clumps D01
+  notes:
+    action: Game Asset Optimization · page 56
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      ENVIRONMENT | JR-OPT-056                                                                            P1 53; P2 77; P3 78
+
+
+
+                                                Grass clumps D01
+
+      Preserve the source geometry envelope and visual identity. Derive lower-cost render meshes
+      without changing the existing placement, path topology, contacts or collider.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                                Proposed triangle ceilings
+                                                                     LOD0                                              72
+
+
+                                                                     LOD1                                              36
+
+
+                                                                     LOD2                                              18
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                      triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source lock                   H.25/Ø.30, root r.08; 12–18 blades .28×.012 m.
+
+
+        Render reduction              Per clump ≤72/36/18. Fewer inner blades at distance; preserve outer clump
+                                      width and sway envelope.
+
+        Material / draw cost          Shared 512² grass texture; trial simple geometry vs masked blades;
+                                      instanced one section.
+
+        Clearance                     Outside usable paths and pursuit volumes incl. wind; .10 m edge reserve.
+
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Measure                               02 Derive                            03 Validate
+        Record evaluated triangles,              Create reduced mesh, share           Test actual route and grip
+        sections, texture residency and          existing maps and compare            volume; record per-LOD count
+        full wind bounds.                        silhouettes. Preserve pivot.         and screen coverage.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       No dense screen overdraw or visible change to               Proposed production budgets; actual meshes,
+       usable routes.                                              device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-056 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                 056 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 56
+    heading: Grass clumps D01
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 8deacfac0556eaa7415f5ae8d95f359b111a84dd5192c41ab12bed5d74529324
+    mediaSha256: fe7a9eb289ecf805f292d59f8cb1a799fef2d00d65edd696f4d4c8a3ca479315
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-056
+    printedReference: P1 53; P2 77; P3 78
+    relatedSourcePanels:
+    - asset-p053
+    - material-p078
+    - model-p077
+- id: optimization-p057
+  group: source-optimization-p057
+  image: media/optimization-p057.avif
+  caption: Moss cushions D02
+  notes:
+    action: Game Asset Optimization · page 57
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      ENVIRONMENT | JR-OPT-057                                                                            P1 53; P2 78; P3 79
+
+
+
+                                              Moss cushions D02
+
+      Preserve the source geometry envelope and visual identity. Derive lower-cost render meshes
+      without changing the existing placement, path topology, contacts or collider.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                                Proposed triangle ceilings
+                                                                     LOD0                                              96
+
+
+                                                                     LOD1                                              48
+
+
+                                                                     LOD2                                              24
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                      triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source lock                   D02 .60×.45×.035 m; tip thickness≤.005; origin base centre.
+
+
+        Render reduction              Per cushion ≤96/48/24; bake moss fibres, retain edge drape and root/bark fit.
+
+
+        Material / draw cost          Reuse moss maps; use flush moss mask at far tier only if appearance and
+                                      placement remain equivalent.
+
+        Clearance                     Outside route; mounted moss within source tree envelope; no extra collider.
+
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Measure                               02 Derive                            03 Validate
+        Record evaluated triangles,              Create reduced mesh, share           Test actual route and grip
+        sections, texture residency and          existing maps and compare            volume; record per-LOD count
+        full wind bounds.                        silhouettes. Preserve pivot.         and screen coverage.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       No raised geometry inside paths or expanded                 Proposed production budgets; actual meshes,
+       support extent.                                             device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-057 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                 057 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 57
+    heading: Moss cushions D02
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 9ed905b4b5c13000825b59f5df47ac61fd087e64ab46e7571a6f4bd311f52b79
+    mediaSha256: dd3d46c6f990fd3b1d9b69ddb3c0c8f19cdf2854e1227ca9697ff6c069eaf316
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-057
+    printedReference: P1 53; P2 78; P3 79
+    relatedSourcePanels:
+    - asset-p053
+    - material-p079
+    - model-p078
+- id: optimization-p058
+  group: source-optimization-p058
+  image: media/optimization-p058.avif
+  caption: Dry leaf litter D03
+  notes:
+    action: Game Asset Optimization · page 58
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      ENVIRONMENT | JR-OPT-058                                                                             P1 53; P2 79; P3 80
+
+
+
+                                               Dry leaf litter D03
+
+      Preserve the source geometry envelope and visual identity. Derive lower-cost render meshes
+      without changing the existing placement, path topology, contacts or collider.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                                Proposed triangle ceilings
+                                                                     LOD0                                             168
+
+
+                                                                     LOD1                                               84
+
+
+                                                                     LOD2                                               42
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                       triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source lock                   D03 .70×.55×.025 m; 18–28 leaves, L.08–.15/W.035–.070.
+
+
+        Render reduction              Per scatter ≤168/84/42; protect edge leaves and curled profile; reduce
+                                      buried overlap.
+
+        Material / draw cost          Shared 1024² litter atlas →512² trial; patch batching per visibility cell.
+
+
+        Clearance                     Outside usable paths including wind; in paths use D04 surface detail only.
+
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Measure                               02 Derive                            03 Validate
+        Record evaluated triangles,              Create reduced mesh, share           Test actual route and grip
+        sections, texture residency and          existing maps and compare            volume; record per-LOD count
+        full wind bounds.                        silhouettes. Preserve pivot.         and screen coverage.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       No added collider, floating leaves, or changed trail        Proposed production budgets; actual meshes,
+       clearance.                                                  device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-058 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                  058 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 58
+    heading: Dry leaf litter D03
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 217459476742e9118999f332892d4cbf107c6a85123270169f7de5dd4b3932dd
+    mediaSha256: 501563b57ba7c5eb79e124380d0221ff7599627ff5388f9bf8739fdbb12f0ce8
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-058
+    printedReference: P1 53; P2 79; P3 80
+    relatedSourcePanels:
+    - asset-p053
+    - material-p080
+    - model-p079

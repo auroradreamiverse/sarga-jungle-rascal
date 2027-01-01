@@ -1,0 +1,125 @@
+---
+schemaVersion: 3
+metadata:
+  id: effects-pickups-and-jump-geometry
+  title: Pickups And Jump — Collectible effects geometry
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.effects
+    id: pickups-and-jump
+    version: 1.0.0
+  type: sarga.storyboard.visual-effects-design
+  aspect: geometry
+  description: Jungle Rascal design reference for Pickups And Jump — Collectible effects geometry.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Pickups And Jump — Collectible effects geometry.
+  tags:
+  - jungle-rascal
+  - geometry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-model-p120
+  title: Collectible effects geometry
+  parent: null
+  description: 3D-Modeling · page 120
+panels:
+- id: model-p120
+  group: source-model-p120
+  image: media/model-p120.avif
+  caption: Collectible effects geometry
+  notes:
+    action: 3D-Modeling · page 120
+    caption: |2
+                                      3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                       JUNGLE RASCAL
+      VISUAL EFFECTS GEOMETRY | JR-MDL-120                                                           SOURCE: PDF 1, P. 72
+
+
+                                  Collectible effects geometry
+
+      Specify the brief fruit burst, Leapleaf base pulse and enhanced-jump foot accent geometry. They
+      trigger only after the actual pickup or enhanced jump, never permanent icons.
+
+
+                              Fruit burst • rooted pulse • short jump accent
+                                                                      Metric construction targets
+
+                                                                        Feature                           Source target
+
+                                                                        F01 radius                                  .30 m
+
+                                                                        F01 dots / Ø                           6 / .020 m
+
+                                                                        F01 origin                     Former fruit centre
+
+                                                                        H01 pulse radius                            .45 m
+
+                                                                        H01 origin                             Herb base
+
+                                                                        J01 arc L max                               .50 m
+
+                                                                        J01 origin                           Foot sockets
+            F01 dots           H01 pulse                J01 arc
+                 Shared ground and canopy effects                       FX query/collision                           None
+                 H02–H05 disabled; no collision or query.
+
+
+
+                       Blender modeling workflow • mesh construction and fit
+
+         01 Fruit dots               Make one .020 m dot geometry sample, six instances inside .30 radius from
+                                     previous fruit body centre. R01/Y01 share same feedback.
+
+         02 Leapleaf pulse           Create .45 m radius circular guide rooted at collected herb base; leave
+                                     thickness/shader to later stage. No floating herb icon.
+
+         03 Jump accent              Set foot-socket guide arc L≤.50 m; use a small editable strip or curve guide.
+                                     Trigger only on actual enhanced jump; no physical protrusion.
+
+         04 Timing separation        Source cosmetic life F01 .25 s, H01 .40 s, J01 .30 s. Do not infer boost duration,
+                                     strength or stacking. No H02–H05 effect assets.
+
+
+
+
+       Modeling contract                                           Verification performed
+       F01 #F5CE6B, H01/J01 #D6E34B. Spawn once                    Blender six independent .020 m diameter dot
+       from confirmed pickup; remove only target                   fixtures within .30 m radius, ring guide radius
+       instance. FX separate from herb/fruit meshes                .45, arc guide length .50 and no physics
+       and ability logic.                                          verified.
+
+
+       Geometry only; tuning remains undecided.                    No emitter animation, shader, or gameplay trigger test.
+
+
+
+                  JR-MDL-120 • JR-FX-COL-F01/H01/J01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                  120 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 120
+    heading: Collectible effects geometry
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 4444b145866df495a93984043d6e8f72f86e0ddec1763340e4179add913915f1
+    mediaSha256: 0623618d4f1ec41ce82985edea0feec9d54f8bca97e62385f2f777e759d27045
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-120
+    printedReference: 'SOURCE: PDF 1, P. 72'
+    relatedSourcePanels:
+    - asset-p072

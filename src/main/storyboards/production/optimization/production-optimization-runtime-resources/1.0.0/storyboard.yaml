@@ -1,0 +1,241 @@
+---
+schemaVersion: 3
+metadata:
+  id: production-optimization-runtime-resources
+  title: Optimization — Runtime Resources
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.production
+    id: optimization
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: runtime-resources
+  description: Jungle Rascal design reference for Optimization — Runtime Resources.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Optimization — Runtime Resources.
+  tags:
+  - jungle-rascal
+  - runtime-resources
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p118
+  title: Texture streaming and asset memory management
+  parent: null
+  description: Game Asset Optimization · page 118
+- id: source-optimization-p119
+  title: Visibility, culling and draw-call budgets
+  parent: null
+  description: Game Asset Optimization · page 119
+panels:
+- id: optimization-p118
+  group: source-optimization-p118
+  image: media/optimization-p118.avif
+  caption: Texture streaming and asset memory management
+  notes:
+    action: Game Asset Optimization · page 118
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      RUNTIME RESOURCE MANAGEMENT | JR-OPT-118                                                     P3 1–8,133–135; PA 5,10
+
+
+
+          Texture streaming and asset memory management
+
+      Manage unique resident textures rather than duplicating maps per instance. Preserve original
+      authoring masters and material identity; release runtime derivatives only when all active uses
+      end.
+
+                Existing design reference                                 Budget / measurement plan
+
+                                                                     MASTER
+                                                                     Source maps + manifest
+
+
+                                                                     RESIDENT
+                                                                     Shared mip / asset revision
+
+
+                                                                     RELEASE
+                                                                     Reference-counted lifetime
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Memory trial                  ≤96 MiB unique resident texture bytes for active scene; Hero ≤24 MiB. Count
+                                      actual compressed mip chains, not source PNG size.
+
+        Streaming                     Prioritize upcoming module, current hero/pursuer, grip and opening props.
+                                      Load required mip/material before visible activation.
+
+        Shared resources              Reuse source bark, soil, leaf, moss and prop atlases; keep IDs, UV and color
+                                      space. Never unload shared texture while referenced.
+
+        Evidence                      Record format, mip residency, pool usage, resident bytes, peak overlap and
+                                      memory after retirement; target device remains open.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Inventory                             02 Stream                          03 Profile
+        Build source→runtime texture             Compare early prefetch and         Measure peaks, visual mip
+        manifest with dimensions, maps           residency priorities; retain       transitions and memory after
+        and byte measurements.                   needed mip at camera distance.     repeated recycling.
+
+
+
+
+       Acceptance gate                                            Design boundary
+       No missing texture, visible mip pop beyond                 Proposed production budgets; actual meshes,
+       approved threshold or leaked residency.                    device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-118 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                              118 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 118
+    heading: Texture streaming and asset memory management
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 3bc056a3a2d0beae4068ac0397bf43e47dca7fecd297c3411550b92bd3923d1d
+    mediaSha256: d64f8d2291abca96e692d04b239f69357899fdf0aa2d0d45b420eec808568608
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-118
+    printedReference: P3 1–8,133–135; PA 5,10
+    relatedSourcePanels:
+    - material-p001
+    - material-p002
+    - material-p003
+    - material-p004
+    - material-p005
+    - material-p006
+    - material-p007
+    - material-p008
+    - material-p133
+    - material-p134
+    - material-p135
+- id: optimization-p119
+  group: source-optimization-p119
+  image: media/optimization-p119.avif
+  caption: Visibility, culling and draw-call budgets
+  notes:
+    action: Game Asset Optimization · page 119
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      RUNTIME RESOURCE MANAGEMENT | JR-OPT-119                                                          P1 4–5,45–55; PA 10
+
+
+
+                      Visibility, culling and draw-call budgets
+
+      Use visibility cells, instancing and LODs to reduce rendering work without touching gameplay
+      simulation or support references. Profile full trail views, dense foliage, canopy and opening
+      close-ups.
+
+                Existing design reference                                  Budget / measurement plan
+
+                                                                     VISIBLE
+                                                                     Frustum / safe occlusion
+
+
+                                                                     BATCH
+                                                                     Shared material + instance
+
+
+                                                                     MEASURE
+                                                                     All rendering passes
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Scene trial                   ≤250k visible render triangles and ≤350 near-frame draw submissions as
+                                      initial diagnostics; count actual passes separately and all active overlap.
+
+        Culling                       Frustum/occlusion only disables drawing; never gameplay collision, query,
+                                      motor, support or required actor identity. Expand bounds for wind.
+
+        Batching                      Instance source revisions/material variants per visibility cell; avoid giant
+                                      batches that render hidden instances. Preserve per-instance IDs.
+
+        LOD                           Trial thresholds 220/100 projected px with ~10% hysteresis; contacts/near
+                                      visibility take precedence. No source geometry changes.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Count                                 02 Compare                          03 Validate
+        Record GPU/CPU scopes,                   Toggle culling/batching             Inspect view edges, occlusion
+        submissions, unique geometry             independently at same camera        reveal, seams, exact gameplay
+        and visible triangles.                   and event seed.                     and stable frame time.
+
+
+
+
+       Acceptance gate                                            Design boundary
+       No lost visible critical asset or altered gameplay;        Proposed production budgets; actual meshes,
+       measured targets subject to device profile.                device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-119 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                               119 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 119
+    heading: Visibility, culling and draw-call budgets
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: ebcaa6053f3221effa877a764807e3f24894b1ead416379c35a33ce70ccaa4e8
+    mediaSha256: 58f42f70bc409ae99915e451c2eba9f6ce78d0c3d2d91e400af63bebc966d3ec
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-119
+    printedReference: P1 4–5,45–55; PA 10
+    relatedSourcePanels:
+    - asset-p004
+    - asset-p005
+    - asset-p045
+    - asset-p046
+    - asset-p047
+    - asset-p048
+    - asset-p049
+    - asset-p050
+    - asset-p051
+    - asset-p052
+    - asset-p053
+    - asset-p054
+    - asset-p055

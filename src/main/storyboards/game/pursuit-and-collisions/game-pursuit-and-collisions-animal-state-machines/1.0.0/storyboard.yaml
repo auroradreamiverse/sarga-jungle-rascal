@@ -1,0 +1,175 @@
+---
+schemaVersion: 3
+metadata:
+  id: game-pursuit-and-collisions-animal-state-machines
+  title: Pursuit And Collisions — Complete animal animation state machines
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.game
+    id: pursuit-and-collisions
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: animal-state-machines
+  description: Jungle Rascal design reference for Pursuit And Collisions — Complete animal animation state machines.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Pursuit And Collisions — Complete animal animation state machines.
+  tags:
+  - jungle-rascal
+  - animal-state-machines
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p137
+  title: Complete animal animation state machines
+  parent: null
+  description: Animation · page 137
+panels:
+- id: animation-p137
+  group: source-animation-p137
+  image: media/animation-p137.avif
+  caption: Complete animal animation state machines
+  notes:
+    action: Animation · page 137
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      INTEGRATION & VALIDATION | JR-ANM-137                                             Concept 3, 10, 18; Rig 35–81, 96
+
+
+                  Complete animal animation state machines
+
+      Separate pursuer, obstacle and rescued animal animation states without creating new roles. Keep
+      selected pursuer persistent throughout its run.
+
+                Existing design reference                                 Timing & control intent
+
+                                                                Five pursuit graphs; two obstacle
+                                                                graphs; two rescue graphs.
+
+
+
+
+                                                                State graphs share motor-authority interface but
+                                                                unique rig Actions and actual contact supports.
+
+                Source artwork • design identity only
+
+
+                           Key poses and event sequence | normalized phase
+
+
+       Pursuer                  Opening reaction              Ground chase                Terminal capture
+
+
+
+       Obstacle                   Spawn / path             Walk head-on / cross               Exit path
+
+
+
+       Rescue                         Seated                  Supported lift             Carry / perch stage
+
+
+
+
+                                                    Animation contract
+
+        Pursuers                       OST RUN; CHE GALLOP; BEA RUN; PYT SLITHER; GOR KNUCKLE; terminal capture
+
+
+        Obstacles                      ELE/DEE WALK on head-on or crossing route only
+
+
+        Rescues                        RAB/MON SEATED→LIFT→staged carry/perch; no extra pursuit
+
+
+        Continuity                     Ground underpass uses same selected pursuer; no actor switch
+
+
+
+
+       Acceptance gate                                         Design boundary
+       All nine animal identities and role bindings            Ongoing rescued animal carry after staged
+       verified; no unauthorized behavior.                     opening awaits decision.
+
+
+
+
+       JR-ANM-137 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                               137 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 137
+    heading: Complete animal animation state machines
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 771373fe2386d7c9003dff58fc5d8ad5f665a54add4fc1011ae96640e1457f12
+    mediaSha256: 7add62dd1db67462647555975e16acdd0a95f8f491b2a514cd4ff667a4e9e0e5
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-137
+    printedReference: Concept 3, 10, 18; Rig 35–81, 96
+    relatedSourcePanels:
+    - concept-p003
+    - concept-p010
+    - concept-p018
+    - rig-p035
+    - rig-p036
+    - rig-p037
+    - rig-p038
+    - rig-p039
+    - rig-p040
+    - rig-p041
+    - rig-p042
+    - rig-p043
+    - rig-p044
+    - rig-p045
+    - rig-p046
+    - rig-p047
+    - rig-p048
+    - rig-p049
+    - rig-p050
+    - rig-p051
+    - rig-p052
+    - rig-p053
+    - rig-p054
+    - rig-p055
+    - rig-p056
+    - rig-p057
+    - rig-p058
+    - rig-p059
+    - rig-p060
+    - rig-p061
+    - rig-p062
+    - rig-p063
+    - rig-p064
+    - rig-p065
+    - rig-p066
+    - rig-p067
+    - rig-p068
+    - rig-p069
+    - rig-p070
+    - rig-p071
+    - rig-p072
+    - rig-p073
+    - rig-p074
+    - rig-p075
+    - rig-p076
+    - rig-p077
+    - rig-p078
+    - rig-p079
+    - rig-p080
+    - rig-p081
+    - rig-p096

@@ -1,0 +1,582 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-gorilla-rig-and-skinning
+  title: Gorilla — Rig And Skinning
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: gorilla
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: rig-and-skinning
+  description: Jungle Rascal design reference for Gorilla — Rig And Skinning.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Gorilla — Rig And Skinning.
+  tags:
+  - jungle-rascal
+  - rig-and-skinning
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p055
+  title: Complete gorilla skeleton
+  parent: null
+  description: Rigging and Skinning · page 55
+- id: source-rig-p056
+  title: Spine, chest and pelvis rig
+  parent: null
+  description: Rigging and Skinning · page 56
+- id: source-rig-p057
+  title: Shoulder and arm rig
+  parent: null
+  description: Rigging and Skinning · page 57
+- id: source-rig-p058
+  title: Wrist, hand and finger rig
+  parent: null
+  description: Rigging and Skinning · page 58
+- id: source-rig-p059
+  title: Legs, feet and facial rig
+  parent: null
+  description: Rigging and Skinning · page 59
+- id: source-rig-p060
+  title: Skinning and deformation (Gorilla)
+  parent: null
+  description: Rigging and Skinning · page 60
+panels:
+- id: rig-p055
+  group: source-rig-p055
+  image: media/rig-p055.avif
+  caption: Complete gorilla skeleton
+  notes:
+    action: Rigging and Skinning · page 55
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      GORILLA | JR-RIG-055                                                          SOURCE: PDF 1, P. 40; PDF 2, PP. 38–39
+
+
+                                     Complete gorilla skeleton
+
+      Use the original broad-shouldered gorilla with independent knuckle supports, feet and digit guides.
+      No tail or canopy pursuit.
+
+
+                   Existing source design                                  Rig construction schematic
+
+
+
+
+                                                                             FRONT • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                       Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Upright                          H1.65; shoulder Z1.36; outer arm W1.28
+
+        Hierarchy                        Pelvis/spine/chest→arms/hands; hips/legs/feet; head/jaw
+
+        Knuckle pose                     L/W/H1.65/1.05/1.42; forearm dimensional conflict noted
+
+        Named blueprint                  62 DEF / 7 root + control/socket markers
+
+        Runtime L/W/H                    2.00 / 1.55 / 1.75 m
+
+
+
+                                           Blender construction workflow
+
+        01 Align                         Preserve source rest pose and pivot. Create ROOT-motion with applied
+                                         object transforms.
+
+        02 Build                         Create Edit Bones in parent order from next-page guides; mirror X.
+                                         Controls and solver bones never deform.
+
+        03 Bind                          Fit to source joint loops and rigid parts; record rest matrices. Validate
+                                         representative poses against the role envelope.
+
+
+       Source boundary                                             Acceptance gate
+       Source geometry and ground pursuer role                     Check both rest and knuckle clearance; never
+       locked. New guide coordinates and controls are              silently alter discrepant forearm targets.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-055 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                         055 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 55
+    heading: Complete gorilla skeleton
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: b2fe6ed7510a00004b174d36dfec8d659f754eae9318da197377d76c130ffdf6
+    mediaSha256: 0297e2aeb92af8b5fa2cba362ee8b8cae89955fcd43906af1a66143260d1408d
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-055
+    printedReference: 'SOURCE: PDF 1, P. 40; PDF 2, PP. 38–39'
+    relatedSourcePanels:
+    - asset-p040
+    - model-p038
+    - model-p039
+- id: rig-p056
+  group: source-rig-p056
+  image: media/rig-p056.avif
+  caption: Spine, chest and pelvis rig
+  notes:
+    action: Rigging and Skinning · page 56
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      GORILLA | JR-RIG-056                                                         SOURCE: PDF 1, P. 40; PDF 2, PP. 38–39
+
+
+                                     Spine, chest and pelvis rig
+
+      Keep a broad chest and tapered pelvis; forward torso angle for knuckle walking is an
+      animator-controlled pose, not a second bind.
+
+
+                   Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                             SIDE • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        DEF-pelvis                       ROOT-motion | (0,0,0.75) → (0,-0.025,0.91)
+
+        DEF-spine.01                     DEF-pelvis | (0,-0.025,0.91) → (0,0,1.08)
+
+        DEF-chest                        DEF-spine.01 | (0,0,1.08) → (0,0.035,1.36)
+
+        DEF-neck                         DEF-chest | (0,0.035,1.36) → (0,0.06,1.42)
+
+        Body widths                      Chest W/D .72/.48; pelvis .57/.42; shoulder W.99
+
+
+
+                                           Blender construction workflow
+
+        01 Align                         Place central guides at exact hip/shoulder heights; fit torso cross sections
+                                         to original mesh.
+
+        02 Drive                         Pelvis, chest and spine controls; distribute torso pitch between segments,
+                                         no stretch.
+
+        03 Test                          Upright reset and knuckle support pose; keep hands/feet contact while
+                                         torso angle changes.
+
+
+       Source boundary                                            Acceptance gate
+       Source geometry and ground pursuer role                    Neutral crown1.65; knuckle H1.42; no shoulder
+       locked. New guide coordinates and controls are             volume collapse.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-056 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        056 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 56
+    heading: Spine, chest and pelvis rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 64dcbe67a683951e0f1847bf9e366e49335a26ea6b067094651303796ed417c2
+    mediaSha256: 3d0abf9808f67000d451ee7f60524db0ce7d89c6532eece197ad69a51354316a
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-056
+    printedReference: 'SOURCE: PDF 1, P. 40; PDF 2, PP. 38–39'
+    relatedSourcePanels:
+    - asset-p040
+    - model-p038
+    - model-p039
+- id: rig-p057
+  group: source-rig-p057
+  image: media/rig-p057.avif
+  caption: Shoulder and arm rig
+  notes:
+    action: Rigging and Skinning · page 57
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      GORILLA | JR-RIG-057                                                         SOURCE: PDF 1, P. 40; PDF 2, PP. 38–39
+
+
+                                          Shoulder and arm rig
+
+      Long upper arms drive knuckle support; document the declared nominal forearm length versus
+      exact source landmark conflict.
+
+
+                   Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                            FRONT • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        DEF-clavicle.R                   DEF-chest | (0,0.035,1.31) → (0.495,0,1.36)
+
+        DEF-upper_arm.R                  DEF-clavicle.R | (0.495,0,1.36) → (0.55,0.148,0.96)
+
+        DEF-forearm.R                    DEF-upper_arm.R | (0.55,0.148,0.96) → (0.55,0.148,0.52)
+
+        Source conflict                  Nominal .43 forearm; Z.96→.52 implies ≥.44
+
+        Resolution proposal              Use .44 vertical guide, preserve source Z; confirm fit
+
+
+
+                                           Blender construction workflow
+
+        01 Place                         Upper arm length .43 by Y offset; use elbow Z.96/wrist Z.52. Mirror X.
+
+
+        02 Solve                         Two-bone IK and FK copy, no axial stretch; set pole from actual bend
+                                         plane.
+
+        03 Check                         Fit wrist to mesh and compare source nominal .43 with guide .44; record
+                                         unresolved 10 mm difference.
+
+
+       Source boundary                                            Acceptance gate
+       PDF 2 p.38 expressly flags nominal .43 vs Z gap            Source conflict remains explicit, not disguised
+       .44. Guide prioritizes landmarks; final choice             as exact fitted length.
+       requires review.
+
+
+
+           JR-RIG-057 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        057 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 57
+    heading: Shoulder and arm rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 57abadbaf648b700e75343a2f94bac65246d2d6da1da10725fbaa3749f29f26b
+    mediaSha256: cd6a11dade5777a1f67a4ffc9de70630bef3174620fe5a9dd83e25e49c826096
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-057
+    printedReference: 'SOURCE: PDF 1, P. 40; PDF 2, PP. 38–39'
+    relatedSourcePanels:
+    - asset-p040
+    - model-p038
+    - model-p039
+- id: rig-p058
+  group: source-rig-p058
+  image: media/rig-p058.avif
+  caption: Wrist, hand and finger rig
+  notes:
+    action: Rigging and Skinning · page 58
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      GORILLA | JR-RIG-058                                                          SOURCE: PDF 1, P. 40; PDF 2, PP. 38–39
+
+
+                                     Wrist, hand and finger rig
+
+      Use broad hands and five independent digit guides for stable knuckle support and original
+      silhouette.
+
+
+                   Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                            FRONT • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Hand                             L .25 / W .15; wrist at source Z.52
+
+        Palm                             Hand guide .14; digit proposal .11 total
+
+        Digits                           4 fingers + thumb; two guide segments each
+
+        Knuckle                          SOCKET-knuckle.L/R at contact surface; no scale
+
+        Controls                         Separate thumb opposition and curl; knuckle roll FK
+
+
+
+                                           Blender construction workflow
+
+        01 Fit                           Set palm/finger guides to exact knuckle rings, thumb base distinct from
+                                         other fingers.
+
+        02 Bind                          Paint knuckle loops and pads; isolate digit weights, use small corrective
+                                         shapes if needed.
+
+        03 Test                          Open hand and knuckle contact, ensure finger flexion and wrist line
+                                         remain natural.
+
+
+       Source boundary                                            Acceptance gate
+       Source geometry and ground pursuer role                    Five digits per hand; stable knuckle floor
+       locked. New guide coordinates and controls are             contact, no extra combat pose.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-058 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        058 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 58
+    heading: Wrist, hand and finger rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: c498113369d566a3796244e1fc7ea5c313930f79df19f22322886ad143cc210c
+    mediaSha256: 21792c51a1778b73335555c441e2e2d7ca0f096419372010118329640e75059a
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-058
+    printedReference: 'SOURCE: PDF 1, P. 40; PDF 2, PP. 38–39'
+    relatedSourcePanels:
+    - asset-p040
+    - model-p038
+    - model-p039
+- id: rig-p059
+  group: source-rig-p059
+  image: media/rig-p059.avif
+  caption: Legs, feet and facial rig
+  notes:
+    action: Rigging and Skinning · page 59
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      GORILLA | JR-RIG-059                                                          SOURCE: PDF 1, P. 40; PDF 2, PP. 38–39
+
+
+                                        Legs, feet and facial rig
+
+      Rig short robust legs and broad feet; retain opposable big toe and original face with independent
+      jaw and eye control.
+
+
+                   Existing source design                                  Rig construction schematic
+
+
+
+
+                                                                              SIDE • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                       Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        DEF-thigh.R                      DEF-pelvis | (0.2,0,0.75) → (0.2,0.08,0.4)
+
+        DEF-shank.R                      DEF-thigh.R | (0.2,0.08,0.4) → (0.2,-0.025,0.1)
+
+        DEF-foot.R                       DEF-shank.R | (0.2,-0.025,0.1) → (0.2,0.135,0.04)
+
+        Feet                             L .30/W .16; 5 toes incl. opposable first toe
+
+        Head                             .30×.28×.30; eye pivots, jaw hinge, brow/lid shapes
+
+
+
+                                           Blender construction workflow
+
+        01 Fit                           Set hip/knee/ankle Z .75/.40/.10; build pale face and foot offsets on actual
+                                         anatomy.
+
+        02 Drive                         Foot IK and ankle rotation, independent toe curl/opposition; head FK and
+                                         jaw hinge.
+
+        03 Test                          Knuckle walk stance, crouch, gaze and jaw open; retain feet contact.
+
+
+
+       Source boundary                                             Acceptance gate
+       Source geometry and ground pursuer role                     No extra tail or climbing rig; five toes with
+       locked. New guide coordinates and controls are              distinct opposing first toe.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-059 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                         059 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 59
+    heading: Legs, feet and facial rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 4d20092feed4990e444fc59f5304836fa095f6dcb6b094f2efe34d0cd132f9c6
+    mediaSha256: 3d234ef7b6e75b6a29e4d628b35acb1183ae25a050298bb194fa4d100c787299
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-059
+    printedReference: 'SOURCE: PDF 1, P. 40; PDF 2, PP. 38–39'
+    relatedSourcePanels:
+    - asset-p040
+    - model-p038
+    - model-p039
+- id: rig-p060
+  group: source-rig-p060
+  image: media/rig-p060.avif
+  caption: Skinning and deformation (Gorilla)
+  notes:
+    action: Rigging and Skinning · page 60
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      GORILLA | JR-RIG-060                                                           SOURCE: PDF 1, P. 40; PDF 2, PP. 38–39
+
+
+                           Skinning and deformation (Gorilla)
+
+      Preserve heavy dark fur, chest and pale facial areas during ground-only quadrupedal pursuit.
+
+
+
+                   Existing source design                                    Rig construction schematic
+                                                                                  A / B normalized blend
+
+
+
+
+                                                                 1.0 / 0.0                  0.5 / 0.5                    0.0 / 1.0
+
+                                                                             Illustrative weight ramp; fit actual mesh
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Torso                            Blend pelvis/spine/chest, preserve shoulder breadth
+
+        Arms                             Scapula/upper arm blend; correct elbow and wrist collapse
+
+        Hands/feet                       Isolated digit weights; knuckle and sole contact checks
+
+        Face                             Head core, jaw blend, eyelid/brow corrective shapes
+
+        Envelope                         L/W/H2.00/1.55/1.75; canopy clearance1.90
+
+
+
+                                           Blender construction workflow
+
+        01 Bind                          Transfer source body weights to fur clumps and paint separate digit
+                                         groups.
+
+        02 Correct                       Inspect bent wrist, knuckle load, shoulder reach and deep hip flexion.
+
+
+        03 Validate                      Upright and knuckle gait fixtures; measure full deformed bounds;
+                                         document forearm discrepancy.
+
+
+       Source boundary                                            Acceptance gate
+       Source geometry and ground pursuer role                    No fur or finger clipping; actual source
+       locked. New guide coordinates and controls are             clearance tests required.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-060 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                           060 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 60
+    heading: Skinning and deformation (Gorilla)
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 0b82b976a9ea5f06b650ed998680dfc512d700b46ab27b452ce4a630cd525a8f
+    mediaSha256: cbb6c03df691d71e168af249ff26b1be2ec3fed30d16c73aa199644e60717093
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-060
+    printedReference: 'SOURCE: PDF 1, P. 40; PDF 2, PP. 38–39'
+    relatedSourcePanels:
+    - asset-p040
+    - model-p038
+    - model-p039

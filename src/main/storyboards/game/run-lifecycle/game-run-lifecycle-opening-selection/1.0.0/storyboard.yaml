@@ -1,0 +1,107 @@
+---
+schemaVersion: 3
+metadata:
+  id: game-run-lifecycle-opening-selection
+  title: Run Lifecycle — Five Random Game Beginnings
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.game
+    id: run-lifecycle
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: opening-selection
+  description: Jungle Rascal design reference for Run Lifecycle — Five Random Game Beginnings.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Run Lifecycle — Five Random Game Beginnings.
+  tags:
+  - jungle-rascal
+  - opening-selection
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-concept-p003
+  title: Five Random Game Beginnings
+  parent: null
+  description: Game Requirements · page 3
+panels:
+- id: concept-p003
+  group: source-concept-p003
+  image: media/concept-p003.avif
+  caption: Five Random Game Beginnings
+  notes:
+    action: Game Requirements · page 3
+    caption: |2
+                                               GAME CONCEPT
+
+
+
+
+                       JUNGLE RASCAL
+                           Five Random Game Beginnings
+
+      At the start of each run, the game randomly selects one of five encounters. Each opening
+                               gives the runner a different reason to flee.
+
+                               EGG SNATCH                                               Pursuer: Ostrich
+
+
+                               He snatches an egg from an ostrich's nest. The angry ostrich spots him and
+                               starts the chase.
+
+
+
+                               RABBIT RESCUE                                           Pursuer: Cheetah
+
+
+                               He scoops up a rabbit just before the cheetah reaches it. The cheetah turns
+                               its attention to him and gives chase.
+
+
+
+                               HONEY HEIST                                               Pursuer: Bear
+
+
+                               He takes a honeycomb from a bear's food stash. The bear catches him in
+                               the act and charges after him.
+
+
+
+                               MONKEY RESCUE                                            Pursuer: Python
+
+
+                               He lifts a baby monkey out of a python's reach. The python follows him
+                               along the jungle floor.
+
+
+
+                               BANANA GRAB                                              Pursuer: Gorilla
+
+
+                               He grabs a bunch of bananas from a gorilla's pile. The gorilla notices and
+                               rushes after him.
+
+
+
+
+                 One random encounter starts each run; the continuous chase follows.
+
+
+       Jungle Rascal                            Game concept                                         03
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: concept
+    page: 3
+    heading: Five Random Game Beginnings
+    pdfSha256: fa519b7929ebbaaab15caa4d2dbcde32bbf4ff1c4fe4e96477e42d85729ed15e
+    renderedRgbSha256: 5a60d14d5421427fac964a3b1468dcaad81a0ce587ab345f7f9db99fe4eff9ba
+    mediaSha256: bf00932ffbf72a313fbabab107d78ec6de60a24564d613438dc6e12810ebdbf0
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440

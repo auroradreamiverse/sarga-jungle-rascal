@@ -1,0 +1,224 @@
+---
+schemaVersion: 3
+metadata:
+  id: effects-ambient-motion-optimization
+  title: Ambient Motion — Optimization
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.effects
+    id: ambient-motion
+    version: 1.0.0
+  type: sarga.storyboard.visual-effects-design
+  aspect: optimization
+  description: Jungle Rascal design reference for Ambient Motion — Optimization.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Ambient Motion — Optimization.
+  tags:
+  - jungle-rascal
+  - optimization
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p106
+  title: Foot-contact dust D01
+  parent: null
+  description: Game Asset Optimization · page 106
+- id: source-optimization-p107
+  title: Airborne drifting leaves A01
+  parent: null
+  description: Game Asset Optimization · page 107
+panels:
+- id: optimization-p106
+  group: source-optimization-p106
+  image: media/optimization-p106.avif
+  caption: Foot-contact dust D01
+  notes:
+    action: Game Asset Optimization · page 106
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      EFFECTS AND LIGHTING | JR-OPT-106                                                          P1 71; P3 128; P4 102; P5 132
+
+
+
+                                           Foot-contact dust D01
+
+      Optimize the brief source visual effect without introducing a query, collision, gameplay event or
+      additional permanent marker. Keep timing and origin separate from presentation frame rate.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                      EVENT
+                                                                      Confirmed source event
+
+
+                                                                      RENDER
+                                                                      Shared lightweight instance
+
+
+                                                                      RECYCLE
+                                                                      Expire, clear and return
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source dimensions             L/W/H .80/.60/.25, #B18A61, 6–10 particles.
+
+
+        Trigger / origin              Actual grounded foot socket contact only; no dust from airborne state or
+                                      duplicate loop event.
+
+        Render budget                 Trial shared 256² soft dust atlas, ≤20 triangles/burst (10 quads), one batch
+                                      where sorted correctly.
+
+        Lifetime / scope              Life .35–.60 s; pool peak from measured footprint frequency; no collision.
+
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Author                                02 Profile                          03 Stress
+        Use exact effect ID, shared              Measure visible vertices, alpha     Replay repeated and
+        atlas/mesh and source colour; no         coverage, lifetime and event/pool   simultaneous effects across
+        physics shape.                           counts.                             seams and frame rates.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       No floating dust, route obstruction or duplicate            Proposed production budgets; actual meshes,
+       event.                                                      device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-106 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                  106 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 106
+    heading: Foot-contact dust D01
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: a9f7ef68ec710cd60ea50b5ec717e59f83330e501cc8945a25d4e564ab86229b
+    mediaSha256: a0ea8af5ae5c443bb43865dc8a02ce61a7acb91f7ff9dd0086674915cff7f151
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-106
+    printedReference: P1 71; P3 128; P4 102; P5 132
+    relatedSourcePanels:
+    - animation-p132
+    - asset-p071
+    - material-p128
+    - rig-p102
+- id: optimization-p107
+  group: source-optimization-p107
+  image: media/optimization-p107.avif
+  caption: Airborne drifting leaves A01
+  notes:
+    action: Game Asset Optimization · page 107
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      EFFECTS AND LIGHTING | JR-OPT-107                                                             P1 71; P3 129; P5 128
+
+
+
+                                    Airborne drifting leaves A01
+
+      Optimize the brief source visual effect without introducing a query, collision, gameplay event or
+      additional permanent marker. Keep timing and origin separate from presentation frame rate.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                      EVENT
+                                                                      Confirmed source event
+
+
+                                                                      RENDER
+                                                                      Shared lightweight instance
+
+
+                                                                      RECYCLE
+                                                                      Expire, clear and return
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source dimensions             Leaf length .06–.10 m; drift .40–.80 m/s; mild flutter.
+
+
+        Trigger / origin              Ambient visual stream outside usable sweeps; independent of fruit/ability
+                                      logic.
+
+        Render budget                 Reuse C04 visual map; ≤12 triangles/leaf, ≤72/module; instanced shared
+                                      material.
+
+        Lifetime / scope              2–4 s life, ≤6 active leaves/module; continuous world presentation.
+
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Author                                02 Profile                          03 Stress
+        Use exact effect ID, shared              Measure visible vertices, alpha     Replay repeated and
+        atlas/mesh and source colour; no         coverage, lifetime and event/pool   simultaneous effects across
+        physics shape.                           counts.                             seams and frame rates.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       No swept-volume blockage, visible reset or new              Proposed production budgets; actual meshes,
+       collision.                                                  device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-107 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                              107 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 107
+    heading: Airborne drifting leaves A01
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 49ff6578d9aed66d4e252f7fad80cd789bfd643f40b59d91fd89686cc1b1f785
+    mediaSha256: 6687ace1bd59f999d81c30a4569ee7ffab6e5792abd81d130866b815c1591290
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-107
+    printedReference: P1 71; P3 129; P5 128
+    relatedSourcePanels:
+    - animation-p128
+    - asset-p071
+    - material-p129

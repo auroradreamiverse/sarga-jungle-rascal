@@ -1,0 +1,219 @@
+---
+schemaVersion: 3
+metadata:
+  id: effects-ambient-motion-materials
+  title: Ambient Motion — Materials
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.effects
+    id: ambient-motion
+    version: 1.0.0
+  type: sarga.storyboard.visual-effects-design
+  aspect: materials
+  description: Jungle Rascal design reference for Ambient Motion — Materials.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Ambient Motion — Materials.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p128
+  title: Foot-contact dust D01
+  parent: null
+  description: Materials and Texturing · page 128
+- id: source-material-p129
+  title: Drifting leaves A01
+  parent: null
+  description: Materials and Texturing · page 129
+panels:
+- id: material-p128
+  group: source-material-p128
+  image: media/material-p128.avif
+  caption: Foot-contact dust D01
+  notes:
+    action: Materials and Texturing · page 128
+    caption: |2
+                              3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      LIGHTING AND VISUAL EFFECTS | JR-TEX-128                                       SOURCE: PDF 1, P. 71; PDF 2, P. 119
+
+
+                                         Foot-contact dust D01
+
+      D01 is low, short-lived warm-earth dust at a ground foot contact. Reuse simple particles/billboard
+      geometry from PDF 2 without adding collision, gameplay or permanent dust on actors.
+
+
+               Source appearance reference                                    Construction schematic
+
+
+
+
+                                                                             Dust envelope .80 × .60 × .25 m
+
+
+                                                                     Event                      .35–.60 s • fade out
+               Inherited illustration / model schematic
+                                                                                Diagram • proposed workflow
+
+
+
+                                                     Technical settings
+        Dust colour                 #B18A61 sRGB
+
+        Envelope L/W/H              .80 / .60 / .25 m
+
+        Life                        .35–.60 s (cosmetic)
+
+        Particle target             6–10 per burst
+
+        Origin / collision          Ground foot contact / none
+
+
+
+                                           Blender construction workflow
+
+        01 Soft mask                    Author a feathered grayscale alpha mask; tint #B18A61. Use soft transparent
+                                        surface preview, no hard quad edges or added geometry displacement.
+
+
+        02 Variation                    Reuse 6–10 low-opacity dust particles in source envelope. Proposal: fade
+                                        edges and alpha to zero by source lifetime; no persistent opaque cards.
+
+
+        03 Contact                      Attach emitter reference to ground foot contact; keep trail and animal
+                                        silhouette visible. Do not spawn on canopy or change ground material slot.
+
+
+
+       Source requirement                                         Acceptance
+       D01 is cosmetic, ground only; no collision or              Check transparent edges against light/dark
+       gameplay effect. Opacity curve and final                   soil, no sorting artifacts/obscured obstacles;
+       emitter remain pending.                                    verify lifetime and envelope in engine.
+
+
+
+               JR-TEX-128 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                                 128 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 128
+    heading: Foot-contact dust D01
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 18ba1ab21bf35a76cdb59a8b4b3db9a4516e1818f00e8be1fd7df1d2542986e7
+    mediaSha256: 1bdb9da7f4f774a64352229a676862fafda4987224ff4b34f918ed16370acb82
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-128
+    printedReference: 'SOURCE: PDF 1, P. 71; PDF 2, P. 119'
+    relatedSourcePanels:
+    - asset-p071
+    - model-p119
+- id: material-p129
+  group: source-material-p129
+  image: media/material-p129.avif
+  caption: Drifting leaves A01
+  notes:
+    action: Materials and Texturing · page 129
+    caption: |2
+                               3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                      JUNGLE RASCAL
+      LIGHTING AND VISUAL EFFECTS | JR-TEX-129                                        SOURCE: PDF 1, P. 71; PDF 2, P. 119
+
+
+                                            Drifting leaves A01
+
+      A01 uses sparse individual tapered leaf meshes with mild flutter outside usable sweeps. Reuse
+      established dry-leaf material appearance, never a fruit or ability indicator.
+
+
+              Source appearance reference                                      Construction schematic
+
+
+
+
+                                                                              Leaf length .06–.10 m; ≤6 active
+
+
+                                                                      Event                          2–4 s • fade out
+              Inherited illustration / model schematic
+                                                                                 Diagram • proposed workflow
+
+
+
+                                                   Technical settings
+        Leaf length                .06–.10 m
+
+        Drift speed                .40–.80 m/s (cosmetic)
+
+        Leaf life                  2–4 s
+
+        Active cap                 ≤6 per module
+
+        Material / collision       D03 litter family row 80; none
+
+
+
+                                           Blender construction workflow
+
+        01 Shared surfaces             Reuse the muted dry leaf colour and vein detail from row 80. UV one leaf;
+                                       keep edge alpha clean if used. Match front/back shading in jungle light.
+
+
+        02 Moving leaf                 Use centre-near pivot and mild flutter with source size/speed/life. Preserve
+                                       individual mesh shape and natural contrast; no dense opaque cluster.
+
+
+        03 Scenic only                 Use shared instances in scenic region outside player, animal and grip sweeps.
+                                       Max six active/module; visually distinguish from attached collectibles.
+
+
+
+       Source requirement                                         Acceptance
+       A01 has no collision or gameplay effect. Flutter           Verify leaf count and readability at fixed world
+       curve, alpha treatment and engine material                 light; check no floating icon, excess opacity,
+       implementation are proposals.                              clipping or active leaf at path seam.
+
+
+
+               JR-TEX-129 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                                  129 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 129
+    heading: Drifting leaves A01
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: c9ffd894a17c58dc10ca88cbadb8df23bfabf2f0823f44f83f09be2588324903
+    mediaSha256: 0f2e94828f08bde5a5eb2e2010a2469903d7edd357dc458a02a00d192162afd1
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-129
+    printedReference: 'SOURCE: PDF 1, P. 71; PDF 2, P. 119'
+    relatedSourcePanels:
+    - asset-p071
+    - model-p119

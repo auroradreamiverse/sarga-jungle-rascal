@@ -1,0 +1,490 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-deer-rig-and-skinning
+  title: Deer — Rig And Skinning
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: deer
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: rig-and-skinning
+  description: Jungle Rascal design reference for Deer — Rig And Skinning.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Deer — Rig And Skinning.
+  tags:
+  - jungle-rascal
+  - rig-and-skinning
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p066
+  title: Complete deer skeleton
+  parent: null
+  description: Rigging and Skinning · page 66
+- id: source-rig-p067
+  title: Spine, neck and pelvis rig
+  parent: null
+  description: Rigging and Skinning · page 67
+- id: source-rig-p068
+  title: Leg and hoof rig
+  parent: null
+  description: Rigging and Skinning · page 68
+- id: source-rig-p069
+  title: Head, ears, antlers and tail rig
+  parent: null
+  description: Rigging and Skinning · page 69
+- id: source-rig-p070
+  title: Skinning and deformation (Deer)
+  parent: null
+  description: Rigging and Skinning · page 70
+panels:
+- id: rig-p066
+  group: source-rig-p066
+  image: media/rig-p066.avif
+  caption: Complete deer skeleton
+  notes:
+    action: Rigging and Skinning · page 66
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      DEER | JR-RIG-066                                                             SOURCE: PDF 1, P. 42; PDF 2, PP. 42–43
+
+
+                                        Complete deer skeleton
+
+      Rig original slender stag crossing obstacle with cloven hooves, raised neck and rigid three-tine
+      antlers.
+
+
+                    Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                              SIDE • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                       Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+         Neutral                         L1.65/W.65; shoulder1.10; antler tip1.72
+
+         Core                            Nose-to-tail base1.47; tail .18; chest .39×.43
+
+         Hierarchy                       Pelvis/spine/chest/neck/head; 4 limb/hoof branches
+
+         Named blueprint                 40 DEF / 13 root + control/socket markers
+
+         Runtime L/W/H                   2.00 / 1.00 / 1.80 m
+
+
+
+                                           Blender construction workflow
+
+         01 Align                        Preserve source rest pose and pivot. Create ROOT-motion with applied
+                                         object transforms.
+
+         02 Build                        Create Edit Bones in parent order from next-page guides; mirror X.
+                                         Controls and solver bones never deform.
+
+         03 Bind                         Fit to source joint loops and rigid parts; record rest matrices. Validate
+                                         representative poses against the role envelope.
+
+
+       Source boundary                                             Acceptance gate
+       Source geometry and crossing obstacle role                  Crossing only, R3.10; preserve antler span/rise
+       locked. New guide coordinates and controls are              and source sweep.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-066 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                         066 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 66
+    heading: Complete deer skeleton
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 542b49b00ab4f4565e7863ba85282fff41efba0972589d8cd7d135f661351e3c
+    mediaSha256: 9890b7ce485addd45c8072d70caa199968a58eeee94737ac459f9377e6f6f560
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-066
+    printedReference: 'SOURCE: PDF 1, P. 42; PDF 2, PP. 42–43'
+    relatedSourcePanels:
+    - asset-p042
+    - model-p042
+    - model-p043
+- id: rig-p067
+  group: source-rig-p067
+  image: media/rig-p067.avif
+  caption: Spine, neck and pelvis rig
+  notes:
+    action: Rigging and Skinning · page 67
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      DEER | JR-RIG-067                                                            SOURCE: PDF 1, P. 42; PDF 2, PP. 42–43
+
+
+                                     Spine, neck and pelvis rig
+
+      Retain slender trunk and raised neck without converting to a pursuer or new pose design.
+
+
+
+                   Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                             SIDE • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        DEF-pelvis                       ROOT-motion | (0,-0.62,0.97) → (0,-0.25,0.95)
+
+        DEF-spine.01                     DEF-pelvis | (0,-0.25,0.95) → (0,0,0.975)
+
+        DEF-spine.02                     DEF-spine.01 | (0,0,0.975) → (0,0.25,1)
+
+        DEF-neck                         DEF-chest | (0,0.42,1.16) → (0,0.63,1.38)
+
+        Body                             Chest W .39/D .43; shoulder top Z1.10
+
+
+
+                                           Blender construction workflow
+
+        01 Place                         Fit torso chain inside barrel; neck base follows shoulder chest; preserve
+                                         anatomical head height.
+
+        02 Drive                         FK pelvis/chest/neck, small distributed bend; no scale stretch.
+
+
+        03 Test                          Stance, walking and crossing turn; no altered antler envelope or pursuit.
+
+
+
+       Source boundary                                            Acceptance gate
+       Source geometry and crossing obstacle role                 Maintain 1.65 m neutral L incl. tail and source
+       locked. New guide coordinates and controls are             crossing profile.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-067 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        067 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 67
+    heading: Spine, neck and pelvis rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 2d43c8f1c835d8a2b4e23fb0044dc5de6d06ef0728f97518e24b8a516be54b6c
+    mediaSha256: b698a3ecdca80730a2bdb6be865c7129eb309fc13b2150cae482b566c25674ff
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-067
+    printedReference: 'SOURCE: PDF 1, P. 42; PDF 2, PP. 42–43'
+    relatedSourcePanels:
+    - asset-p042
+    - model-p042
+    - model-p043
+- id: rig-p068
+  group: source-rig-p068
+  image: media/rig-p068.avif
+  caption: Leg and hoof rig
+  notes:
+    action: Rigging and Skinning · page 68
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      DEER | JR-RIG-068                                                             SOURCE: PDF 1, P. 42; PDF 2, PP. 42–43
+
+
+                                                Leg and hoof rig
+
+      Use source thin fore/hind limb hinge heights and two cloven hoof shells per foot.
+
+
+
+                   Existing source design                                  Rig construction schematic
+
+
+
+
+                                                                              SIDE • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                       Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Fore R                           (.16,.27,1)→(.16,.19,.67)→(.16,.28,.33)
+
+        Hind R                           (.16,−.52,.97)→(.16,−.31,.65)→(.16,−.54,.33)
+
+        Hoof                             L .11/W .075; two rigid shells, central cleft
+
+        Controls                         Four IK targets/poles; no stretch; hoof fixed orientation
+
+        Foot                             Contact marker at actual sole, Z0 rest
+
+
+
+                                           Blender construction workflow
+
+        01 Fit                           Mirror X at given joint levels; place guide offsets inside slender thigh and
+                                         hock.
+
+        02 Solve                         Two-link IK to carpus/hock and controlled foot; attach hoof shells to
+                                         terminal digit guides.
+
+        03 Test                          Ground plant and toe-off, lifted leg then crossing turn; maintain cleft.
+
+
+
+       Source boundary                                             Acceptance gate
+       Source geometry and crossing obstacle role                  Four contact soles, source joint Z and cloven
+       locked. New guide coordinates and controls are              shape intact.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-068 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                         068 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 68
+    heading: Leg and hoof rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: bd2f77f2065efb15bfc1e4d9fedb5d892f6ab71d88e1b28e3a9470c3c2c5c65a
+    mediaSha256: 085a378b754ec786f912c8ee7d0315cca929cefe7794e4910eaeea99681a9e55
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-068
+    printedReference: 'SOURCE: PDF 1, P. 42; PDF 2, PP. 42–43'
+    relatedSourcePanels:
+    - asset-p042
+    - model-p042
+    - model-p043
+- id: rig-p069
+  group: source-rig-p069
+  image: media/rig-p069.avif
+  caption: Head, ears, antlers and tail rig
+  notes:
+    action: Rigging and Skinning · page 69
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      DEER | JR-RIG-069                                                            SOURCE: PDF 1, P. 42; PDF 2, PP. 42–43
+
+
+                                Head, ears, antlers and tail rig
+
+      Retain branched three-tine antlers as rigid head attachments; ears and short tail articulate.
+
+
+
+                   Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                             SIDE • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+         Antlers                         Span .60; rise .28; max Z1.72; 3 terminal tines/side
+
+         Attachment                      DEF-antler.L/R rigid parent to head; no tine articulation
+
+         Head                            Original raised head; jaw hinge, separate eye pivots
+
+         Ears                            FK root rotation; mesh silhouette unchanged
+
+         Tail                            3 × .06 m = .18; rear −Y guide; fit to original
+
+
+
+                                           Blender construction workflow
+
+         01 Fit                          Place antler mount at skull, preserve branch geometry including all tips.
+
+
+         02 Bind                         Antlers rigid to mount; ear cartilage and tail weights blend only at roots.
+
+
+         03 Test                         Head turn, ear movement and tail flick; include every tine in full swept
+                                         height.
+
+
+       Source boundary                                             Acceptance gate
+       Source geometry and crossing obstacle role                  Antlers stay rigid; highest animated tip within
+       locked. New guide coordinates and controls are              1.80 m; no new hazards.
+       proposed. Fit to measured model.
+
+
+
+            JR-RIG-069 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        069 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 69
+    heading: Head, ears, antlers and tail rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: f8b47beb1273f57ba7c0c23578648c07536b6db49fb95ea007d52c13c038b709
+    mediaSha256: 9fea489213238b9bb8edf8c95c47ea85f133d677f59c9234f859bfdd30a33645
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-069
+    printedReference: 'SOURCE: PDF 1, P. 42; PDF 2, PP. 42–43'
+    relatedSourcePanels:
+    - asset-p042
+    - model-p042
+    - model-p043
+- id: rig-p070
+  group: source-rig-p070
+  image: media/rig-p070.avif
+  caption: Skinning and deformation (Deer)
+  notes:
+    action: Rigging and Skinning · page 70
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      DEER | JR-RIG-070                                                               SOURCE: PDF 1, P. 42; PDF 2, PP. 42–43
+
+
+                             Skinning and deformation (Deer)
+
+      Skin original spotted deer, slender legs and raised neck. Rigid cloven hooves and antlers stay
+      correctly attached.
+
+
+                   Existing source design                                     Rig construction schematic
+                                                                                   A / B normalized blend
+
+
+
+
+                                                                  1.0 / 0.0                  0.5 / 0.5                    0.0 / 1.0
+
+                                                                              Illustrative weight ramp; fit actual mesh
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                       Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Torso                            Smooth spine/neck blend; preserve chest thickness
+
+        Limb                             Normalize thin joint loops; isolate left/right weights
+
+        Hooves                           Rigid shells to toe guide; no cleft collapse
+
+        Antlers                          Rigid head mount; include all 6 tips in bounds
+
+        Sweep                            L/W/H2.00/1.00/1.80; crossing R3.10
+
+
+
+                                           Blender construction workflow
+
+        01 Bind                          Seed body skin and manually resolve narrow elbow, hock and neck
+                                         transitions.
+
+        02 Correct                       Check limb bend and neck/head rotation, protect spots and hoof shape.
+
+
+        03 Validate                      Stance and crossing turn; verify tip height, sole contacts and no
+                                         unintended chase action.
+
+
+       Source boundary                                             Acceptance gate
+       Source geometry and crossing obstacle role                  Original crossing envelope verified only on
+       locked. New guide coordinates and controls are              actual production pose.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-070 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                            070 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 70
+    heading: Skinning and deformation (Deer)
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 4b20936c6e8e133312f90a0eb8d6b2460461c38ad1df720ac343602741ceafae
+    mediaSha256: 7647752e5186107f003d66609c5648e349903b5027837f8b438c07706eebaa1e
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-070
+    printedReference: 'SOURCE: PDF 1, P. 42; PDF 2, PP. 42–43'
+    relatedSourcePanels:
+    - asset-p042
+    - model-p042
+    - model-p043

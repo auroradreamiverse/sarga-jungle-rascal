@@ -1,0 +1,237 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-accessories-unreal-integration
+  title: Hero Accessories — Unreal Integration
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: accessories
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: unreal-integration
+  description: Jungle Rascal design reference for Hero Accessories — Unreal Integration.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Accessories — Unreal Integration.
+  tags:
+  - jungle-rascal
+  - unreal-integration
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-integration-p023
+  title: Leather shoulder strap integration
+  parent: null
+  description: Game Asset Export and Integration · page 23
+- id: source-integration-p024
+  title: Leather satchel integration
+  parent: null
+  description: Game Asset Export and Integration · page 24
+panels:
+- id: integration-p023
+  group: source-integration-p023
+  image: media/integration-p023.avif
+  caption: Leather shoulder strap integration
+  notes:
+    action: Game Asset Export and Integration · page 23
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      PLAYER | JR-INT-023                                                                        P1 34–35; P2 27; P3 25; P4 32; P6 19
+
+
+
+                                 Leather shoulder strap integration
+
+      Integrate this exact hero component into the canonical skeletal assembly. Preserve the source
+      identity and material/rig bindings; a part-specific reimport must not move any other component.
+
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-CHR-HERO-ACC-01 / strap
+
+
+                                                                               EXCHANGE
+                                                                               Reviewed skinned component
+
+
+                                                                               UE HERO
+                                                                               Canonical SK + correct slot
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock                         Width4 cm, thickness.4; shoulder X−19/Z148 cm → right bag top Z106 cm.
+
+
+         Export / import                     Export strap as bound mesh with source deformation, LOD400/200/100
+                                             proposal; no detached rigid placement.
+
+         Material                            Tan #B17B42 rough .56, metallic0; 1024²→512² trial; leather texture/stitch
+                                             scale.
+
+         Pose / attachment                   Preserve torso conform and both end attachments through run, climb, slide,
+                                             roll and bag motion.
+
+
+
+                                                    Build and integration workflow
+
+        01 Resolve                                        02 Integrate                        03 Replay
+        Select exact component and                        Use canonical skeleton/slot         Check source pose and all
+        existing source mesh revision.                    mapping; compare rest               relevant in-game extreme poses.
+                                                          geometry.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Strap follows anatomical left shoulder to right bag,                Proposed implementation; actual asset export,
+        no floating ends or clipping.                                       import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-023 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX skeletal mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               023 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 23
+    heading: Leather shoulder strap integration
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 13966899b17c538504d4c7f3e23e77933b624a61705b36aac64ca92df0994291
+    mediaSha256: c5139fd77cb2f8796d572f40b1bb4c0d0e4ea6c96c8833c905f8b9c6277b64e0
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-023
+    printedReference: P1 34–35; P2 27; P3 25; P4 32; P6 19
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-skeletal-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p034
+    - asset-p035
+    - material-p025
+    - model-p027
+    - optimization-p019
+    - rig-p032
+- id: integration-p024
+  group: source-integration-p024
+  image: media/integration-p024.avif
+  caption: Leather satchel integration
+  notes:
+    action: Game Asset Export and Integration · page 24
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      PLAYER | JR-INT-024                                                                  P1 34–35,63; P2 28; P3 26–27; P4 33; P6 20
+
+
+
+                                           Leather satchel integration
+
+      Integrate this exact hero component into the canonical skeletal assembly. Preserve the source
+      identity and material/rig bindings; a part-specific reimport must not move any other component.
+
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-CHR-HERO-ACC-01 / satchel
+
+
+                                                                               EXCHANGE
+                                                                               Reviewed skinned component
+
+
+                                                                               UE HERO
+                                                                               Canonical SK + correct slot
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock                         Bag extent X14/Y26/Z26 cm; centre X30/Y0/Z93; outer X37; top106; two
+                                             Ø1.4 cm fasteners.
+
+         Export / import                     Skinned/attached satchel shell/flap with source socket and LOD1k/.5k/.25k
+                                             proposal; retain independent egg prop.
+
+         Material                            Leather #B17B42 rough .56; brass #B78B42 rough .28 metallic1;
+                                             1024²→512² leather trial.
+
+         Pose / attachment                   Bag opening and source egg pose (X30,Y0,Z105.5 cm) in hero coordinates;
+                                             convert to UE correctly, not world socket.
+
+
+
+                                                    Build and integration workflow
+
+        01 Resolve                                        02 Integrate                        03 Replay
+        Select exact component and                        Use canonical skeleton/slot         Check source pose and all
+        existing source mesh revision.                    mapping; compare rest               relevant in-game extreme poses.
+                                                          geometry.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Correct right-hip bag, empty neutral master,                        Proposed implementation; actual asset export,
+        staged egg fits without clipping.                                   import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-024 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX skeletal mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               024 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 24
+    heading: Leather satchel integration
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 5f50bc320ec7604b90e23da4ff7199aed63f39243da0b917ed5e53b791dc01d5
+    mediaSha256: 0295e18393945a5db8765a31414e92d56378c5d2e72f08d46ee6fea33d4955cf
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-024
+    printedReference: P1 34–35,63; P2 28; P3 26–27; P4 33; P6 20
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-skeletal-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p034
+    - asset-p035
+    - asset-p063
+    - material-p026
+    - material-p027
+    - model-p028
+    - optimization-p020
+    - rig-p033

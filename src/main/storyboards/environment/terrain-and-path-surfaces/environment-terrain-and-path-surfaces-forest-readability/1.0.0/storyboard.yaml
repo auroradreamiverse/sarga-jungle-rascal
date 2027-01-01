@@ -1,0 +1,85 @@
+---
+schemaVersion: 3
+metadata:
+  id: environment-terrain-and-path-surfaces-forest-readability
+  title: Terrain And Path Surfaces — The Dense Jungle
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.environment
+    id: terrain-and-path-surfaces
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: forest-readability
+  description: Jungle Rascal design reference for Terrain And Path Surfaces — The Dense Jungle.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Terrain And Path Surfaces — The Dense Jungle.
+  tags:
+  - jungle-rascal
+  - forest-readability
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-concept-p004
+  title: The Dense Jungle
+  parent: null
+  description: Game Requirements · page 4
+panels:
+- id: concept-p004
+  group: source-concept-p004
+  image: media/concept-p004.avif
+  caption: The Dense Jungle
+  notes:
+    action: Game Requirements · page 4
+    caption: |2
+                                                         GAME CONCEPT
+
+
+
+
+                          JUNGLE RASCAL
+                                               The Dense Jungle
+
+          The forest grows around and between the running paths. Tall trunks, tangled roots,
+                 varied bushes and patches of leaf litter create a dense, living setting.
+
+
+
+
+                        A wild forest surrounds three separate trails; vegetation also grows between them.
+
+
+      TREES BETWEEN PATHS                     VARIED UNDERGROWTH                           A CHANGING CANOPY
+
+
+      Large trunks and smaller                 Ferns, shrubs, moss and                    Branches and foliage shape
+      trees separate the paths in              fallen leaves fill the forest              the canopy. Some tree groups
+      places. Their irregular                  floor. Fruit-bearing plants                support naturally connected
+      spacing gives each route its             and special herbs appear                   vine sections that the runner
+      own shape and character.                 among this ordinary                        can travel beneath.
+                                               vegetation.
+
+
+
+
+                              The paths wind through the forest's natural growth.
+
+
+        Jungle Rascal                                     Game concept                                           04
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: concept
+    page: 4
+    heading: The Dense Jungle
+    pdfSha256: fa519b7929ebbaaab15caa4d2dbcde32bbf4ff1c4fe4e96477e42d85729ed15e
+    renderedRgbSha256: cd7379b924bbe731073e45f03f59f72ce1e96bbf395a00b961efa861661c2b59
+    mediaSha256: 1ef85cd58a184bd377e997e308b2b3624315906e6f1ac294392457f60d819510
+    avifQuality: 80
+    pixelWidth: 1018
+    pixelHeight: 1440

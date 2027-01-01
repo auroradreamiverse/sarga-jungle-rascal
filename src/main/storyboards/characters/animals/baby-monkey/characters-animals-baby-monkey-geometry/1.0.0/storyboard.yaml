@@ -1,0 +1,309 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-baby-monkey-geometry
+  title: Baby Monkey — Geometry
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: baby-monkey
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: geometry
+  description: Jungle Rascal design reference for Baby Monkey — Geometry.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Baby Monkey — Geometry.
+  tags:
+  - jungle-rascal
+  - geometry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p044
+  title: Baby monkey design
+  parent: null
+  description: Asset Design and Specification · page 44
+- id: source-model-p046
+  title: Baby monkey seated torso and limbs
+  parent: null
+  description: 3D-Modeling · page 46
+- id: source-model-p047
+  title: Baby monkey head, hands, feet and tail
+  parent: null
+  description: 3D-Modeling · page 47
+panels:
+- id: asset-p044
+  group: source-asset-p044
+  image: media/asset-p044.avif
+  caption: Baby monkey design
+  notes:
+    action: Asset Design and Specification · page 44
+    caption: |2
+                                       3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                       JUNGLE RASCAL
+      ANIMALS | JR-ANI-MON-01                                                            PROPOSED ANIMAL STANDARD
+
+
+                                        Baby monkey design
+
+      Monkey Rescue encounter character (Game Concept p. 3). Retain the original expressive baby
+      monkey: warm brown fur, peach face and ears, long curling tail and small grasping hands.
+
+
+                        Neutral seated turnaround and shoulder-perching pose
+
+
+
+
+              FRONT                    RIGHT PROFILE                   REAR                     PERCH POSE
+
+
+
+                              Proposed metric blockout • metres, +Y forward
+
+                    Feature                     Target                    Feature                      Target
+
+              Seated body height                  0.45              Body L × W (no tail)             0.27 × 0.25
+
+                Head H × W × L            0.18 × 0.16 × 0.18      Ear span / eye diameter            0.23 / 0.030
+
+           Shoulder / hip Z (seated)          0.27 / 0.12          Upper arm / forearm L             0.13 / 0.12
+
+                Hand L / foot L              0.065 / 0.085            Thigh / shank L                0.14 / 0.12
+
+                Tail centreline L                 0.52            Tail base / tip diameter          0.040 / 0.012
+
+             Seated L/W/H incl. tail       0.40 / 0.34 / 0.45       Perch L/W/H target            0.38 / 0.28 / 0.45
+
+                  Floor origin               Between feet            Perch pose origin           Pelvis support point
+
+
+
+
+       Anatomy and appearance                                   Encounter asset contract
+       Juvenile macaque-inspired silhouette with                Articulate spine, head, face, ears, limbs, digits
+       short crown tuft, round protruding ears, large           and flexible tail. In opening pose, grip the
+       expressive eyes and five digits per hand/foot.           hero’s left shoulder as in concept art; maintain
+       Separate facial skin, eye, fur, palms and soles.         pelvis support and no intersection with hair or
+       Tail curls; do not make it bear body weight.             strap.
+
+
+
+       Fur #81502F; face #C68B60; iris #493120.                 Page 69 defines assembly; ongoing carry is undecided.
+
+
+
+          JR-ANI-MON-01 • 0.45 m seated body height • Encounter character, not a hazard
+
+
+       Aurora Dreamiverse • Blender production reference                                                      44 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 44
+    heading: Baby monkey design
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 013263c53e331a0aacb25547266df22829a8668179c5744b645c69968be9069f
+    mediaSha256: a9d37555bc51d7bd02400adb7188a012f8b2e3e9e962759f5f0eac262f3a7744
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANI-MON-01
+    printedReference: PROPOSED ANIMAL STANDARD
+- id: model-p046
+  group: source-model-p046
+  image: media/model-p046.avif
+  caption: Baby monkey seated torso and limbs
+  notes:
+    action: 3D-Modeling · page 46
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                         JUNGLE RASCAL
+      ANIMAL MODELING | JR-MDL-046                                                                  SOURCE: PDF 1, P. 44
+
+
+                          Baby monkey seated torso and limbs
+
+      Build the original juvenile macaque-inspired Monkey Rescue character: compact seated torso,
+      longer grasping arms, folded legs and a large expressive head.
+
+
+                         Original baby monkey • seated and shoulder-perch pose
+                                                                       Metric construction targets
+
+                                                                        Feature                          Source target
+
+                                                                        Seated body H                           0.45 m
+
+                                                                        Body L × W no tail               0.27 × 0.25 m
+
+                                                                        Shoulder / hip Z                  0.27 / 0.12 m
+
+                                                                        Upper arm / forearm               0.13 / 0.12 m
+
+                                                                        Thigh / shank L                   0.14 / 0.12 m
+
+                                                                        Hand / foot L                   0.065 / 0.085 m
+
+                                                                        Incl. tail L/W/H               0.40/0.34/0.45 m
+
+                                                                        Perch L/W/H                    0.38/0.28/0.45 m
+                     Front / side / rear / perch pose
+                 Pelvis support point governs shoulder perch.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+         01 Torso cage                 Construct 0.45 m seated body height, L0.27/W0.25 m excluding tail. Set pelvis
+                                       Z0.12 and shoulders Z0.27. Round juvenile torso; floor origin between feet.
+
+         02 Forelimbs                  Build upper arm L0.13 and forearm L0.12 m with elbow and wrist loops. Keep
+                                       proportioned palms L0.065 m; shape hands to support shoulder grasp.
+
+         03 Hind limbs                 Build thigh L0.14 and shank L0.12 m around a folded seated stance, with foot
+                                       L0.085 m. Retain hip/knee/ankle deformation topology.
+
+         04 Perch guides               Keep seated L/W/H incl. tail 0.40/0.34/0.45 m and perch 0.38/0.28/0.45 m. Set
+                                       pelvis support origin; no body weight on tail.
+
+
+
+
+       Modeling contract                                           Verification performed
+       Opening only: grip hero left shoulder as source             Blender seated and perch gauges, body L/W/H,
+       p. 69; support pelvis, avoid hair and strap                 shoulder/hip markers and separate arm,
+       intersection. No hazard or unapproved                       forearm, thigh, shank, hand and foot length
+       continued-carry mechanic. Keep five digits per              guides verified.
+       hand/foot.
+
+       Final integration fit belongs to opening encounter row.     Length guides not a fitted rig or completed model.
+
+
+
+                                   JR-MDL-046 • JR-ANI-MON-01 • Body geometry
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                046 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 46
+    heading: Baby monkey seated torso and limbs
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 023721280eb67e1f914b08d45bef401735202a99096c8edea3b21761b57ae184
+    mediaSha256: b0a15a1906322c0839149e966f1adc6ba56511250ccbcedc9f82dad293f84201
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-046
+    printedReference: 'SOURCE: PDF 1, P. 44'
+    relatedSourcePanels:
+    - asset-p044
+- id: model-p047
+  group: source-model-p047
+  image: media/model-p047.avif
+  caption: Baby monkey head, hands, feet and tail
+  notes:
+    action: 3D-Modeling · page 47
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                        JUNGLE RASCAL
+      ANIMAL MODELING | JR-MDL-047                                                                    SOURCE: PDF 1, P. 44
+
+
+                        Baby monkey head, hands, feet and tail
+
+      Preserve the warm brown baby monkey with peach face, round ears, crown tuft, grasping digits
+      and a long curling tail. Detail separate eyes, palms and soles.
+
+
+                     Original monkey head, grasping hand and curl • detail views
+                                                                        Metric construction targets
+
+                                                                         Feature                            Source target
+
+                                                                         Head H × W × L                 0.18 × 0.16 × 0.18
+
+                                                                         Ear span / eye Ø                   0.23 / 0.030 m
+
+                                                                         Hand / foot L                     0.065 / 0.085 m
+
+                                                                         Digits per extremity                            5
+
+                                                                         Tail centreline L                         0.52 m
+
+                                                                         Tail base / tip Ø                 0.040 / 0.012 m
+          Head / ears        Grasping hands            Tail curl
+                Original expressive face and curled tail
+             Tail bends freely and does not support body weight.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+         01 Head and eyes              Shape H0.18/W0.16/L0.18 m head with crown tuft and expressive muzzle, peach
+                                       face and 0.030 m eyes. Make ear span 0.23 m and separate lids.
+
+         02 Grasping digits            Build each hand L0.065 and foot L0.085 m with five digit loops. Shape palms and
+                                       soles; leave knuckle loops for closed grip on hero shoulder.
+
+         03 Tail rings                 Sweep tapered quad rings along a curled 0.52 m centreline, diameters 0.040
+                                       base and 0.012 tip. Preserve arc length and continuous body-tail seam.
+
+         04 Pose fit                   Check gaze, blink-ready lids, digit grip and tail clearance within perch L/W/H
+                                       0.38/0.28/0.45 m. Keep tail non-load-bearing and avoid strap/hair.
+
+
+
+
+       Modeling contract                                             Verification performed
+       Fur #81502F, face #C68B60, iris #493120.                      Blender head, ear span, eye diameter and
+       Face, ears, eyes, palms and soles are distinct                hand/foot length gauges; 20 digit guides.
+       surface zones. Maintain juvenile silhouette and               Curled 0.52 m centreline, tapered ring sample
+       original expression.                                          Ø0.040 to Ø0.012 m verified.
+
+
+       Materials and texture production follow PDF 3.                Geometry test only; hero fit/skin deformation pending.
+
+
+
+                                  JR-MDL-047 • JR-ANI-MON-01 • Detail geometry
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                   047 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 47
+    heading: Baby monkey head, hands, feet and tail
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 0add86bae73ae550b5ad1d13b6e0994add2dae3ad35e95a9ba49682e95b9416a
+    mediaSha256: bc112a026737818973fb161a0c58d85d3bd3a94269a8c6166fb49c1e94b782a0
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-047
+    printedReference: 'SOURCE: PDF 1, P. 44'
+    relatedSourcePanels:
+    - asset-p044

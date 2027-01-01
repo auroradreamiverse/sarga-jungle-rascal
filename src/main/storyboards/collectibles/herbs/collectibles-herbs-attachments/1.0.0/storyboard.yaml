@@ -1,0 +1,121 @@
+---
+schemaVersion: 3
+metadata:
+  id: collectibles-herbs-attachments
+  title: Herbs — Leapleaf and reserved herbs
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.collectibles
+    id: herbs
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: attachments
+  description: Jungle Rascal design reference for Herbs — Leapleaf and reserved herbs.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Herbs — Leapleaf and reserved herbs.
+  tags:
+  - jungle-rascal
+  - attachments
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p089
+  title: Leapleaf and reserved herbs
+  parent: null
+  description: Rigging and Skinning · page 89
+panels:
+- id: rig-p089
+  group: source-rig-p089
+  image: media/rig-p089.avif
+  caption: Leapleaf and reserved herbs
+  notes:
+    action: Rigging and Skinning · page 89
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT AND COLLECTIBLES | JR-RIG-089                                        SOURCE: PDF 1, P. 58; PDF 2 / PDF 3
+
+
+                                   Leapleaf and reserved herbs
+
+      Rig no active herb skeleton; use exact H01 base anchor and query centre. H02–H05 remain
+      reserved designs without activated effects.
+
+
+                   Existing source design                                  Rig construction schematic
+
+                                                                                  H01 host base Empty
+
+                                                                                 Plant root crown (fixed)
+
+                                                                                   Query centre +.18 m
+
+                                                                             H01 pickup / H02–05 reserved
+
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                       Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        H01 size                         H .36 / Ø .28; root radius .05; 5–7 leaves
+
+        Ground                           Base H .62 / centre .80; X offset .75
+
+        Canopy                           Base −.83 / centre −.65 rel. grip; X offset .70
+
+        Query                            XY .85 / Z±.45; root origin
+
+        Other herbs                      H02 Lureleaf / H03 Timefern / H04 Glowleaf / H05 Goldenleaf reserved
+
+
+
+                                           Blender construction workflow
+
+        01 Place                         Use H01 base socket on living shoot/epiphyte; original plant geometry
+                                         and veins.
+
+        02 Attach                        Root remains fixed until successful pickup; optional visual leaf-only
+                                         motion inside bounds.
+
+        03 Gate                          Only H01 higher-jump effect approved; do not activate any reserved herb
+                                         or infer effect duration.
+
+
+       Source boundary                                             Acceptance gate
+       PDF 1 pp.58–62: H01 confirmed higher jump; all              H01 attachment/query exact; no reserved effect
+       H02–H05 effects not approved.                               enabled.
+
+
+
+
+           JR-RIG-089 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                         089 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 89
+    heading: Leapleaf and reserved herbs
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 73a125328835b1ba33b03506f88b21cbf53be9a6b168020daac9e225a8e1d603
+    mediaSha256: 53fe92e56577342bc38e1be079c925816c4897d4cc3e28d125f844eea4729867
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-089
+    printedReference: 'SOURCE: PDF 1, P. 58; PDF 2 / PDF 3'
+    relatedSourcePanels:
+    - asset-p058

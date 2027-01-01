@@ -1,0 +1,613 @@
+---
+schemaVersion: 3
+metadata:
+  id: environment-trees-and-roots-geometry-02
+  title: Trees And Roots — Geometry · Part 2
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.environment
+    id: trees-and-roots
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: geometry/part-2
+  description: Jungle Rascal design reference for Trees And Roots — Geometry · Part 2.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Trees And Roots — Geometry · Part 2.
+  tags:
+  - jungle-rascal
+  - geometry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-model-p055
+  title: Flush embedded root surface patch
+  parent: null
+  description: 3D-Modeling · page 55
+- id: source-model-p056
+  title: Giant jungle tree
+  parent: null
+  description: 3D-Modeling · page 56
+- id: source-model-p057
+  title: Broadleaf jungle tree
+  parent: null
+  description: 3D-Modeling · page 57
+- id: source-model-p058
+  title: Standing obstacle tree
+  parent: null
+  description: 3D-Modeling · page 58
+- id: source-model-p059
+  title: Canopy support tree
+  parent: null
+  description: 3D-Modeling · page 59
+- id: source-model-p060
+  title: Understory jungle tree
+  parent: null
+  description: 3D-Modeling · page 60
+panels:
+- id: model-p055
+  group: source-model-p055
+  image: media/model-p055.avif
+  caption: Flush embedded root surface patch
+  notes:
+    action: 3D-Modeling · page 55
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                        JUNGLE RASCAL
+      ENVIRONMENT MODELING | JR-MDL-055                                                                 SOURCE: PDF 1, P. 47
+
+
+                           Flush embedded root surface patch
+
+      Represent embedded roots on the existing terrain surface only. This row defines surface
+      boundaries and authoring metadata; it creates no elevated physical root mesh.
+
+
+                          Original root surface appearance • zero-relief section
+                                                                        Metric construction targets
+
+                                                                          Feature                             Source target
+
+                                                                          Patch L × W                          1.20 × 0.70 m
+
+                                                                          Physical raised H                            0.00 m
+
+                                                                          Origin                       Patch centre on grade
+
+                                                                          New collider                                   None
+                      No raised vertices / collider
+                                                                          Geometry                       Existing terrain shell
+
+
+               Existing terrain topology • Z = local grade
+
+                          Existing terrain only
+           Artwork is a shading reference, not a raised root mesh.
+
+
+
+                        Blender modeling workflow • mesh construction and fit
+
+         01 Area guide                 Create a non-rendering Empty at patch centre on grade. In a separate guide
+                                       collection mark 1.20×0.70 m sample with no exported surface geometry.
+
+         02 Terrain region             Select intersecting faces on the one existing terrain shell. Record an attribute or
+                                       UV region for root appearance; do not duplicate or displace faces.
+
+         03 Material handoff           Send placement, size and bark/moss/earth region references to PDF 3. Use
+                                       normal/material detail only; no positive displacement or collision mesh.
+
+         04 Verify surface             Compare before/after terrain vertices, face count and socket frames. Confirm
+                                       patch adds zero height, no doubled faces, no raised collider.
+
+
+
+
+       Modeling contract                                             Verification performed
+       R04 is not a separate raised mesh. Maintain                   Blender test: a 1.20×0.70 m Empty guide is
+       original single terrain shell and smoothstep                  associated with an attribute on a terrain test
+       grade. It is safe within usable paths only as a               surface. Vertex coordinates and face count
+       completely flush material/normal region.                      unchanged; zero added mesh objects.
+
+
+       Actual material creation belongs to PDF 3.                    No additional physical relief or collision.
+
+
+
+                        JR-MDL-055 • JR-ENV-ROT-R04 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                      055 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 55
+    heading: Flush embedded root surface patch
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 42db9a14aaeaf717ebf230e00d5dd13651684d6033bcf5875d6e25c50cadd544
+    mediaSha256: 4f154b84215246496dd8a0dfb9cc805ec856697ebd50bc6555e51402635c4ec1
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-055
+    printedReference: 'SOURCE: PDF 1, P. 47'
+    relatedSourcePanels:
+    - asset-p047
+- id: model-p056
+  group: source-model-p056
+  image: media/model-p056.avif
+  caption: Giant jungle tree
+  notes:
+    action: 3D-Modeling · page 56
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                         JUNGLE RASCAL
+      ENVIRONMENT MODELING | JR-MDL-056                                                                SOURCE: PDF 1, P. 45
+
+
+                                                Giant jungle tree
+
+      Scenic giant with massive spreading limbs and deep buttress roots. Preserve the vaulted
+      silhouette, broad crown and distinct trunk diameter.
+
+
+                         Original tree • measured geometry and foliage envelope
+                                                                         Metric construction targets
+
+                                                                          Feature                            Source target
+
+                                                                          Height                                     18.00 m
+
+                                                                          Trunk Ø at Z1.30                            2.60 m
+
+                                                                          Root Ø max                                  8.00 m
+
+                                                                          Crown Ø max                                13.50 m
+        H 18 m                                      Crown Ø 13.5 m
+                                                                          Lowest major limb Z                         5.00 m
+        Ø 2.6 at Z1.30
+                                                   Major limb Z 5 m
+                                                                          Pivot                         Trunk base on grade
+        Root Ø 8 m
+                     R01 giant flare / linked crown
+               Schematic not a replacement for source artwork.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+         01 Trunk cage                  Model a thick irregular multiridge trunk using tapered rings. At Z1.30 set
+                                        diameter 2.60 m; extend to H18.00 including crown.
+
+         02 Root join                   Integrate R01 Ø8.00/H1.80 from row 52; bridge trunk to flares and bury tips 0.10
+                                        m under local grade.
+
+         03 Branch / crown              Branch major limbs beginning at Z5.00; progressively taper and add C01 crown
+                                        cluster instances. Set whole crown Ø13.50 and full top H18.00.
+
+         04 Placement fit               Keep full footprint and canopy outside route, chase, grip and seam volumes.
+                                        Place only in tested scenic areas with clear camera sightlines.
+
+
+
+
+       Modeling contract                                              Verification performed
+       Scenic only; the giant root spread cannot be                   Blender ring/gauge check at Z1.30: trunk
+       substituted for an obstacle or support. Bark                   Ø2.60 m; root Ø8.00, crown Ø13.50, total
+       #603A2A, moss #456548, leaves #355B28.                         height 18.00 and major limb Z5.00 m. All
+                                                                      target bounds retained.
+
+
+       Material detail follows PDF 3.                                 Metric geometry fixtures only; actual tree fit pending.
+
+
+
+                         JR-MDL-056 • JR-ENV-TRE-L01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                    056 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 56
+    heading: Giant jungle tree
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 2e3769b63cc9074767e3e2b5b074ff9c07b90de25025be261b91333d47de9ae4
+    mediaSha256: 0c154ef2b72fffea10a98181917c587aa28a5be137080a2d7bd0de4ff346af24
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-056
+    printedReference: 'SOURCE: PDF 1, P. 45'
+    relatedSourcePanels:
+    - asset-p045
+- id: model-p057
+  group: source-model-p057
+  image: media/model-p057.avif
+  caption: Broadleaf jungle tree
+  notes:
+    action: 3D-Modeling · page 57
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                         JUNGLE RASCAL
+      ENVIRONMENT MODELING | JR-MDL-057                                                                SOURCE: PDF 1, P. 45
+
+
+                                            Broadleaf jungle tree
+
+      Construct the original medium-large spreading broadleaf tree with multiple outward boughs and
+      narrower buttress flare than the giant.
+
+
+                         Original tree • measured geometry and foliage envelope
+                                                                         Metric construction targets
+
+                                                                          Feature                            Source target
+
+                                                                          Height                                   14.00 m
+
+                                                                          Trunk Ø at Z1.30                           1.70 m
+
+                                                                          Root Ø max                                 4.20 m
+
+                                                                          Crown Ø max                              10.00 m
+        H 14 m                                        Crown Ø 10 m
+                                                                          Lowest major limb Z                        4.50 m
+        Ø 1.7 at Z1.30
+                                                 Major limb Z 4.5 m
+                                                                          Pivot                         Trunk base on grade
+        Root Ø 4.2 m
+                   R01 broadleaf flare / linked crown
+               Schematic not a replacement for source artwork.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+         01 Trunk cage                  Use a distinct tapering trunk cage Ø1.70 at Z1.30; sculpt organic branching
+                                        silhouette and restrict height to 14.00 m.
+
+         02 Root join                   Fit the R01 broadleaf flare Ø4.20/H0.85; connect closed interface at trunk base,
+                                        tips buried 0.10 m on grade.
+
+         03 Branch / crown              Start major boughs no lower than Z4.50; use asymmetric branch split and
+                                        C01/C02 linked crowns. Whole crown Ø10.00 m.
+
+         04 Placement fit               Keep whole root and limb spread outside routes, chase paths, canopy grips and
+                                        seams; reserve scenic placement only.
+
+
+
+
+       Modeling contract                                              Verification performed
+       Scenic only; retain distinct R01 broadleaf roots,              Blender ring/gauge check at Z1.30: trunk
+       do not scale L01 as a complete substitute.                     Ø1.70 m; root Ø4.20, crown Ø10.00, total
+       Match source bark/moss/leaf palette.                           height 14.00 and major limb Z4.50 m. All
+                                                                      target bounds retained.
+
+
+       Material detail follows PDF 3.                                 Metric geometry fixtures only; actual tree fit pending.
+
+
+
+                         JR-MDL-057 • JR-ENV-TRE-L02 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                    057 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 57
+    heading: Broadleaf jungle tree
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 51404e08dd481e8b8b3a6ed77731d1c196169a126e55fe3d1fdff41d71321dda
+    mediaSha256: 7364e018ca890086512721fc3ece4acb4689ade27a5cde5d643299d3aecfc277
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-057
+    printedReference: 'SOURCE: PDF 1, P. 45'
+    relatedSourcePanels:
+    - asset-p045
+- id: model-p058
+  group: source-model-p058
+  image: media/model-p058.avif
+  caption: Standing obstacle tree
+  notes:
+    action: 3D-Modeling · page 58
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                        JUNGLE RASCAL
+      ENVIRONMENT MODELING | JR-MDL-058                                                                SOURCE: PDF 1, P. 45
+
+
+                                          Standing obstacle tree
+
+      Model the exact standing-tree obstacle variant with narrow root flare and compact crown.
+      Preserve the separate gameplay-blocking trunk proxy from PDF 1 p. 14.
+
+
+                         Original tree • measured geometry and foliage envelope
+                                                                         Metric construction targets
+
+                                                                          Feature                            Source target
+
+                                                                          Height                                   12.00 m
+
+                                                                          Trunk Ø at Z1.30                           1.50 m
+
+                                                                          Root Ø max                                 2.40 m
+
+                                                                          Crown Ø max                                5.80 m
+
+                                                      Crown Ø 5.8 m       Lowest major limb Z                        4.20 m
+        H 12 m
+                                                                          Pivot                         Trunk base on grade
+        Ø 1.5 at Z1.30
+                                                 Major limb Z 4.2 m
+                                                                          Block proxy min H                          3.40 m
+        Root Ø 2.4 m
+                    R02 obstacle flare / linked crown                     C pivot                             (.650,15,.100)
+               Schematic not a replacement for source artwork.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+         01 Trunk cage                 Build Ø1.50 trunk at Z1.30; taper upward above the blocking stem. Preserve
+                                       12.00 m total height and 3.40 m min trunk blocking proxy.
+
+         02 Root join                  Fit R02 obstacle roots Ø2.40/H0.35 and pivot at grade. No buttress spikes
+                                       outside authored footprint; keep root collision separately editable.
+
+         03 Branch / crown             Start major limbs at Z4.20; use linked foliage and compact crown Ø5.80.
+                                       Preserve unobstructed L/R and avoid dangling branches at runner height.
+
+         04 Placement fit              For module assembly use pivot (+0.650,15,+0.100); centred on C. Nominal
+                                       lateral gap (2.40−1.50)/2=0.45 m, below 0.85 runner W.
+
+
+
+
+       Modeling contract                                              Verification performed
+       One deliberate C-lane obstruction, not a                       Blender ring/gauge check at Z1.30: trunk
+       random scenic tree. A prior reachable C→L or                   Ø1.50 m; root Ø2.40, crown Ø5.80, total height
+       C→R connector is mandatory; preserve original                  12.00 and major limb Z4.20 m. Blocking proxy
+       ground sockets.                                                H3.40 m; gap 0.45 m.
+
+
+       Source p. 14 governs obstacle placement.                       Metric geometry fixtures only; actual tree fit pending.
+
+
+
+                         JR-MDL-058 • JR-ENV-TRE-L03 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                    058 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 58
+    heading: Standing obstacle tree
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 96dab5ce517c2e8161b9cd19e50ea65c546175ea009a874d05fd3e3971bb79e4
+    mediaSha256: 8bf98eca7402dc2fba84eb7b9151c14634fe9d2a3bb4efffcf36d81f7bf7a332
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-058
+    printedReference: 'SOURCE: PDF 1, P. 45'
+    relatedSourcePanels:
+    - asset-p045
+- id: model-p059
+  group: source-model-p059
+  image: media/model-p059.avif
+  caption: Canopy support tree
+  notes:
+    action: 3D-Modeling · page 59
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                        JUNGLE RASCAL
+      ENVIRONMENT MODELING | JR-MDL-059                                                                SOURCE: PDF 1, P. 46
+
+
+                                            Canopy support tree
+
+      Create the narrow vertical support tree for the authored ascent, canopy and descent systems.
+      Preserve exact root and wrap dimensions so grip paths remain unchanged.
+
+
+                         Original tree • measured geometry and foliage envelope
+                                                                         Metric construction targets
+
+                                                                          Feature                            Source target
+
+                                                                          Height                                   10.50 m
+
+                                                                          Trunk Ø at Z1.30                           0.80 m
+
+                                                                          Root Ø max                                 1.30 m
+
+                                                                          Crown Ø max                                4.20 m
+
+                                                      Crown Ø 4.2 m       Lowest major limb Z                        7.00 m
+        H 10.5 m
+                                                                          Pivot                         Trunk base on grade
+        Ø 0.8 at Z1.30
+                                                   Major limb Z 7 m
+                                                                          Trunk + wrap max Ø                         0.90 m
+        Root Ø 1.3 m
+                    R02 support flare / linked crown                      Grip reserve                             0.355 m
+               Schematic not a replacement for source artwork.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+         01 Trunk cage                 Create straight/slightly irregular trunk with Ø0.80 at Z1.30, base pivot at grade
+                                       and highest tree height 10.50 m. Above root flare plus wrap ≤Ø0.90.
+
+         02 Root join                  Fit compact R02 Ø1.30/H0.25; keep root radius≤0.65. Use V02 wraps only within
+                                       Ø0.90 trunk+wrap diameter. No vine branch enters grip sweep.
+
+         03 Branch / crown             Start major limb at Z7.00; fit C01/C02 foliage to Ø4.20 m. Leaf tips over active
+                                       grip remain ≥ contact Z+0.30 m or outside body envelope.
+
+         04 Placement fit              Use exact module pivots pp. 20/22/25; CAN min pivot distance 1.43 − trunk
+                                       r0.45 − grip sweep r0.625 = 0.355 m reserve.
+
+
+
+
+       Modeling contract                                              Verification performed
+       Support tree only; maintain distinct                           Blender ring/gauge check at Z1.30: trunk
+       ASC/CAN/DSC pivots, not rescaled or moved to                   Ø0.80 m; root Ø1.30, crown Ø4.20, total height
+       follow artistic foliage. Ground pursuit and C                  10.50 and major limb Z7.00 m. Wrap Ø0.90;
+       sockets remain unchanged.                                      gap 0.355 m.
+
+
+       Source pp. 20, 22 and 25 govern support placement.             Metric geometry fixtures only; actual tree fit pending.
+
+
+
+                         JR-MDL-059 • JR-ENV-TRE-M01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                    059 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 59
+    heading: Canopy support tree
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 5bb91aed6ef76eb24f2126da75203623149a6f73b6d9469f0a7793638cd9a172
+    mediaSha256: f5c1b3f1d7a983dd498e97bd03bdc2728f0f564165faa9eaab36b2ead54970c8
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-059
+    printedReference: 'SOURCE: PDF 1, P. 46'
+    relatedSourcePanels:
+    - asset-p046
+- id: model-p060
+  group: source-model-p060
+  image: media/model-p060.avif
+  caption: Understory jungle tree
+  notes:
+    action: 3D-Modeling · page 60
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                         JUNGLE RASCAL
+      ENVIRONMENT MODELING | JR-MDL-060                                                                SOURCE: PDF 1, P. 46
+
+
+                                          Understory jungle tree
+
+      Build the curved, asymmetrically branching understory tree that fills tested forest pockets. Keep
+      its narrow roots and canopy clear of play envelopes.
+
+
+                          Original tree • measured geometry and foliage envelope
+                                                                         Metric construction targets
+
+                                                                          Feature                            Source target
+
+                                                                          Height                                     7.50 m
+
+                                                                          Trunk Ø at Z1.30                           0.55 m
+
+                                                                          Root Ø max                                 1.00 m
+
+                                                                          Crown Ø max                                3.20 m
+        H 7.5 m                                      Crown Ø 3.2 m
+                                                                          Lowest major limb Z                        3.20 m
+        Ø 0.55 at Z1.30
+                                                 Major limb Z 3.2 m
+                                                                          Pivot                         Trunk base on grade
+        Root Ø 1 m
+                  R02 understory flare / linked crown
+              Schematic not a replacement for source artwork.
+
+
+
+                          Blender modeling workflow • mesh construction and fit
+
+         01 Trunk cage                  Sweep slightly curved trunk with taper, measured Ø0.55 at Z1.30. Preserve
+                                        H7.50 m overall; do not make leaning stem invade adjacent routes.
+
+         02 Root join                   Join R02 compact root variant Ø1.00. Source does not set flare height; fit gradual
+                                        compact roots to local grade and bury tips 0.10 m.
+
+         03 Branch / crown              Lowest major limb Z3.20; branch asymmetrically into C02 sprays and C03 tips,
+                                        crown diameter≤3.20 m. Use separate stem and linked foliage collections.
+
+         04 Placement fit               Test each candidate pocket using complete root and crown extent, including
+                                        wind, plus runner/animal and canopy grip volume. Avoid connector openings.
+
+
+
+
+       Modeling contract                                              Verification performed
+       Scenic understory, not climbable or blocking                   Blender ring/gauge check at Z1.30: trunk
+       geometry. Keep root radius≤0.50 m and use                      Ø0.55 m; root Ø1.00, crown Ø3.20, total height
+       only tested locations; preserve source palette.                7.50 and major limb Z3.20 m. All target bounds
+                                                                      retained.
+
+
+       Material detail follows PDF 3.                                 Metric geometry fixtures only; actual tree fit pending.
+
+
+
+                          JR-MDL-060 • JR-ENV-TRE-M02 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                    060 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 60
+    heading: Understory jungle tree
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 39e25b9097c13b417bda9a9c5306c0b41b345ade1cea320fe2a93dd12f3c3681
+    mediaSha256: 19909916fe869adb7d26a3004e81453333f0176a8c8032fda6fa9b95a751f863
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-060
+    printedReference: 'SOURCE: PDF 1, P. 46'
+    relatedSourcePanels:
+    - asset-p046

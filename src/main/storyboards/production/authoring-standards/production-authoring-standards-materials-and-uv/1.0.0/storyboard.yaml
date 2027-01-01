@@ -1,0 +1,650 @@
+---
+schemaVersion: 3
+metadata:
+  id: production-authoring-standards-materials-and-uv
+  title: Authoring Standards — Materials And UV · Part 1
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.production
+    id: authoring-standards
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: materials-and-uv
+  description: Jungle Rascal design reference for Authoring Standards — Materials And UV · Part 1.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Authoring Standards — Materials And UV · Part 1.
+  tags:
+  - jungle-rascal
+  - materials-and-uv
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p001
+  title: Visual appearance standards
+  parent: null
+  description: Materials and Texturing · page 1
+- id: source-material-p002
+  title: PBR material architecture
+  parent: null
+  description: Materials and Texturing · page 2
+- id: source-material-p003
+  title: UV unwrapping standards
+  parent: null
+  description: Materials and Texturing · page 3
+- id: source-material-p004
+  title: Texture scale standards
+  parent: null
+  description: Materials and Texturing · page 4
+- id: source-material-p005
+  title: Texture map standards
+  parent: null
+  description: Materials and Texturing · page 5
+- id: source-material-p006
+  title: Material naming and organization
+  parent: null
+  description: Materials and Texturing · page 6
+panels:
+- id: material-p001
+  group: source-material-p001
+  image: media/material-p001.avif
+  caption: Visual appearance standards
+  notes:
+    action: Materials and Texturing · page 1
+    caption: |2
+                            3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                     JUNGLE RASCAL
+      PRODUCTION STANDARDS | JR-TEX-001                                                 SOURCE: PDF 1, P. 1; PDF 2, P. 3
+
+
+                                Visual appearance standards
+
+      Use the original stylized 3D adventure art as the appearance authority. Keep unlit palette
+      references distinct from material base colour and rendered lighting.
+
+
+                        Hero identity                                             Forest identity
+
+
+
+
+            Original hero concept • unchanged identity                Original forest concept • independent trails
+
+
+
+                      Canopy identity                                   Inherited art-direction palette
+
+                                                                        Forest foliage                        #183D2D
+
+                                                                        Moss / undergrowth                     #456548
+
+                                                                        Earth / bark                           #603A2A
+
+                                                                        Warm sunlight                          #B78B42
+
+                                                                        Sunlit highlights                      #FFF2D4
+
+                 Original connected organic vines               Reference sRGB swatches; not all are base colours.
+
+
+
+                                           Look-development contract
+
+        Hero / animals               Keep the same recognizable hero, costume and animal identities. Use the
+                                     material targets on source pp. 35–44, not colours picked from lit art.
+
+        Forest / canopy              Retain packed earth, irregular bark, moss, natural green leaves and
+                                     visible vine grips. Never make scenic foliage look like a collectible.
+
+        Compare                      Review neutral-light and warm jungle-light swatches side by side. Keep
+                                     lighting world-space; no camera-lit highlights baked into albedo.
+
+
+
+
+               JR-TEX-001 • Original art is appearance reference, not a finished texture set
+
+
+       Aurora Dreamiverse • Blender material production guide                                                001 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 1
+    heading: Visual appearance standards
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 83e9294839b7001affabab22afaf4bdaf4e032a100d2b9a9decc51b6afc9ab55
+    mediaSha256: 7ee386849a70f8c357ca35fec62602f061129055d5f56a8641744225c03bc88c
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-001
+    printedReference: 'SOURCE: PDF 1, P. 1; PDF 2, P. 3'
+    relatedSourcePanels:
+    - asset-p001
+    - model-p003
+- id: material-p002
+  group: source-material-p002
+  image: media/material-p002.avif
+  caption: PBR material architecture
+  notes:
+    action: Materials and Texturing · page 2
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                      JUNGLE RASCAL
+      PRODUCTION STANDARDS | JR-TEX-002                                            SOURCE: PDF 1, PP. 35, 54; PDF 2, P. 4
+
+
+                                    PBR material architecture
+
+      Use a reusable physically based surface graph. Preserve the inherited palette and material slots;
+      avoid baking lamp or camera lighting into any base-colour texture.
+
+
+             Source appearance reference                                      Construction schematic
+
+
+                                                                     RGB base colour
+
+                                                                                                          Principled
+                                                                                                            BSDF
+                                                                      Rough / metal
+
+
+
+                                                                     Tangent normal                        Output
+
+              Inherited illustration / model schematic
+                                                                                Diagram • proposed workflow
+
+
+
+                                                   Technical settings
+
+        Colour input               Base color • sRGB
+
+        Data inputs                Roughness, metallic, normal • Non-Color
+
+        Shader                     Principled BSDF → Material Output
+
+        Metallic                   0 dielectric; 1 brass (source p.35)
+
+        Normal                     Tangent space → Normal Map node
+
+
+
+                                          Blender construction workflow
+
+        01 Material graph              Create one named material per surface family. Feed image texture colour
+                                       to Base Color; plug scalar data into Roughness and Metallic.
+
+        02 Texture space               Use UV coordinates for unique paint; metrically scaled tileable coordinates for
+                                       shared surfaces. Normal Map converts RGB tangent data to shader normal.
+
+        03 Special cases               Use separately authored clear cornea, foliage transmission/opacity, honey and
+                                       FX graphs only where needed. Never drive gameplay from render shader.
+
+
+
+       Source boundary                                             Acceptance gate
+       Hero p.35 supplies exact target values. For other           Check image color-space metadata, connected
+       assets preserve specified colours; roughness and            sockets, unitless ranges and neutral-light
+       normal strengths are proposed until tested.                 swatches. No actual final shader asset claimed.
+
+
+               JR-TEX-002 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                                 002 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 2
+    heading: PBR material architecture
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 0bb71ae40044224a2395d84a053288b5da1523f084a981484ca9a1a5ef04ea6e
+    mediaSha256: c1632351a990c04c3b5e7251076e83ab859885ccce3e871e2514d35a402df200
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-002
+    printedReference: 'SOURCE: PDF 1, PP. 35, 54; PDF 2, P. 4'
+    relatedSourcePanels:
+    - asset-p035
+    - asset-p054
+    - model-p004
+- id: material-p003
+  group: source-material-p003
+  image: media/material-p003.avif
+  caption: UV unwrapping standards
+  notes:
+    action: Materials and Texturing · page 3
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                      JUNGLE RASCAL
+      PRODUCTION STANDARDS | JR-TEX-003                                  SOURCE: PDF 1, PP. 29–55; PDF 2, PP. 4, 17–29
+
+
+                                    UV unwrapping standards
+
+      Preserve measured geometry and place UV seams where they are least visible. Define separate
+      UV practices for unique character paint, repeated terrain and foliage.
+
+
+             Source appearance reference                                    Construction schematic
+
+
+
+
+                                                                                                         Islands
+                                                                                                           with
+                                                                                                         padding
+
+
+
+
+                                                                          0–1 UV
+              Inherited illustration / model schematic
+                                                                              Diagram • proposed workflow
+
+
+
+                                                   Technical settings
+
+        Unique paint               UV0 packed nonoverlap 0–1
+
+        Shared tile                Repeat in real metric scale
+
+        Margin proposal            16 px at 2048² (0.0078 UV)
+
+        Orientation                +Y forward; directional grain follows asset
+
+        Checker                    No flipped, stretched or unintentional overlapping islands
+
+
+
+                                          Blender construction workflow
+
+        01 Mark seams                  Use rear/inner body seams and natural garment boundaries; split at deliberate
+                                       hard normals where required. Keep face and critical markings contiguous.
+
+
+        02 Unwrap & pack               Apply scale, unwrap, pin alignment where required. Pack without overlaps
+                                       except intentionally shared mirrored/repeated areas; do not mirror asymmetric
+                                       hero or animal markings.
+
+        03 Checker review              Apply square grid at defined texel scale, rotate asset, inspect seams and
+                                       check all evaluated parts. Keep UV layout for downstream baking.
+
+
+
+       UV decision                                                Acceptance gate
+       Character and animal body maps need unique UVs             Review UV checker distortion; compare
+       across identity-defining markings. Shared atlas and        opposite ends of repetitive assets. Padding and
+       repeat surfaces can intentionally reuse texture            final budgets remain subject to PDF 6.
+       space.
+
+
+               JR-TEX-003 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                               003 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 3
+    heading: UV unwrapping standards
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 23871a47d5b2db87833b467244261d5c5859e83b355d3232857e150ac96fb5b2
+    mediaSha256: 6019bcb7035bab3c6b4e0d58a6bb9cf5ae381adb793de81742e47047a0cf5944
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-003
+    printedReference: 'SOURCE: PDF 1, PP. 29–55; PDF 2, PP. 4, 17–29'
+    relatedSourcePanels:
+    - asset-p029
+    - asset-p030
+    - asset-p031
+    - asset-p032
+    - asset-p033
+    - asset-p034
+    - asset-p035
+    - asset-p036
+    - asset-p037
+    - asset-p038
+    - asset-p039
+    - asset-p040
+    - asset-p041
+    - asset-p042
+    - asset-p043
+    - asset-p044
+    - asset-p045
+    - asset-p046
+    - asset-p047
+    - asset-p048
+    - asset-p049
+    - asset-p050
+    - asset-p051
+    - asset-p052
+    - asset-p053
+    - asset-p054
+    - asset-p055
+    - model-p004
+    - model-p017
+    - model-p018
+    - model-p019
+    - model-p020
+    - model-p021
+    - model-p022
+    - model-p023
+    - model-p024
+    - model-p025
+    - model-p026
+    - model-p027
+    - model-p028
+    - model-p029
+- id: material-p004
+  group: source-material-p004
+  image: media/material-p004.avif
+  caption: Texture scale standards
+  notes:
+    action: Materials and Texturing · page 4
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                      JUNGLE RASCAL
+      PRODUCTION STANDARDS | JR-TEX-004                                         SOURCE: PDF 1, PP. 2, 35, 54; PDF 2, P. 1
+
+
+                                      Texture scale standards
+
+      Measure texture scale in Blender metres. Source cloth weave and stitch spacing are physical
+      targets; use a proposal for tile sizes rather than stretching textures with object size.
+
+
+             Source appearance reference                                      Construction schematic
+
+
+
+
+                                                                                        0.5 m cells
+
+
+
+
+                                                                       2 m / 2048 px
+              Inherited illustration / model schematic
+                                                                                Diagram • proposed workflow
+
+
+
+                                                   Technical settings
+
+        Scene units                1 BU = 1 m
+
+        Hero weave                 1–2 mm (source p.35)
+
+        Leather stitch             4 mm pitch (source p.35)
+
+        Tile example               2 m square; 2048² → 1024 px/m
+
+        Unique example             1024² over 1 m UV extent → 1024 px/m
+
+
+
+                                          Blender construction workflow
+
+        01 Normalize                   Apply object scales; compare shader coordinates against 1 m reference
+                                       grid. Use the same metric scale across all modules.
+
+
+        02 Detail hierarchy            Use macro colour variation for soil, fur and bark; fine normal/roughness detail
+                                       for pores, fibers and cloth. Maintain the authored 1–2 mm weave and 4 mm
+                                       stitch pitch.
+
+        03 Density audit               Compute density from occupied UV area and mesh area; use comparable
+                                       density within a family. Record actual test texture size and review projected
+                                       screen detail.
+
+
+       Proposal boundary                                           Acceptance gate
+       2048 and 1024 examples are production                       A 2 m tile repeats 15 times along 30 m; seam
+       starting values, not device memory budgets.                 phase must agree with the placement contract.
+       PDF 6 sets final per-platform resolutions.                  No visible stretching at turns.
+
+
+
+               JR-TEX-004 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                                 004 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 4
+    heading: Texture scale standards
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: c5ee5bb4994af17f7d830691be712cccf828b3d5c052c41dd1329275396b6314
+    mediaSha256: e4d1c31d9013d6cea9eac73c642c2887379028776750654f52c7d2565ac90766
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-004
+    printedReference: 'SOURCE: PDF 1, PP. 2, 35, 54; PDF 2, P. 1'
+    relatedSourcePanels:
+    - asset-p002
+    - asset-p035
+    - asset-p054
+    - model-p001
+- id: material-p005
+  group: source-material-p005
+  image: media/material-p005.avif
+  caption: Texture map standards
+  notes:
+    action: Materials and Texturing · page 5
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                      JUNGLE RASCAL
+      PRODUCTION STANDARDS | JR-TEX-005                                         SOURCE: PDF 1, P. 35; PDF 2, PP. 4, 121
+
+
+                                       Texture map standards
+
+      Keep map channels semantically separate. Each map has a defined colour space and role;
+      generate only maps that contribute to appearance or later export.
+
+
+             Source appearance reference                                    Construction schematic
+
+
+
+
+                                                                        Base             Rough               Metal
+
+
+
+
+                                                                       Normal              AO                Mask
+              Inherited illustration / model schematic
+                                                                               Diagram • proposed workflow
+
+
+
+                                                   Technical settings
+        Base colour                RGB sRGB; no lighting/shadow
+        Roughness                  Linear scalar 0–1
+        Metallic                   Linear scalar 0–1
+        Normal                     Linear tangent RGB; flat (0.5, 0.5, 1)
+        AO / masks                 Linear data; separate optional masks
+        Emissive / alpha           Only assets where specified; linear alpha
+
+
+                                          Blender construction workflow
+
+        01 Author maps                 Keep unlit base colour and physically scaled roughness detail. Use normal
+                                       maps for surface microdetail, not geometry displacement in usable trails.
+
+
+        02 Data packing                Store authoring maps separately; proposed packed channels R=AO,
+                                       G=roughness, B=metallic only at export if tested. Keep source maps.
+
+
+        03 Normal orientation          Use Blender tangent convention; later export validates Unreal
+                                       green-channel orientation with a known raised test edge.
+
+
+
+       Source boundary                                           Acceptance gate
+       Source p.35 mandates sRGB base colour and                 Image metadata, alpha edge and normal test.
+       non-colour data. No permanent fruit emission;             Inspect packed maps as linear data; compare
+       H02–H05 effects are disabled.                             to source channels before export.
+
+
+
+               JR-TEX-005 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                                005 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 5
+    heading: Texture map standards
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 362542f13803c34be3e2cb88aa45fcf50baa4e02e1da6c789336c7ee493ad8a9
+    mediaSha256: 4b40d84398ee4b775de24bc0969c32aa37f015e350443b4a165b98133778bb25
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-005
+    printedReference: 'SOURCE: PDF 1, P. 35; PDF 2, PP. 4, 121'
+    relatedSourcePanels:
+    - asset-p035
+    - model-p004
+    - model-p121
+- id: material-p006
+  group: source-material-p006
+  image: media/material-p006.avif
+  caption: Material naming and organization
+  notes:
+    action: Materials and Texturing · page 6
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                      JUNGLE RASCAL
+      PRODUCTION STANDARDS | JR-TEX-006                                      SOURCE: PDF 1, PP. 6, 35, 54, 73; PDF 2, P. 2
+
+
+                           Material naming and organization
+
+      Retain existing asset IDs and material references; establish a deterministic derived naming
+      scheme for authoring materials and maps without renaming asset identities.
+
+
+             Source appearance reference                                      Construction schematic
+
+
+                                                                                      JR-MAT-SOIL-01
+
+
+
+
+                                                                        _BC.png           _R.png            _N.png
+
+
+
+              Inherited illustration / model schematic
+                                                                                Diagram • proposed workflow
+
+
+
+                                                   Technical settings
+        Existing IDs               JR-MAT-SOIL-01 / MOSS-01 / EARTH-01
+
+        Hero source                JR-CHR-HERO-MAT-01
+
+        Proposed map suffix        _BC, _R, _M, _N, _AO, _MASK
+
+        Example file               JR-MAT-SOIL-01_BC.png
+
+        Storage                    Materials/, Textures/, Sources/, QA/
+
+
+
+                                          Blender construction workflow
+
+        01 Inventory                   Record original asset ID, mesh slot, material name, maps, colour space, source
+                                       page and revision in registry. Preserve three existing terrain material IDs.
+
+
+        02 Shared references           Assign common bark, leaf, moss and soil materials as reusable
+                                       datablocks; avoid per-instance material duplicates.
+
+
+        03 Publish                     Keep editable source textures and named bake outputs. Verify every slot
+                                       resolves consistently; store proposed derived identifiers distinctly from source
+                                       IDs.
+
+
+       Naming boundary                                             Acceptance gate
+       Do not change source object IDs, track sockets              Case-consistent unique names, all image paths
+       or pickup IDs. Derived surface names identify               resolve, no accidental .001 duplicates and
+       material assignments only.                                  exactly one registry entry per distinct material.
+
+
+
+               JR-TEX-006 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                                 006 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 6
+    heading: Material naming and organization
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 2c92ed65f630c959fd1b3e45079ca5b8ec1a2ba64f3f82749ed6b5ba36a3808f
+    mediaSha256: 8129332e440bb5cab596b988f2155542b9ddd76eb580b6b321e2da34faa12178
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-006
+    printedReference: 'SOURCE: PDF 1, PP. 6, 35, 54, 73; PDF 2, P. 2'
+    relatedSourcePanels:
+    - asset-p006
+    - asset-p035
+    - asset-p054
+    - asset-p073
+    - model-p002

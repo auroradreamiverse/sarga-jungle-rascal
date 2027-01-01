@@ -1,0 +1,230 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-accessories-optimization
+  title: Hero Accessories — Optimization
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: accessories
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: optimization
+  description: Jungle Rascal design reference for Hero Accessories — Optimization.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Accessories — Optimization.
+  tags:
+  - jungle-rascal
+  - optimization
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p019
+  title: Leather shoulder strap optimization
+  parent: null
+  description: Game Asset Optimization · page 19
+- id: source-optimization-p020
+  title: Leather satchel optimization
+  parent: null
+  description: Game Asset Optimization · page 20
+panels:
+- id: optimization-p019
+  group: source-optimization-p019
+  image: media/optimization-p019.avif
+  caption: Leather shoulder strap optimization
+  notes:
+    action: Game Asset Optimization · page 19
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      PLAYER | JR-OPT-019                                                                  P1 34; P2 27; P3 25; P4 32; P5 70
+
+
+
+                          Leather shoulder strap optimization
+
+      Keep the tan leather strap on the anatomical-left shoulder leading to the right-hip satchel.
+      Simplify the cross-section only where surface and outline remain exact.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                              Proposed triangle ceilings
+                                                                     LOD0                                           400
+
+
+                                                                     LOD1                                           200
+
+
+                                                                     LOD2                                           100
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                      triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source lock                   Width .040 m; thickness .004 m; 4 mm source stitch pitch.
+
+
+        Geometry                      Preserve strap path and bend points; bake stitch relief and small edge bevel;
+                                      no mirrored accessory.
+
+        Texture / slots               1024² authoring; propose 512² strip; shared compatible leather surface with
+                                      distinct strap UV.
+
+        Deformation /                 Strap follows torso surface and bag anchors; no shoulder lift or neck
+        collision                     penetration.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Measure                               02 Reduce                           03 Pose
+        Lock strap centreline, endpoints,        Reduce interior cross-section and   Verify left shoulder and right bag
+        width and thickness.                     use detail maps for stitch.         contacts in extremes.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       No width change or floating strap in crouch, roll,          Proposed production budgets; actual meshes,
+       reaching or hanging.                                        device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-019 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                019 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 19
+    heading: Leather shoulder strap optimization
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 73e5051784bee3c666eca97a3ae54ea166593af243c8696704d5dd07cc1a5d11
+    mediaSha256: 8c32ec776f157c3c8ca3302558b074d1ee618a35ae1ddae17ca5e4d7096f7271
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-019
+    printedReference: P1 34; P2 27; P3 25; P4 32; P5 70
+    relatedSourcePanels:
+    - animation-p070
+    - asset-p034
+    - material-p025
+    - model-p027
+    - rig-p032
+- id: optimization-p020
+  group: source-optimization-p020
+  image: media/optimization-p020.avif
+  caption: Leather satchel optimization
+  notes:
+    action: Game Asset Optimization · page 20
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      PLAYER | JR-OPT-020                                                             P1 34; P2 28; P3 26; P4 33; P5 71, 123
+
+
+
+                                   Leather satchel optimization
+
+      Maintain the right-sided satchel shape, flap, strap joint and empty-master appearance. Preserve
+      egg opening attachment position; optimize buckles and stitched detail visually.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                             Proposed triangle ceilings
+                                                                     LOD0                                         1,000
+
+
+                                                                     LOD1                                           500
+
+
+                                                                     LOD2                                           250
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                     triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source lock                   Empty bag centre (.30,0,.93) m; staged egg pose (.30,0,1.055).
+
+
+        Geometry                      Retain outline, flap and attachment areas; bake seams and small bevels,
+                                      keep interior if exposed in stage.
+
+        Texture / slots               1024² authoring; 512² runtime proposal; share compatible leather textures
+                                      with strap, preserve stitch 4 mm.
+
+        Deformation /                 Bag swing evaluated with strap; egg staged attachment stable. Do not add
+        collision                     carry duration or inventory behavior.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Lock                                  02 Reduce                          03 Test
+        Measure bag outline, strap end           Simplify concealed panel surface   Check bag motion and single egg
+        and egg socket.                          and bake stitches.                 transfer, all clearances.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       Bag and egg scale/placement unchanged; no prop              Proposed production budgets; actual meshes,
+       popping or costume penetration.                             device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-020 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                020 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 20
+    heading: Leather satchel optimization
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: fd19eac7b42708ec3be6c8ef7e5caa7208243686b259c8610e777f29f59d0f31
+    mediaSha256: 6ab81e07f0dba83d910ebff05f13be9c3fa6cad125fe953e7fa21c9ae199bad6
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-020
+    printedReference: P1 34; P2 28; P3 26; P4 33; P5 71, 123
+    relatedSourcePanels:
+    - animation-p071
+    - animation-p123
+    - asset-p034
+    - material-p026
+    - model-p028
+    - rig-p033

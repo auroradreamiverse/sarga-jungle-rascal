@@ -1,0 +1,126 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-placement-anchors-materials
+  title: Placement Anchors — Placement-anchor material rules
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track
+    id: placement-anchors
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials
+  description: Jungle Rascal design reference for Placement Anchors — Placement-anchor material rules.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Placement Anchors — Placement-anchor material rules.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p120
+  title: Placement-anchor material rules
+  parent: null
+  description: Materials and Texturing · page 120
+panels:
+- id: material-p120
+  group: source-material-p120
+  image: media/material-p120.avif
+  caption: Placement-anchor material rules
+  notes:
+    action: Materials and Texturing · page 120
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                      JUNGLE RASCAL
+      TRACK MATERIAL ASSEMBLY | JR-TEX-120                                         SOURCE: PDF 1, P. 27; PDF 2, P. 112
+
+
+                            Placement-anchor material rules
+
+      Typed placement anchors remain non-rendering Blender Empties. Each material stays on its own
+      independent asset, following module and anchor transforms.
+
+
+              Source appearance reference                                   Construction schematic
+
+                                                                                     Module root
+
+
+
+                                                                              Typed Empty • no render
+
+
+
+                                                                            Independent mesh + material
+
+              Inherited illustration / model schematic
+                                                                              Diagram • proposed workflow
+
+
+
+                                                   Technical settings
+        Anchor identity            A_<TYPE>_<ROUTE>_<NN>[_ROLE]
+
+        OBS                        Tree/log/branch materials on chosen independent asset
+
+        ANI                        Material instance follows moving actor and path
+
+        PCK                        Pickup material on fruit/herb; host remains
+
+        Visibility                 Empty/collision fixtures do not render
+
+
+
+                                          Blender construction workflow
+
+        01 Asset roots                 Use source asset IDs and mesh material slots. Empties carry
+                                       transform/metadata only; assign no rendered marker or material override to
+                                       anchor.
+
+        02 Attach instances            Material stays on referenced mesh at scale 1. Reuse shared surface data;
+                                       keep collider and moving actor independent; instance ID chunk+anchor ID.
+
+
+        03 Validation                  Compare before/after attachment and removal, retain unique identity; no
+                                       duplicated props or anchors baked into terrain. Debug colours viewport-only.
+
+
+
+       Source requirement                                         Acceptance
+       p.27 source typed anchor coordinates, exact                Check render excludes guides, collider and
+       poses and independent assets. No gameplay                  Empty display; only selected asset visible with
+       markers added.                                             original material.
+
+
+
+               JR-TEX-120 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                               120 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 120
+    heading: Placement-anchor material rules
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 9bf79d52a65b692a260fa5a6ee7b6b1dead0fb68fccb6f78dca6a3fea840bf27
+    mediaSha256: 9fb2092d041f58eecea32c8e4ec98777546b923cad65668ae22b6f4df2efced8
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-120
+    printedReference: 'SOURCE: PDF 1, P. 27; PDF 2, P. 112'
+    relatedSourcePanels:
+    - asset-p027
+    - model-p112

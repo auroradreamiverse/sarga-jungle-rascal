@@ -1,0 +1,227 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-canopy-ground-underpass-geometry-and-seams
+  title: Ground Underpass — Geometry And Seams
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track.canopy
+    id: ground-underpass
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: geometry-and-seams
+  description: Jungle Rascal design reference for Ground Underpass — Geometry And Seams.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Ground Underpass — Geometry And Seams.
+  tags:
+  - jungle-rascal
+  - geometry-and-seams
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p026
+  title: Continuous ground route beneath the canopy
+  parent: null
+  description: Asset Design and Specification · page 26
+- id: source-model-p111
+  title: Ground pursuit below canopy
+  parent: null
+  description: 3D-Modeling · page 111
+panels:
+- id: asset-p026
+  group: source-asset-p026
+  image: media/asset-p026.avif
+  caption: Continuous ground route beneath the canopy
+  notes:
+    action: Asset Design and Specification · page 26
+    caption: |2
+                                              3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                             JUNGLE RASCAL
+      TRACK | JR-TRK-CAN-GND-01                                                                      PROPOSED ASSET DESIGN
+
+
+                      Continuous ground route beneath the canopy
+
+      Keep the same pursuing animal on the ground through ascent, canopy and descent. A compatible
+      ground connector layer permits realistic route changes while three main trails remain continuous.
+
+
+                       Ground routing below the canopy • physically connected paths
+                                                                   ROUTE REACHABILITY • any input to any output
+                          L          C   R
+
+                                                  Blue: links
+                                                                   L                                                                   L
+                                                  Brown:
+                                                  tree
+                                                                   C                                                                   C
+
+
+                                                                   R                                                                   R
+
+
+            30.00 m
+                                                                                                 Y=17 hub
+                                                                       VERTICAL SEPARATION • standard canopy
+                                                                                                            5.90 m min grip
+
+                                                                                             Hanging runner
+
+
+
+                                                                                                                              3.65 m
+
+
+                                                                       Pursuer 2.40 m
+                          L       C      R
+                               18.00 m                             Nominal separation: 1.25 m; test actual animated bodies.
+
+
+
+                       Connector construction • retain row-5 main paths and row-6 Z(Y)
+
+             Link             Start Y        Start X      dX/dY          End Y          End X         dX/dY        Root gap
+
+              L→C               5            -5.400       +0.000          17            +0.228        -0.346          0.67
+
+             R→C                4            +5.717       +0.154          15            +0.650        -0.000          2.43
+
+              C→L               17           +0.228       -0.346          27            -5.324        +0.144          0.26
+
+             C→R                17           +0.228       -0.346          27            +4.741        +0.115          2.51
+
+        Use page-22 cubic Hermite for X; Z=page-6 Z(Y). Each link is 2.40 m wide perpendicular to its spline. Merge soil
+        surfaces at real joins; clear union of physical corridors. Root gap sampled vs page-22 final pivots (radius 0.65 m).
+
+
+
+
+       Pursuit continuity                                               Keep both modes safe
+       Apply this ground layer beneath CAN                              No tall moving hazards beneath occupied
+       modules. ASC/DSC keep main ground routes.                        canopy by default. Validate low
+       Plan the pursuer’s actual connected path; if a                   ascent/descent grips against each pursuer.
+       late switch remains unresolved, schedule the                     Do not teleport, replace the animal or
+       same ground-link layer after descent.                            activate an unapproved distance-catch rule.
+
+
+          JR-TRK-CAN-GND-01 • Ground network overlay • G and C seam frames unchanged
+
+
+       Aurora Dreamiverse • Blender production reference                                                               26 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 26
+    heading: Continuous ground route beneath the canopy
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 05d42a0200be1dbcfd42ebbe55fd269640d67595db626b621d84d3c91565b79e
+    mediaSha256: b5fac414be9382c74c68ee3c3a37cbd69e51ca35edaa21e68684d4e617a86dc6
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TRK-CAN-GND-01
+    printedReference: PROPOSED ASSET DESIGN
+- id: model-p111
+  group: source-model-p111
+  image: media/model-p111.avif
+  caption: Ground pursuit below canopy
+  notes:
+    action: 3D-Modeling · page 111
+    caption: |2
+                                         3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                         JUNGLE RASCAL
+      ADVANCED TRACK ASSEMBLY | JR-MDL-111                                                                 SOURCE: PDF 1, P. 26
+
+
+                                  Ground pursuit below canopy
+
+      Build the connected ground soil layer under CAN modules so the same animal can move to any
+      required exit. ASC and DSC retain the three main ground trails.
+
+
+                               Ground routing • four connected soil branches
+                                                                           Metric construction targets
+
+                                                                            Feature                             Source target
+
+                                                                            L→C Y / root gap                       5–17 / .67 m
+
+                                                                            R→C Y / root gap                      4–15 / 2.43 m
+
+                                                                            C→L Y / root gap                      17–27 / .26 m
+
+                                                                            C→R Y / root gap                     17–27 / 2.51 m
+
+        +Y                                                 Soil union       Soil width normal                            2.40 m
+
+                                                                            Root radius max                               .65 m
+
+                                                                            Hanging feet min                             3.65 m
+                          L          C          R
+                 Any ground input can reach any exit                        Ostrich chase H max                          2.50 m
+                Actual routes; same original pursuing animal.
+
+
+
+                        Blender modeling workflow • mesh construction and fit
+
+        01 Ground links                Retain FWD-01 paths and Z grade. For each p.26 interval evaluate parent X and
+                                       dX/dY, then Hermite X. Set normal corridor offsets ±1.20.
+
+        02 Soil mesh union             Constrain all four branch boundaries into existing 43×65 lattice using CDT; mark
+                                       union as soil. Merge joins; no stacked coplanar top or seam shift.
+
+        03 Support clearance           Use final p.22 pivots and root r≤.65. Clear all soil and sweeps, including centre
+                                       Y17 hub. Preserve all G/C seam frames and scenery pockets.
+
+        04 Chase continuity            Plan real connected route for original chaser. If a late switch unresolved, use
+                                       same ground-link layer after DSC. No teleport, replacement or new catch rule.
+
+
+
+
+       Modeling contract                                                Verification performed
+       Source p.73 animated ostrich H2.50 overrides                     Blender sampled four Hermite link guides, all 9
+       nominal 2.40: 3.65−2.50=1.15 m reserve. Tall                     directed input/output paths reachable;
+       moving hazards excluded beneath occupied                         approximate root gaps .675/2.429/.261/2.513,
+       canopy by default. Low transition grip sweeps                    2.40 m normal offsets.
+       require validation.
+
+       No new pursuit-distance rule.                                    Corridor/graph fixture; full terrain and animation tests
+                                                                        pending.
+
+
+                     JR-MDL-111 • JR-TRK-CAN-GND-01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                        111 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 111
+    heading: Ground pursuit below canopy
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 02807401958db16e7a0bd3fc3c66261c6327b9b9492809935a4d34d7c98f4075
+    mediaSha256: 47ec557c4a3936095c6099b6b82e187dfc2e0e614b35ab11d37f4369384afdda
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-111
+    printedReference: 'SOURCE: PDF 1, P. 26'
+    relatedSourcePanels:
+    - asset-p026

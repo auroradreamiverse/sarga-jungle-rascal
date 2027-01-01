@@ -1,0 +1,405 @@
+---
+schemaVersion: 3
+metadata:
+  id: environment-terrain-and-path-surfaces-geometry
+  title: Terrain And Path Surfaces — Geometry
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.environment
+    id: terrain-and-path-surfaces
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: geometry
+  description: Jungle Rascal design reference for Terrain And Path Surfaces — Geometry.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Terrain And Path Surfaces — Geometry.
+  tags:
+  - jungle-rascal
+  - geometry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p054
+  title: Forest terrain and path surfaces
+  parent: null
+  description: Asset Design and Specification · page 54
+- id: source-model-p006
+  title: Base terrain shell construction
+  parent: null
+  description: 3D-Modeling · page 6
+- id: source-model-p080
+  title: Flush trail surface detail
+  parent: null
+  description: 3D-Modeling · page 80
+- id: source-model-p081
+  title: Moss-covered scenic stone
+  parent: null
+  description: 3D-Modeling · page 81
+panels:
+- id: asset-p054
+  group: source-asset-p054
+  image: media/asset-p054.avif
+  caption: Forest terrain and path surfaces
+  notes:
+    action: Asset Design and Specification · page 54
+    caption: |2
+                                        3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT | JR-ENV-TRN                                                           PROPOSED TERRAIN STANDARD
+
+
+                               Forest terrain and path surfaces
+
+      Keep the single continuous terrain shell from pp. 5–6 and the original dense jungle floor.
+      Distinguish three surface material zones and a separate scenic stone prop; no new route hazard.
+
+
+                      Packed earth, mossy ground, exposed substrate and scenic stone
+
+
+
+
+                  SOIL-01                  MOSS-01                      EARTH-01                 TRN-ST01 • STONE
+
+
+
+                            Exact standard terrain profile • local Y and Z in metres
+                             30.00 m length • 18.00 m overall width • each usable path 2.40 m
+                                    Smoothstep between stations; vertical scale exaggerated.
+                                             +0.25
+                               +0.12                         +0.10
+                                                                                              +0.05
+             +0.00                                                                                            +0.00
+                                                                              -0.10
+
+
+
+
+        Z -0.60
+                  0              5             10             15                20              25                 30 Y (m)
+
+
+
+       Surface appearance and masks                                Geometry and scenic stone
+       JR-MAT-SOIL-01 #8B6645 packed earth;                        Match p. 6 grade and p. 5 independent curves;
+       JR-MAT-MOSS-01 #456548 plant zones;                         no raised geometry in trails. ST01 proposed
+       JR-MAT-EARTH-01 #6D5235 exposed                             0.60 × 0.45 × 0.35 m mossy stone, base pivot
+       substrate. Blend on one shell by path mask;                 on grade, outside all route/pursuit envelopes.
+       keep leaf/embedded root details flush. Surface              Seam Z=0, flat tangent, preserve sockets and
+       previews are not final shader maps.                         no duplicate faces.
+
+       Detailed PBR materials belong in the materials PDF.         Stone is scenery, not a new running obstacle.
+
+
+
+              JR-ENV-TRN / JR-ENV-TRN-ST01 • Continuous ground shell and blend masks
+
+
+       Aurora Dreamiverse • Blender production reference                                                       54 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 54
+    heading: Forest terrain and path surfaces
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 8d43bf883b404e8833d5bb8276d6fc887c9cfd11472c0943f7f47e7d9e860357
+    mediaSha256: 229e479712e1b34eeb4e292439872273f9b88a894a2755de7d673e140bdcd281
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ENV-TRN
+    printedReference: PROPOSED TERRAIN STANDARD
+- id: model-p006
+  group: source-model-p006
+  image: media/model-p006.avif
+  caption: Base terrain shell construction
+  notes:
+    action: 3D-Modeling · page 6
+    caption: |2
+                                      3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                       JUNGLE RASCAL
+      BASE TRACK MODELING | JR-MDL-006                                                          SOURCE: PDF 1, PP. 4–6, 54
+
+
+                               Base terrain shell construction
+
+      Build the shared terrain shell for JR-TRK-GND-FWD-01. Use the authored 30 × 18 m footprint and
+      exact height profile; paths, vegetation and gameplay placements are authored separately.
+
+
+                  Measured terrain mesh • open seam ends and longitudinal grade
+       Isometric shell • simplified wire grid                      Grade construction • exact stations
+
+
+                OUT                                                                  +0.25
+                                                                             +0.12           +0.10
+                                                                                                              +0.05
+                                                                    +0.00                                               +0.00
+
+
+
+                                                                                                      -0.10
+
+
+                                                                      0        5       10      15      20       25         30
+
+                                          IN                                Base Z = −0.60 m (diagram gap compressed)
+
+
+                                     18 m                          For Y stations a,b: t=(Y−a)/(b−a).
+                                                                   Z=Za+(Zb−Za)(3t²−2t³). Same Z across X. Grade
+                30 m centreline • no permanent end caps            profile is not random terrain noise.
+
+
+
+
+                       Blender workflow • mesh lattice and exact grade function
+
+         01 Grid in metres            Create quad lattice X=−9…+9, Y=0…30. Proposed 0.50 m interior step; add
+                                      Y=.05,.25,29.75,29.95 near seams.
+
+         02 Height profile            Use mesh coordinates / Blender Python from_pydata: for each (X,Y), assign Z(Y)
+                                      from formula. Retain every 5 m station.
+
+         03 Shell sides               Duplicate lattice at Z=−0.60, reverse bottom face normals, bridge long edges
+                                      with quads. Leave IN/OUT end loops open.
+
+         04 Review seams              Set origin G_IN_C=(0,0,0); no end caps/top overlap. Apply safe scale, recalc
+                                      normals, verify boundary only at Y=0/30.
+
+
+
+
+       Modeling contract                                           Verification performed
+       One continuous top surface; later route                     Blender prototype: 37 × 65 grid, 4,736 quads;
+       boundaries are integrated, never stacked path               dimensions 18 × 30 × 0.85 m, only IN/OUT
+       meshes. Sample seam tangents ≤0.1°. Use                     boundary edges. All seven Z stations exact;
+       actual source Z; no noise over the usable                   first/last grade chord angles +0.041°/−0.017°.
+       paths. Open end loops are intentional.
+
+       Sampling lattice is proposed, not final polygon budget.     Prototype shell test; final terrain detail not built.
+
+
+
+           JR-MDL-006 • JR-TRK-GND-FWD-01 base • Shared grade and seam construction
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                    006 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 6
+    heading: Base terrain shell construction
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 7dcb7eb02021b0a607af7b349c593504e47f48482388887db5eaeb9854ed6d40
+    mediaSha256: 67fbfef2031eb3becf834f98054022df54f0811f790ca02eb3103f48fc01165c
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-006
+    printedReference: 'SOURCE: PDF 1, PP. 4–6, 54'
+    relatedSourcePanels:
+    - asset-p004
+    - asset-p005
+    - asset-p006
+    - asset-p054
+- id: model-p080
+  group: source-model-p080
+  image: media/model-p080.avif
+  caption: Flush trail surface detail
+  notes:
+    action: 3D-Modeling · page 80
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                         JUNGLE RASCAL
+      ENVIRONMENT MODELING | JR-MDL-080                                                              SOURCE: PDF 1, P. 53
+
+
+                                        Flush trail surface detail
+
+      Define the flush 1.00 m square material sample for embedded moss and dry leaf detail. Preserve
+      the single authored terrain shell and add zero physical geometry.
+
+
+                              Original packed-earth sample • zero raised relief
+                                                                        Metric construction targets
+
+                                                                         Feature                           Source target
+
+                                                                         Sample L × W                       1.00 × 1.00 m
+
+                                                                         Physical raised H                          0.00 m
+
+                                                                         Origin                      Base centre on grade
+
+                                                                         Added geometry                              None
+                      No raised vertices / collider
+                                                                         Added collider                              None
+
+
+               Existing terrain topology • Z = local grade
+
+              Normal/material detail on existing terrain
+            Reference relief is visual only, never displaced mesh.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+         01 Sample region              Create a non-exported Empty at sample centre. Mark 1×1 m area using
+                                       coordinates/attributes; do not make a coplanar exported decal mesh.
+
+         02 Preserve shell             Record packed earth, moss and embedded leaf blend region on existing mesh.
+                                       Keep all coordinates, faces, normal directions and socket frames unchanged.
+
+         03 Material stage             Specify normal/material detail only for PDF 3; no displacement or positive
+                                       height. Retain source path masks and continuous grade.
+
+         04 Verify                     Compare before/after vertex positions, face count and object list. Reject added
+                                       mesh or collision, doubled faces or physical protrusions.
+
+
+
+
+       Modeling contract                                             Verification performed
+       D04 is the only trail-surface litter/moss                     Blender test: terrain face attribute assigned to
+       treatment alongside flush R04 root detail. No                 1×1 m sample guide. Four vertices and one
+       raised relief or collision. Source pp. 5–6/54                 face unchanged; zero added mesh objects or
+       exact terrain profile and seam constraints                    collision geometry.
+       remain.
+
+       Material and texture production follow PDF 3.                 No actual textures created in this modeling stage.
+
+
+
+                         JR-MDL-080 • JR-ENV-LIT-D04 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                  080 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 80
+    heading: Flush trail surface detail
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 602f87dff9cf91ff967eda964902e1c301950a54b4804bbdeeae139c713ec94c
+    mediaSha256: c082142589eb9f6985b3c9faa75d49954e5ed846d9d6eaea38586a99a9267c37
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-080
+    printedReference: 'SOURCE: PDF 1, P. 53'
+    relatedSourcePanels:
+    - asset-p053
+- id: model-p081
+  group: source-model-p081
+  image: media/model-p081.avif
+  caption: Moss-covered scenic stone
+  notes:
+    action: 3D-Modeling · page 81
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                         JUNGLE RASCAL
+      ENVIRONMENT MODELING | JR-MDL-081                                                                 SOURCE: PDF 1, P. 54
+
+
+                                      Moss-covered scenic stone
+
+      Model the rounded irregular mossy stone as a separately editable scenic prop. Preserve the
+      specified size and keep all stone geometry outside playable or pursuit areas.
+
+
+                                  Original mossy stone • low-poly cage section
+                                                                          Metric construction targets
+
+                                                                           Feature                            Source target
+
+                                                                           L×W×H                           .60 × .45 × .35 m
+
+                                                                           Origin                        Base pivot on grade
+
+                                                                           Role                                  Scenic only
+
+                                                                           Moss region                      JR-MAT-MOSS-01
+        H 0.35 m
+                                                                           Geometry                     Separate from terrain
+
+
+                                                       Base on grade
+                       Irregular closed stone cage
+                   Base pivot on grade; no running obstacle.
+
+
+
+                          Blender modeling workflow • mesh construction and fit
+
+         01 Stone cage                  Start from low-subdivision icosphere. Shape irregular facets with proportional
+                                        editing; flatten the base and fit L0.60/W0.45/H0.35 m.
+
+         02 Surface refinement Bevel hard edges selectively, sculpt broad asymmetrical lumps; retain closed
+                               manifold mesh, outward normals and silhouette. Keep subtle cracks for texture.
+
+         03 Moss zones                  Assign moss region to upper damp surfaces; fit any D02 moss geometry without
+                                        exceeding stone authored bound. Move base pivot to grade and apply scale.
+
+         04 Clearance                   Check evaluated mesh and host moss outside all route, connector, pursuit and
+                                        canopy approach envelopes. Do not alter terrain grade or sockets.
+
+
+
+
+       Modeling contract                                               Verification performed
+       Stone is scenery, not a new running obstacle.                   Blender closed ico-sphere sample, scaled to
+       Moss #456548; stone follows original                            0.60×0.45×0.35 m and base at Z0; manifold
+       grey-brown surface reference. Keep terrain                      edges and envelope verified.
+       packed-earth, moss and exposed substrate
+       masks unchanged.
+
+       Actual PBR material creation follows PDF 3.                     Prototype cage only; final appearance and grade fit
+                                                                       pending.
+
+
+                         JR-MDL-081 • JR-ENV-TRN-ST01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                     081 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 81
+    heading: Moss-covered scenic stone
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 7c9c373759cbf55dd594b1a00a2dc029d70c6c606ffaef11bbc97bd36f7dac7b
+    mediaSha256: 6409acc451a96ba1b6ab4e821f231beb4a71ae521e9f2841f33e2e632bba71b3
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-081
+    printedReference: 'SOURCE: PDF 1, P. 54'
+    relatedSourcePanels:
+    - asset-p054

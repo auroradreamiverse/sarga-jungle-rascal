@@ -1,0 +1,121 @@
+---
+schemaVersion: 3
+metadata:
+  id: collectibles-herbs-leapleaf-materials
+  title: Leapleaf — Leapleaf H01
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.collectibles.herbs
+    id: leapleaf
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: materials
+  description: Jungle Rascal design reference for Leapleaf — Leapleaf H01.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Leapleaf — Leapleaf H01.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p086
+  title: Leapleaf H01
+  parent: null
+  description: Materials and Texturing · page 86
+panels:
+- id: material-p086
+  group: source-material-p086
+  image: media/material-p086.avif
+  caption: Leapleaf H01
+  notes:
+    action: Materials and Texturing · page 86
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      COLLECTIBLE MATERIALS | JR-TEX-086                                              SOURCE: PDF 1, P. 58; PDF 2, P. 86
+
+
+                                                   Leapleaf H01
+
+      The higher-jump herb uses the proposed upright spear-leaf appearance and yellow-green central
+      veins. Only the higher-jump effect is established.
+
+
+               Original asset appearance                                  Proposed texture-map study
+
+
+
+                                                                          Leaf             Veins                Stem
+                                                                        #356D28           #D6E34B              #557139
+
+
+
+
+                                                                    Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                     Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              JR-MAT-HRB-H01; leaf, vein and stem
+        Roughness / metallic        0.51 proposed / 0 proposed
+        UV / map size               Unique leaf UV / 1024² (proposal)
+        Maps and channels           BC, R, N; separate linear vein mask
+        Shader proposal             Principled leaf; optional vein accent proposed
+
+
+
+                                           Blender construction workflow
+
+        01 Blade design                Use leaf #356D28, vein #D6E34B and stem #557139. Map one tall and
+                                       spreading spear leaves along V; keep veins shallow and distinctive.
+
+
+        02 Vein control                Author dedicated vein mask; default nonemissive, optional partial accent
+                                       as visual proposal only. No hovering icon, flowers or new geometry.
+
+
+        03 Attachment                  Fit rooted crown to p.19/24 H01 nonblocking host at ground H.62 or
+                                       canopy Z−.83. Keep ability tuning outside material asset.
+
+
+
+       Source requirement                                        Acceptance
+       p.58 H.36/Ø.28; leaf count 5–7; pickup centre             Verify leaf identity against ordinary
+       above base .18 m. Higher jump confirmed;                  shrubs/ferns, attached crown and no
+       tuning undecided.                                         permanent FX masking the exact herb.
+
+
+
+                JR-TEX-086 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                   086 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 86
+    heading: Leapleaf H01
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 54407684e5f13d5e81d73e44ec74d24cf0da2c5fb5d0e197c6a1515bc6c4d54a
+    mediaSha256: 67e99f3db8404860c8f12249ea86d11532427ffacbfe6f37e6f3eb77a0232abf
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-086
+    printedReference: 'SOURCE: PDF 1, P. 58; PDF 2, P. 86'
+    relatedSourcePanels:
+    - asset-p058
+    - model-p086

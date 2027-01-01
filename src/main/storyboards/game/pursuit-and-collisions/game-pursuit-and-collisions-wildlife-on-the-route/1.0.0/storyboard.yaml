@@ -1,0 +1,84 @@
+---
+schemaVersion: 3
+metadata:
+  id: game-pursuit-and-collisions-wildlife-on-the-route
+  title: Pursuit And Collisions — Animals Entering the Route
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.game
+    id: pursuit-and-collisions
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: wildlife-on-the-route
+  description: Jungle Rascal design reference for Pursuit And Collisions — Animals Entering the Route.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Pursuit And Collisions — Animals Entering the Route.
+  tags:
+  - jungle-rascal
+  - wildlife-on-the-route
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-concept-p010
+  title: Animals Entering the Route
+  parent: null
+  description: Game Requirements · page 10
+panels:
+- id: concept-p010
+  group: source-concept-p010
+  image: media/concept-p010.avif
+  caption: Animals Entering the Route
+  notes:
+    action: Game Requirements · page 10
+    caption: |2
+                                                      GAME CONCEPT
+
+
+
+
+                         JUNGLE RASCAL
+                                   Animals Entering the Route
+
+        Elephants and deer bring movement into the forest paths. They may approach head-on
+           or emerge through vegetation to cross sideways as the runner continues forward.
+
+
+
+
+              Rear view: the runner moves away; the elephant approaches head-on and the deer crosses sideways.
+
+
+       HEAD-ON APPROACH                       SIDEWAYS CROSSING                        DISTINCT FROM THE
+                                                                                            PURSUER
+      An animal can move toward              An animal can emerge from
+      the runner along a path. Read          between trees and cross a                Elephants and deer enter as
+      its direction and move toward          path. React to where it is               route hazards. The randomly
+      available space through the            moving as the chase                      selected opening determines
+      forest.                                continues.                               which animal follows behind
+                                                                                      as the pursuer.
+
+
+
+
+                    Read each animal's movement while staying ahead of the pursuer.
+
+
+        Jungle Rascal                                  Game concept                                              10
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: concept
+    page: 10
+    heading: Animals Entering the Route
+    pdfSha256: fa519b7929ebbaaab15caa4d2dbcde32bbf4ff1c4fe4e96477e42d85729ed15e
+    renderedRgbSha256: 25aa22c5bed7c82bebbc01ac9602df95e7c8f07952398792e331ce4ff41d7463
+    mediaSha256: 05b69519cfbcdbae44d7bef635afb39b391a0095290f0ca04c866a264d9d0af3
+    avifQuality: 80
+    pixelWidth: 1018
+    pixelHeight: 1440

@@ -1,0 +1,215 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-bear-materials
+  title: Bear — Materials
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: bear
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: materials
+  description: Jungle Rascal design reference for Bear — Materials.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Bear — Materials.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p034
+  title: Bear body fur
+  parent: null
+  description: Materials and Texturing · page 34
+- id: source-material-p035
+  title: Bear facial and paw details
+  parent: null
+  description: Materials and Texturing · page 35
+panels:
+- id: material-p034
+  group: source-material-p034
+  image: media/material-p034.avif
+  caption: Bear body fur
+  notes:
+    action: Materials and Texturing · page 34
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ANIMAL MATERIALS | JR-TEX-034                                                     SOURCE: PDF 1, P. 38; PDF 2, P. 34
+
+
+                                                   Bear body fur
+
+      JR-ANI-BEA-01 retains stocky brown-bear proportions and shaggy shoulders. Darker leg fur follows
+      source palette; muzzle is specified in row 35.
+
+
+               Original asset appearance                                   Proposed texture-map study
+
+
+
+                                                                           Brown fur                     Darker legs
+                                                                            #72492E                       #4D3022
+
+
+
+
+                                                                      Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                       Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Torso/shoulder fur, limbs dark, tail
+        Roughness / metallic        0.76 proposed / 0 proposed
+        UV / map size               Unique body UV / 2048² (proposal)
+        Maps and channels           BC, R, N; longitudinal fur orientation and limb mask
+        Shader proposal             Principled rough fur; fine directional normals
+
+
+
+                                           Blender construction workflow
+
+        01 Colour zones                Paint #72492E body and #4D3022 legs with soft transition around
+                                       elbows/hips. Keep short tail same coat family.
+
+
+        02 Fur flow                    Orient strand detail backward along torso and down limbs; longer visual tufts at
+                                       shoulder hump support the modeled silhouette. No excess fur cards beyond
+                                       sweep.
+
+        03 UV plan                     Keep upper back and shoulders continuous; seams beneath belly/inner
+                                       legs. Match neck to muzzle shade and inspect paws at close range.
+
+
+
+       Source requirement                                          Acceptance
+       p.38 brown fur, dark legs, stocky body and                  Compare shoulder hump and dark legs in
+       1.10 m shoulder height. Chase sweep                         shade; no geometry growth or visible seam in
+       2.45×1.35×1.45 m unchanged.                                 coat.
+
+
+
+                JR-TEX-034 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                     034 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 34
+    heading: Bear body fur
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 9a63ba20ba78a33cf5ccf1b6bc1adc198f7a0899578d5a1fc65abf6ac1845420
+    mediaSha256: 525d0343e09abd72c747408238e8163174e36a8063fbff77369f32a4ecce5f01
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-034
+    printedReference: 'SOURCE: PDF 1, P. 38; PDF 2, P. 34'
+    relatedSourcePanels:
+    - asset-p038
+    - model-p034
+- id: material-p035
+  group: source-material-p035
+  image: media/material-p035.avif
+  caption: Bear facial and paw details
+  notes:
+    action: Materials and Texturing · page 35
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ANIMAL MATERIALS | JR-TEX-035                                                   SOURCE: PDF 1, P. 38; PDF 2, P. 35
+
+
+                                   Bear facial and paw details
+
+      Keep the rounded bear ears, warm muzzle, dark nose and strong five-digit paws recognizable.
+      Separate muzzle and paw surfaces from the coarse body coat.
+
+
+               Original asset appearance                                Proposed texture-map study
+
+
+
+                                                                    Muzzle          Nose         Body fur          Legs
+                                                                   #A4784B        #30251F        #72492E         #4D3022
+
+
+
+
+                                                                    Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                     Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Muzzle fur, nose, ears, eyes, pads/claws
+        Roughness / metallic        0.58 proposed / 0 proposed
+        UV / map size               Unique head/paws UV / 1024² (proposal)
+        Maps and channels           BC, R, N; muzzle blend mask, pads/claws slots
+        Shader proposal             Principled fur/skin; nose R0.42 proposed
+
+
+
+                                           Blender construction workflow
+
+        01 Facial zones                Blend #A4784B muzzle into #72492E body; keep #30251F nose
+                                       separately editable. Use short fur toward face; eye shading clear.
+
+
+        02 Paw detail                  Use #4D3022 leg coat; separate pads and five claws from fur. Fine pad
+                                       grain and subdued claw finish follow art, not new colour specification.
+
+
+        03 UV & expression             Seams behind ears and beneath jaw/paws. Match neck colour through
+                                       jaw opening and preserve nose shape; no fake open mouth in albedo.
+
+
+
+       Source requirement                                        Acceptance
+       p.38 muzzle, nose and leg colours; five digits            Verify muzzle, nose and paw distinction and
+       per paw, 0.26×0.18 m forepaw.                             unbroken neck fur; later test jaw/limb pose.
+
+
+
+
+                JR-TEX-035 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                   035 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 35
+    heading: Bear facial and paw details
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: dd150c33f6e1122f298f2d862fdf31f07910473f144d8cf009dee942108d2700
+    mediaSha256: 644cc43df149bf7c0120533ed454fd97a3fc731b4c0aaf37fcff34a3604ab7c9
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-035
+    printedReference: 'SOURCE: PDF 1, P. 38; PDF 2, P. 35'
+    relatedSourcePanels:
+    - asset-p038
+    - model-p035

@@ -1,0 +1,123 @@
+---
+schemaVersion: 3
+metadata:
+  id: production-authoring-standards-scale-and-dimensions
+  title: Authoring Standards — Master scale, dimensions & proportions
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.production
+    id: authoring-standards
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: scale-and-dimensions
+  description: Jungle Rascal design reference for Authoring Standards — Master scale, dimensions & proportions.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Authoring Standards — Master scale, dimensions & proportions.
+  tags:
+  - jungle-rascal
+  - scale-and-dimensions
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p002
+  title: Master scale, dimensions & proportions
+  parent: null
+  description: Asset Design and Specification · page 2
+panels:
+- id: asset-p002
+  group: source-asset-p002
+  image: media/asset-p002.avif
+  caption: Master scale, dimensions & proportions
+  notes:
+    action: Asset Design and Specification · page 2
+    caption: |2
+                                       3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                     JUNGLE RASCAL
+      DESIGN STANDARDS | JR-STD-002                                                       PROPOSED METRIC STANDARD
+
+
+                        Master scale, dimensions & proportions
+
+      Use one consistent metre-based reference system. The following nominal dimensions are proposed
+      for blockout and must be validated with animation and collision tests before final production.
+
+
+                   Runner scale reference                                    Movement clearance
+                                          2.25 m reach
+                                                                  Standing / running                          2.20 m
+                                                        2m
+                                                                  Unobstructed headroom
+
+
+                                                                  Feet-first slide                            0.80 m
+                                                                  0.65 m envelope + 0.15 m
+
+
+
+
+          1.80 m
+                                                        1m        Forward roll                                1.20 m
+                                                                  1.05 m envelope + 0.15 m
+
+
+                                                                  Ordinary jump                               0.75 m
+                                                                  Max test obstacle height
+
+
+                            0.85 m
+                    7.5 heads • 0.24 m/head                          Jump target: 0.90 m foot rise; tune after testing.
+
+
+
+                           Animal reference scale • nominal design targets
+
+         Ostrich                 2.40 m      Cheetah                 0.80 m        Bear                        1.10 m
+         head height                         shoulder                              shoulder
+
+
+         Python                  4.00 m      Gorilla                 1.65 m        Elephant                    3.20 m
+         total length                        standing                              shoulder
+
+
+         Deer                    1.10 m      Rabbit                  0.30 m        Baby monkey                 0.45 m
+         shoulder                            seated incl. ears                     seated body
+
+           Exact species, body length, width, silhouette and joint measurements are defined on each animal sheet.
+
+
+       Track reference scale                                     Coordinate standard
+       Ground path usable width: 2.40 m. Nominal                 1 Blender unit = 1 m by project convention.
+       centres 5.00 m apart. Canopy grip plane: Z                +Y forward, +X runner-right, +Z up. Ground
+       = 6.00 m above local ground. A 2.25 m                     datum Z = 0; module origin at entry centre.
+       hanging envelope leaves feet at Z = 3.75 m;               Keep transforms applied for measured
+       verify actual chaser clearance.                           reference geometry.
+
+
+
+        PROPOSED VALUES • Working design targets; gameplay tuning requires validation.
+
+
+       Aurora Dreamiverse • Blender production reference                                                          02 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 2
+    heading: Master scale, dimensions & proportions
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 25e18bbc46e9052f5c094738ed6806a75f43ca7e39e709a67552d6ee2c169e53
+    mediaSha256: dd75501e439d9d433b995bed91f44b7e25a4740ff04ec86ae1a7c25f82d05fc1
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-STD-002
+    printedReference: PROPOSED METRIC STANDARD

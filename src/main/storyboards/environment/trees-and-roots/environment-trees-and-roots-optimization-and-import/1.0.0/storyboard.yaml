@@ -1,0 +1,662 @@
+---
+schemaVersion: 3
+metadata:
+  id: environment-trees-and-roots-optimization-and-import
+  title: Trees And Roots — Optimization And Import
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.environment
+    id: trees-and-roots
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import
+  description: Jungle Rascal design reference for Trees And Roots — Optimization And Import.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Trees And Roots — Optimization And Import.
+  tags:
+  - jungle-rascal
+  - optimization-and-import
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p042
+  title: Large jungle trees
+  parent: null
+  description: Game Asset Optimization · page 42
+- id: source-optimization-p043
+  title: Medium and small jungle trees
+  parent: null
+  description: Game Asset Optimization · page 43
+- id: source-optimization-p044
+  title: Tree roots and exposed roots
+  parent: null
+  description: Game Asset Optimization · page 44
+- id: source-integration-p046
+  title: Large jungle trees
+  parent: null
+  description: Game Asset Export and Integration · page 46
+- id: source-integration-p047
+  title: Medium and small jungle trees
+  parent: null
+  description: Game Asset Export and Integration · page 47
+- id: source-integration-p048
+  title: Tree roots and exposed roots
+  parent: null
+  description: Game Asset Export and Integration · page 48
+panels:
+- id: optimization-p042
+  group: source-optimization-p042
+  image: media/optimization-p042.avif
+  caption: Large jungle trees
+  notes:
+    action: Game Asset Optimization · page 42
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      ENVIRONMENT | JR-OPT-042                                                                    P1 45; P2 56–58; P3 57–59
+
+
+
+                                               Large jungle trees
+
+      Preserve the source geometry envelope and visual identity. Derive lower-cost render meshes
+      without changing the existing placement, path topology, contacts or collider.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                                Proposed triangle ceilings
+                                                                     LOD0                                       24,000
+
+
+                                                                     LOD1                                       12,000
+
+
+                                                                     LOD2                                        6,000
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                      triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source lock                   L01 H18/trunk Ø2.60/root Ø8/crown Ø13.50; L02 14/1.70/4.20/10; L03
+                                      12/1.50/2.40/5.80 m.
+
+        Render reduction              Per complete L01; L02 16k/8k/4k, L03 10k/5k/2.5k. Include roots and crown;
+                                      simplify internal twigs.
+
+        Material / draw cost          Share bark 2048² authoring (2 m tile), leaf 512², moss maps; trial 1024² bark.
+                                      ≤3 sections/tree.
+
+        Clearance                     L01/02 scenic only; L03 exact obstacle Ø1.50; limb lows 5/4.5/4.2 m. Retain
+                                      collider and footprints.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Measure                               02 Derive                            03 Validate
+        Record evaluated triangles,              Create reduced mesh, share           Test actual route and grip
+        sections, texture residency and          existing maps and compare            volume; record per-LOD count
+        full wind bounds.                        silhouettes. Preserve pivot.         and screen coverage.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       No enlarged obstruction, changed branch                     Proposed production budgets; actual meshes,
+       silhouette or visible crown pop.                            device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-042 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                               042 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 42
+    heading: Large jungle trees
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 8cafe6599fbc9688127bb3df07510ade87a00a8f94b6be216dc94841b432bb1f
+    mediaSha256: 000d870fdb2e223a169b18f72033605e4216baf92963c9e0c774577e6ba49040
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-042
+    printedReference: P1 45; P2 56–58; P3 57–59
+    relatedSourcePanels:
+    - asset-p045
+    - material-p057
+    - material-p058
+    - material-p059
+    - model-p056
+    - model-p057
+    - model-p058
+- id: optimization-p043
+  group: source-optimization-p043
+  image: media/optimization-p043.avif
+  caption: Medium and small jungle trees
+  notes:
+    action: Game Asset Optimization · page 43
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      ENVIRONMENT | JR-OPT-043                                                                    P1 46; P2 59–61; P3 60–62
+
+
+
+                                Medium and small jungle trees
+
+      Preserve the source geometry envelope and visual identity. Derive lower-cost render meshes
+      without changing the existing placement, path topology, contacts or collider.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                                Proposed triangle ceilings
+                                                                     LOD0                                        8,000
+
+
+                                                                     LOD1                                        4,000
+
+
+                                                                     LOD2                                        2,000
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                      triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source lock                   M01 H10.50/trunk Ø.80/root Ø1.30/crown Ø4.20; M02 7.50/.55/1/3.20; M03
+                                      3.80/.22/.48/1.45 m.
+
+        Render reduction              Complete M01 ≤8k/4k/2k; M02 5k/2.5k/1.25k, M03 2k/1k/.5k. Preserve
+                                      support pivots.
+
+        Material / draw cost          Share large-tree maps; instance C01–04 clusters; ≤3 sections/tree.
+
+
+        Clearance                     M01 trunk+wrap Ø≤.90; root r≤.65; lowest limb 7; sampled grip reserve .355
+                                      m.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Measure                               02 Derive                            03 Validate
+        Record evaluated triangles,              Create reduced mesh, share           Test actual route and grip
+        sections, texture residency and          existing maps and compare            volume; record per-LOD count
+        full wind bounds.                        silhouettes. Preserve pivot.         and screen coverage.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       Support pivots, canopy grips and foliage reserve            Proposed production budgets; actual meshes,
+       unchanged.                                                  device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-043 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                               043 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 43
+    heading: Medium and small jungle trees
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: f3ec41ba41b7d2de3fc69136787cf300ef73ec4b6d469905c7b3ca5c9fbf692f
+    mediaSha256: b000610003715232600e56892b094220bef177848364bd9c338ca7a14aaeaa52
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-043
+    printedReference: P1 46; P2 59–61; P3 60–62
+    relatedSourcePanels:
+    - asset-p046
+    - material-p060
+    - material-p061
+    - material-p062
+    - model-p059
+    - model-p060
+    - model-p061
+- id: optimization-p044
+  group: source-optimization-p044
+  image: media/optimization-p044.avif
+  caption: Tree roots and exposed roots
+  notes:
+    action: Game Asset Optimization · page 44
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      ENVIRONMENT | JR-OPT-044                                                                    P1 47; P2 52–55; P3 54–56
+
+
+
+                                   Tree roots and exposed roots
+
+      Preserve the source geometry envelope and visual identity. Derive lower-cost render meshes
+      without changing the existing placement, path topology, contacts or collider.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                                Proposed triangle ceilings
+                                                                     LOD0                                        2,400
+
+
+                                                                     LOD1                                        1,200
+
+
+                                                                     LOD2                                           600
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                      triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source lock                   R01 L01 Ø8/H1.80; L02 Ø4.20/H.85. R02 L03 Ø2.40/H.35; M01 Ø1.30/H.25.
+                                      R03 1.80×.65×.22 m.
+
+        Render reduction              R01 per large flare ≤2.4k; R02 ≤1.2k/600/300; R03 ≤600/300/150; R04
+                                      material-only. Included in tree totals.
+
+        Material / draw cost          Shared bark/moss/soil; bake micro fissures; do not generate per-root
+                                      textures.
+
+        Clearance                     Buried ends .10 m; trunk join closed; R03 outside routes; R04 raised H0.
+
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Measure                               02 Derive                            03 Validate
+        Record evaluated triangles,              Create reduced mesh, share           Test actual route and grip
+        sections, texture residency and          existing maps and compare            volume; record per-LOD count
+        full wind bounds.                        silhouettes. Preserve pivot.         and screen coverage.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       No new trip geometry; tree footprint and closed             Proposed production budgets; actual meshes,
+       joins unchanged.                                            device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-044 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                               044 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 44
+    heading: Tree roots and exposed roots
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: a1eec28c3c5ceec377aeb849eb05ea1f78157041a46b35f9f01411e121092dbb
+    mediaSha256: 355e54c18ef472614b72ed2a1dd52160a1f0e682c409b546ed5c47c8bc173586
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-044
+    printedReference: P1 47; P2 52–55; P3 54–56
+    relatedSourcePanels:
+    - asset-p047
+    - material-p054
+    - material-p055
+    - material-p056
+    - model-p052
+    - model-p053
+    - model-p054
+    - model-p055
+- id: integration-p046
+  group: source-integration-p046
+  image: media/integration-p046.avif
+  caption: Large jungle trees
+  notes:
+    action: Game Asset Export and Integration · page 46
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      ENVIRONMENT | JR-INT-046                                                                          P1 45; P2 56–58; P3 57–59; P6 42
+
+
+
+                                                        Large jungle trees
+
+      Import the exact authored environment variant as reusable UE geometry, with its source pivot,
+      material map and route role. Keep static visuals separate from gameplay anchors and collision.
+
+
+                    Existing design reference                                                  Integration flow
+
+                                                                                SOURCE
+                                                                                JR-ENV-TRE-L01/02/03
+
+
+                                                                                IMPORT
+                                                                                SM_JR_ENV_TRE_L01/02/03
+
+
+                                                                                ASSEMBLE
+                                                                                Module-local placement / LOD
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source (m)                           L01 H18/trunk Ø2.60/root Ø8/crown Ø13.50; L02 14/1.70/4.20/10; L03
+                                              12/1.50/2.40/5.80 m.
+
+         Mesh / maps                          L01 24k/12k/6k; L02 16k/8k/4k; L03 10k/5k/2.5k aggregate. Bark/moss/leaf
+                                              slots shared.
+
+         Placement / role                     L01/02 scenic tree models; L03 separately referenced by blocked C obstacle.
+                                              Retain base pivots; use matching UCX for verified solid trunk/root.
+
+         UE contract                          Use approved static FBX profile and explicit LOD import; registry maps source variant to
+                                              SM_JR_ENV_TRE_L01/02/03. Preserve origin, UV and exact material identity.
+
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                              03 Place
+        Select each variant and its                       Assign canonical mesh, explicit        Convert exact local transforms;
+        intended collision proxy only;                    LODs and shared material               check source bounds and
+        retain local pivot.                               instances.                             clearance.
+
+
+
+
+        Acceptance gate                                                      Design boundary
+        No enlarged obstruction, changed branch                              Proposed implementation; actual asset export,
+        silhouette or visible crown pop.                                     import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-046 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                                   046 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 46
+    heading: Large jungle trees
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: fbab9075511911b31fbc09a5b13fa4334e7e1b863fb08b4b647525acb429db79
+    mediaSha256: 9019e6469be88535eac0a6a7bd1a6cd59e7852713bc0c25400d8a26a814cec60
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-046
+    printedReference: P1 45; P2 56–58; P3 57–59; P6 42
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p045
+    - material-p057
+    - material-p058
+    - material-p059
+    - model-p056
+    - model-p057
+    - model-p058
+    - optimization-p042
+- id: integration-p047
+  group: source-integration-p047
+  image: media/integration-p047.avif
+  caption: Medium and small jungle trees
+  notes:
+    action: Game Asset Export and Integration · page 47
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      ENVIRONMENT | JR-INT-047                                                                          P1 46; P2 59–61; P3 60–62; P6 43
+
+
+
+                                      Medium and small jungle trees
+
+      Import the exact authored environment variant as reusable UE geometry, with its source pivot,
+      material map and route role. Keep static visuals separate from gameplay anchors and collision.
+
+
+                    Existing design reference                                                  Integration flow
+
+                                                                                SOURCE
+                                                                                JR-ENV-TRE-M01/02/03
+
+
+                                                                                IMPORT
+                                                                                SM_JR_ENV_TRE_M01/02/03
+
+
+                                                                                ASSEMBLE
+                                                                                Module-local placement / LOD
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source (m)                           M01 H10.50/trunk Ø.80/root Ø1.30/crown Ø4.20; M02 7.50/.55/1/3.20; M03
+                                              3.80/.22/.48/1.45 m.
+
+         Mesh / maps                          M01 8k/4k/2k; M02 5k/2.5k/1.25k; M03 2k/1k/.5k. Share bark/leaf/moss MIs.
+
+
+         Placement / role                     M01 support placed at exact typed pivots, trunk plus wrap Ø≤.90 m; M02/03
+                                              scenic only. Preserve grip references, do not cull support state.
+
+         UE contract                          Use approved static FBX profile and explicit LOD import; registry maps source variant to
+                                              SM_JR_ENV_TRE_M01/02/03. Preserve origin, UV and exact material identity.
+
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                              03 Place
+        Select each variant and its                       Assign canonical mesh, explicit        Convert exact local transforms;
+        intended collision proxy only;                    LODs and shared material               check source bounds and
+        retain local pivot.                               instances.                             clearance.
+
+
+
+
+        Acceptance gate                                                      Design boundary
+        Support pivots, canopy grips and foliage reserve                     Proposed implementation; actual asset export,
+        unchanged.                                                           import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-047 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                                   047 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 47
+    heading: Medium and small jungle trees
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 42be3ac627da09ea8f518f819867041d79b05037192d2438e6545bbb310d1d21
+    mediaSha256: 6cf99151603655eb232c460e4439f884f0468be57edc101aa2dafe504ac30b18
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-047
+    printedReference: P1 46; P2 59–61; P3 60–62; P6 43
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p046
+    - material-p060
+    - material-p061
+    - material-p062
+    - model-p059
+    - model-p060
+    - model-p061
+    - optimization-p043
+- id: integration-p048
+  group: source-integration-p048
+  image: media/integration-p048.avif
+  caption: Tree roots and exposed roots
+  notes:
+    action: Game Asset Export and Integration · page 48
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      ENVIRONMENT | JR-INT-048                                                                          P1 47; P2 52–55; P3 54–56; P6 44
+
+
+
+                                         Tree roots and exposed roots
+
+      Import the exact authored environment variant as reusable UE geometry, with its source pivot,
+      material map and route role. Keep static visuals separate from gameplay anchors and collision.
+
+
+                    Existing design reference                                                  Integration flow
+
+                                                                                SOURCE
+                                                                                JR-ENV-ROT-R01/R02/R03/R04
+
+
+                                                                                IMPORT
+                                                                                SM_JR_ENV_ROT_R01/R02/R03
+
+
+                                                                                ASSEMBLE
+                                                                                Module-local placement / LOD
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source (m)                           R01 L01 Ø8/H1.80; L02 Ø4.20/H.85. R02 L03 Ø2.40/H.35; M01 Ø1.30/H.25.
+                                              R03 1.80×.65×.22 m.
+
+         Mesh / maps                          R01 ≤2400/1200/600; R02≤1200/600/300; R03≤600/300/150; share
+                                              bark/moss/soil. Count tree parts once.
+
+         Placement / role                     R01/02 joined to source trunks or exact child attachment. R03 external
+                                              scenic mesh only; R04 flush material patch, never mesh/collider.
+
+         UE contract                          Use approved static FBX profile and explicit LOD import; registry maps source variant to
+                                              SM_JR_ENV_ROT_R01/R02/R03. Preserve origin, UV and exact material identity.
+
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                              03 Place
+        Select each variant and its                       Assign canonical mesh, explicit        Convert exact local transforms;
+        intended collision proxy only;                    LODs and shared material               check source bounds and
+        retain local pivot.                               instances.                             clearance.
+
+
+
+
+        Acceptance gate                                                      Design boundary
+        No new trip geometry; tree footprint and closed                      Proposed implementation; actual asset export,
+        joins unchanged.                                                     import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-048 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                                   048 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 48
+    heading: Tree roots and exposed roots
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: fe83338277616104890257794ef4d7324408c14f8f23635263a99a185d4788d8
+    mediaSha256: b3a4d5d08172260ef229a7142aa9c9048432f046b13eb23feb7c2067ef4a81c3
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-048
+    printedReference: P1 47; P2 52–55; P3 54–56; P6 44
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p047
+    - material-p054
+    - material-p055
+    - material-p056
+    - model-p052
+    - model-p053
+    - model-p054
+    - model-p055
+    - optimization-p044

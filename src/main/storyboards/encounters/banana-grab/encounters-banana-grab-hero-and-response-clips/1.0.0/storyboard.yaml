@@ -1,0 +1,218 @@
+---
+schemaVersion: 3
+metadata:
+  id: encounters-banana-grab-hero-and-response-clips
+  title: Banana Grab — Hero And Response Clips
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.encounters
+    id: banana-grab
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: hero-and-response-clips
+  description: Jungle Rascal design reference for Banana Grab — Hero And Response Clips.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Banana Grab — Hero And Response Clips.
+  tags:
+  - jungle-rascal
+  - hero-and-response-clips
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p080
+  title: Banana Grab — hero sequence
+  parent: null
+  description: Animation · page 80
+- id: source-animation-p081
+  title: Banana Grab — gorilla reaction
+  parent: null
+  description: Animation · page 81
+panels:
+- id: animation-p080
+  group: source-animation-p080
+  image: media/animation-p080.avif
+  caption: Banana Grab — hero sequence
+  notes:
+    action: Animation · page 80
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      OPENING ENCOUNTERS | JR-ANM-080                                                                  Asset 70; Rig 101
+
+
+                                Banana Grab — hero sequence
+
+      Grip the specified bunch by its stalk, lift it from the pile and move to the run stage. Other bunch
+      remains in place.
+
+                 Existing design reference                                   Timing & control intent
+
+                                                                   Contact → transfer one bunch → run.
+
+
+
+
+                                                                   Author an individual Action with the source rig.
+                                                                   Preview contact targets, evaluated meshes and
+                                                                   envelope at the actual motor trajectory.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                  0%                             35%                        65%                       100%
+
+
+
+
+               Approach                         Reach                       Grip                       Run
+
+               Pile ahead                        Stalk                    Lift one                  Carry stage
+
+
+
+                                                     Animation contract
+
+        Hero                            (-1.45,8.14,.209), yaw+90°
+
+
+        Pile                            (-2.15,8,.384); B01 grab (−2.15,8.14,.669), yaw−90°
+
+
+        Grip                            Local (−.27,.24,1.20); stalk Ø.035, free L.050
+
+
+        Bunch                           8 bananas; .26/.16/.29 m; one bunch moves
+
+
+
+
+       Acceptance gate                                            Design boundary
+       Fingers close on stalk, not fruit; source bunch            Opening staging and transfer are source-defined.
+       count and pile preserved.                                  Exact animation duration and carry beyond the
+                                                                  shown staging remain unapproved.
+
+
+
+       JR-ANM-080 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                               080 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 80
+    heading: Banana Grab — hero sequence
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 324388ddac0d80e3acb6a50a38cf9945213a6de70842d1367ae3becced14dc70
+    mediaSha256: ea60705ae22575907fad3e0952e288c0015a6cbe7a85c1335f10fffe80fb7a96
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-080
+    printedReference: Asset 70; Rig 101
+    relatedSourcePanels:
+    - asset-p070
+    - rig-p101
+- id: animation-p081
+  group: source-animation-p081
+  image: media/animation-p081.avif
+  caption: Banana Grab — gorilla reaction
+  notes:
+    action: Animation · page 81
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      OPENING ENCOUNTERS | JR-ANM-081                                                                Asset 70; Rig 101
+
+
+                              Banana Grab — gorilla reaction
+
+      Turn attention to the confirmed pickup and settle into the approved ground knuckle-running
+      pursuit.
+
+                Existing design reference                                  Timing & control intent
+
+                                                                 Transfer event precedes run; blend
+                                                                 real knuckle and foot support.
+
+
+
+
+                                                                 Author an individual Action with the source rig.
+                                                                 Preview contact targets, evaluated meshes and
+                                                                 envelope at the actual motor trajectory.
+                Source artwork • design identity only
+
+
+                           Key poses and event sequence | normalized phase
+
+                 0%                             35%                       70%                       100%
+
+
+
+
+                Stand                          Orient                     Load                      Chase
+
+                Watch                      Shoulder shift               Knuckles                     Cycle
+
+
+
+                                                    Animation contract
+
+        Actor                          GOR (.4,5,.12), same source ground chaser
+
+
+        Hands                          Five digits; load through knuckles, not palms
+
+
+        Body                           Upright to supported quadrupedal pose; no climbing
+
+
+        Exit                           CHASE (−.55,20,−.10) yaw0; continuous
+
+
+
+
+       Acceptance gate                                          Design boundary
+       No striking, chest-beat requirement or gameplay          Opening staging and transfer are source-defined.
+       role change.                                             Exact animation duration and carry beyond the
+                                                                shown staging remain unapproved.
+
+
+
+       JR-ANM-081 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                             081 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 81
+    heading: Banana Grab — gorilla reaction
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 5f9b4c8157b1e9d2ed86acd9d2f91e0b0334ef76f064956410fdfcbe88bbe4f4
+    mediaSha256: b72b885056e9ce7ef676e7550dfd2bf7fd484ede5806004fe14d5f982b7e7165
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-081
+    printedReference: Asset 70; Rig 101
+    relatedSourcePanels:
+    - asset-p070
+    - rig-p101

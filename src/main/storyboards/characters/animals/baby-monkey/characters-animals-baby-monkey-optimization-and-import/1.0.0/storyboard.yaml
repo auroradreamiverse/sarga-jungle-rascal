@@ -1,0 +1,451 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-baby-monkey-optimization-and-import
+  title: Baby Monkey — Optimization And Import
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: baby-monkey
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: optimization-and-import
+  description: Jungle Rascal design reference for Baby Monkey — Optimization And Import.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Baby Monkey — Optimization And Import.
+  tags:
+  - jungle-rascal
+  - optimization-and-import
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p040
+  title: Baby monkey - geometry, materials and LODs
+  parent: null
+  description: Game Asset Optimization · page 40
+- id: source-optimization-p041
+  title: Baby monkey - rig, rescue and shoulder-perch optimization
+  parent: null
+  description: Game Asset Optimization · page 41
+- id: source-integration-p044
+  title: Baby monkey - skeletal mesh, materials and LOD import
+  parent: null
+  description: Game Asset Export and Integration · page 44
+- id: source-integration-p045
+  title: Baby monkey - skeleton, rescue animations and shoulder attachment
+  parent: null
+  description: Game Asset Export and Integration · page 45
+panels:
+- id: optimization-p040
+  group: source-optimization-p040
+  image: media/optimization-p040.avif
+  caption: Baby monkey - geometry, materials and LODs
+  notes:
+    action: Game Asset Optimization · page 40
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      BABY MONKEY | JR-OPT-040                                                                   P1 44; P2–3 46–47; P4 76–81
+
+
+
+               Baby monkey - geometry, materials and LODs
+
+      Optimize the original baby monkey (MON) as a rescued animal. Preserve its source profile, scale,
+      materials and role, especially silhouette at the actual opening/chase camera.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                              Proposed triangle ceilings
+                                                                     LOD0                                         8,000
+
+
+                                                                     LOD1                                         4,000
+
+
+                                                                     LOD2                                         2,000
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                      triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Identity / bounds             Seated .40/.34/.45; perch .38/.28/.45; head .18/.16/.18.
+
+
+        Mesh reduction                Retain face, ears, hands/feet and tapered tail; bake fur; near opening
+                                      prioritizes identity.
+
+        Texture / sections            1024² body / 512² skin → 512² / 256–512² trial; ≤2 sections.
+
+
+        LOD gate                      Proposed triangle ceilings per rendered animal, not measured. Keep near
+                                      LOD if visibility, silhouette or critical markings degrade.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Measure                               02 Derive                           03 Compare
+        Record actual evaluated source           Create role-specific lower meshes   Inspect source views, all moving
+        triangles, sections and bound;           and mapped surface detail; keep     poses and full visible silhouette.
+        retain high-detail master.               material IDs.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       MON: No scaled monkey, floating shoulder or                 Proposed production budgets; actual meshes,
+       changed carry staging; ongoing carry undecided.             device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-040 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                040 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 40
+    heading: Baby monkey - geometry, materials and LODs
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 5a3cd64a2dec02349ee1ca58c1d47dd1cd969e21bbc4c036ec4a09542e686b76
+    mediaSha256: 235bcfadb333aab346fdb81d4804a9d4d6a3706e0b53818399d0f92ecdc383c4
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-040
+    printedReference: P1 44; P2–3 46–47; P4 76–81
+    relatedSourcePanels:
+    - asset-p044
+    - rig-p076
+    - rig-p077
+    - rig-p078
+    - rig-p079
+    - rig-p080
+    - rig-p081
+- id: optimization-p041
+  group: source-optimization-p041
+  image: media/optimization-p041.avif
+  caption: Baby monkey - rig, rescue and shoulder-perch optimization
+  notes:
+    action: Game Asset Optimization · page 41
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      BABY MONKEY | JR-OPT-041                                                                P1 44; P4 76–81; P5 119–122
+
+
+       Baby monkey - rig, rescue and shoulder-perch optimization
+
+      Optimize the evaluated motion and separate collision/attachment representation for baby
+      monkey, without changing the existing rescued animal role, actual support, opening sequence or
+      terminal outcomes.
+
+                 Existing design reference                                Budget / measurement plan
+
+                                                                     PRESERVE
+                                                                     Bind, chain and source socket
+
+
+                                                                     DERIVE
+                                                                     Baked evaluated motion
+
+
+                                                                     COMPARE
+                                                                     Contact, envelope and phase
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source rig                    Tail .52 m, eight .065 guides; hand/foot .065/.085; perch pelvis
+                                      (−.27,.02,1.45) yaw0.
+
+        Motion / support              Retain actual shoulder support contacts and tail chain; tail never
+                                      load-bearing.
+
+        Optimization                  Proposed max 4 normalized influences/vertex; remove redundant keys only
+                                      after actual fitted rig tests. Preserve required joints and evaluated bounds.
+
+        Collision / stage             Seated .40/.34/.45; perch .38/.28/.45; head .18/.16/.18.
+
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Fit                                   02 Reduce                          03 Sweep
+        Check skeleton lengths,                  Bake derived movement, test key    Compare real paths, actual
+        constraints, source pose/profile         reduction; keep necessary          contact frames, actor role and
+        and attachment anchors.                  support and query geometry.        collision outcome.
+
+
+
+
+       Acceptance gate                                            Design boundary
+       No scaled monkey, floating shoulder or changed             No actual rig or clips available. Numerical bounds
+       carry staging; ongoing carry undecided.                    inherited; optimization targets await measured
+                                                                  validation.
+
+
+
+        JR-OPT-041 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                             041 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 41
+    heading: Baby monkey - rig, rescue and shoulder-perch optimization
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: e3b44fbf13d0ff4d78d75c3be7b28742db1c2420d3feb497203fbed89d1b4955
+    mediaSha256: 100959c3b95397adf75d84d61b24bed5e5d739a6d1eed6633ebca7b74e1128aa
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-041
+    printedReference: P1 44; P4 76–81; P5 119–122
+    relatedSourcePanels:
+    - animation-p119
+    - animation-p120
+    - animation-p121
+    - animation-p122
+    - asset-p044
+    - rig-p076
+    - rig-p077
+    - rig-p078
+    - rig-p079
+    - rig-p080
+    - rig-p081
+- id: integration-p044
+  group: source-integration-p044
+  image: media/integration-p044.avif
+  caption: Baby monkey - skeletal mesh, materials and LOD import
+  notes:
+    action: Game Asset Export and Integration · page 44
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      BABY MONKEY | JR-INT-044                                                                     P1 44; P2–3 46–47; P4 76–81; P6 40
+
+
+
+        Baby monkey - skeletal mesh, materials and LOD import
+
+      Import the original baby monkey as a species-specific canonical Skeletal Mesh. Its source role is
+      rescued animal; keep its silhouette, anatomy, material identities and skeleton distinct.
+
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-ANI-MON-01
+
+
+                                                                               EXPORT
+                                                                               JR_ANI_MON_01.fbx
+
+
+                                                                               UE SKELETAL
+                                                                               SK_JR_ANI_MON_01
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock                         Seated .40/.34/.45; perch .38/.28/.45; head .18/.16/.18.
+
+
+         Mesh and LOD                        SK_JR_ANI_MON_01; explicit LOD0/1/2 proposed 8,000/4,000/2,000 triangles;
+                                             exact bind, original UVs, no mirrored scale.
+
+         Material / maps                     1024² body / 512² skin → 512² / 256–512² trial; ≤2 sections.
+
+
+         Import                              Create canonical species SKEL once; preserve source reference pose, slot
+                                             names and weight map. Use separate physics and gameplay proxy.
+
+
+
+                                                    Build and integration workflow
+
+        01 Stage                                          02 Import                            03 Compare
+        Select species render + required                  Bind canonical SKEL, assign          Inspect source turnaround and
+        rig, verify source proportions.                   source MIs and exact LOD files.      deformed silhouettes at each
+                                                                                               LOD.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        No scaled monkey, floating shoulder or changed                      Proposed implementation; actual asset export,
+        carry staging; ongoing carry undecided.                             import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-044 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX skeletal mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               044 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 44
+    heading: Baby monkey - skeletal mesh, materials and LOD import
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: ed868b06fe5df4dfaa5af9ed602f2dd5c191359f35a1cc925bd76a6f45ebaaa3
+    mediaSha256: 8271a35854b433c77b494a671e343b83a2ebe28b1ff6976cc32f24703c6a5fba
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-044
+    printedReference: P1 44; P2–3 46–47; P4 76–81; P6 40
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-skeletal-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p044
+    - optimization-p040
+    - rig-p076
+    - rig-p077
+    - rig-p078
+    - rig-p079
+    - rig-p080
+    - rig-p081
+- id: integration-p045
+  group: source-integration-p045
+  image: media/integration-p045.avif
+  caption: Baby monkey - skeleton, rescue animations and shoulder attachment
+  notes:
+    action: Game Asset Export and Integration · page 45
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      BABY MONKEY | JR-INT-045                                                                     P1 44; P4 76–81; P5 119–122; P6 41
+
+
+        Baby monkey - skeleton, rescue animations and shoulder attachment
+
+      Connect the existing baby monkey deform skeleton and animation clips to a species-specific UE
+      animation and contact adapter. Import animation-only files on the canonical SKEL; preserve
+      actual gameplay support.
+
+                    Existing design reference                                                 Integration flow
+
+                                                                               SKELETON
+                                                                               SKEL_JR_ANI_MON_01
+
+
+                                                                               CLIPS
+                                                                               Species actions and event map
+
+
+                                                                               RUNTIME
+                                                                               Actual contacts / proxy / role
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Rig lock                            Tail .52 m, eight .065 guides; hand/foot .065/.085; perch pelvis
+                                             (−.27,.02,1.45) yaw0.
+
+         Clip package                        Seated, rescue/lift, shoulder perch, tail/face; one evaluated clip/file;
+                                             normalized phase, motor owns route displacement.
+
+         Runtime role                        Shoulder support; tail never load-bearing; ongoing carry undecided.
+
+
+         Physics / attachment                Retain actual shoulder support contacts and tail chain; tail never
+                                             load-bearing.
+
+
+
+                                                    Build and integration workflow
+
+        01 Import                                         02 Connect                           03 Replay
+        Use compatible species skeleton;                  Apply approved ABP states, fitted    Run source role and every
+        compare bind and clip frame                       proxy and required                   support/contact case, verify
+        range.                                            contact/attachment targets.          event and pose.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        No scaled monkey, floating shoulder or changed                      Proposed implementation; actual asset export,
+        carry staging; ongoing carry undecided.                             import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-045 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX animation pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                                045 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 45
+    heading: Baby monkey - skeleton, rescue animations and shoulder attachment
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 9a37d505169c021da73717b09d32313787eea0d63d86828d6c0fede68b91c39d
+    mediaSha256: 8a9ede5f5c039772cfe29a49d71deaa69ea10285b351510ca0534a7ecd7944a4
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-045
+    printedReference: P1 44; P4 76–81; P5 119–122; P6 41
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-animation-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - animation-p119
+    - animation-p120
+    - animation-p121
+    - animation-p122
+    - asset-p044
+    - optimization-p041
+    - rig-p076
+    - rig-p077
+    - rig-p078
+    - rig-p079
+    - rig-p080
+    - rig-p081

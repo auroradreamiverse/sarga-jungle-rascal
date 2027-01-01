@@ -1,0 +1,312 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-accessories-materials
+  title: Hero Accessories — Materials
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: accessories
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: materials
+  description: Jungle Rascal design reference for Hero Accessories — Materials.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Accessories — Materials.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p025
+  title: Leather shoulder strap
+  parent: null
+  description: Materials and Texturing · page 25
+- id: source-material-p026
+  title: Leather satchel
+  parent: null
+  description: Materials and Texturing · page 26
+- id: source-material-p027
+  title: Brass fasteners
+  parent: null
+  description: Materials and Texturing · page 27
+panels:
+- id: material-p025
+  group: source-material-p025
+  image: media/material-p025.avif
+  caption: Leather shoulder strap
+  notes:
+    action: Materials and Texturing · page 25
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      PLAYER MATERIALS | JR-TEX-025                                                SOURCE: PDF 1, PP. 34–35; PDF 2, P. 27
+
+
+                                        Leather shoulder strap
+
+      Use the tan leather strap that passes from anatomical left shoulder to the right-hip satchel.
+      Preserve the 0.04 m width and 0.004 m thickness.
+
+
+               Original asset appearance                                    Proposed texture-map study
+
+
+
+                                                                                         Tan leather
+                                                                                          #B17B42
+
+
+
+
+                                                                     Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                      Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Strap front, back and stitched edge
+        Roughness / metallic        0.56 source / 0 source
+        UV / map size               Long strip UV / 1024²; 4 mm stitch pitch
+        Maps and channels           BC, R, N; stitch / edge-wear mask
+        Shader proposal             Principled; fine leather-grain normal
+
+
+
+                                           Blender construction workflow
+
+         01 Leather grain              Use #B17B42 with fine irregular leather grain. Set 0.56 roughness;
+                                       restrict wear to restrained natural edge highlights in base colour.
+
+
+         02 Strip UV                   Straighten lengthwise UV; keep leather grain scale and 4 mm stitch pitch
+                                       along edges. Separate inside and outside only where needed.
+
+
+         03 Assembly fit               Match satchel leather, align strap ends to source bag top Z=1.06. Do not
+                                       mirror strap across torso or bake into body skin.
+
+
+
+       Source requirement                                         Acceptance
+       p.34 strap orientation left shoulder → right hip.          Inspect neck/shoulder and bag connection.
+       p.35 material #B17B42, roughness 0.56, 4 mm                Verify 4 mm stitch spacing and independent
+       stitch pitch.                                              strap surfaces.
+
+
+
+                JR-TEX-025 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                    025 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 25
+    heading: Leather shoulder strap
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 62ff19dc171caf684e77a589ef1c937d039532938a4c6c65893d7d2663034199
+    mediaSha256: 3c57b217ce79cd2d6ad734c01b67b2de2d927adbf10b6cd7de02c9f4a071fca6
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-025
+    printedReference: 'SOURCE: PDF 1, PP. 34–35; PDF 2, P. 27'
+    relatedSourcePanels:
+    - asset-p034
+    - asset-p035
+    - model-p027
+- id: material-p026
+  group: source-material-p026
+  image: media/material-p026.avif
+  caption: Leather satchel
+  notes:
+    action: Materials and Texturing · page 26
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      PLAYER MATERIALS | JR-TEX-026                                                 SOURCE: PDF 1, PP. 34–35; PDF 2, P. 28
+
+
+                                                 Leather satchel
+
+      Retain the right-hip leather satchel with independent flap and two brass fasteners. Exterior
+      leather follows the same material specification as the strap.
+
+
+               Original asset appearance                                  Proposed texture-map study
+
+
+
+                                                                                          Tan leather
+                                                                                           #B17B42
+
+
+
+
+                                                                      Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                       Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Shell exterior, inner leather, flap, edge; brass row 27
+        Roughness / metallic        0.56 source / 0 source
+        UV / map size               Unique bag panels / 1024²; 4 mm stitch pitch
+        Maps and channels           BC, R, N; stitch and inner-surface masks
+        Shader proposal             Principled leather; subtle proposed inner matte variation
+
+
+
+                                           Blender construction workflow
+
+        01 Shell                       Use #B17B42 as exterior target, fine grain and subtle edge wear. Preserve
+                                       shape, thickness and flap boundaries. Keep interior leather variant restrained.
+
+
+        02 UV panels                   Place seams along shell edges, flap hinge and lining. Match grain scale to
+                                       strap and 4 mm stitch pitch; preserve separate fastener slots.
+
+
+        03 Encounter guard             Keep the bag empty in the master asset. Egg is a separate opening prop
+                                       with its own material; do not paint it onto bag or costume.
+
+
+
+       Source requirement                                          Acceptance
+       Bag at right hip, extents .14×.26×.26 m; two                Check front/back/inside and strap join. Reject
+       brass fasteners. Tan leather source p.35                    baked egg, duplicate fasteners or seam
+       roughness 0.56, metal 0.                                    discontinuity.
+
+
+
+                JR-TEX-026 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                     026 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 26
+    heading: Leather satchel
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 12358204f7e58b872d058a2941ca3de7b23bad59836b3a0aa3ccce30e65aede4
+    mediaSha256: 4da42003db67fcb3b9c2cbe57e12f887d0f3cd8bdaf65019e52f9112566801f5
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-026
+    printedReference: 'SOURCE: PDF 1, PP. 34–35; PDF 2, P. 28'
+    relatedSourcePanels:
+    - asset-p034
+    - asset-p035
+    - model-p028
+- id: material-p027
+  group: source-material-p027
+  image: media/material-p027.avif
+  caption: Brass fasteners
+  notes:
+    action: Materials and Texturing · page 27
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      PLAYER MATERIALS | JR-TEX-027                                                SOURCE: PDF 1, PP. 34–35; PDF 2, P. 28
+
+
+                                                 Brass fasteners
+
+      Assign separate brass surface slots to the two round fasteners on the leather satchel. Use muted
+      polish and fine edge wear, not bright chrome or permanent emission.
+
+
+               Original asset appearance                                  Proposed texture-map study
+
+
+
+                                                                                            Brass
+                                                                                           #B78B42
+
+
+
+
+                                                                     Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                      Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Two existing brass fasteners
+        Roughness / metallic        0.28 source / 1 source
+        UV / map size               Shared radial UV / 256² detail (proposal)
+        Maps and channels           BC, R, M=1; optional fine normal / wear mask
+        Shader proposal             Principled metallic; roughness 0.28
+
+
+
+                                           Blender construction workflow
+
+        01 Finish                      Set #B78B42, metallic 1 and roughness 0.28. Add restrained fine scratch
+                                       normal only if visible; no painted specular highlight.
+
+
+        02 UV detail                   Use radial UV for each 14 mm fastener face and separate edge strip.
+                                       Share the same brass material; avoid metal mask bleeding onto leather.
+
+
+        03 Review                      Check edge wear under neutral and warm light; retain the exact two
+                                       fasteners and physical diameter, no added buckle or metal ornament.
+
+
+
+       Source requirement                                          Acceptance
+       p.34 two fasteners Ø0.014 m; p.35 brass                     Compare brass and leather under the same
+       #B78B42 roughness 0.28, metal 1.                            light. No emission, chrome-like colour or
+                                                                   metallic leather.
+
+
+
+                JR-TEX-027 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                    027 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 27
+    heading: Brass fasteners
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 44daf6b1dc95505feaa17f754f143f2f301d1f8de4b7835545c7b4f3873e1997
+    mediaSha256: f7234b5ba00f9a6e2f6c0faa4fadb22821387171e9798246db8ba81752e7030d
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-027
+    printedReference: 'SOURCE: PDF 1, PP. 34–35; PDF 2, P. 28'
+    relatedSourcePanels:
+    - asset-p034
+    - asset-p035
+    - model-p028

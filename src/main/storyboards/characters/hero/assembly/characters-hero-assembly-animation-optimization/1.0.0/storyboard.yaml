@@ -1,0 +1,149 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-assembly-animation-optimization
+  title: Hero Assembly — Facial, clothing and secondary movement optimization
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: assembly
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: animation-optimization
+  description: Jungle Rascal design reference for Hero Assembly — Facial, clothing and secondary movement optimization.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Assembly — Facial, clothing and secondary movement optimization.
+  tags:
+  - jungle-rascal
+  - animation-optimization
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p115
+  title: Facial, clothing and secondary movement optimization
+  parent: null
+  description: Game Asset Optimization · page 115
+panels:
+- id: optimization-p115
+  group: source-optimization-p115
+  image: media/optimization-p115.avif
+  caption: Facial, clothing and secondary movement optimization
+  notes:
+    action: Game Asset Optimization · page 115
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      ANIMATION OPTIMIZATION | JR-OPT-115                                        P1 29–35; P4 25–33; P5 66–71,118,122,126–128
+
+
+
+       Facial, clothing and secondary movement optimization
+
+      Preserve facial identity, shorts deformation, sash, shoulder strap and leather satchel movement.
+      Secondary animation may use lighter evaluation only where it cannot change contacts or the
+      source silhouette.
+
+                 Existing design reference                                 Budget / measurement plan
+
+                                                                      SOURCE
+                                                                      Expression + cloth profiles
+
+
+                                                                      DERIVE
+                                                                      Baked secondary tracks
+
+
+                                                                      CHECK
+                                                                      Pose and attachment fit
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Facial                        Keep hero eyes/brows/mouth and animal faces readable; retain shape
+                                      keys/rig channels needed by actual opening and chase.
+
+        Clothing                      Shorts fit, orange sash, strap, satchel preserve exact source volumes and
+                                      pivots. Bake secondary curves if equivalent; no cloth-driven gameplay.
+
+        Trial                         Reduce noncritical keys under .005 m / .5°; trial 15 Hz far-only visual updates
+                                      with interpolation; interacting/close-up remain full rate.
+
+        Contacts                      Hero satchel/prop attachment and hand/body support cannot be dropped.
+                                      Wind foliage bounds remain source compliant.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Capture                               02 Derive                              03 Review
+        Sample expressions and cloth at          Bake source results to deform          Inspect close-up and full
+        extreme poses, straps and                channels; compare lighter              movement, silhouettes, clipping
+        supported props.                         per-channel derivatives.               and contact frames.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       No clipping, changed costume, lost expression or            Proposed production budgets; actual meshes,
+       attachment; source persists.                                device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-115 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                  115 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 115
+    heading: Facial, clothing and secondary movement optimization
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 0fe72659a0202c12afad388f369936396f7db4dc3f3dc3d08368c5eedbe3b4d2
+    mediaSha256: 5db644c64ef78baed1402459dcf65465860833fd3ba01ab36373597661a7ac08
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-115
+    printedReference: P1 29–35; P4 25–33; P5 66–71,118,122,126–128
+    relatedSourcePanels:
+    - animation-p066
+    - animation-p067
+    - animation-p068
+    - animation-p069
+    - animation-p070
+    - animation-p071
+    - animation-p118
+    - animation-p122
+    - animation-p126
+    - animation-p127
+    - animation-p128
+    - asset-p029
+    - asset-p030
+    - asset-p031
+    - asset-p032
+    - asset-p033
+    - asset-p034
+    - asset-p035
+    - rig-p025
+    - rig-p026
+    - rig-p027
+    - rig-p028
+    - rig-p029
+    - rig-p030
+    - rig-p031
+    - rig-p032
+    - rig-p033

@@ -1,0 +1,229 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-canopy-connectors-left-to-centre-optimization-and-import
+  title: Canopy Connector Left To Centre — Optimization And Import
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track.canopy.connectors
+    id: left-to-centre
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import
+  description: Jungle Rascal design reference for Canopy Connector Left To Centre — Optimization And Import.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Canopy Connector Left To Centre — Optimization And Import.
+  tags:
+  - jungle-rascal
+  - optimization-and-import
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p088
+  title: Canopy left-to-centre connector
+  parent: null
+  description: Game Asset Optimization · page 88
+- id: source-integration-p092
+  title: Canopy left-to-centre connector
+  parent: null
+  description: Game Asset Export and Integration · page 92
+panels:
+- id: optimization-p088
+  group: source-optimization-p088
+  image: media/optimization-p088.avif
+  caption: Canopy left-to-centre connector
+  notes:
+    action: Game Asset Optimization · page 88
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      TRACK MODULES | JR-OPT-088                                                                    P1 22; P2 106; P4 93–94
+
+
+
+                               Canopy left-to-centre connector
+
+      Optimize the referenced reusable module rather than altering its authored design. Base terrain is
+      one continuous shell; independent hazards, supports and query instances retain their own
+      budgets.
+
+                Existing design reference                                 Budget / measurement plan
+
+                                                                     ENTRY
+                                                                     Y4; preserve source tangent
+
+
+                                                                     BRANCH
+                                                                     Actual grip arc; .45 m spacing
+
+
+                                                                     REJOIN
+                                                                     Y14; preserve source tangent
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Geometry lock                 LC Y4→14, endpoints X/H −5.627/6.108→+.520/5.939; dX/dY,dH/dY
+                                      −.134/+.023→+.240/−.035; source cubic Hermite + grade.
+
+        Render budget                 Included in CAN assembled 24k/12k/6k vine mesh; retain actual junction
+                                      surfaces and exact guides.
+
+        Physics / routes              Forward-only branch; actual grip step .45, offset ±.15; support pivot
+                                      gap≥1.43, trunk r≤.45, sweep r.625.
+
+        Assembly                      Keep typed local sockets, anchors and per-occurrence state. Count separately
+                                      instanced geometry once in scene metrics; no fused gameplay objects.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Preserve                              02 Derive                          03 Test
+        Lock source local frame, exact           Create render LODs and share       Sweep each permitted route and
+        guide splines, grade, sockets and        material batches; retain           motion; compare seams, bounds
+        anchor transforms.                       independent gameplay               and full camera sequence.
+                                                 geometry.
+
+
+
+       Acceptance gate                                            Design boundary
+       LC continuous hand contacts and                            Proposed production budgets; actual meshes,
+       tangent-matched branch entry/rejoin; no teleport.          device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-088 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                088 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 88
+    heading: Canopy left-to-centre connector
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 8a9d34ccb3de0426ad42ec907824cc3025f5b8e987a0b8d84d09ff6a6f6e3203
+    mediaSha256: 8883610c8fcc5ffcaa6ffbf42c44dcaae320f87552dec50f069bac85539c8d76
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-088
+    printedReference: P1 22; P2 106; P4 93–94
+    relatedSourcePanels:
+    - asset-p022
+    - model-p106
+    - rig-p093
+    - rig-p094
+- id: integration-p092
+  group: source-integration-p092
+  image: media/integration-p092.avif
+  caption: Canopy left-to-centre connector
+  notes:
+    action: Game Asset Export and Integration · page 92
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      TRACK | JR-INT-092                                                                              P1 22; P2 106; P4 93–94; P6 88
+
+
+
+                                     Canopy left-to-centre connector
+
+      Import the authored module shell and its independent assets. Assemble a reusable Unreal
+      actor/data definition with exact route, seam, placement and contact transforms; preserve the
+      original module topology.
+
+                    Existing design reference                                               Integration flow
+
+                                                                               ENTRY
+                                                                               Forward input before 400 cm
+
+
+                                                                               BRANCH
+                                                                               Actual continuous grip link
+
+
+                                                                               REJOIN
+                                                                               Tangent match at 1400 cm
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock (m)                      LC Y4→14, endpoints X/H −5.627/6.108→+.520/5.939; dX/dY,dH/dY
+                                              −.134/+.023→+.240/−.035; source cubic Hermite + grade.
+
+         Definition                           Directed LC link record inside CAN definition; use actual physical branch mesh,
+                                              exact source Hermite endpoints and tangents; no extra suspended lane.
+
+         UE local conversion                  UE X400→1400; endpoint UE Y/H cm −562.7 / 610.8→52 / 593.9; add source
+                                              terrain grade to H. Convert source derivatives consistently.
+
+         Runtime binding                      45 cm grip arc step, ±15 lateral; support gap≥143 cm, trunk r45 and
+                                              hanging sweep r62.5. Input only before branch; no teleport.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                           03 Test
+        Stage shell, approved proxy and                   Assign shell LOD and material       Sweep each route, compare
+        typed local metadata;                             slots; construct module from        exact source seams, anchors and
+        independent assets remain refs.                   data.                               collision.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        LC continuous hand contacts and                                     Proposed implementation; actual asset export,
+        tangent-matched branch entry/rejoin; no teleport.                   import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-092 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                              092 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 92
+    heading: Canopy left-to-centre connector
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: f07f3432b73e7f7376f50815d8942fab64015b7f9083f79d3f8fa6efc459723b
+    mediaSha256: e8dca718cb12bad1966f1f1f2fe3d2c84944418e9ba579e7b12092571b37c56b
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-092
+    printedReference: P1 22; P2 106; P4 93–94; P6 88
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p022
+    - model-p106
+    - optimization-p088
+    - rig-p093
+    - rig-p094

@@ -1,0 +1,242 @@
+---
+schemaVersion: 3
+metadata:
+  id: collectibles-herbs-candidate-herbs-h02-to-h05
+  title: Herbs — Candidate Herbs H02 To H05
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.collectibles
+    id: herbs
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: candidate-herbs-h02-to-h05
+  description: Jungle Rascal design reference for Herbs — Candidate Herbs H02 To H05.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Herbs — Candidate Herbs H02 To H05.
+  tags:
+  - jungle-rascal
+  - candidate-herbs-h02-to-h05
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p066
+  title: Reserved herb assets H02–H05
+  parent: null
+  description: Game Asset Optimization · page 66
+- id: source-integration-p070
+  title: Reserved herb assets H02–H05
+  parent: null
+  description: Game Asset Export and Integration · page 70
+panels:
+- id: optimization-p066
+  group: source-optimization-p066
+  image: media/optimization-p066.avif
+  caption: Reserved herb assets H02–H05
+  notes:
+    action: Game Asset Optimization · page 66
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      COLLECTIBLES | JR-OPT-066                                                               P1 59–62; P2 87–90; P3 87–90
+
+
+
+                                 Reserved herb assets H02–H05
+
+      Keep all four previously reserved herb identities in the library without enabling them in current
+      gameplay. Optimization cannot silently define their effects, spawn rates or collectible availability.
+
+
+                Existing design reference                                 Budget / measurement plan
+
+                                                                     RESERVED
+                                                                     H02 / H03 / H04 / H05
+
+
+                                                                     AUTHORING
+                                                                     Retain source designs
+
+
+                                                                     RUNTIME
+                                                                     0 active instances
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source lock                   Retain H02–H05 design records, shapes and original identifiers; no
+                                      gameplay-defined effect.
+
+        Geometry                      No release mesh budget consumed while inactive. Optional derivative
+                                      authoring cap 480/240/120 each, not a shipping allocation.
+
+        Materials                     Preserve each existing authoring reference and shared atlas where
+                                      equivalent; do not load inactive textures.
+
+        Runtime                       0 active spawn, collision/query, animation or FX instances until a separate
+                                      design approval explicitly activates them.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Catalogue                             02 Exclude                         03 Test
+        Record reserved IDs and source           Exclude from active module         Scan every module and
+        geometry/spec reference.                 placement and runtime preload      encounter: no reserved herb
+                                                 lists.                             instance or effect.
+
+
+
+
+       Acceptance gate                                            Design boundary
+       Zero runtime activation, queries and gameplay              Proposed production budgets; actual meshes,
+       changes.                                                   device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-066 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                              066 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 66
+    heading: Reserved herb assets H02–H05
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 50163cfcade6edcfb6d4439f6fa6d1065b224ea3641772b2918cf3304eb690a1
+    mediaSha256: a4ecc8eaac2e44f4d5713553bf9f660fe097fcc1f6209f16ffeaa942ed760392
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-066
+    printedReference: P1 59–62; P2 87–90; P3 87–90
+    relatedSourcePanels:
+    - asset-p059
+    - asset-p060
+    - asset-p061
+    - asset-p062
+    - material-p087
+    - material-p088
+    - material-p089
+    - material-p090
+    - model-p087
+    - model-p088
+    - model-p089
+    - model-p090
+- id: integration-p070
+  group: source-integration-p070
+  image: media/integration-p070.avif
+  caption: Reserved herb assets H02–H05
+  notes:
+    action: Game Asset Export and Integration · page 70
+    caption: |2
+                         3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                          JUNGLE RASCAL
+      COLLECTIBLES | JR-INT-070                                                            P1 59–62; P2 87–90; P3 87–90; P6 66
+
+
+
+                                 Reserved herb assets H02–H05
+
+      Keep the four reserved herb designs and asset IDs in the authoring catalogue. In current
+      gameplay they are inactive; integrating importable art must never enable a new ability or spawn.
+
+
+                 Existing design reference                                             Integration flow
+
+                                                                         RESERVED
+                                                                         JR-COL-HRB-H02–H05
+
+
+                                                                         EDITOR ONLY
+                                                                         Optional staged review assets
+
+
+                                                                         ACTIVE GAME
+                                                                         0 spawn / query / FX
+          Existing source art / schematic; not an engine capture
+
+
+
+                       Export / import contract | implementation and source lock
+
+        Source identities               H02/H03/H04/H05 preserve each existing appearance, IDs and source
+                                        geometry; no gameplay-defined effect.
+
+        Packaging                       Optional proposed Editor-only staging folder, distinct source map/mesh IDs.
+                                        Exclude from active runtime reference lists and cook policy as validated.
+
+        Runtime                         No active ChunkDef anchor, ability, query, event or FX for reserved IDs. No
+                                        preload or memory allocation while inactive.
+
+        Gate                            Scan module data, EncounterDef, collectible registries and runtime reference
+                                        graph; reject accidental active references.
+
+
+
+                                              Build and integration workflow
+
+        01 Catalogue                               02 Isolate                           03 Test
+        Record reserved source files and           Import only if needed for review,    Inspect cooked/active
+        their inactive status.                     do not register active spawn.        dependencies and all collectible
+                                                                                        events.
+
+
+
+
+       Acceptance gate                                               Design boundary
+       0 active reserved herb instances or abilities. No             Proposed implementation; actual asset export,
+       activation without separate approval.                         import and engine-side validation pending.
+
+
+
+
+                              JR-INT-070 • Specification • Import / gameplay tests pending
+
+
+       Aurora Dreamiverse • Blender-to-Unreal integration specification                                         070 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 70
+    heading: Reserved herb assets H02–H05
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: c5773e39b272dcb573cfe0313c119bad54bbc29ea40315a6b03f583985b3d4da
+    mediaSha256: 36ba7296d822f853dcd23da38518ffcf5fe727a12a7edbea9d6928473e851663
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-070
+    printedReference: P1 59–62; P2 87–90; P3 87–90; P6 66
+    relatedSourcePanels:
+    - asset-p059
+    - asset-p060
+    - asset-p061
+    - asset-p062
+    - material-p087
+    - material-p088
+    - material-p089
+    - material-p090
+    - model-p087
+    - model-p088
+    - model-p089
+    - model-p090
+    - optimization-p066

@@ -1,0 +1,126 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-obstacle-sections-authored-sections-03
+  title: Obstacle Sections — Authored Sections · Part 3
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track
+    id: obstacle-sections
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: authored-sections/part-3
+  description: Jungle Rascal design reference for Obstacle Sections — Authored Sections · Part 3.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Obstacle Sections — Authored Sections · Part 3.
+  tags:
+  - jungle-rascal
+  - authored-sections
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-model-p103
+  title: Ground collectible module
+  parent: null
+  description: 3D-Modeling · page 103
+panels:
+- id: model-p103
+  group: source-model-p103
+  image: media/model-p103.avif
+  caption: Ground collectible module
+  notes:
+    action: 3D-Modeling · page 103
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                         JUNGLE RASCAL
+      ADVANCED TRACK ASSEMBLY | JR-MDL-103                                                             SOURCE: PDF 1, P. 19
+
+
+                                    Ground collectible module
+
+      Place four individually attached fruit instances and one Leapleaf along FWD-01. Pickup anchors
+      and host roots are separate; standard collectible queries remain nonblocking.
+
+
+                                 Ground pickups • unique anchors and hosts
+                                                                         Metric construction targets
+
+                                                                          Feature                           Source target
+
+                                                                          F01 pickup XYZ                    −6.15 / 5 / 1.22
+
+                                                                          F02 pickup XYZ                    +.55 / 10 / 1.35
+
+                                                                          F03 pickup XYZ                   +6.05 / 15 / 1.20
+
+                                                                          F04 pickup XYZ                   −3.85 / 20 / 1.00
+
+        F01–04                                             H01 only       H01 pickup XYZ                     −.55 / 25 / .85
+
+                                                                          Root r / path reserve              ≤.50 / ≥.15 m
+
+                                                                 +Y
+                                                                          Query XY / Z                         .85 / ±.45 m
+
+                   F01–04 + H01 on selected routes                        Reference H                        Grade+1.00 m
+                    Exact source placement table below.
+
+
+
+                        Blender modeling workflow • mesh construction and fit
+
+         01 Terrain and roots           Link FWD-01; root X: F01−7.25, F02+1.65, F03+7.15, F04−2.75, H01−1.65.
+                                        Root Z=grade at each listed Y.
+
+         02 Host instances              Use G01 with chosen R01 or Y01 at F01–04, Leapleaf at H01 only. Place
+                                        independent soft hosts; roots outside 2.40 m path.
+
+         03 Attach exact                At each pickup point attach fruit at stalk tip (row84), H01 crown .18 below its
+                                        centre. Plant/fruit remain visibly attached until pickup.
+
+         04 Verify                      Check unique anchor IDs, correct route, no solid geometry through travel; query
+                                        .85 XY/±.45 Z from runner grade+1. Remove selected pickup only.
+
+
+
+
+       Modeling contract                                              Verification performed
+       F01/L, F02/C, F03/R, F04/L, H01/C. Relative                    Blender five pickup and five root Empty
+       pickup X .75; fruit H1.10, herb H.80. Candidate                fixtures, grade and distance calculations
+       herbs excluded. All anchors remain local to                    verified; .15 m nominal clearance and .10/.20
+       module.                                                        vertical query delta.
+
+
+       No hazard/collectible overlap.                                 Final plant sweeps/engine collection pending.
+
+
+
+                     JR-MDL-103 • JR-TRK-GND-COL-01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                    103 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 103
+    heading: Ground collectible module
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 4d4f42906c6c453f449e5baa1c1d739ae544c1dc8d0e75470f5e5aefeea1fe42
+    mediaSha256: e8c807e9aec3775593bd34827bcdf8452d389b106e066696916adf720bef0191
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-103
+    printedReference: 'SOURCE: PDF 1, P. 19'
+    relatedSourcePanels:
+    - asset-p019

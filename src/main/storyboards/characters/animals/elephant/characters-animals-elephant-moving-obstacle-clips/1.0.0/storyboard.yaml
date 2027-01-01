@@ -1,0 +1,433 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-elephant-moving-obstacle-clips
+  title: Elephant — Moving Obstacle Clips
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: elephant
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: moving-obstacle-clips
+  description: Jungle Rascal design reference for Elephant — Moving Obstacle Clips.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Elephant — Moving Obstacle Clips.
+  tags:
+  - jungle-rascal
+  - moving-obstacle-clips
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p107
+  title: Elephant walking cycle
+  parent: null
+  description: Animation · page 107
+- id: source-animation-p108
+  title: Elephant head-on movement
+  parent: null
+  description: Animation · page 108
+- id: source-animation-p109
+  title: Elephant sideways crossing
+  parent: null
+  description: Animation · page 109
+- id: source-animation-p110
+  title: Elephant trunk, ears and tail movement
+  parent: null
+  description: Animation · page 110
+panels:
+- id: animation-p107
+  group: source-animation-p107
+  image: media/animation-p107.avif
+  caption: Elephant walking cycle
+  notes:
+    action: Animation · page 107
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      ELEPHANT OBSTACLE | JR-ANM-107                                                                   Asset 41; Rig 61–65
+
+
+                                         Elephant walking cycle
+
+      Create a grounded four-foot walking loop for the original elephant obstacle, with stable weight
+      transfer and no pursuit action.
+
+                 Existing design reference                                    Timing & control intent
+
+                                                                     Four alternating contact windows;
+                                                                     period fitted to motor travel.
+
+
+
+
+                                                                     Author an individual Action with the source rig.
+                                                                     Preview contact targets, evaluated meshes and
+                                                                     envelope at the actual motor trajectory.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+               0%                      25%                    50%                     75%                  100%
+
+
+
+
+           Hind left                Fore left             Hind right              Fore right              Repeat
+
+               Load                    Step                   Load                    Step               Same pose
+
+
+
+                                                     Animation contract
+
+        Legs                            Fore .65/1.60/2.65; hind .75/1.65/2.70 m joint heights
+
+
+        Body                            Trunk 2.25 m, 9 × .25; ears .95/.85; tail 1.20 m
+
+
+        Sweep                           6.00/2.20/3.80; actual grade
+
+
+        Role                            Obstacle only; no chase, capture or spawn decision
+
+
+
+
+       Acceptance gate                                           Design boundary
+       No foot slide, unsupported pose or hazard                 Proposed animation keys only; existing source
+       volume mismatch.                                          actor, dimensions and gameplay roles remain
+                                                                 unchanged.
+
+
+
+       JR-ANM-107 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                 107 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 107
+    heading: Elephant walking cycle
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: b01c5363c367f263f01f9bb6aedcb60b3ad3b6e0443ce31f9e286d984ab00d24
+    mediaSha256: 165f8823f7acc12648afba0155290c1bbc8aa87a5880d2b8798d6c2aa9fa8374
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-107
+    printedReference: Asset 41; Rig 61–65
+    relatedSourcePanels:
+    - asset-p041
+    - rig-p061
+    - rig-p062
+    - rig-p063
+    - rig-p064
+    - rig-p065
+- id: animation-p108
+  group: source-animation-p108
+  image: media/animation-p108.avif
+  caption: Elephant head-on movement
+  notes:
+    action: Animation · page 108
+    caption: |2
+                                           3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                           JUNGLE RASCAL
+      ELEPHANT OBSTACLE | JR-ANM-108                                                             Asset 41; Rig 61–65; Asset 17
+
+
+                                      Elephant head-on movement
+
+      Animate the elephant along its authored head-on obstacle route, maintaining measured gait and
+      heading toward the approaching player.
+
+                    Existing design reference                                    Timing & control intent
+
+                                                                        Motor owns forward speed and path;
+                                                                        walk phase uninterrupted.
+
+
+
+
+                                                                        Author an individual Action with the source rig.
+                                                                        Preview contact targets, evaluated meshes and
+                                                                        envelope at the actual motor trajectory.
+                    Source artwork • design identity only
+
+
+                                Key poses and event sequence | normalized phase
+
+                        Start                                    Pass                                   Exit
+
+
+      L                                            L                                     L
+      C                                            C                                     C
+      R                                            R                                     R
+
+                     Enter lane                               Head-on                                Continue
+
+                        Hazard                                   Walk                                No pursuit
+
+
+
+                                                        Animation contract
+
+           Sweep                           6.00/2.20/3.80; verify path occupancy
+
+
+           Route                           Source head-on anchor, actual grade and tangent
+
+
+           Pose                            Walking loop, no attack or player tracking
+
+
+           Player                          Use only real eligible neighboring paths
+
+
+
+
+          Acceptance gate                                           Design boundary
+          Hazard matches actual swept volume and                    Proposed animation keys only; existing source
+          cannot become permanent pursuer.                          actor, dimensions and gameplay roles remain
+                                                                    unchanged.
+
+
+
+       JR-ANM-108 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+          Aurora Dreamiverse • Blender animation specification                                                    108 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 108
+    heading: Elephant head-on movement
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 641de95e96450ec65293f1dee7e6e89b7ac2a1a0b43b9995ec5a65849a814b1a
+    mediaSha256: 3b63866d943e8a148412767d5142ac5a41fe06babe45a63910514bee9cfa9829
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-108
+    printedReference: Asset 41; Rig 61–65; Asset 17
+    relatedSourcePanels:
+    - asset-p017
+    - asset-p041
+    - rig-p061
+    - rig-p062
+    - rig-p063
+    - rig-p064
+    - rig-p065
+- id: animation-p109
+  group: source-animation-p109
+  image: media/animation-p109.avif
+  caption: Elephant sideways crossing
+  notes:
+    action: Animation · page 109
+    caption: |2
+                                          3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                          JUNGLE RASCAL
+      ELEPHANT OBSTACLE | JR-ANM-109                                                           Asset 41; Rig 61–65; Asset 18
+
+
+                                      Elephant sideways crossing
+
+      Walk the elephant across the existing crossing route without a teleport or sideways foot slide.
+      Maintain the published crossing clearance.
+
+                   Existing design reference                                   Timing & control intent
+
+                                                                      Motor crossing path + yaw; phase
+                                                                      continuous.
+
+
+
+
+                                                                      Author an individual Action with the source rig.
+                                                                      Preview contact targets, evaluated meshes and
+                                                                      envelope at the actual motor trajectory.
+                   Source artwork • design identity only
+
+
+                                Key poses and event sequence | normalized phase
+
+                       Entry                                  Cross                                   Exit
+
+
+      L                                           L                                    L
+      C                                           C                                    C
+      R                                           R                                    R
+
+                     Side path                              Crossing                               Opposite
+
+                        Enter                                Occupy                                  Leave
+
+
+
+                                                       Animation contract
+
+           Sweep                          6.00/2.20/3.80; source crossing R3.10 m
+
+
+           Heading                        Tangent orientation and actual foot stance
+
+
+           Role                           Crossing hazard only; preserve player escape route
+
+
+           Canopy                         ELE excluded beneath occupied canopy; check DEE sweep
+
+
+
+
+          Acceptance gate                                          Design boundary
+          Actual crossing time and swept path validated;           Proposed animation keys only; existing source
+          no false collision from visual-only parts.               actor, dimensions and gameplay roles remain
+                                                                   unchanged.
+
+
+
+       JR-ANM-109 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+          Aurora Dreamiverse • Blender animation specification                                                109 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 109
+    heading: Elephant sideways crossing
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 09b816ad7ec5eb4385f60c164a786698e970f2240595ff0530f2848277df49c0
+    mediaSha256: fef8914a24095a1cabf9f8e6bebe1ecb9d2aeb92a7e70493fe07955dbc37f8e8
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-109
+    printedReference: Asset 41; Rig 61–65; Asset 18
+    relatedSourcePanels:
+    - asset-p018
+    - asset-p041
+    - rig-p061
+    - rig-p062
+    - rig-p063
+    - rig-p064
+    - rig-p065
+- id: animation-p110
+  group: source-animation-p110
+  image: media/animation-p110.avif
+  caption: Elephant trunk, ears and tail movement
+  notes:
+    action: Animation · page 110
+    caption: |2
+                                         3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                         JUNGLE RASCAL
+      ELEPHANT OBSTACLE | JR-ANM-110                                                                   Asset 41; Rig 61–65
+
+
+                       Elephant trunk, ears and tail movement
+
+      Flexible trunk and ears sway during foot loading; rigid tusks follow skull. Tail follows body motion.
+
+
+                Existing design reference                                     Timing & control intent
+
+                                                                     Secondary motion keyed over walking
+                                                                     cycle; no separate movement
+                                                                     authority.
+
+
+
+                                                                     Author an individual Action with the source rig.
+                                                                     Preview contact targets, evaluated meshes and
+                                                                     envelope at the actual motor trajectory.
+                  Source artwork • design identity only
+
+
+                             Key poses and event sequence | normalized phase
+
+                        0%                                     50%                                  100%
+
+
+
+
+                     Support                                Transfer                               Repeat
+
+                      Neutral                              Counter sway                           Rest phase
+
+
+
+                                                      Animation contract
+
+        Head                             Trunk 9 links × .25 m; tusk .65 rigid; ears .95 × .85
+
+
+        Tail                             Trunk 2.25 m, 9 × .25; ears .95/.85; tail 1.20 m
+
+
+        Bounds                           6.00/2.20/3.80; no extra hazard expansion
+
+
+        Control                          FK local joints; rigid horns/tusks never deform
+
+
+
+
+       Acceptance gate                                             Design boundary
+       No surface penetration, stretched trunk/tail or             Proposed animation keys only; existing source
+       changed collision bounds.                                   actor, dimensions and gameplay roles remain
+                                                                   unchanged.
+
+
+
+       JR-ANM-110 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                    110 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 110
+    heading: Elephant trunk, ears and tail movement
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 255c7cf52a2331923c8b3752291dc946803c7619bf2608dbfbdce2c50cf0a56f
+    mediaSha256: feacf62f9fb1c15e5887fda8059eb5f17800158474660a018f14fab22de8c543
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-110
+    printedReference: Asset 41; Rig 61–65
+    relatedSourcePanels:
+    - asset-p041
+    - rig-p061
+    - rig-p062
+    - rig-p063
+    - rig-p064
+    - rig-p065

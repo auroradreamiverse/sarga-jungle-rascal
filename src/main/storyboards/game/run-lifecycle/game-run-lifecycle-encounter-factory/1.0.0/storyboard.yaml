@@ -1,0 +1,93 @@
+---
+schemaVersion: 3
+metadata:
+  id: game-run-lifecycle-encounter-factory
+  title: Run Lifecycle — Gameplay Runtime | Encounter factory and chase binding
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.game
+    id: run-lifecycle
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: encounter-factory
+  description: Jungle Rascal design reference for Run Lifecycle — Gameplay Runtime | Encounter factory and chase binding.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Run Lifecycle — Gameplay Runtime | Encounter factory and chase binding.
+  tags:
+  - jungle-rascal
+  - encounter-factory
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1440
+      height: 1018
+    aspect_ratio: 1440:1018
+groups:
+- id: source-architecture-p008
+  title: Gameplay Runtime | Encounter factory and chase binding
+  parent: null
+  description: System Architecture · page 8
+panels:
+- id: architecture-p008
+  group: source-architecture-p008
+  image: media/architecture-p008.avif
+  caption: Gameplay Runtime | Encounter factory and chase binding
+  notes:
+    action: System Architecture · page 8
+    caption: |2
+       JUNGLE
+       RASCAL
+                          Jungle Rascal
+                          System Architecture • Technical design proposal
+
+
+
+
+        Gameplay Runtime | Encounter factory and chase binding
+
+      Choose one opening from the confirmed five encounter pairs; bind the corresponding pursuer for the entire run.
+
+
+
+        Egg encounter                     Ostrich chase • encounter prefab, starting pose, pursuer profile.
+
+
+        Rabbit rescue                     Cheetah chase • rescue opening uses its own animation and spawn sockets.
+
+
+        Honey encounter                   Bear chase • one selected actor profile, not a random second animal.
+
+
+        Monkey rescue                     Python chase • movement/animation variant for this pursuer.
+
+
+        Banana encounter                  Gorilla chase • same RunContext and chase interface.
+
+
+
+
+        Data asset contract                                                              Random selection
+        EncounterDef = ID, opening scene, pursuer archetype, spawn markers,              Select using encounter RNG and configured approved weights.
+        animation references and capture presentation.                                   Selection is independent from route generation.
+
+
+
+
+       All five pairs are from the existing concept; implementation parameters remain configurable.
+
+
+      JUNGLE RASCAL / TECHNICAL DESIGN                           Proposed architecture • 23 December 2026                                              08 / 37
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: architecture
+    page: 8
+    heading: Gameplay Runtime | Encounter factory and chase binding
+    pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
+    renderedRgbSha256: ae753246955197e70db57a8447c2877aba9bc0b1c41f436d2406923d76a02f32
+    mediaSha256: 99a8e7f78de3683d09b329f5c1bfd91ae1c5f1118b41ca3f6c8c36f56e4a5965
+    avifQuality: 60
+    pixelWidth: 1440
+    pixelHeight: 1018

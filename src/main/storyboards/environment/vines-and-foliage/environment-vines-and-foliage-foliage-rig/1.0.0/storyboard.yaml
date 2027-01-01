@@ -1,0 +1,121 @@
+---
+schemaVersion: 3
+metadata:
+  id: environment-vines-and-foliage-foliage-rig
+  title: Vines And Foliage — Canopy foliage C01–C04
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.environment
+    id: vines-and-foliage
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: foliage-rig
+  description: Jungle Rascal design reference for Vines And Foliage — Canopy foliage C01–C04.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Vines And Foliage — Canopy foliage C01–C04.
+  tags:
+  - jungle-rascal
+  - foliage-rig
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p085
+  title: Canopy foliage C01–C04
+  parent: null
+  description: Rigging and Skinning · page 85
+panels:
+- id: rig-p085
+  group: source-rig-p085
+  image: media/rig-p085.avif
+  caption: Canopy foliage C01–C04
+  notes:
+    action: Rigging and Skinning · page 85
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT AND COLLECTIBLES | JR-RIG-085                                       SOURCE: PDF 1, P. 55; PDF 2 / PDF 3
+
+
+                                       Canopy foliage C01–C04
+
+      Reuse four source foliage forms on branch attachments; any moving foliage is decorative and
+      must respect clearance.
+
+
+                   Existing source design                                 Rig construction schematic
+
+                                                                                   Branch attachment
+
+                                                                                 C01 / C02 / C03 clusters
+
+                                                                            Optional leaf-only wind mask
+
+                                                                               Clearance ≥ grip Z + .30
+
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        C01                              2.40×1.80×1.25; branch Ø .12
+
+        C02                              .95×.65×.45; branch Ø .035
+
+        C03                              .40×.28×.22; branch Ø .012
+
+        C04                              .18×.085; stalk .028; thickness .0015
+
+        Clearance                        Lower leaf tips ≥ grip Z+.30; M01 crown Ø≤4.20
+
+
+
+                                           Blender construction workflow
+
+        01 Attach                        Set cluster pivot at branch, C04 at petiole. Keep source sizes.
+
+
+        02 Mask                          Visual-only wind with root zero, tip weights bounded by source max
+                                         dimensions; no armature requirement.
+
+        03 Test                          All wind extremes above grip sweep; major branch H≥7.00, maintain
+                                         crown and view readability.
+
+
+       Source boundary                                            Acceptance gate
+       Source dimensions, asset IDs, and route                    No foliage intrusion into playable path or
+       clearance remain locked. Any suggested wind                hanging envelope.
+       controls are visual-only proposals.
+
+
+
+           JR-RIG-085 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        085 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 85
+    heading: Canopy foliage C01–C04
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 18bd1efd133f83956d596eb801489df9c167d95ff5c46d0ca669a05a236466bc
+    mediaSha256: 5ecf875ec002607ce20fc8ef9d72b09b26893bae236a6eb0d4f503ca40a6034f
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-085
+    printedReference: 'SOURCE: PDF 1, P. 55; PDF 2 / PDF 3'
+    relatedSourcePanels:
+    - asset-p055

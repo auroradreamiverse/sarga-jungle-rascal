@@ -1,0 +1,215 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-gorilla-materials
+  title: Gorilla — Materials
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: gorilla
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: materials
+  description: Jungle Rascal design reference for Gorilla — Materials.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Gorilla — Materials.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p038
+  title: Gorilla body fur
+  parent: null
+  description: Materials and Texturing · page 38
+- id: source-material-p039
+  title: Gorilla exposed skin
+  parent: null
+  description: Materials and Texturing · page 39
+panels:
+- id: material-p038
+  group: source-material-p038
+  image: media/material-p038.avif
+  caption: Gorilla body fur
+  notes:
+    action: Materials and Texturing · page 38
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ANIMAL MATERIALS | JR-TEX-038                                                       SOURCE: PDF 1, P. 40; PDF 2, P. 38
+
+
+                                                Gorilla body fur
+
+      JR-ANI-GOR-01 keeps charcoal-furred broad shoulders and powerful arms with bare dark chest
+      and face. Distinguish fur from skin through explicit region masks.
+
+
+               Original asset appearance                                    Proposed texture-map study
+
+
+
+                                                                            Fur                 Skin               Accents
+                                                                         #38332F              #49413D              #645244
+
+
+
+
+                                                                     Base colour            Roughness              Normal
+                Source art • not final texture pixels
+                                                                         Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Fur body; bare chest; skin border
+        Roughness / metallic        0.72 proposed / 0 proposed
+        UV / map size               Unique torso/limbs UV / 2048² (proposal)
+        Maps and channels           BC, R, N; fur/skin transition mask
+        Shader proposal             Principled fur; directional strand normal
+
+
+
+                                           Blender construction workflow
+
+        01 Regions                     Use #38332F charcoal fur, #49413D hairless chest and restrained
+                                       #645244 accents. Preserve source coat and broad silhouette.
+
+
+        02 Direction                   Paint strand flow down long arms, around shoulder and back. Keep bare
+                                       chest transition soft; mask rather than change topology.
+
+
+        03 UV fit                      Place seams along inner arms and back/underside; check knuckle stance
+                                       texture stretching and no pattern discontinuity at shoulders.
+
+
+
+       Source requirement                                         Acceptance
+       p.40 charcoal fur, bare chest and skin palette;            Compare upright and knuckle pose references;
+       original knuckle-running pursuit, no tail or               preserve skin zones and avoid artificial black
+       canopy climbing.                                           silhouette.
+
+
+
+                JR-TEX-038 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                       038 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 38
+    heading: Gorilla body fur
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 41988aabdbb49fe16e00a8f6f0222f253ab5e22e4fbed5f71ef349c09a309a5a
+    mediaSha256: c3eba891a022eb0137fcef151794e3939f559d937ae10a33a8dae3bb7f515ee2
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-038
+    printedReference: 'SOURCE: PDF 1, P. 40; PDF 2, P. 38'
+    relatedSourcePanels:
+    - asset-p040
+    - model-p038
+- id: material-p039
+  group: source-material-p039
+  image: media/material-p039.avif
+  caption: Gorilla exposed skin
+  notes:
+    action: Materials and Texturing · page 39
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ANIMAL MATERIALS | JR-TEX-039                                                    SOURCE: PDF 1, P. 40; PDF 2, P. 39
+
+
+                                           Gorilla exposed skin
+
+      Define the gorilla dark bare face, chest, palms and soles without changing the original broad
+      nose, brow, hand or foot anatomy.
+
+
+               Original asset appearance                                 Proposed texture-map study
+
+
+
+                                                                        Skin               Accents                Fur
+                                                                      #49413D              #645244              #38332F
+
+
+
+
+                                                                     Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                      Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Face, chest, palms, soles, nails and eyes
+        Roughness / metallic        0.57 proposed / 0 proposed
+        UV / map size               Unique face/hands/feet UV / 1024² (proposal)
+        Maps and channels           BC, R, N; skin/fur mask and eye/nail slots
+        Shader proposal             Principled dielectric; subtle palm/sole normal
+
+
+
+                                           Blender construction workflow
+
+        01 Skin target                 Use #49413D main skin with #645244 subtle accents. Preserve hairless
+                                       regions and #38332F fur border; no new markings.
+
+
+        02 Microdetail                 Add soft wrinkle and knuckle/palm texture with normal/roughness; keep
+                                       nails distinct and source face silhouette unmodified.
+
+
+        03 UV edges                    Keep face contiguous across brow/nose, hide seams at fur borders and
+                                       inner fingers. Check material stretch at five digits and flexed wrists.
+
+
+
+       Source requirement                                         Acceptance
+       p.40 separate face/chest/palms/soles; five                 Compare face and knuckle-running contact
+       digits per hand/foot. No extra ornaments.                  areas; ensure fur does not cover bare
+                                                                  palms/soles or eyes.
+
+
+
+                JR-TEX-039 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                    039 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 39
+    heading: Gorilla exposed skin
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: c205b2264e4515cc74c6bbab50a3399173e72d7ccfceff5d737b4eb9829b3a6f
+    mediaSha256: 161f73c78d2fb1c3ba13c7595ec8a9ecc753c5b01a9cbbc8e842ee3136e2e613
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-039
+    printedReference: 'SOURCE: PDF 1, P. 40; PDF 2, P. 39'
+    relatedSourcePanels:
+    - asset-p040
+    - model-p039

@@ -1,0 +1,243 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-obstacle-sections-optimization-and-import-03
+  title: Obstacle Sections — Optimization And Import · Part 3
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track
+    id: obstacle-sections
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import/part-3
+  description: Jungle Rascal design reference for Obstacle Sections — Optimization And Import · Part 3.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Obstacle Sections — Optimization And Import · Part 3.
+  tags:
+  - jungle-rascal
+  - optimization-and-import
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-integration-p088
+  title: Animal sideways crossing section
+  parent: null
+  description: Game Asset Export and Integration · page 88
+- id: source-integration-p089
+  title: Ground fruit and herb collection section
+  parent: null
+  description: Game Asset Export and Integration · page 89
+panels:
+- id: integration-p088
+  group: source-integration-p088
+  image: media/integration-p088.avif
+  caption: Animal sideways crossing section
+  notes:
+    action: Game Asset Export and Integration · page 88
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      TRACK | JR-INT-088                                                                      P1 18,41–42; P2 102; P5 107–114; P6 84
+
+
+
+                                   Animal sideways crossing section
+
+      Import the authored module shell and its independent assets. Assemble a reusable Unreal
+      actor/data definition with exact route, seam, placement and contact transforms; preserve the
+      original module topology.
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-TRK-GND-ANI-X-01
+
+
+                                                                               UE PACKAGE
+                                                                               Shell + asset references
+
+
+                                                                               ROUTES
+                                                                               Typed graph + local anchors
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock (m)                      A(−3.10,11.90) → P(0,15) → B(3.10,18.10), two R3.10 quarter arcs,
+                                              +Y→+X→+Y; source wider interior X table.
+
+         Definition                           DA_JR_TRK_GND_ANI_X_01; widened source interior shell; source obstacle
+                                              actor and two arc movement guides.
+
+         UE local conversion                  A(1190,−310), P(1500,0), B(1810,310) UE cm; R310 cm quarter arcs, grade
+                                              from source; mirrored only if validated.
+
+         Runtime binding                      Keep actual ELE/DEE turning sweep, gap min38 cm to outer path, no new
+                                              player route through staging bays; live animal contact.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                           03 Test
+        Stage shell, approved proxy and                   Assign shell LOD and material       Sweep each route, compare
+        typed local metadata;                             slots; construct module from        exact source seams, anchors and
+        independent assets remain refs.                   data.                               collision.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Actual gait and turning sweep fit; no seam                          Proposed implementation; actual asset export,
+        crossing or visible spawn/despawn.                                  import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-088 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                              088 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 88
+    heading: Animal sideways crossing section
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 4ffa03d20a952271b8e9ec35188a8fbeadbabc041860fdb2c8042c6a9fc9fe3c
+    mediaSha256: 16867a752d6fc3b8b094079f5eb615610b11479fed21c07b593ed2d0d66cda35
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-088
+    printedReference: P1 18,41–42; P2 102; P5 107–114; P6 84
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - animation-p107
+    - animation-p108
+    - animation-p109
+    - animation-p110
+    - animation-p111
+    - animation-p112
+    - animation-p113
+    - animation-p114
+    - asset-p018
+    - asset-p041
+    - asset-p042
+    - model-p102
+    - optimization-p084
+- id: integration-p089
+  group: source-integration-p089
+  image: media/integration-p089.avif
+  caption: Ground fruit and herb collection section
+  notes:
+    action: Game Asset Export and Integration · page 89
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      TRACK | JR-INT-089                                                                          P1 19,56–58; P2 103; P3 111; P6 85
+
+
+
+                          Ground fruit and herb collection section
+
+      Import the authored module shell and its independent assets. Assemble a reusable Unreal
+      actor/data definition with exact route, seam, placement and contact transforms; preserve the
+      original module topology.
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-TRK-GND-COL-01
+
+
+                                                                               UE PACKAGE
+                                                                               Shell + asset references
+
+
+                                                                               ROUTES
+                                                                               Typed graph + local anchors
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock (m)                      F01 L Y5, F02 C Y10, F03 R Y15, F04 L Y20, H01 C Y25; actual source X/Z and
+                                              host transforms fixed.
+
+         Definition                           DA_JR_TRK_GND_COL_01; typed F01–04 + H01 anchors, canonical fruit/host
+                                              references, per-occurrence query state.
+
+         UE local conversion                  UE X500/1000/1500/2000/2500; exact lateral and height from page19 table.
+                                              Fruit offset75 cm/H110; herb H80.
+
+         Runtime binding                      Ground query ref grade+100 cm, radius85 XY / ±45 Z. Keep host and source
+                                              attachment; no pickup collider blocking route.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                           03 Test
+        Stage shell, approved proxy and                   Assign shell LOD and material       Sweep each route, compare
+        typed local metadata;                             slots; construct module from        exact source seams, anchors and
+        independent assets remain refs.                   data.                               collision.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        All legal pickups remain reachable, host stays, no                  Proposed implementation; actual asset export,
+        obstacle overlap.                                                   import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-089 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                              089 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 89
+    heading: Ground fruit and herb collection section
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: cfd8bfa44fd8f367cabffbca562768d5988309ebb71683cfa4319fa004b5e1fa
+    mediaSha256: d394b8040e8d1fb4c82f8e259eefcb1c04496fd019b40c53e0e0dbff7e6af228
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-089
+    printedReference: P1 19,56–58; P2 103; P3 111; P6 85
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p019
+    - asset-p056
+    - asset-p057
+    - asset-p058
+    - material-p111
+    - model-p103
+    - optimization-p085

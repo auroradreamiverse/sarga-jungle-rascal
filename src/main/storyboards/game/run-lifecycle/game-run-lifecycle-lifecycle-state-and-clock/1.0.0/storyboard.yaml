@@ -1,0 +1,215 @@
+---
+schemaVersion: 3
+metadata:
+  id: game-run-lifecycle-lifecycle-state-and-clock
+  title: Run Lifecycle — Lifecycle State And Clock
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.game
+    id: run-lifecycle
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: lifecycle-state-and-clock
+  description: Jungle Rascal design reference for Run Lifecycle — Lifecycle State And Clock.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Run Lifecycle — Lifecycle State And Clock.
+  tags:
+  - jungle-rascal
+  - lifecycle-state-and-clock
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1440
+      height: 1018
+    aspect_ratio: 1440:1018
+groups:
+- id: source-architecture-p005
+  title: Gameplay Runtime | Startup, play and recovery
+  parent: null
+  description: System Architecture · page 5
+- id: source-architecture-p006
+  title: Gameplay Runtime | Run lifecycle and state ownership
+  parent: null
+  description: System Architecture · page 6
+- id: source-architecture-p007
+  title: Gameplay Runtime | Simulation clock and event order
+  parent: null
+  description: System Architecture · page 7
+panels:
+- id: architecture-p005
+  group: source-architecture-p005
+  image: media/architecture-p005.avif
+  caption: Gameplay Runtime | Startup, play and recovery
+  notes:
+    action: System Architecture · page 5
+    caption: |2
+       JUNGLE
+       RASCAL
+                           Jungle Rascal
+                           System Architecture • Technical design proposal
+
+
+
+
+        Gameplay Runtime | Startup, play and recovery
+
+      Boot from bundled or last-known-good local release. Background online work must not block a compatible local game.
+
+
+
+                  Player / UI                               Client shell                                  Local store                      Online API
+
+                                   Launch application
+
+
+                                                                     Load verified release; recover pending
+                                                                                      saves
+
+                                                                           Compatible assets / values
+
+
+                                                                                        Optional bootstrap refresh (asynchronous)
+
+
+                                 Ready to start local run
+
+
+
+
+        First launch offline                                                                  Background refresh
+        Use the bundled release if complete. If locally required files are corrupt,           Stage compatible downloads and sync acknowledgements; apply only
+        show a repair/update action instead of starting an invalid run.                       when outside an active run.
+
+
+
+
+       Do not make login, telemetry or network reachability prerequisites for ordinary installed play.
+
+
+      JUNGLE RASCAL / TECHNICAL DESIGN                                Proposed architecture • 23 December 2026                                              05 / 37
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: architecture
+    page: 5
+    heading: Gameplay Runtime | Startup, play and recovery
+    pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
+    renderedRgbSha256: 98bae0699abc24120262f6920648e98f0b69bc42d03fcca40603fb7730e7c33d
+    mediaSha256: f9a1bc747a709c39602ac4a957d9bbc577e7d915f4893a4c7c125a10c6e1d0f0
+    avifQuality: 60
+    pixelWidth: 1440
+    pixelHeight: 1018
+- id: architecture-p006
+  group: source-architecture-p006
+  image: media/architecture-p006.avif
+  caption: Gameplay Runtime | Run lifecycle and state ownership
+  notes:
+    action: System Architecture · page 6
+    caption: |2
+       JUNGLE
+       RASCAL
+                            Jungle Rascal
+                            System Architecture • Technical design proposal
+
+
+
+
+        Gameplay Runtime | Run lifecycle and state ownership
+
+      The coordinator accepts start, terminal-collision and restart commands. Exactly one run owns the active world.
+
+
+
+
+               READY                          OPENING                          RUNNING                          CAPTURE                          RESULT
+
+              Select Play                  Choose encounter                Ground or canopy                   Terminal collision                  Try Again
+
+
+
+
+                                                                    Try Again → fresh RunContext
+
+
+
+
+        Terminal latch                                                                     Restart
+        Once capture is committed, disable movement commands and                           Try Again disposes the old run, cancels chunk tasks keyed to its ID,
+        gameplay pickups. Play the matching capture animation; final result is             clears effects and pools, then creates a fresh seed and opening.
+        immutable.
+
+
+
+       Proposed lifecycle: an interrupted run is abandoned unless a resume/checkpoint policy is explicitly approved.
+
+
+      JUNGLE RASCAL / TECHNICAL DESIGN                             Proposed architecture • 23 December 2026                                                       06 / 37
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: architecture
+    page: 6
+    heading: Gameplay Runtime | Run lifecycle and state ownership
+    pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
+    renderedRgbSha256: ce17d2111b1f9369b335f4d96207099d16de29d5e5bd020c623eecf26c88a341
+    mediaSha256: c9b1910cf02279494eb95f9323d0bd10f29161d150cedda2e34b84d7a988ce46
+    avifQuality: 60
+    pixelWidth: 1440
+    pixelHeight: 1018
+- id: architecture-p007
+  group: source-architecture-p007
+  image: media/architecture-p007.avif
+  caption: Gameplay Runtime | Simulation clock and event order
+  notes:
+    action: System Architecture · page 7
+    caption: |2
+       JUNGLE
+       RASCAL
+                          Jungle Rascal
+                          System Architecture • Technical design proposal
+
+
+
+
+        Gameplay Runtime | Simulation clock and event order
+
+      A bounded fixed-step logical tick provides consistent rule ordering; presentation interpolates to the display frame.
+
+
+
+
+        Read commands                                       Advance world                                            Commit state
+        Queue gestures → normalized actions.                Advance route/speed, runner and wildlife;                Terminal latch first; apply surviving
+        Select commands for next logical tick.              sweep collision and resolve contact                      pickups/effects; publish snapshot and
+                                                            events.                                                  render.
+
+
+
+
+        Timing                                                                            Order matters
+        Use a monotonic simulation time, not wall-clock time, for movement                Define deterministic ordering for simultaneous contacts (proposed:
+        and effect durations. Cap catch-up steps after a stall; never skip                terminal before pickups). Record input sequence and tick for
+        collision checks.                                                                 reproducible debugging.
+
+
+
+       Game thread owns mutable state; asynchronous loading returns immutable data and commits at tick boundaries.
+
+
+      JUNGLE RASCAL / TECHNICAL DESIGN                            Proposed architecture • 23 December 2026                                                     07 / 37
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: architecture
+    page: 7
+    heading: Gameplay Runtime | Simulation clock and event order
+    pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
+    renderedRgbSha256: 4a18946ec21d721a788eb2c0726e9867d0e95e8e3a0aa468071d0ac3559b7c4b
+    mediaSha256: de45713df93a0e14d5da4be34233cf796fc14993518b4fd2d7e6d290d770926a
+    avifQuality: 60
+    pixelWidth: 1440
+    pixelHeight: 1018

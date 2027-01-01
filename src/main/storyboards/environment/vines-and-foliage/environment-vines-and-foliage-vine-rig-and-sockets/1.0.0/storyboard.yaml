@@ -1,0 +1,215 @@
+---
+schemaVersion: 3
+metadata:
+  id: environment-vines-and-foliage-vine-rig-and-sockets
+  title: Vines And Foliage — Vine Rig And Sockets
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.environment
+    id: vines-and-foliage
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: vine-rig-and-sockets
+  description: Jungle Rascal design reference for Vines And Foliage — Vine Rig And Sockets.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Vines And Foliage — Vine Rig And Sockets.
+  tags:
+  - jungle-rascal
+  - vine-rig-and-sockets
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p083
+  title: Graspable vine V01
+  parent: null
+  description: Rigging and Skinning · page 83
+- id: source-rig-p084
+  title: Tree-wrap and decorative vines V02–V03
+  parent: null
+  description: Rigging and Skinning · page 84
+panels:
+- id: rig-p083
+  group: source-rig-p083
+  image: media/rig-p083.avif
+  caption: Graspable vine V01
+  notes:
+    action: Rigging and Skinning · page 83
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT AND COLLECTIBLES | JR-RIG-083                                       SOURCE: PDF 1, P. 49; PDF 2 / PDF 3
+
+
+                                            Graspable vine V01
+
+      V01 is a physical vine with a fixed lower/outward contact surface. Hand rig follows the authored
+      surface, not the decorative centreline.
+
+
+                   Existing source design                                 Rig construction schematic
+
+                                                                               Authored lower grip curve
+
+                                                                                Offset by actual radius
+
+                                                                                  V01 physical surface
+
+                                                                               Hand IK + contact frame
+
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        V01                              Ø .06–.10; nominal .08; stock L1.50
+
+        Main holds                       Arc step ≤.50; lateral offset ≤.20
+
+        Canopy links                     Arc step .45; lateral ±.15
+
+        Transition                       ASC Y6/DSC Y24 lower contact H2.25; seam H6
+
+        Rig                              Static grip anchors; no simulated vine sway on contact
+
+
+
+                                           Blender construction workflow
+
+        01 Generate                      Sample source guide by arclength; cross-section offset so actual lower
+                                         grip meets sample.
+
+        02 Attach                        Store tangent + contact normal per Empty; hand IK target at physical
+                                         lower surface, not centreline.
+
+        03 Test                          Grip closure on Ø.06–.10; ensure seam phase, branch and reachable grip
+                                         offsets.
+
+
+       Source boundary                                            Acceptance gate
+       Source dimensions, asset IDs, and route                    Hand contact tracks surface within fitted
+       clearance remain locked. Any suggested wind                tolerance; no decorative fork as grip.
+       controls are visual-only proposals.
+
+
+
+           JR-RIG-083 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        083 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 83
+    heading: Graspable vine V01
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: c8e309fe77442cf83f9626708e3a21bb02c1bb5c709bc656d67e407ab843c4c9
+    mediaSha256: a98d6a6164a3f955da4cced3d2f9addd09f0b13ad081bc5895d5ac0093eaa9ef
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-083
+    printedReference: 'SOURCE: PDF 1, P. 49; PDF 2 / PDF 3'
+    relatedSourcePanels:
+    - asset-p049
+- id: rig-p084
+  group: source-rig-p084
+  image: media/rig-p084.avif
+  caption: Tree-wrap and decorative vines V02–V03
+  notes:
+    action: Rigging and Skinning · page 84
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT AND COLLECTIBLES | JR-RIG-084                                      SOURCE: PDF 1, P. 49; PDF 2 / PDF 3
+
+
+                     Tree-wrap and decorative vines V02–V03
+
+      Keep V02 wrapped against supports and V03 decorative shoots separate from the graspable V01
+      network.
+
+
+                   Existing source design                                Rig construction schematic
+
+                                                                                      Tree support
+
+                                                                                   V02 wrap (fixed)
+
+                                                                                V03 decorative shoot
+
+                                                                                    No grip targets
+
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                     Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        V02                              Wrap Ø .025–.05; M01 trunk + wrap Ø≤.90
+
+        V03                              Shoot Ø .012–.025; L .35; leaf .15×.075
+
+        Attachment                       V02 follows trunk; V03 petiole/branch attachment
+
+        Motion                           Fixed wrap; optional V03 bend only within clearance
+
+        Exclusion                        No grip socket, no gameplay route, no dynamic collision
+
+
+
+                                           Blender construction workflow
+
+        01 Place                         Seat wrap on original tree; connect decorative side shoots without
+                                         changing guide diameters.
+
+        02 Dress                         Use rigid mesh and optional vertex mask on V03 leaves; root fixed.
+
+
+        03 Check                         Sweep test hand and hanging body; no leaf, fork or wrap intersects
+                                         contact surface.
+
+
+       Source boundary                                           Acceptance gate
+       Source dimensions, asset IDs, and route                   Keep decorative geometry outside grip and
+       clearance remain locked. Any suggested wind               movement sweeps.
+       controls are visual-only proposals.
+
+
+
+           JR-RIG-084 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                       084 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 84
+    heading: Tree-wrap and decorative vines V02–V03
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 77df5d52b0b483d5eca8c71aa830564b6db47a6e611e6b49e32e4d2958b3d53a
+    mediaSha256: b8a28195d264134e8220dddb1b6f9fc106cdf98937370e12b0a62fb2232a5127
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-084
+    printedReference: 'SOURCE: PDF 1, P. 49; PDF 2 / PDF 3'
+    relatedSourcePanels:
+    - asset-p049

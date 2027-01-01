@@ -1,0 +1,686 @@
+---
+schemaVersion: 3
+metadata:
+  id: production-verification-rig-acceptance
+  title: Verification — Rig Acceptance
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.production
+    id: verification
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: rig-acceptance
+  description: Jungle Rascal design reference for Verification — Rig Acceptance.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Verification — Rig Acceptance.
+  tags:
+  - jungle-rascal
+  - rig-acceptance
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p105
+  title: Skeleton and bone catalogue
+  parent: null
+  description: Rigging and Skinning · page 105
+- id: source-rig-p106
+  title: Constraints and skin-weight verification
+  parent: null
+  description: Rigging and Skinning · page 106
+- id: source-rig-p107
+  title: Integrated rig compatibility
+  parent: null
+  description: Rigging and Skinning · page 107
+- id: source-rig-p108
+  title: Complete tracker and animation handoff
+  parent: null
+  description: Rigging and Skinning · page 108
+panels:
+- id: rig-p105
+  group: source-rig-p105
+  image: media/rig-p105.avif
+  caption: Skeleton and bone catalogue
+  notes:
+    action: Rigging and Skinning · page 105
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      VERIFICATION AND HANDOFF | JR-RIG-105                                                        SOURCE: PDF 4, PP. 1–81
+
+
+                                  Skeleton and bone catalogue
+
+      Catalogue every proposed deform, root and named control/socket marker. CTRL/MCH solver
+      copies added during actual build are not included.
+
+
+                   Existing source design                                 Rig construction schematic
+
+                                                                                     Unique actor ID
+
+                                                                           Parent and rest matrix registry
+
+                                                                          DEF / ROOT / CTRL / SOCKET roles
+
+                                                                             Export candidate inspection
+
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        HERO                             86 DEF / 17 markers
+
+        OST / CHE                        34 DEF / 5 markers | 49 DEF / 13 markers
+
+        BEA / PYT                        49 DEF / 13 markers | 44 DEF / 9 markers
+
+        GOR / ELE / DEE                  GOR 62 DEF / 7 markers | ELE 46 DEF / 13 markers | DEE 40 DEF / 13 markers
+
+        RAB / MON                        24 DEF / 2 markers | 70 DEF / 4 markers
+
+
+
+                                           Blender construction workflow
+
+        01 Register                      List every name, parent, local head/tail, roll, deform role, connected flag
+                                         and attachment use.
+
+        02 Lint                          One root per actor, no duplicate labels or cycles. Each DEF group matches
+                                         exactly one bone.
+
+        03 Freeze                        Record rest matrices and actual fitted coordinates; solver copies not in
+                                         deform catalogue. Keep original IDs.
+
+
+       Source boundary                                            Acceptance gate
+       Counts from documented proposed guide                      All 10 actor rig definitions acyclic, nonzero bone
+       registry; not production Blender armatures. Fit            lengths; no static armature.
+       and roll require actual mesh.
+
+
+
+           JR-RIG-105 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        105 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 105
+    heading: Skeleton and bone catalogue
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 3d1b0ca4eb55e9841e76de7aab4e1e21bd40a2fff6c35b74b7b6947aec1ba1f5
+    mediaSha256: cb86fdc7ad3e5a3f8bf794c36815bbaf13577805679a21075f128422ef0f7f24
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-105
+    printedReference: 'SOURCE: PDF 4, PP. 1–81'
+    relatedSourcePanels:
+    - rig-p001
+    - rig-p002
+    - rig-p003
+    - rig-p004
+    - rig-p005
+    - rig-p006
+    - rig-p007
+    - rig-p008
+    - rig-p009
+    - rig-p010
+    - rig-p011
+    - rig-p012
+    - rig-p013
+    - rig-p014
+    - rig-p015
+    - rig-p016
+    - rig-p017
+    - rig-p018
+    - rig-p019
+    - rig-p020
+    - rig-p021
+    - rig-p022
+    - rig-p023
+    - rig-p024
+    - rig-p025
+    - rig-p026
+    - rig-p027
+    - rig-p028
+    - rig-p029
+    - rig-p030
+    - rig-p031
+    - rig-p032
+    - rig-p033
+    - rig-p034
+    - rig-p035
+    - rig-p036
+    - rig-p037
+    - rig-p038
+    - rig-p039
+    - rig-p040
+    - rig-p041
+    - rig-p042
+    - rig-p043
+    - rig-p044
+    - rig-p045
+    - rig-p046
+    - rig-p047
+    - rig-p048
+    - rig-p049
+    - rig-p050
+    - rig-p051
+    - rig-p052
+    - rig-p053
+    - rig-p054
+    - rig-p055
+    - rig-p056
+    - rig-p057
+    - rig-p058
+    - rig-p059
+    - rig-p060
+    - rig-p061
+    - rig-p062
+    - rig-p063
+    - rig-p064
+    - rig-p065
+    - rig-p066
+    - rig-p067
+    - rig-p068
+    - rig-p069
+    - rig-p070
+    - rig-p071
+    - rig-p072
+    - rig-p073
+    - rig-p074
+    - rig-p075
+    - rig-p076
+    - rig-p077
+    - rig-p078
+    - rig-p079
+    - rig-p080
+    - rig-p081
+- id: rig-p106
+  group: source-rig-p106
+  image: media/rig-p106.avif
+  caption: Constraints and skin-weight verification
+  notes:
+    action: Rigging and Skinning · page 106
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      VERIFICATION AND HANDOFF | JR-RIG-106                                                          SOURCE: PDF 4, PP. 1–81
+
+
+                     Constraints and skin-weight verification
+
+      Provide repeatable checks for constraint graph, rest transform and normalized weights. Perform
+      final checks on actual fitted production meshes.
+
+
+                   Existing source design                                    Rig construction schematic
+                                                                                  A / B normalized blend
+
+
+
+
+                                                                 1.0 / 0.0                  0.5 / 0.5                    0.0 / 1.0
+
+                                                                             Illustrative weight ramp; fit actual mesh
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Hierarchy                        No directed cycles; unique single root; parent before child
+
+        Weights                          Σ weights=1 (±.0001 proposal), ≤4 influences starting target
+
+        Constraints                      No CTRL/MCH weights; no feedback; no stretch default
+
+        Bind                             Rest clear returns source mesh; rigid objects preserve transforms
+
+        Pose checks                      All body regions, material slots and whole mesh swept bounds
+
+
+
+                                           Blender construction workflow
+
+        01 Lint                          Evaluate rest matrices, finite transforms, constraints and normalized
+                                         vertex weights. Log every failing vertex/group.
+
+        02 Pose                          Test authored fixtures: hero run/jump/slide/roll/hang, animals appropriate
+                                         ground/rescue poses.
+
+        03 Gate                          Verify mesh intersections, all contact surfaces and costume fit; correct
+                                         and rerun. No false pass without real mesh.
+
+
+       Source boundary                                            Acceptance gate
+       Only the specification and numerical guide                 No zero-weight vertex, missing group, invalid
+       graph are verified here, not actual skin weights.          transform, or actual contact failure.
+
+
+
+
+           JR-RIG-106 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                           106 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 106
+    heading: Constraints and skin-weight verification
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 34d8a0898c5ff2ec89e8168eb851f7ed9e49fafe3e14a8851ef3ddf69c4ec7a0
+    mediaSha256: 64d642b1be6bc4d25955f1d752227c237d4daf5585ef518dafb12accf8d67fc7
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-106
+    printedReference: 'SOURCE: PDF 4, PP. 1–81'
+    relatedSourcePanels:
+    - rig-p001
+    - rig-p002
+    - rig-p003
+    - rig-p004
+    - rig-p005
+    - rig-p006
+    - rig-p007
+    - rig-p008
+    - rig-p009
+    - rig-p010
+    - rig-p011
+    - rig-p012
+    - rig-p013
+    - rig-p014
+    - rig-p015
+    - rig-p016
+    - rig-p017
+    - rig-p018
+    - rig-p019
+    - rig-p020
+    - rig-p021
+    - rig-p022
+    - rig-p023
+    - rig-p024
+    - rig-p025
+    - rig-p026
+    - rig-p027
+    - rig-p028
+    - rig-p029
+    - rig-p030
+    - rig-p031
+    - rig-p032
+    - rig-p033
+    - rig-p034
+    - rig-p035
+    - rig-p036
+    - rig-p037
+    - rig-p038
+    - rig-p039
+    - rig-p040
+    - rig-p041
+    - rig-p042
+    - rig-p043
+    - rig-p044
+    - rig-p045
+    - rig-p046
+    - rig-p047
+    - rig-p048
+    - rig-p049
+    - rig-p050
+    - rig-p051
+    - rig-p052
+    - rig-p053
+    - rig-p054
+    - rig-p055
+    - rig-p056
+    - rig-p057
+    - rig-p058
+    - rig-p059
+    - rig-p060
+    - rig-p061
+    - rig-p062
+    - rig-p063
+    - rig-p064
+    - rig-p065
+    - rig-p066
+    - rig-p067
+    - rig-p068
+    - rig-p069
+    - rig-p070
+    - rig-p071
+    - rig-p072
+    - rig-p073
+    - rig-p074
+    - rig-p075
+    - rig-p076
+    - rig-p077
+    - rig-p078
+    - rig-p079
+    - rig-p080
+    - rig-p081
+- id: rig-p107
+  group: source-rig-p107
+  image: media/rig-p107.avif
+  caption: Integrated rig compatibility
+  notes:
+    action: Rigging and Skinning · page 107
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      VERIFICATION AND HANDOFF | JR-RIG-107                                        SOURCE: PDF 1, PP. 20–28, 63–72; PDF 4
+
+
+                                   Integrated rig compatibility
+
+      Use one endless module test and all five original opening encounters to prove coherent rig,
+      sockets, and actors in the next production step.
+
+
+                   Existing source design                                  Rig construction schematic
+
+                                                                              Actor and track local frames
+
+                                                                          Rig contacts + attachment sockets
+
+                                                                               8-module source assembly
+
+                                                                              Integrated clearance report
+
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                       Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Track                            G/C exact seam frames; 30×18 modules; same finite assets
+
+        Hero                             Width .85 runtime; source poses and costumes unchanged
+
+        Ground chasers                   OST / CHE / BEA / PYT / GOR; independently permanent
+
+        Obstacles/rescues                ELE/DEE obstacles; RAB/MON independent rescues
+
+        Effects                          Exact foot, fruit and herb origins; collision none
+
+
+
+                                           Blender construction workflow
+
+        01 Assemble                      Use PDF1 p.28 eight-module 240 m validation assembly and all source
+                                         FWD-01 staged encounters.
+
+        02 Exercise                      Verify slopes, seams, grip, lateral transition, descent, ground pursuer,
+                                         attachment and effect origins.
+
+        03 Record                        Measure final swept bounds in actor/world space; report
+                                         gaps/penetrations, no engine claim until tested.
+
+
+       Source boundary                                             Acceptance gate
+       Original architecture and asset designs remain              All attachments, ground/overhead seams,
+       authoritative; no runtime prototype or                      dimensions and same-pursuer identity must
+       animation created.                                          pass.
+
+
+
+           JR-RIG-107 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                         107 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 107
+    heading: Integrated rig compatibility
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 198a17c12ede7b56df05a218654f93d6fcff84f4f2a6f38cddcacd02e1176b3f
+    mediaSha256: f524ef9c50c0d5f538026206c3429b47e35b63c723aa5c7b83e2024cf20ff79a
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-107
+    printedReference: 'SOURCE: PDF 1, PP. 20–28, 63–72; PDF 4'
+    relatedSourcePanels:
+    - asset-p020
+    - asset-p021
+    - asset-p022
+    - asset-p023
+    - asset-p024
+    - asset-p025
+    - asset-p026
+    - asset-p027
+    - asset-p028
+    - asset-p063
+    - asset-p064
+    - asset-p065
+    - asset-p066
+    - asset-p067
+    - asset-p068
+    - asset-p069
+    - asset-p070
+    - asset-p071
+    - asset-p072
+- id: rig-p108
+  group: source-rig-p108
+  image: media/rig-p108.avif
+  caption: Complete tracker and animation handoff
+  notes:
+    action: Rigging and Skinning · page 108
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      VERIFICATION AND HANDOFF | JR-RIG-108                                                     SOURCE: PDF 4, PP. 1–108
+
+
+                     Complete tracker and animation handoff
+
+      Close the 108-row rig specification. Deliver the original asset identities, proposed bone guides and
+      constraints as the input to PDF 5 Animation.
+
+
+                   Existing source design                                Rig construction schematic
+
+                                                                                PDF 1–3 design locked
+
+                                                                          PDF 4 108-row rig specification
+
+                                                                           Actual modeling/rig fit and QA
+
+                                                                           PDF 5 animation specification
+
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                     Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+         Rows 1–34                       9 standards + 25 hero/clothing/accessories
+
+         Rows 35–81                      47 animal rig and rescue specifications
+
+         Rows 82–104                     8 environment + 7 track + 5 encounter + 3 FX
+
+         Rows 105–108                    4 catalogue, verification and handoff rows
+
+         Total                           108 planned / 108 documented pages; actual meshes pending
+
+
+
+                                           Blender construction workflow
+
+         01 Handoff                      Share exact asset IDs, parent maps, bind guides, sockets, role limits and
+                                         test fixtures with animation.
+
+         02 Resolve                      Confirm gorilla forearm 10 mm source mismatch, fit actual rest
+                                         coordinates, weights, corrective shapes and carry-state TBD.
+
+         03 Next                         Define sequences and transitions in PDF 5; do not silently design new
+                                         movement or modify source assets.
+
+
+       Source boundary                                            Acceptance gate
+       This is a completed design specification, not              Verify all 108 pages/bookmarks; next animation
+       Blender files, fitted skin, tested animations or           only against these source-locked designs.
+       runtime integration.
+
+
+
+           JR-RIG-108 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                       108 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 108
+    heading: Complete tracker and animation handoff
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 29c601733dad7885679b324d0e80ee3c7122a360c3042aac3dacc20da4fc0847
+    mediaSha256: 8f2e8daf91cb176a2ddc366018e736e8d070e1a07da75ca573c0e5325b1a12f6
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-108
+    printedReference: 'SOURCE: PDF 4, PP. 1–108'
+    relatedSourcePanels:
+    - rig-p001
+    - rig-p002
+    - rig-p003
+    - rig-p004
+    - rig-p005
+    - rig-p006
+    - rig-p007
+    - rig-p008
+    - rig-p009
+    - rig-p010
+    - rig-p011
+    - rig-p012
+    - rig-p013
+    - rig-p014
+    - rig-p015
+    - rig-p016
+    - rig-p017
+    - rig-p018
+    - rig-p019
+    - rig-p020
+    - rig-p021
+    - rig-p022
+    - rig-p023
+    - rig-p024
+    - rig-p025
+    - rig-p026
+    - rig-p027
+    - rig-p028
+    - rig-p029
+    - rig-p030
+    - rig-p031
+    - rig-p032
+    - rig-p033
+    - rig-p034
+    - rig-p035
+    - rig-p036
+    - rig-p037
+    - rig-p038
+    - rig-p039
+    - rig-p040
+    - rig-p041
+    - rig-p042
+    - rig-p043
+    - rig-p044
+    - rig-p045
+    - rig-p046
+    - rig-p047
+    - rig-p048
+    - rig-p049
+    - rig-p050
+    - rig-p051
+    - rig-p052
+    - rig-p053
+    - rig-p054
+    - rig-p055
+    - rig-p056
+    - rig-p057
+    - rig-p058
+    - rig-p059
+    - rig-p060
+    - rig-p061
+    - rig-p062
+    - rig-p063
+    - rig-p064
+    - rig-p065
+    - rig-p066
+    - rig-p067
+    - rig-p068
+    - rig-p069
+    - rig-p070
+    - rig-p071
+    - rig-p072
+    - rig-p073
+    - rig-p074
+    - rig-p075
+    - rig-p076
+    - rig-p077
+    - rig-p078
+    - rig-p079
+    - rig-p080
+    - rig-p081
+    - rig-p082
+    - rig-p083
+    - rig-p084
+    - rig-p085
+    - rig-p086
+    - rig-p087
+    - rig-p088
+    - rig-p089
+    - rig-p090
+    - rig-p091
+    - rig-p092
+    - rig-p093
+    - rig-p094
+    - rig-p095
+    - rig-p096
+    - rig-p097
+    - rig-p098
+    - rig-p099
+    - rig-p100
+    - rig-p101
+    - rig-p102
+    - rig-p103
+    - rig-p104
+    - rig-p105
+    - rig-p106
+    - rig-p107

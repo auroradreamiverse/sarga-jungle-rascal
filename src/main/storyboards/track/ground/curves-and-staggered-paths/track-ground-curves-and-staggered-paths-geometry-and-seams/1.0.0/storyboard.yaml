@@ -1,0 +1,591 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-ground-curves-and-staggered-paths-geometry-and-seams
+  title: Curves And Staggered Paths — Geometry And Seams
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track.ground
+    id: curves-and-staggered-paths
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: geometry-and-seams
+  description: Jungle Rascal design reference for Curves And Staggered Paths — Geometry And Seams.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Curves And Staggered Paths — Geometry And Seams.
+  tags:
+  - jungle-rascal
+  - geometry-and-seams
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p007
+  title: Left-curving ground section
+  parent: null
+  description: Asset Design and Specification · page 7
+- id: source-asset-p008
+  title: Right-curving ground section
+  parent: null
+  description: Asset Design and Specification · page 8
+- id: source-asset-p009
+  title: Independently curved and staggered paths
+  parent: null
+  description: Asset Design and Specification · page 9
+- id: source-model-p008
+  title: Left-curving ground section
+  parent: null
+  description: 3D-Modeling · page 8
+- id: source-model-p009
+  title: Right-curving ground section
+  parent: null
+  description: 3D-Modeling · page 9
+- id: source-model-p010
+  title: Staggered independent ground paths
+  parent: null
+  description: 3D-Modeling · page 10
+panels:
+- id: asset-p007
+  group: source-asset-p007
+  image: media/asset-p007.avif
+  caption: Left-curving ground section
+  notes:
+    action: Asset Design and Specification · page 7
+    caption: |2
+                                              3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                              JUNGLE RASCAL
+      TRACK | JR-TRK-GND-CURVE-L-01                                                               PROPOSED ASSET DESIGN
+
+
+                                       Left-curving ground section
+
+      A left-turning 30.00 m centreline arc with three independent footpaths. Preserve the 18.00 m
+      local section width and the row-5 path offsets; rotate the full exit frame to match the bend.
+
+
+                           Geometry reference • scaled plan and isometric module
+                                 +15°
+                                          R                              ISOMETRIC • unpopulated module
+                                 C
+                       L
+                                                                                            OUT
+
+
+
+
+                                                        +Y
+
+
+                                                                              IN
+
+                                                                 Same packed-earth trails, moss/vegetation zones and
+                                                                 earth substrate as FWD-01. Reuse row-6 elevation
+         30.00 m arc         L          C      R
+                                                                 profile Z(s).
+                                     18.00 m
+
+
+
+                            Output seam frame • exact construction coordinates
+
+                                                                   Radius R = 30/(π/12) = 114.591559 m.
+             Socket              X (m)         Y (m)     Z (m)
+                                                                   Exit yaw = +15° about +Z.
+                                                                   Entry sockets remain row 4 coordinates.
+            G_OUT_L              -8.734        28.364    0.000
+
+            G_OUT_C              -3.905        29.658    0.000     θ = +s/R; centre X = +R(cos θ − 1), Y = +R sin θ. Path
+                                                                   point = centre + X(s)(cos θ, sin θ). s is 0–30 m.
+            G_OUT_R               0.925        30.953    0.000
+
+
+
+
+       Curve footprint                                              Assembly and validation
+       18.00 m transverse strip along the arc (not a                Align the next module’s entry frame exactly
+       fixed 18 m world AABB). Rear and front                       to the +15° exit frame. G → G signature.
+       seam Z = 0.00; substrate bottom Z = -0.60                    Check ≤ 0.01 m position and ≤ 0.1° tangent
+       m. Preserve 2.40 m width perpendicular to                    error; prevent section overlap and blocked
+       each path.                                                   corridors.
+
+
+
+              JR-TRK-GND-CURVE-L-01 • G → G • 30.00 m centreline arc • +15° exit yaw
+
+
+       Aurora Dreamiverse • Blender production reference                                                         07 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 7
+    heading: Left-curving ground section
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 5c8a3d57f52a28734d9020f1d0a26515c66fa67d1e56bdf7c1b9c6788954bae8
+    mediaSha256: 2b78f13cbb61fa91f11e83a6124e29308a57c22fc16db15ed2f1f06313ecc225
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TRK-GND-CURVE-L-01
+    printedReference: PROPOSED ASSET DESIGN
+- id: asset-p008
+  group: source-asset-p008
+  image: media/asset-p008.avif
+  caption: Right-curving ground section
+  notes:
+    action: Asset Design and Specification · page 8
+    caption: |2
+                                            3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                        JUNGLE RASCAL
+      TRACK | JR-TRK-GND-CURVE-R-01                                                           PROPOSED ASSET DESIGN
+
+
+                                 Right-curving ground section
+
+      A right-turning 30.00 m centreline arc with three independent footpaths. Preserve the 18.00 m
+      local section width and the row-5 path offsets; rotate the full exit frame to match the bend.
+
+
+                      Geometry reference • scaled plan and isometric module
+                                 -15°
+                           L                                           ISOMETRIC • unpopulated module
+                                    C
+                                              R
+
+
+                                                                                                     OUT
+
+
+
+
+                                                  +Y
+
+
+                                                                            IN
+
+                                                               Same packed-earth trails, moss/vegetation zones and
+                                                               earth substrate as FWD-01. Reuse row-6 elevation
+         30.00 m arc L      C           R
+                                                               profile Z(s).
+                         18.00 m
+
+
+
+                         Output seam frame • exact construction coordinates
+
+                                                                 Radius R = 30/(π/12) = 114.591559 m.
+             Socket            X (m)         Y (m)     Z (m)
+                                                                 Exit yaw = -15° about +Z.
+                                                                 Entry sockets remain row 4 coordinates.
+            G_OUT_L            -0.925        30.953    0.000
+
+            G_OUT_C            3.905         29.658    0.000     θ = −s/R; centre X = −R(cos θ − 1), Y = −R sin θ. Path
+                                                                 point = centre + X(s)(cos θ, sin θ). s is 0–30 m.
+            G_OUT_R            8.734         28.364    0.000
+
+
+
+
+       Curve footprint                                            Assembly and validation
+       18.00 m transverse strip along the arc (not a              Align the next module’s entry frame exactly
+       fixed 18 m world AABB). Rear and front                     to the -15° exit frame. G → G signature.
+       seam Z = 0.00; substrate bottom Z = -0.60                  Check ≤ 0.01 m position and ≤ 0.1° tangent
+       m. Preserve 2.40 m width perpendicular to                  error; prevent section overlap and blocked
+       each path.                                                 corridors.
+
+
+
+              JR-TRK-GND-CURVE-R-01 • G → G • 30.00 m centreline arc • -15° exit yaw
+
+
+       Aurora Dreamiverse • Blender production reference                                                       08 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 8
+    heading: Right-curving ground section
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: b73f534a2fa8ac37ba5afd53bd047414d07458c72ac0fa9820ff89e4dd004b6d
+    mediaSha256: a8ffa0e3c474589ebe6d6cca2e1c1d4d1d352a42b487b03d013ae7805bf8e1c8
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TRK-GND-CURVE-R-01
+    printedReference: PROPOSED ASSET DESIGN
+- id: asset-p009
+  group: source-asset-p009
+  image: media/asset-p009.avif
+  caption: Independently curved and staggered paths
+  notes:
+    action: Asset Design and Specification · page 9
+    caption: |2
+                                            3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                            JUNGLE RASCAL
+      TRACK | JR-TRK-GND-STG-01                                                                 PROPOSED ASSET DESIGN
+
+
+                           Independently curved and staggered paths
+
+      A forward-compatible variation in which each footpath bends at different longitudinal stations.
+      The routes remain separate, with no lane-switch opening unless a connector is authored.
+
+
+                            Geometry reference • staggered bends at actual stations
+
+                             L     C        R                           ISOMETRIC • unpopulated module
+
+
+
+
+            30.00 m
+
+                                                  +Y
+
+
+
+
+                                                              Filled points = each path’s bend stations.
+                                                                Left           Centre             Right
+                             L      C       R
+                                 18.00 m                      Reuse page-6 materials, substrate and Z(s).
+
+
+
+                                       Independent control stations (metres)
+
+                Y left             X left          Y centre         X centre            Y right             X right
+
+                      0             -5.00              0               0.00                0                 5.00
+
+                      4             -5.90              7               0.75                6                 5.85
+
+                      10            -4.25              12              -0.80               14                4.30
+
+                      17            -5.90              19              0.90                21                5.75
+
+                      24            -4.50              26              -0.55               27                4.50
+
+                      30            -5.00              30              0.00                30                5.00
+
+
+
+
+       Interpolation and joining                                   Numerical clearance check
+       Use cubic smoothstep within each path’s                     Sampled minimum centreline spacing: 3.618
+       own [Y0,Y1] intervals. Tangents are +Y at                   m. Less 2.40 m width leaves ~1.218 m,
+       entry/exit. Use row-4 G sockets.                            above 0.80 m separator target.
+
+
+                 JR-TRK-GND-STG-01 • G → G • 30 × 18 m interface; distinct internal curves.
+
+
+       Aurora Dreamiverse • Blender production reference                                                        09 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 9
+    heading: Independently curved and staggered paths
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: ae0630505c6e175fbe2fe321ce185eacc47b408b770699a601effef4b43db1cd
+    mediaSha256: 98a4b0c3d6a3f705536ba7763d79d484703d6c2868775c8ff290b375bc9c8162
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TRK-GND-STG-01
+    printedReference: PROPOSED ASSET DESIGN
+- id: model-p008
+  group: source-model-p008
+  image: media/model-p008.avif
+  caption: Left-curving ground section
+  notes:
+    action: 3D-Modeling · page 8
+    caption: |2
+                                      3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                         JUNGLE RASCAL
+      BASE TRACK MODELING | JR-MDL-008                                                                  SOURCE: PDF 1, P. 7
+
+
+                                    Left-curving ground section
+
+      Build JR-TRK-GND-CURVE-L-01 as a 30.00 m centreline arc, not a rotated straight module.
+      Preserve the forward path stations, 18.00 m transverse strip and ground-to-ground interface.
+
+
+                              Scaled plan • left bend and rotated seam frame
+
+                   +15°         R                        Exact exit sockets (metres)
+                          C
+                     L
+                                                             Socket              X                Y               Z
+                                                             G_OUT_L          -8.734           28.364           0.000
+                                                             G_OUT_C          -3.905           29.658           0.000
+                                                             G_OUT_R          +0.925           30.953           0.000
+
+                                                         R = 114.591559 m; yaw +15°
+
+                                                         α = s/R; C = (+R(cos α−1), R sin α). N = (cos α, +sin α). P = C
+                                                         + X(s)N. T is the unit forward tangent. Keep the 43 seam-rail
+                                                         vertices in their rotated frame.
+
+                          L    C     R
+                  30 m centreline arc
+              18 m local width • 2.40 m trails
+
+
+
+                         Blender workflow • true perpendicular path boundaries
+
+         01 Arc guides                Generate C(s), N(s) and P(s) from row-7 X(s); use 65 sampled stations,
+                                      Z=grade(s). The exit frame rotates +15°.
+
+         02 True offsets              Let d=dX/ds, a=1 + X/R. Offset P by ±1.2(aN−dT)/√(a²+d²); do not bend
+                                      pre-offset widths blindly.
+
+         03 Rebuild shell             Invert edge points to local arc station s; use 11 rails and 43 vertices per row. Top
+                                      Z=grade(s), bottom −0.60 m. Preserve open seams.
+
+         04 Frame alignment           Create G_IN_L/C/R at row-7 positions; G_OUT at table values, use unrounded
+                                      formula. Align next entry origin to OUT_C, yaw +15°.
+
+
+
+
+       Fabrication check                                            Verification performed
+       Maintain 18.00 m local section width, 2.40 m                 Blender prototype: 5,504 quads; true normal
+       perpendicular plan width and ≥0.80 m                         offset width 2.400 m; min transverse gap
+       separator. Preserve row-6 grade; align full                  1.650 m. All 43 rails at each seam match rigid
+       seam frame with ≤0.01 m position and ≤0.1°                   frame to <0.001 m. Exit coordinates match
+       tangent error.                                               PDF 1.
+
+       World bounding box is not the module width.                  Static geometry fixture; validate gameplay clearance
+                                                                    later.
+
+
+                      JR-MDL-008 • JR-TRK-GND-CURVE-L-01 • G → G • +15° exit yaw
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                   008 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 8
+    heading: Left-curving ground section
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 0a7a270a3983c6ca3847b92d07369bc1a696fb37e1f37ca5d711a314fffb6353
+    mediaSha256: 55e7f243701da747f59cb2c68ed96dd7195c0dc730dd6c08671d405911ba73cd
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-008
+    printedReference: 'SOURCE: PDF 1, P. 7'
+    relatedSourcePanels:
+    - asset-p007
+- id: model-p009
+  group: source-model-p009
+  image: media/model-p009.avif
+  caption: Right-curving ground section
+  notes:
+    action: 3D-Modeling · page 9
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                          JUNGLE RASCAL
+      BASE TRACK MODELING | JR-MDL-009                                                                  SOURCE: PDF 1, P. 8
+
+
+                                    Right-curving ground section
+
+      Build JR-TRK-GND-CURVE-R-01 as a 30.00 m centreline arc, not a rotated straight module.
+      Preserve the forward path stations, 18.00 m transverse strip and ground-to-ground interface.
+
+
+                               Scaled plan • right bend and rotated seam frame
+
+                          L         −15°                 Exact exit sockets (metres)
+                                C
+                                      R
+                                                             Socket              X                Y               Z
+                                                             G_OUT_L          -0.925           30.953           0.000
+                                                             G_OUT_C          +3.905           29.658           0.000
+                                                             G_OUT_R          +8.734           28.364           0.000
+
+                                                         R = 114.591559 m; yaw −15°
+
+                                                         α = s/R; C = (−R(cos α−1), R sin α). N = (cos α, −sin α). P = C
+                                                         + X(s)N. T is the unit forward tangent. Keep the 43 seam-rail
+                                                         vertices in their rotated frame.
+
+                     L     C    R
+                  30 m centreline arc
+              18 m local width • 2.40 m trails
+
+
+
+                         Blender workflow • true perpendicular path boundaries
+
+         01 Arc guides                Generate C(s), N(s) and P(s) from row-7 X(s); use 65 sampled stations,
+                                      Z=grade(s). The exit frame rotates −15°.
+
+         02 True offsets              Let d=dX/ds, a=1 − X/R. Offset P by ±1.2(aN−dT)/√(a²+d²); do not bend
+                                      pre-offset widths blindly.
+
+         03 Rebuild shell             Invert edge points to local arc station s; use 11 rails and 43 vertices per row. Top
+                                      Z=grade(s), bottom −0.60 m. Preserve open seams.
+
+         04 Frame alignment           Create G_IN_L/C/R at row-7 positions; G_OUT at table values, use unrounded
+                                      formula. Align next entry origin to OUT_C, yaw −15°.
+
+
+
+
+       Fabrication check                                            Verification performed
+       Maintain 18.00 m local section width, 2.40 m                 Blender prototype: 5,504 quads; true normal
+       perpendicular plan width and ≥0.80 m                         offset width 2.400 m; min transverse gap
+       separator. Preserve row-6 grade; align full                  1.650 m. All 43 rails at each seam match rigid
+       seam frame with ≤0.01 m position and ≤0.1°                   frame to <0.001 m. Exit coordinates match
+       tangent error.                                               PDF 1.
+
+       World bounding box is not the module width.                  Static geometry fixture; validate gameplay clearance
+                                                                    later.
+
+
+                      JR-MDL-009 • JR-TRK-GND-CURVE-R-01 • G → G • −15° exit yaw
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                   009 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 9
+    heading: Right-curving ground section
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 6e8bc99c3bea466a0f7cce7fb03e6edcf3fbd8adc524797ea9f52b736e8f64cf
+    mediaSha256: f8f23356d2df9b1815de3c2eae4ac1c7302bb3c315f9d4e084b9887df6c27d1e
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-009
+    printedReference: 'SOURCE: PDF 1, P. 8'
+    relatedSourcePanels:
+    - asset-p008
+- id: model-p010
+  group: source-model-p010
+  image: media/model-p010.avif
+  caption: Staggered independent ground paths
+  notes:
+    action: 3D-Modeling · page 10
+    caption: |2
+                                      3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                       JUNGLE RASCAL
+      BASE TRACK MODELING | JR-MDL-010                                                               SOURCE: PDF 1, P. 9
+
+
+                            Staggered independent ground paths
+
+      Build JR-TRK-GND-STG-01 with offset bend stations specific to each route. Preserve the 30 × 18 m
+      interface, three separate 2.40 m trails and the forward-compatible seam.
+
+
+                            Scaled plan • six independent control stations per trail
+
+                        L     C   R                     Exact independent coordinates (m)
+                                                            YL        XL         YC         XC         YR         XR
+                                                             0        -5.00       0        +0.00        0        +5.00
+                                                             4        -5.90       7        +0.75        6        +5.85
+                                                            10        -4.25       12       -0.80       14        +4.30
+
+              30 m
+                                                            17        -5.90       19       +0.90       21        +5.75
+                                                            24        -4.50       26       -0.55       27        +4.50
+                                                            30        -5.00       30       +0.00       30        +5.00
+
+                                                        Nearest plan-space clearance
+
+                                                        Sample at 5 mm intervals: min centre spacing 3.618 m; min
+                                                        edge gap 1.218 m. Both agree with PDF 1; keep separators
+                      L    C       R
+                                                        closed. No connector geometry here.
+             Filled points = bend stations
+               Three separate soil corridors
+
+
+
+                              Blender workflow • independent spline schedules
+
+         01 Guides                    Build three separate cubic smoothstep curves using each Y/X pair list; do not
+                                      copy bend Y across paths. Preserve +Y end tangents.
+
+         02 Offset rails              For each curve derivative d, use ±1.2(1,−d)/√(1+d²). Invert edge Y to sample X
+                                      at shared transverse rows; Z=grade(Y).
+
+         03 Terrain shell             Generate 43 × 65 vertices per skin around 11 ordered rails. Join top and bottom
+                                      at side walls; retain 43-vertex seam profile.
+
+         04 Socket checks             Set six G sockets X=−5/0/5, Y=0/30, Z=0, yaw 0°. Verify full edge gap, not just
+                                      same-Y center distances; no branch links.
+
+
+
+
+       Fabrication check                                           Verification performed
+       No shared bend schedule, merged trails or                   Blender prototype: 5,504 quads; dimensions
+       stacked path skins. Preserve width 2.40 m and               18 × 30 × 0.85 m; sampled normal width
+       minimum separator 0.80 m; source elevation                  2.400 m. Minimum same-Y edge gap 1.236 m;
+       and underside remain unchanged. Preserve                    nearest sampled planar gap 1.218 m. All seam
+       straight frame at both ends.                                rails match row 7.
+
+       Use unchanged row-7 seam lattice.                           Static fixture and sampled clearance; not runtime
+                                                                   validation.
+
+
+                     JR-MDL-010 • JR-TRK-GND-STG-01 • G → G • Staggered bend stations
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                 010 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 10
+    heading: Staggered independent ground paths
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 2aac6674005e6a76fa3abcfccc4f6095d96c75d663a4dd85f6d8880f229d2e21
+    mediaSha256: 87155a7f7cc19c2fce1acd4edb7ecc305eff60e6f195372cbf92f904502a62a9
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-010
+    printedReference: 'SOURCE: PDF 1, P. 9'
+    relatedSourcePanels:
+    - asset-p009

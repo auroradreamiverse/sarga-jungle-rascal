@@ -1,0 +1,121 @@
+---
+schemaVersion: 3
+metadata:
+  id: encounters-rabbit-rescue-rig-integration
+  title: Rabbit Rescue — Rabbit Rescue — Cheetah
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.encounters
+    id: rabbit-rescue
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: rig-integration
+  description: Jungle Rascal design reference for Rabbit Rescue — Rabbit Rescue — Cheetah.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Rabbit Rescue — Rabbit Rescue — Cheetah.
+  tags:
+  - jungle-rascal
+  - rig-integration
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p098
+  title: Rabbit Rescue — Cheetah
+  parent: null
+  description: Rigging and Skinning · page 98
+panels:
+- id: rig-p098
+  group: source-rig-p098
+  image: media/rig-p098.avif
+  caption: Rabbit Rescue — Cheetah
+  notes:
+    action: Rigging and Skinning · page 98
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      ENCOUNTER RIG INTEGRATION | JR-RIG-098                                SOURCE: PDF 1, P. 67; PDF 2, opening assets
+
+
+                                     Rabbit Rescue — Cheetah
+
+      Scoop the independent rabbit into source forearm support pose; keep cheetah chasing on ground.
+
+
+
+                   Existing source design                                Rig construction schematic
+
+                                                                               Rabbit at staged marker
+
+                                                                                 Hero scoop and tuck
+
+                                                                               Rabbit pelvis carry socket
+
+                                                                                Same cheetah pursuer
+
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                     Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        HERO / CHE                       H (−.739,8,.204) yaw−90; CHE (.40,5,.120) yaw0
+
+        Rabbit                           (.011,8,.204) yaw0; independent seated rig
+
+        Carry                            Pelvis (−.20,.24,1.14) yaw+30; tuck .22/.14/.28
+
+        RUN / CHASE                      (.20,25,.05) / (−.55,20,−.10); yaw0
+
+        Cheetah sweep                    L2.70/W.85/H1.15; same CHE actor
+
+
+
+                                           Blender construction workflow
+
+        01 Stage                         Pose seated rabbit and hero scoop using hand IK, maintain floor support
+                                         before pickup.
+
+        02 Attach                        Align rabbit support to source hero carry socket; pose both forearms; no
+                                         scaling.
+
+        03 Handoff                       Blend actors to R/P on C; check all paws, ears, costume, cheetah sweep.
+                                         Carry duration undecided.
+
+
+       Source boundary                                           Acceptance gate
+       FWD-01 reserved unpopulated opening; same                 Actual two-actor fit required; no duplicated
+       selected pursuer for entire run. Stage markers not        rabbit or invented persistence.
+       tuned gap; ongoing carry undecided where stated.
+
+
+
+           JR-RIG-098 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                       098 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 98
+    heading: Rabbit Rescue — Cheetah
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 14fae3a2e71586ca135b2b1dab89c07e2b8e598e5a60f4a74694cf5e4694b979
+    mediaSha256: 1f1c45a0681b15544e67434afbe4c6ecba43e9414e10f67b5db8834b4cd3bf2a
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-098
+    printedReference: 'SOURCE: PDF 1, P. 67; PDF 2, opening assets'
+    relatedSourcePanels:
+    - asset-p067

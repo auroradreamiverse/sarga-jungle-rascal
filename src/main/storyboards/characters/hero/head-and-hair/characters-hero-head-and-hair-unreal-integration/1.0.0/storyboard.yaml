@@ -1,0 +1,242 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-head-and-hair-unreal-integration
+  title: Hero Head And Hair — Unreal Integration
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: head-and-hair
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: unreal-integration
+  description: Jungle Rascal design reference for Hero Head And Hair — Unreal Integration.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Head And Hair — Unreal Integration.
+  tags:
+  - jungle-rascal
+  - unreal-integration
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-integration-p019
+  title: Face, eyes and facial controls integration
+  parent: null
+  description: Game Asset Export and Integration · page 19
+- id: source-integration-p020
+  title: Hair and beard integration
+  parent: null
+  description: Game Asset Export and Integration · page 20
+panels:
+- id: integration-p019
+  group: source-integration-p019
+  image: media/integration-p019.avif
+  caption: Face, eyes and facial controls integration
+  notes:
+    action: Game Asset Export and Integration · page 19
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      PLAYER | JR-INT-019                                                               P1 31,35; P2 20–22; P3 19–20; P4 25–27; P6 15
+
+
+
+                        Face, eyes and facial controls integration
+
+      Integrate this exact hero component into the canonical skeletal assembly. Preserve the source
+      identity and material/rig bindings; a part-specific reimport must not move any other component.
+
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-CHR-HERO-FACE-01
+
+
+                                                                               EXCHANGE
+                                                                               Reviewed skinned component
+
+
+                                                                               UE HERO
+                                                                               Canonical SK + correct slot
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock                         Head24×17×20 cm; eye spacing6.7 cm; iris Ø1.2; mouth neutral5.5/grin6.5
+                                             cm.
+
+         Export / import                     Head/eye LOD 6k/3k/1.5k proposal; export tested morph targets where
+                                             source uses them; keep eye/jaw deform chain and original shapes.
+
+         Material                            Head2048²→1024² trial; iris512²→256–512²; iris #56331F, sclera #F4E9D1;
+                                             clear cornea.
+
+         Pose / attachment                   Eye pose, blink, brow, jaw and lip controls mapped to evaluated tracks /
+                                             morph curves; verify grin, focus, surprise.
+
+
+
+                                                    Build and integration workflow
+
+        01 Resolve                                        02 Integrate                        03 Replay
+        Select exact component and                        Use canonical skeleton/slot         Check source pose and all
+        existing source mesh revision.                    mapping; compare rest               relevant in-game extreme poses.
+                                                          geometry.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        No facial identity change, lid gaps or lip clipping.                Proposed implementation; actual asset export,
+                                                                            import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-019 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX skeletal mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               019 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 19
+    heading: Face, eyes and facial controls integration
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 6c218455d9f26b4ad99fb9d2cbe979d760ed5fca0c8f0acb44eb3646b9b56696
+    mediaSha256: fe1a8aaaa4cc546b97ea0e15a1a85d24482256de9dbe1648349c75f6da6fbc87
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-019
+    printedReference: P1 31,35; P2 20–22; P3 19–20; P4 25–27; P6 15
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-skeletal-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p031
+    - asset-p035
+    - material-p019
+    - material-p020
+    - model-p020
+    - model-p021
+    - model-p022
+    - optimization-p015
+    - rig-p025
+    - rig-p026
+    - rig-p027
+- id: integration-p020
+  group: source-integration-p020
+  image: media/integration-p020.avif
+  caption: Hair and beard integration
+  notes:
+    action: Game Asset Export and Integration · page 20
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      PLAYER | JR-INT-020                                                                  P1 32,35; P2 23–24; P3 21–22; P4 28; P6 16
+
+
+
+                                            Hair and beard integration
+
+      Integrate this exact hero component into the canonical skeletal assembly. Preserve the source
+      identity and material/rig bindings; a part-specific reimport must not move any other component.
+
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-CHR-HERO-HAIR-01
+
+
+                                                                               EXCHANGE
+                                                                               Reviewed skinned component
+
+
+                                                                               UE HERO
+                                                                               Canonical SK + correct slot
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock                         Hair crown186.5 cm; max W26/D25.5; crown rise6.5 cm; original swept curls
+                                             and connected facial hair.
+
+         Export / import                     Import hair/beard as bound component(s) of hero, LOD4k/2k/1k proposal.
+                                             Preserve scalp/face local bind, curl mesh outline.
+
+         Material                            Hair #302218 rough .36; beard #2B211B rough .46; hair2048→1024,
+                                             beard1024→512 trial.
+
+         Pose / attachment                   Head deform attachment; preserve beard/moustache/brows on expression;
+                                             test face, overhead reach, roll and slide.
+
+
+
+                                                    Build and integration workflow
+
+        01 Resolve                                        02 Integrate                        03 Replay
+        Select exact component and                        Use canonical skeleton/slot         Check source pose and all
+        existing source mesh revision.                    mapping; compare rest               relevant in-game extreme poses.
+                                                          geometry.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        No detached hair, new collider, changed silhouette                  Proposed implementation; actual asset export,
+        or concealed expression.                                            import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-020 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX skeletal mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               020 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 20
+    heading: Hair and beard integration
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 739652f82711cb46d41bdf2bd21685f4138b0dd9a72c5d1d0414ea9102161afa
+    mediaSha256: 84bc28dbd3f2cdc3e733bb1685ccdb9ca4dd97157279e2b57e50597b89fd0e37
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-020
+    printedReference: P1 32,35; P2 23–24; P3 21–22; P4 28; P6 16
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-skeletal-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p032
+    - asset-p035
+    - material-p021
+    - material-p022
+    - model-p023
+    - model-p024
+    - optimization-p016
+    - rig-p028

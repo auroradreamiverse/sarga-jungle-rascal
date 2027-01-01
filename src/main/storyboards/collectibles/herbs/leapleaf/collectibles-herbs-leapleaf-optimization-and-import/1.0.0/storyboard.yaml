@@ -1,0 +1,228 @@
+---
+schemaVersion: 3
+metadata:
+  id: collectibles-herbs-leapleaf-optimization-and-import
+  title: Leapleaf — Optimization And Import
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.collectibles.herbs
+    id: leapleaf
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: optimization-and-import
+  description: Jungle Rascal design reference for Leapleaf — Optimization And Import.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Leapleaf — Optimization And Import.
+  tags:
+  - jungle-rascal
+  - optimization-and-import
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p065
+  title: Leapleaf H01
+  parent: null
+  description: Game Asset Optimization · page 65
+- id: source-integration-p069
+  title: Leapleaf H01
+  parent: null
+  description: Game Asset Export and Integration · page 69
+panels:
+- id: optimization-p065
+  group: source-optimization-p065
+  image: media/optimization-p065.avif
+  caption: Leapleaf H01
+  notes:
+    action: Game Asset Optimization · page 65
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      COLLECTIBLES | JR-OPT-065                                                                          P1 58; P2 86; P3 86
+
+
+
+                                                     Leapleaf H01
+
+      Optimize the original collectible or attachment geometry while preserving its exact visible
+      identity, attachment, query centre and current design-defined behaviour.
+
+
+                Existing design reference                                  Budget / measurement plan
+
+                                                                             Proposed triangle ceilings
+                                                                    LOD0                                            480
+
+
+                                                                    LOD1                                            240
+
+
+                                                                    LOD2                                            120
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                     triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source identity               Leapleaf upright spear-leaf herb, yellow-green veins; ground base
+                                      H.62/centre .80, X.75; canopy base −.83/centre −.65, X.70.
+
+        Geometry                      Preserve distinctive form and true centre; reduce inner leaf overlap. No
+                                      mesh-driven ability logic.
+
+        Materials                     1024² authoring →512² trial; retain hue and vein readability; no invented
+                                      glow.
+
+        Gameplay lock                 Same .85 XY / ±.45 Z query; higher jump only; duration, stacking and
+                                      magnitude not approved.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Measure                               02 Derive                          03 Test
+        Record exact asset dimensions,           Reduce hidden details, preserve    Inspect pickup at all visible
+        triangle count, pivot, attachment        silhouette and attachment          distances; replay query
+        and texture bytes.                       surfaces.                          acceptance independently of
+                                                                                    mesh LOD.
+
+
+
+       Acceptance gate                                             Design boundary
+       Exact pickup identifier and enhanced-jump trigger           Proposed production budgets; actual meshes,
+       preserved; no other power.                                  device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-065 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                065 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 65
+    heading: Leapleaf H01
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 230fc034cf862b0faebfa58d7d279a9d502e3c8ce9ee82cc6a3c06279e194f6d
+    mediaSha256: c4feb42ff233e1ac22d2c89611007e87c14a352a3de4f936482a4f07187301cb
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-065
+    printedReference: P1 58; P2 86; P3 86
+    relatedSourcePanels:
+    - asset-p058
+    - material-p086
+    - model-p086
+- id: integration-p069
+  group: source-integration-p069
+  image: media/integration-p069.avif
+  caption: Leapleaf H01
+  notes:
+    action: Game Asset Export and Integration · page 69
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      COLLECTIBLES | JR-INT-069                                                                             P1 58; P2 86; P3 86; P6 65
+
+
+
+                                                               Leapleaf H01
+
+      Import this exact source collectible or host using independent visual meshes, attachment
+      metadata and a separate query contract. Collection state cannot be inferred from rendering.
+
+
+                    Existing design reference                                                Integration flow
+
+                                                                                SOURCE
+                                                                                JR-COL-HRB-H01
+
+
+                                                                                UE ASSET
+                                                                                Canonical mesh + slot map
+
+
+                                                                                RUNTIME
+                                                                                Typed anchor / query or host
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock                          Upright spear-leaf herb with yellow-green veins; ground base H.62/centre .80
+                                              and X.75; canopy base −.83/centre −.65 and X.70.
+
+         Mesh / maps                          SM_JR_COL_HRB_H01, 480/240/120 proposed; 1024²→512² trial; base pivot
+                                              and distinct plant silhouette.
+
+         Anchor / role                        Only existing higher-jump pickup, .85 XY / ±.45 Z query from source. FX at
+                                              actual plant base; no duration or stacking inferred.
+
+         UE integration                       Registry references one asset ID per variant. Attach using converted local
+                                              transforms; separate nonblocking query and occurrence state.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                            03 Assemble
+        Stage mesh, material IDs, exact                   Assign explicit LOD files and        Place at validated source anchor,
+        pivot and attachment transforms.                  reviewed texture slots.              replay query or host retention.
+
+
+
+
+        Acceptance gate                                                      Design boundary
+        Correct higher-jump event once; no other                             Proposed implementation; actual asset export,
+        mechanic or floating icon.                                           import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-069 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                                069 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 69
+    heading: Leapleaf H01
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: f91375d25256cd0672ea56bfe528430ac0191f6ecb4e0e2caa7e0b4d447a38eb
+    mediaSha256: e1d1841cb44f5607c1a710a1698c2c0820f97a33af8e0a55e6a1023c6763dd76
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-069
+    printedReference: P1 58; P2 86; P3 86; P6 65
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p058
+    - material-p086
+    - model-p086
+    - optimization-p065

@@ -1,0 +1,641 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-movement-neutral-and-running
+  title: Hero Movement — Neutral And Running · Part 1
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: movement
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: neutral-and-running
+  description: Jungle Rascal design reference for Hero Movement — Neutral And Running · Part 1.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Movement — Neutral And Running · Part 1.
+  tags:
+  - jungle-rascal
+  - neutral-and-running
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p009
+  title: Hero neutral pose
+  parent: null
+  description: Animation · page 9
+- id: source-animation-p010
+  title: Hero standing and idle
+  parent: null
+  description: Animation · page 10
+- id: source-animation-p011
+  title: Hero crouching
+  parent: null
+  description: Animation · page 11
+- id: source-animation-p012
+  title: Hero running cycle
+  parent: null
+  description: Animation · page 12
+- id: source-animation-p013
+  title: Hero running arm movement
+  parent: null
+  description: Animation · page 13
+- id: source-animation-p014
+  title: Hero running foot movement
+  parent: null
+  description: Animation · page 14
+panels:
+- id: animation-p009
+  group: source-animation-p009
+  image: media/animation-p009.avif
+  caption: Hero neutral pose
+  notes:
+    action: Animation · page 9
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      HERO GROUND MOVEMENT | JR-ANM-009                                                            Asset 29–30; Rig 2, 5, 10
+
+
+                                               Hero neutral pose
+
+      Preserve the exact original bare-foot hero in the 20° A-pose. Neutral is the reference for rest
+      transforms, not an in-game standing animation.
+
+                 Existing design reference                                    Timing & control intent
+
+                                                                     Reference pose: one key; no
+                                                                     movement or gameplay state
+
+
+
+
+                                                                     Create the named Action or pose strip. Key
+                                                                     ROOT-motion reference, CTRL targets and matching
+                                                                     FK; evaluate DEF chains and full costume.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                      Ref                                     Fit                                    Lock
+
+
+
+
+                 Front A-pose                             Bind check                             Rest matrices
+
+                    20° arms                               Root floor                             No transform
+
+
+
+                                                     Animation contract
+
+        Height                          Skull 1.80 m; hair crown 1.865 m; root at floor centre
+
+
+        Limb guides                     Upper/forearm .31/.28 m; thigh/shank .45/.43 m
+
+
+        Costume                         Olive wrapped shorts; orange sash left; strap left to right bag
+
+
+        Controls                        Clear all pose offsets; ROOT-motion and DEF bind unchanged
+
+
+
+
+       Acceptance gate                                              Design boundary
+       Neutral reset returns original measured mesh;                Source neutral A-pose is exact; it is not the
+       no bag egg on master.                                        runtime .85 m width limit. Diagram is a simplified
+                                                                    pose schematic.
+
+
+
+       JR-ANM-009 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                   009 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 9
+    heading: Hero neutral pose
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 29589e621c927e181cde5e469e12b4b03e16343cce96f95b898b2c8d228b5622
+    mediaSha256: edd7afec2d6e29d6b433b1169e7cda4f7471c61b0d125964f01025805e14c1c4
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-009
+    printedReference: Asset 29–30; Rig 2, 5, 10
+    relatedSourcePanels:
+    - asset-p029
+    - asset-p030
+    - rig-p002
+    - rig-p005
+    - rig-p010
+- id: animation-p010
+  group: source-animation-p010
+  image: media/animation-p010.avif
+  caption: Hero standing and idle
+  notes:
+    action: Animation · page 10
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      HERO GROUND MOVEMENT | JR-ANM-010                                                 Concept 3; Asset 29; Rig 10–15, 24
+
+
+                                         Hero standing and idle
+
+      Define a restrained opening-scene standing loop before the staged action. Maintain both soles on
+      grade, with subtle breathing and gaze.
+
+                 Existing design reference                                   Timing & control intent
+
+                                                                   Preview 60-frame interval at 30 fps (2
+                                                                   s), repeat endpoints
+
+
+
+
+                                                                   Create the named Action or pose strip. Key
+                                                                   ROOT-motion reference, CTRL targets and matching
+                                                                   FK; evaluate DEF chains and full costume.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                  0%                             25%                        50%                         100%
+
+
+
+
+           Neutral stand                        Inhale                     Exhale                  Neutral stand
+
+               Both soles                     Chest rises               Weight centre                 Match start
+
+
+
+                                                     Animation contract
+
+        Feet                            Both IK soles fixed; knee flex only to maintain support
+
+
+        Torso                           Small chest rise and pelvis shift, no root motion
+
+
+        Arms                            Relax from A pose; hand FK, fingers naturally curved
+
+
+        Face                            Occasional blink/gaze via separate shape/gaze control
+
+
+
+
+       Acceptance gate                                            Design boundary
+       No sliding feet, breathing mesh clipping or                Standing idle is an opening presentation fixture
+       newly introduced idle during continuous run.               only, not a pause or stop mechanic.
+
+
+
+
+       JR-ANM-010 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                 010 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 10
+    heading: Hero standing and idle
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 543812f5aec6cf326e2b0567c2e0fd694314595dc0d97fb21688b78daf98e54d
+    mediaSha256: 4bcba3544675e6e74556d884ee530f84818d28b8d816cabe3b3741a86788ea8e
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-010
+    printedReference: Concept 3; Asset 29; Rig 10–15, 24
+    relatedSourcePanels:
+    - asset-p029
+    - concept-p003
+    - rig-p010
+    - rig-p011
+    - rig-p012
+    - rig-p013
+    - rig-p014
+    - rig-p015
+    - rig-p024
+- id: animation-p011
+  group: source-animation-p011
+  image: media/animation-p011.avif
+  caption: Hero crouching
+  notes:
+    action: Animation · page 11
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      HERO GROUND MOVEMENT | JR-ANM-011                                                 Concept 3; Asset 66; Rig 21–24, 97
+
+
+                                                  Hero crouching
+
+      Prepare the original hero for low opening pickups using hips, knee and ankle bends, with a
+      reachable hand target.
+
+                 Existing design reference                                   Timing & control intent
+
+                                                                   One-shot crouch fixture; phase fixed to
+                                                                   stance support, not runtime duration
+
+
+
+
+                                                                   Create the named Action or pose strip. Key
+                                                                   ROOT-motion reference, CTRL targets and matching
+                                                                   FK; evaluate DEF chains and full costume.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                  0%                             35%                       70%                            100%
+
+
+
+
+                 Stand                      Bend knees                Reach crouch                        Hold
+
+               Both feet                     Pelvis lowers              Hand target                    Ready to lift
+
+
+
+                                                     Animation contract
+
+        Pelvis                          Lower smoothly; pitch trunk forward relative to planted feet
+
+
+        Legs                            Two-leg IK without stretch; knees aligned over feet
+
+
+        Arms                            FK into reach, then IK on actual prop or rescue target
+
+
+        Bounds                          Full costume; no contact with scenery, bag or sash
+
+
+
+
+       Acceptance gate                                           Design boundary
+       Knees, feet and hands satisfy source rig lengths;         Existing design and rig dimensions govern;
+       no balance loss or prop penetration.                      phases are proposed normalized authoring
+                                                                 guides. No gameplay timing or speed is fixed.
+
+
+
+       JR-ANM-011 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                   011 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 11
+    heading: Hero crouching
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 3ce86b0cc9ac14cebdc118b20d50645038d1f464a0a7859273edf82e11f29b82
+    mediaSha256: 8c37fd3070e44e2f96ce92e0916e5c32aae6caf2b1d0d78507355a6194c5d867
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-011
+    printedReference: Concept 3; Asset 66; Rig 21–24, 97
+    relatedSourcePanels:
+    - asset-p066
+    - concept-p003
+    - rig-p021
+    - rig-p022
+    - rig-p023
+    - rig-p024
+    - rig-p097
+- id: animation-p012
+  group: source-animation-p012
+  image: media/animation-p012.avif
+  caption: Hero running cycle
+  notes:
+    action: Animation · page 12
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      HERO GROUND MOVEMENT | JR-ANM-012                                                          Concept 2, 6; Rig 12–24, 90
+
+
+                                             Hero running cycle
+
+      A continuous running loop drives the hero along the selected path. Keep body movement
+      rhythmic and motor-driven, with alternate foot contacts.
+
+                 Existing design reference                                    Timing & control intent
+
+                                                                    Proposed preview 24-frame interval
+                                                                    (0.8 s at 30 fps); 0/50% opposite
+                                                                    contact
+
+
+
+                                                                    Create one symmetrical cycle, then layer natural
+                                                                    asymmetry for sash/strap/bag. Match pose
+                                                                    velocity at seam.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+               0%                      25%                    50%                    75%                     100%
+
+
+
+
+         Left contact             Pass / flight          Right contact           Pass / flight            Left contact
+
+           L stance                  L release              R stance               R release               Match start
+
+
+
+                                                     Animation contract
+
+        Root                            In-place clip; speed set by route motor, no double displacement
+
+
+        Feet                            FOOT_L/R_DOWN at evaluated contact; lift at toe-off
+
+
+        Body                            Pelvis vertical oscillation; chest and shoulders counter-rotate
+
+
+        Stride                          Adjust cycle rate to measured stride length and motor travel
+
+
+
+
+       Acceptance gate                                            Design boundary
+       Run loop closure, foot planting, balanced limbs            Existing design and rig dimensions govern;
+       and full .85 m runtime width.                              phases are proposed normalized authoring
+                                                                  guides. No gameplay timing or speed is fixed.
+
+
+
+       JR-ANM-012 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                   012 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 12
+    heading: Hero running cycle
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 3cba3816d431be70e9f8a0baec2fd95234db397fdb85fcd180571feba392428a
+    mediaSha256: 2c926e3b9e8492707f74009b68fbbf43f71a3c9e8b78467344b9f50e816faf2f
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-012
+    printedReference: Concept 2, 6; Rig 12–24, 90
+    relatedSourcePanels:
+    - concept-p002
+    - concept-p006
+    - rig-p012
+    - rig-p013
+    - rig-p014
+    - rig-p015
+    - rig-p016
+    - rig-p017
+    - rig-p018
+    - rig-p019
+    - rig-p020
+    - rig-p021
+    - rig-p022
+    - rig-p023
+    - rig-p024
+    - rig-p090
+- id: animation-p013
+  group: source-animation-p013
+  image: media/animation-p013.avif
+  caption: Hero running arm movement
+  notes:
+    action: Animation · page 13
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      HERO GROUND MOVEMENT | JR-ANM-013                                                         Asset 30; Rig 14, 16–20
+
+
+                                 Hero running arm movement
+
+      Coordinate alternating arm swing with opposite leg motion; preserve the bare torso and
+      asymmetric costume.
+
+                Existing design reference                                  Timing & control intent
+
+                                                                 Same running phase as page 12;
+                                                                 shoulder swing continuous
+
+
+
+
+                                                                 Create the named Action or pose strip. Key
+                                                                 ROOT-motion reference, CTRL targets and matching
+                                                                 FK; evaluate DEF chains and full costume.
+                Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                 0%                             25%                       50%                          100%
+
+
+
+
+          L foot forward                    Arms pass               R foot forward                     Repeat
+
+            R arm forward                   Elbows bend               L arm forward              Match endpoints
+
+
+
+                                                    Animation contract
+
+        Controls                       FK upper_arm/forearm and hand; clavicle small counter-rotation
+
+
+        Guide                          Upper arm .31 m; forearm .28 m; shoulder clearance .85 width
+
+
+        Pose                           Elbows softly bent; fingers loosely curved; no clenched prop in base
+
+
+        Layer                          Carry-specific arm offsets only for opening or approved carry
+
+
+
+
+       Acceptance gate                                          Design boundary
+       No hand/torso or strap intersection; swing               Existing design and rig dimensions govern;
+       opposite leg, no uncontrolled wrist twist.               phases are proposed normalized authoring
+                                                                guides. No gameplay timing or speed is fixed.
+
+
+
+       JR-ANM-013 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                               013 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 13
+    heading: Hero running arm movement
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 78c631b3f2706f05ea62e9c56d8fbd17c87f3e76445728596de0e507bbf0a19e
+    mediaSha256: aa8de9d86d183e1fb1f23bf730df267cbc02c070fcc9d5129a89206f3a84d668
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-013
+    printedReference: Asset 30; Rig 14, 16–20
+    relatedSourcePanels:
+    - asset-p030
+    - rig-p014
+    - rig-p016
+    - rig-p017
+    - rig-p018
+    - rig-p019
+    - rig-p020
+- id: animation-p014
+  group: source-animation-p014
+  image: media/animation-p014.avif
+  caption: Hero running foot movement
+  notes:
+    action: Animation · page 14
+    caption: |2
+                                         3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                         JUNGLE RASCAL
+      HERO GROUND MOVEMENT | JR-ANM-014                                                            Asset 30; Rig 21–24, 102
+
+
+                                   Hero running foot movement
+
+      Define alternate sole contact, heel-to-toe weight transfer and lifted swing. Preserve barefoot toe
+      anatomy and terrain-grade contact.
+
+                  Existing design reference                                     Timing & control intent
+
+                                                                       Reference gait page 12; stance window
+                                                                       solved against actual motion
+
+
+
+
+                                                                       Create the named Action or pose strip. Key
+                                                                       ROOT-motion reference, CTRL targets and matching
+                                                                       FK; evaluate DEF chains and full costume.
+                  Source artwork • design identity only
+
+
+                             Key poses and event sequence | normalized phase
+
+                0%                      25%                   50%                      75%                  100%
+
+
+
+
+             Left plant             Left toe-off          Right plant             Right toe-off           Left plant
+
+               L sole                 L releases              R sole                 R releases             Repeat
+
+
+
+                                                      Animation contract
+
+        Contact                          SOCKET-foot.L/R at evaluated sole; terrain normal
+
+
+        IK                               Stance foot locked world-relative, swing foot free FK
+
+
+        Leg                              Thigh .45/shank .43 m; align knee pole, no stretch
+
+
+        Events                           Foot down once; dust only on physical terrain support
+
+
+
+
+       Acceptance gate                                             Design boundary
+       No foot skating, sinking or fake dust during                Existing design and rig dimensions govern;
+       airborne phase; toes preserve shape.                        phases are proposed normalized authoring
+                                                                   guides. No gameplay timing or speed is fixed.
+
+
+
+       JR-ANM-014 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                  014 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 14
+    heading: Hero running foot movement
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: a313b8c69df72545b17e0f0cfb34e85b661b617dff29ef3739fd561d1099d066
+    mediaSha256: cd2b1e8c57d8aa383a0e3454c3de6c19340c9a5de0df391be52e5db79823e99a
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-014
+    printedReference: Asset 30; Rig 21–24, 102
+    relatedSourcePanels:
+    - asset-p030
+    - rig-p021
+    - rig-p022
+    - rig-p023
+    - rig-p024
+    - rig-p102

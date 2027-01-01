@@ -1,0 +1,102 @@
+---
+schemaVersion: 3
+metadata:
+  id: game-run-lifecycle-continuous-chase
+  title: Run Lifecycle — One Continuous Chase
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.game
+    id: run-lifecycle
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: continuous-chase
+  description: Jungle Rascal design reference for Run Lifecycle — One Continuous Chase.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Run Lifecycle — One Continuous Chase.
+  tags:
+  - jungle-rascal
+  - continuous-chase
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-concept-p002
+  title: One Continuous Chase
+  parent: null
+  description: Game Requirements · page 2
+panels:
+- id: concept-p002
+  group: source-concept-p002
+  image: media/concept-p002.avif
+  caption: One Continuous Chase
+  notes:
+    action: Game Requirements · page 2
+    caption: |2
+                                                     GAME CONCEPT
+
+
+
+
+                          JUNGLE RASCAL
+                                        One Continuous Chase
+
+      Forward movement continues as the runner chooses among natural forest paths, avoids
+      obstacles and gathers collectibles. Suitable tree sections carry the chase into the canopy.
+
+                                                                           CHOOSE A PATH
+
+
+                                                                     Read the left, centre and right
+                                                                     paths as they weave around
+                                                                     different trees, roots and patches
+                                                                     of undergrowth.
+
+
+
+
+                                                                        MOVE AND COLLECT
+
+
+                                                                     Jump, slide, roll or change path
+                       Ground running: toward the viewer             to avoid danger. Gather fruits
+                                                                     and pick up herbs while the
+                                                                     chase keeps moving.
+
+
+
+
+                                                                          CONTINUE ABOVE
+
+
+                                                                     Move hand-over-hand beneath
+                                                                     the connected vine mesh in
+                                                                     canopy sections. Forward travel
+                                                                     and choices between
+                                                                     neighbouring routes continue
+                                                                     above the ground.
+                   Canopy travel: away from the viewer
+
+
+
+
+                 Keep moving. Read the forest. Choose a path. Collect along the way.
+
+
+       Jungle Rascal                                  Game concept                               02
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: concept
+    page: 2
+    heading: One Continuous Chase
+    pdfSha256: fa519b7929ebbaaab15caa4d2dbcde32bbf4ff1c4fe4e96477e42d85729ed15e
+    renderedRgbSha256: 0d50310864083fffdd25c5800a81ea14e5416dfc95bbd6628359c2c3a42c0d26
+    mediaSha256: ccfa0a2dd7be60acb30453d01c7ba4c9307c4eaa23ee0ad2e34ed1174ba8d124
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440

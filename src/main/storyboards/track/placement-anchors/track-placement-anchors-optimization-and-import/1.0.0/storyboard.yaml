@@ -1,0 +1,230 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-placement-anchors-optimization-and-import
+  title: Placement Anchors — Optimization And Import
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track
+    id: placement-anchors
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import
+  description: Jungle Rascal design reference for Placement Anchors — Optimization And Import.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Placement Anchors — Optimization And Import.
+  tags:
+  - jungle-rascal
+  - optimization-and-import
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p095
+  title: Placement anchors, grip contacts and collision clearance
+  parent: null
+  description: Game Asset Optimization · page 95
+- id: source-integration-p099
+  title: Placement anchors, grip contacts and collision integration
+  parent: null
+  description: Game Asset Export and Integration · page 99
+panels:
+- id: optimization-p095
+  group: source-optimization-p095
+  image: media/optimization-p095.avif
+  caption: Placement anchors, grip contacts and collision clearance
+  notes:
+    action: Game Asset Optimization · page 95
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      TRACK MODULES | JR-OPT-095                                                                   P1 27; P2 112; P4 94–96
+
+
+
+       Placement anchors, grip contacts and collision clearance
+
+      Keep authored placement points, exact grip surfaces and tested collision clearance as small
+      separate metadata and physics structures, rather than coupling them to changing render
+      meshes.
+
+                Existing design reference                                  Budget / measurement plan
+
+                                                                     AUTHOR
+                                                                     Typed local Empty anchors
+
+
+                                                                     RESOLVE
+                                                                     Exact surface / sweep
+
+
+                                                                     VALIDATE
+                                                                     Every route and LOD
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Anchor records                Original local transform, typed route/slot, asset ID, event ID and role:
+                                      obstacle, animal, pickup, grip, support / seam.
+
+        Precision                     Keep full transforms and source spline interpolation; no quantization beyond
+                                      validated position/tangent tolerance.
+
+        Collision                     Simple fitted proxies only where motor outcome matches source sweep;
+                                      keep actual contact targets independent.
+
+        Budget                        Share immutable anchor templates; per occurrence store only transform,
+                                      state and active references; no duplicate meshes.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Extract                               02 Fit                              03 Validate
+        Audit all typed anchors against          Resolve mesh/collider/pickup and    Test every legal route, motion,
+        source page-27 table and actual          grip surfaces; retain pivot and     seam and event at all render
+        geometry.                                collision geometry.                 LODs.
+
+
+
+
+       Acceptance gate                                            Design boundary
+       Zero changed anchors, missed contacts, false               Proposed production budgets; actual meshes,
+       blocks or duplicate events.                                device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-095 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                               095 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 95
+    heading: Placement anchors, grip contacts and collision clearance
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 4b03bda4f99741617968c15d5fa40b8795b7f353972a0082fadf2ebc092070ed
+    mediaSha256: 604f6ab8f8cf33757f4024827f55a3df26a6d39cbcc143ecea88785fc7c086f5
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-095
+    printedReference: P1 27; P2 112; P4 94–96
+    relatedSourcePanels:
+    - asset-p027
+    - model-p112
+    - rig-p094
+    - rig-p095
+    - rig-p096
+- id: integration-p099
+  group: source-integration-p099
+  image: media/integration-p099.avif
+  caption: Placement anchors, grip contacts and collision integration
+  notes:
+    action: Game Asset Export and Integration · page 99
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      TRACK | JR-INT-099                                                                              P1 27; P2 112; P4 94–96; P6 95
+
+
+       Placement anchors, grip contacts and collision integration
+
+      Export authoritative typed source Empty/guide metadata into Unreal module records instead of
+      treating arbitrary FBX scene objects as gameplay logic. Use exact local transforms and
+      independent contact/collision references.
+
+                    Existing design reference                                                Integration flow
+
+                                                                              BLENDER
+                                                                              Typed source Empty / guide
+
+
+                                                                              JSON
+                                                                              Source ID + local full frame
+
+
+                                                                              UE DATA
+                                                                              Parsed anchor + actual target
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Anchor schema                        Proposed fields: sourceAnchorId/type, routeId, assetId, local transform in source
+                                              metres, support/contact reference, source revision; per-occurrence ID at runtime.
+
+         Conversion                           UE local =100(Y,X,Z); full orientation conversion. Static mesh socket only
+                                              where verified; sidecar authoritative for module/route records.
+
+         Typed roles                          OBS, ANI, PCK, G/C seam, grip and support; obstacle/animal/pickup proxy
+                                              separate from render mesh. Exact source page27 tables.
+
+         Validation                           Check every ID, anchor position and orientation, actual grip surface, sweep
+                                              and query. No arbitrary socket rename or nearest-point drift.
+
+
+
+                                                     Build and integration workflow
+
+        01 Extract                                        02 Import                           03 Compare
+        Serialize typed source markers                    Validate schema and references;     World-transform assembled
+        and exact route curves.                           create local runtime components.    targets; verify collision and
+                                                                                              contact.
+
+
+
+
+        Acceptance gate                                                    Design boundary
+        Zero missing or shifted anchors, wrong placement,                  Proposed implementation; actual asset export,
+        query/collision mismatch or extra contact.                         import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-099 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                              099 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 99
+    heading: Placement anchors, grip contacts and collision integration
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 790ac3a66daa2aae734103c9194a7270578d8a714e544fc89f8d6d86e67e6a9d
+    mediaSha256: 45fed793fb2801f928111b1b90929932ff883df9d4a65b77489c78a551fc7b14
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-099
+    printedReference: P1 27; P2 112; P4 94–96; P6 95
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p027
+    - model-p112
+    - optimization-p095
+    - rig-p094
+    - rig-p095
+    - rig-p096

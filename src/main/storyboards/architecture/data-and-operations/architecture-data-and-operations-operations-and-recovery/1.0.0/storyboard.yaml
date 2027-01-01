@@ -1,0 +1,279 @@
+---
+schemaVersion: 3
+metadata:
+  id: architecture-data-and-operations-operations-and-recovery
+  title: Data And Operations — Operations And Recovery
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.architecture
+    id: data-and-operations
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: operations-and-recovery
+  description: Jungle Rascal design reference for Data And Operations — Operations And Recovery.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Data And Operations — Operations And Recovery.
+  tags:
+  - jungle-rascal
+  - operations-and-recovery
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1440
+      height: 1018
+    aspect_ratio: 1440:1018
+groups:
+- id: source-architecture-p032
+  title: Operations | Telemetry, logs and service health
+  parent: null
+  description: System Architecture · page 32
+- id: source-architecture-p033
+  title: Operations | Service sizing and deployment
+  parent: null
+  description: System Architecture · page 33
+- id: source-architecture-p034
+  title: Operations | Failure handling and durable recovery
+  parent: null
+  description: System Architecture · page 34
+- id: source-architecture-p035
+  title: Operations | CI/CD release and rollback
+  parent: null
+  description: System Architecture · page 35
+panels:
+- id: architecture-p032
+  group: source-architecture-p032
+  image: media/architecture-p032.avif
+  caption: Operations | Telemetry, logs and service health
+  notes:
+    action: System Architecture · page 32
+    caption: |2
+       JUNGLE
+       RASCAL
+                          Jungle Rascal
+                          System Architecture • Technical design proposal
+
+
+
+
+        Operations | Telemetry, logs and service health
+
+      Use structured diagnostics that can correlate a failed run release or API request without leaking identity or credentials.
+
+
+
+
+        Client metrics                                      API metrics                                               Data / worker metrics
+        Frame time, crash, chunk readiness, terminal        Latency, request rate, error rate, receipt                DB saturation, transaction latency, pending
+        reason, release tuple; bounded event buffer         conflicts, auth failures; correlation request ID          outbox age, job retries, backup status
+
+
+
+
+                         Dashboards & alerts
+                         Separate runtime performance, release health, API availability and storage failures
+
+
+
+
+        Offline diagnostics                                                                Operational thresholds
+        Buffer only bounded, permitted events; discard oldest low-priority                 Set measurable alert thresholds after load tests; segment by
+        telemetry before gameplay saves. Diagnostic submission never blocks                platform/build/content and error category. Avoid raw tokens, identity
+        a run.                                                                             subjects or full input traces.
+
+
+
+       Analytics is conditional; instrument local developer diagnostics even when production analytics is disabled.
+
+
+      JUNGLE RASCAL / TECHNICAL DESIGN                             Proposed architecture • 23 December 2026                                                        32 / 37
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: architecture
+    page: 32
+    heading: Operations | Telemetry, logs and service health
+    pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
+    renderedRgbSha256: 54b404e4a58a9f59012a5514cdb0b35e9bef537dc41e2f18d4cd54aa2421524e
+    mediaSha256: 33f241c77a56424ec970f1059aa0da7c7c5978f9ce158cdd8033610c60b7f095
+    avifQuality: 60
+    pixelWidth: 1440
+    pixelHeight: 1018
+- id: architecture-p033
+  group: source-architecture-p033
+  image: media/architecture-p033.avif
+  caption: Operations | Service sizing and deployment
+  notes:
+    action: System Architecture · page 33
+    caption: |2
+       JUNGLE
+       RASCAL
+                          Jungle Rascal
+                          System Architecture • Technical design proposal
+
+
+
+
+        Operations | Service sizing and deployment
+
+      Start with the smallest maintainable architecture and scale measurable bottlenecks. Gameplay CPU stays on player devices.
+
+
+
+
+        API tier                                                                            Worker tier
+        Run the API image with release and intake modules; TLS ingress                      Run the same server image in worker mode; claim SQL outbox jobs
+        routes HTTPS. Health/readiness report dependency availability.                      with leases. Scale on queue age and throughput.
+
+
+
+
+                           Data tier
+                           PostgreSQL on private network; migrations run before promotion. Connection pool, run/revision indexes,
+                           backups.
+
+
+
+
+        Capacity estimate                                                                  Local and production runtime
+        Peak API requests/sec ≈ online active players × requests per player per            Local dev: Compose starts proxy, API, worker, PostgreSQL and
+        minute ÷ 60 × burst factor. Artifact bandwidth ≈ bytes/download ×                  optional object store. Production: same versioned images, private
+        downloads/sec.                                                                     database, managed TLS, secrets and persistent volume/backup.
+
+
+
+       Size replicas from load tests; no Kubernetes, matchmaking, regional simulation fleets or persistent sockets required by this baseline.
+
+
+      JUNGLE RASCAL / TECHNICAL DESIGN                             Proposed architecture • 23 December 2026                                                    33 / 37
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: architecture
+    page: 33
+    heading: Operations | Service sizing and deployment
+    pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
+    renderedRgbSha256: 61669712c3a13e03f08b9129bf3b47510a339696072df170422940964312f507
+    mediaSha256: 36229ba35f37064970c0f96fcc093e3bf4d7970785008f385dc47d71eec0bd54
+    avifQuality: 60
+    pixelWidth: 1440
+    pixelHeight: 1018
+- id: architecture-p034
+  group: source-architecture-p034
+  image: media/architecture-p034.avif
+  caption: Operations | Failure handling and durable recovery
+  notes:
+    action: System Architecture · page 34
+    caption: |2
+       JUNGLE
+       RASCAL
+                          Jungle Rascal
+                          System Architecture • Technical design proposal
+
+
+
+
+        Operations | Failure handling and durable recovery
+
+      A failed subsystem must have a bounded effect. Data durability and local gameplay are distinct availability concerns.
+
+
+
+        API unreachable                    Run continues from verified release; queue eligible pending records; backoff until service returns.
+
+
+        Artifact unavailable               Use currently active compatible release; retry remote fetch later; no partial activation.
+
+
+        SQL transaction fails              Return retryable failure and no receipt; rollback incomplete state. Keep local job pending.
+
+
+        Worker crashes                     Durable outbox row remains reclaimable after lease expiry; retry idempotently; quarantine permanent failures.
+
+
+        Data corruption / outage           Restore encrypted backup and reconcile receipts from durable records; test recovery before release.
+
+
+
+
+        Recovery targets                                                                   Offline boundary
+        Agree recovery point and recovery time objectives before launch. Test              If installed assets are invalid or storage cannot persist, show
+        backup restore, receipt uniqueness and rollback of bad releases.                   repair/save-error state; never pretend the system completed
+                                                                                           successfully.
+
+
+
+       Failures must be observable, explicitly classified and recoverable without double counting.
+
+
+      JUNGLE RASCAL / TECHNICAL DESIGN                             Proposed architecture • 23 December 2026                                                  34 / 37
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: architecture
+    page: 34
+    heading: Operations | Failure handling and durable recovery
+    pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
+    renderedRgbSha256: 0574d828c3be9c546eaf1c8ac588f7b16359815c74727c212acc14a8ecc93ca2
+    mediaSha256: 86af4607b76b2cf4e00c258c2a896042d29231d1d24c8c13cb4a1bd5763aecbf
+    avifQuality: 60
+    pixelWidth: 1440
+    pixelHeight: 1018
+- id: architecture-p035
+  group: source-architecture-p035
+  image: media/architecture-p035.avif
+  caption: Operations | CI/CD release and rollback
+  notes:
+    action: System Architecture · page 35
+    caption: |2
+       JUNGLE
+       RASCAL
+                          Jungle Rascal
+                          System Architecture • Technical design proposal
+
+
+
+
+        Operations | CI/CD release and rollback
+
+      Publish application, compatible manifests and backend code as independently versioned artifacts with compatibility gates.
+
+
+
+
+        Build & test                                        Stage & verify                                           Promote / rollback
+        Pinned dependencies; unit, graph/property,          Deploy backend with backward-compatible                  Publish immutable assets, activate
+        asset and API-contract tests. Cook/sign             DB migration. Install candidate build;                   manifest pointer, release app by platform
+        target artifacts.                                   offline + network tests; manifest validation.            process; monitor and repoint on
+                                                                                                                     regressions.
+
+
+
+
+        Safe database changes                                                             Release gates
+        Expand schema first; deploy readers/writers compatible with both                  One approved tuple, matching manifest/digest, test report and rollback
+        versions; backfill and verify before removing old fields.                         procedure per channel. Separate development/staging credentials and
+                                                                                          production access.
+
+
+
+       Proposed containerized server; provider, pipeline tool and build OS open. Verify platform release requirements before implementation.
+
+
+      JUNGLE RASCAL / TECHNICAL DESIGN                            Proposed architecture • 23 December 2026                                                    35 / 37
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: architecture
+    page: 35
+    heading: Operations | CI/CD release and rollback
+    pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
+    renderedRgbSha256: 35bf01604c3843583817cad20c4e15f94bfd73e0d5e2adccc39db376c8f0a641
+    mediaSha256: a821f4a389d344685ed30f1221e207205c853446ff8abe55e38ff15597d2f7bc
+    avifQuality: 60
+    pixelWidth: 1440
+    pixelHeight: 1018

@@ -1,0 +1,405 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-seam-contract-track-design-and-sockets
+  title: Seam Contract — Track Design And Sockets
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track
+    id: seam-contract
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: track-design-and-sockets
+  description: Jungle Rascal design reference for Seam Contract — Track Design And Sockets.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Seam Contract — Track Design And Sockets.
+  tags:
+  - jungle-rascal
+  - track-design-and-sockets
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p003
+  title: Overall modular track architecture
+  parent: null
+  description: Asset Design and Specification · page 3
+- id: source-asset-p004
+  title: Standard module dimensions & connection points
+  parent: null
+  description: Asset Design and Specification · page 4
+- id: source-asset-p005
+  title: Three independent natural ground paths
+  parent: null
+  description: Asset Design and Specification · page 5
+- id: source-model-p015
+  title: Ground module validation and seam contract
+  parent: null
+  description: 3D-Modeling · page 15
+panels:
+- id: asset-p003
+  group: source-asset-p003
+  image: media/asset-p003.avif
+  caption: Overall modular track architecture
+  notes:
+    action: Asset Design and Specification · page 3
+    caption: |2
+                                        3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                       JUNGLE RASCAL
+      TRACK | JR-TRK-003                                                                      PROPOSED MODULE SYSTEM
+
+
+                           Overall modular track architecture
+
+      Reuse a finite forest-section library for an endless chase. Every section carries three distinct
+      ground paths; selected sections add the connected vine network above them.
+
+
+                                      One continuous assembled passage
+
+             GROUND                  ASCENT                 CANOPY                DESCENT                  GROUND
+
+        TOP PLAN • Ground network under every module
+
+
+
+
+                                                         Canopy above
+        SIDE ELEVATION • Selected runner route and ground pursuit
+                                               Z = 6.00 m grip plane (nominal)
+
+
+          Runner
+
+
+
+         Pursuer / ground route continuity
+                                                                                  Schematic, not a scaled fabrication drawing
+
+
+
+                            Separate geometry, traversal and placement layers
+
+         01 Base ground shell
+         Three paths, terrain, natural separators and standardized sockets continue through every section.
+
+
+         02 Optional traversal geometry
+         Add climb tree, connected vines, descent or marked connectors; preserve ground below.
+
+
+         03 Placement data + reusable assets
+         Place trunks, low branches, wildlife, fruits, herbs and foliage via sockets; moving actors are separate.
+
+
+
+
+       Reusable library                                             Endless sequencing
+       GND, ASC, CAN and DSC families. Bends and                    Pool sections after both actors pass. Reject
+       connector variants are members, not unique                   incompatible or unloaded joins; preserve a
+       levels.                                                      traversable continuation.
+
+
+           NEXT: exact socket positions, footprint, tangents and seam contract on page 4.
+
+
+       Aurora Dreamiverse • Blender production reference                                                            03 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 3
+    heading: Overall modular track architecture
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: bd3cb8a57770ed08d9ea5e6f364e7f50ddf2e44dcf3d4c9ea92da78fa253f8e2
+    mediaSha256: 8c9a00b82c5a4ad9e286a22cbb49384de5580e6fea484c10834ee49472059f5e
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TRK-003
+    printedReference: PROPOSED MODULE SYSTEM
+- id: asset-p004
+  group: source-asset-p004
+  image: media/asset-p004.avif
+  caption: Standard module dimensions & connection points
+  notes:
+    action: Asset Design and Specification · page 4
+    caption: |2
+                                          3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                          JUNGLE RASCAL
+      TRACK | JR-TRK-004                                                            PROPOSED FABRICATION STANDARD
+
+
+          Standard module dimensions & connection points
+
+      Use the same canonical coordinate frame for every section. The reference ground module is 30.00 m
+      long and 18.00 m wide; curved pieces use the same local cross-section along their centreline.
+
+
+            Plan view • reference module                               Socket coordinate contract (m)
+
+                            L     C        R                       Coordinates are in module-local X, Y, Z. The origin
+                                                                   O is the centre of the ground entry seam.
+                                                    OUT
+
+
+                                                                         Socket              X        Y         Z
+
+                                                                         G_IN_L             -5.00   0.00       0.00
+
+
+
+
+           30.00 m
+                                                                         G_IN_C             0.00    0.00       0.00
+                                                     +X
+                                                                         G_IN_R             5.00    0.00       0.00
+
+                                                    +Y                  G_OUT_L             -5.00   30.00      0.00
+
+                                                                        G_OUT_C             0.00    30.00      0.00
+
+                                                                        G_OUT_R             5.00    30.00      0.00
+                                      O             IN
+                                                                   C_IN_L/C/R and C_OUT_L/C/R: same X/Y as G
+                            L      C       R
+                                18.00 m                            sockets, Z = 6.00 m; add only at canopy seams.
+
+
+
+                                 End seam cross-section • transverse width
+                                                                                                       Grip Z = 6.00
+
+
+                                                 5.00 m                 5.00 m
+
+
+        Ground Z = 0.00               L                         C                       R
+                                               2.40 m clear width per ground path
+
+
+
+       Compatibility signatures                                   Fabrication join checks
+       GND: G → G. ASC: G → G+C. CAN: G+C →                       Snap position ≤ 0.01 m and tangent angle ≤
+       G+C. DSC: G+C → G. Match exit to next                      0.1° (proposed tolerances). Zero deliberate
+       entry by seam frame; curved sections rotate                seam gap; align terrain edge Z and tangent.
+       the entire output frame.                                   Keep collision and traversal continuous; no
+                                                                  hazard crossing a seam.
+
+
+
+                     All following track sheets use this invariant proposed socket interface.
+
+
+       Aurora Dreamiverse • Blender production reference                                                      04 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 4
+    heading: Standard module dimensions & connection points
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 266300acb058646a2886e4dba95ea220696d4253956bd1ea794a905b252af3c7
+    mediaSha256: 136ee1d8326eee68cea3f1cd80ca123d55eab8111ebc4fa6cff4f6dcd84d0744
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TRK-004
+    printedReference: PROPOSED FABRICATION STANDARD
+- id: asset-p005
+  group: source-asset-p005
+  image: media/asset-p005.avif
+  caption: Three independent natural ground paths
+  notes:
+    action: Asset Design and Specification · page 5
+    caption: |2
+                                        3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                       JUNGLE RASCAL
+      TRACK | JR-TRK-005                                                                    PROPOSED ROUTE STANDARD
+
+
+                        Three independent natural ground paths
+
+      Left, centre and right are separate forest footpaths, not painted lanes. Each follows its own spline;
+      route changing is allowed only at deliberately modeled connector openings.
+
+
+          Scaled plan • reference topology                                   Existing visual reference
+
+                           L       C         R
+
+
+
+
+              30.00 m
+
+                                                    +Y
+
+                                                                    Keep irregular tree trunks, roots and dense
+                                                                    undergrowth between the three trails. The
+                                                                    vegetation must not intrude into the usable
+                                                                    path clearance.
+
+                                                                    At the seams: L = -5.00 m, C = 0.00 m, R = +5.00 m.
+                           L        C        R
+                                 18.00 m                            Interior paths may bend independently; their entry
+                                                                    and exit tangents match +Y.
+
+
+
+                                Spline control stations • X values at Y (metres)
+
+              Y             0               5            10           15            20             25            30
+
+           X left         -5.00         -5.40          -4.50         -5.80         -4.60         -5.50          -5.00
+
+          X centre        0.00             0.40        -0.20         0.65          -0.55          0.20          0.00
+
+           X right        5.00             5.80        4.40          5.30           5.80          4.60          5.00
+
+        Interpolate each 5 m span by X(t) = X0 + (X1 − X0)(3t² − 2t³), t = (Y − Y0)/5. Z = 0.00 at seams; centreline
+        gradients are zero at each listed station.
+
+
+
+       Clear corridor                                              Route separation
+       2.40 m width perpendicular to each spline;                  Min separator: 0.80 m. Sampled centreline
+       2.20 m normal headroom. No roots or                         spacing ≥ 4.05 m; nominal edge gap ≥ 1.65
+       foliage inside the usable envelope.                         m. Verify final mesh.
+
+
+        PROPOSED PATH GEOMETRY • No lateral shortcut through the intervening vegetation.
+
+
+       Aurora Dreamiverse • Blender production reference                                                         05 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 5
+    heading: Three independent natural ground paths
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: b8209d5a1cf376253b9daeccc45551512ad5905e83c403c3eba201197f805b31
+    mediaSha256: 4a28d2f5a33af0032926b4a78d6e3dac6458d9976e07d6f224db8841289e0d2d
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TRK-005
+    printedReference: PROPOSED ROUTE STANDARD
+- id: model-p015
+  group: source-model-p015
+  image: media/model-p015.avif
+  caption: Ground module validation and seam contract
+  notes:
+    action: 3D-Modeling · page 15
+    caption: |2
+                                      3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                       JUNGLE RASCAL
+      BASE TRACK MODELING | JR-MDL-015                                                           SOURCE: PDF 1, PP. 4–13, 28
+
+
+                Ground module validation and seam contract
+
+      Validate the eight base ground modules before adding scenery, characters or obstacles. All G→G
+      combinations use one canonical seam profile and the exact output frame transform.
+
+
+                     Pairwise assembly • curved output joined to a straight input
+                                                         All 64 ordered module pairings
+                                                               F   L    R   S   LC   CL CR RC
+                                                          F    ✓   ✓    ✓   ✓   ✓    ✓   ✓   ✓    F = FWD
+                                                                                                  L/R = curves
+                                                          L    ✓   ✓    ✓   ✓   ✓    ✓   ✓   ✓    S = staggered
+               FWD
+                                                          R                                       LC/CL/CR/RC = connectors
+                                                               ✓   ✓    ✓   ✓   ✓    ✓   ✓   ✓
+                                      Matched seam        S    ✓   ✓    ✓   ✓   ✓    ✓   ✓   ✓
+                                      +15° frame
+                                                        LC     ✓   ✓    ✓   ✓   ✓    ✓   ✓   ✓
+                                                        CL     ✓   ✓    ✓   ✓   ✓    ✓   ✓   ✓
+               CURVE-L
+                                                        CR     ✓   ✓    ✓   ✓   ✓    ✓   ✓   ✓
+                                                        RC     ✓   ✓    ✓   ✓   ✓    ✓   ✓   ✓
+
+         Two adjoining 30 m centreline sections          Rows = OUT; columns = IN. Static seam checks only.
+
+
+
+                                Blender validation procedure • local to world
+
+         01 Frames                   Use Tnext = Tcurrent × Tout × inverse(Tin). Compare L/C/R at Z=0 and the full
+                                     43-point top/underside seam; no deliberate gap.
+
+         02 Mesh integrity           Check top grade/tangents, normals and duplicate faces. Only the two end loops
+                                     may be open. Clean branch cut slivers with seam vertices locked.
+
+         03 Corridor checks          Measure normal width 2.40 m; min plan separator 0.80 m outside authored
+                                     links. Reserve 2.20 m headroom. No hazards cross seams.
+
+         04 Loop assembly            Test pairwise seam and adjacency first. Long sequences also need nonadjacent
+                                     footprint checks; repeating curves can loop back on themselves.
+
+
+
+
+       Modeling acceptance targets                                     Verification performed
+       Position error ≤0.01 m, angle error ≤0.1°. At                   Blender analytic fixture: 64/64 ordered pairs;
+       seams: ground Z=0, bottom −0.60, flat local                     max seam error 0.000002 m, yaw error 0°.
+       tangent. Three separate routes except authored                  Adjacent sampled footprints remain on
+       directed connectors. Canonical 43-vertex seam                   opposite seam sides. Min sampled independent
+       is the modeling implementation.                                 trail gap 1.218 m (STG).
+
+       Collision and animation validation follow later PDFs.           Not a completed production-mesh or gameplay QA
+                                                                       pass.
+
+
+                  JR-MDL-015 • Eight ground variants • G → G • 64 seam combinations
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                   015 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 15
+    heading: Ground module validation and seam contract
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 718ca645b470aa20e5164d253a524bdd006f0c6ed542f8ae1c042b6e689f1903
+    mediaSha256: 29c350639ab452a1a2e7854d155163394b92fa84482ba54f89054f5d1f9078cf
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-015
+    printedReference: 'SOURCE: PDF 1, PP. 4–13, 28'
+    relatedSourcePanels:
+    - asset-p004
+    - asset-p005
+    - asset-p006
+    - asset-p007
+    - asset-p008
+    - asset-p009
+    - asset-p010
+    - asset-p011
+    - asset-p012
+    - asset-p013
+    - asset-p028

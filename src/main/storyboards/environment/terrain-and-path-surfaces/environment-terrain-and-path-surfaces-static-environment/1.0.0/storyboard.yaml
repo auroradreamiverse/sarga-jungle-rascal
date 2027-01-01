@@ -1,0 +1,121 @@
+---
+schemaVersion: 3
+metadata:
+  id: environment-terrain-and-path-surfaces-static-environment
+  title: Terrain And Path Surfaces — Static environment asset requirements
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.environment
+    id: terrain-and-path-surfaces
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: static-environment
+  description: Jungle Rascal design reference for Terrain And Path Surfaces — Static environment asset requirements.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Terrain And Path Surfaces — Static environment asset requirements.
+  tags:
+  - jungle-rascal
+  - static-environment
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p082
+  title: Static environment asset requirements
+  parent: null
+  description: Rigging and Skinning · page 82
+panels:
+- id: rig-p082
+  group: source-rig-p082
+  image: media/rig-p082.avif
+  caption: Static environment asset requirements
+  notes:
+    action: Rigging and Skinning · page 82
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT AND COLLECTIBLES | JR-RIG-082                                      SOURCE: PDF 1, P. 45; PDF 2 / PDF 3
+
+
+                       Static environment asset requirements
+
+      Trees, roots, trunks, branches, terrain and ordinary vegetation are modular independent meshes.
+      Rigid geometry does not need a skeleton.
+
+
+                   Existing source design                                Rig construction schematic
+
+                                                                             Module root / typed Empty
+
+                                                                              Rigid tree / root / terrain
+
+                                                                           Separate decorative instances
+
+                                                                      Independent collision / grip metadata
+
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                     Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Asset classes                    JR-ENV-TRE, ROT, WOD, VIN, MSH, SHR, GRV, LIT, TRN, FOL
+
+        Pivot                            Origin at source base or branch attachment; metre units
+
+        Module                           30×18; separate ground, scenery, colliders and anchors
+
+        Motion                           No armature for fixed mesh; visual-only wind outside sweep
+
+        Rig interaction                  World-space grip/contact/placement Empty; no terrain skin
+
+
+
+                                           Blender construction workflow
+
+        01 Prepare                       Use immutable static mesh collections and source local pivots. Apply
+                                         scale and keep material slots.
+
+        02 Attach                        Parent by typed Empty, preserve local transform; moving actors are
+                                         independent roots.
+
+        03 Audit                         Validate entire geometry and swept decoration against usable corridor,
+                                         roots and grip targets.
+
+
+       Source boundary                                           Acceptance gate
+       Source dimensions, asset IDs, and route                   No extra articulated actors or collision changes;
+       clearance remain locked. Any suggested wind               exact source geometry retained.
+       controls are visual-only proposals.
+
+
+
+           JR-RIG-082 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                       082 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 82
+    heading: Static environment asset requirements
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: e71a3be42789edd153a6c8e744ac86405ae1d31dabd6189c3be27bcb4c91c966
+    mediaSha256: 5f2cc4ad5d948f7d99972f33b3feed6e49fa6af8b7220f6fa454c1b7b7aaeb2b
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-082
+    printedReference: 'SOURCE: PDF 1, P. 45; PDF 2 / PDF 3'
+    relatedSourcePanels:
+    - asset-p045

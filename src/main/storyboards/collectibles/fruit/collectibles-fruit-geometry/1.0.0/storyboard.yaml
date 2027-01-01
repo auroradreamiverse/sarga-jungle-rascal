@@ -1,0 +1,308 @@
+---
+schemaVersion: 3
+metadata:
+  id: collectibles-fruit-geometry
+  title: Fruit — Geometry
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.collectibles
+    id: fruit
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: geometry
+  description: Jungle Rascal design reference for Fruit — Geometry.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Fruit — Geometry.
+  tags:
+  - jungle-rascal
+  - geometry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p056
+  title: Fruit varieties
+  parent: null
+  description: Asset Design and Specification · page 56
+- id: source-model-p082
+  title: Red fruit mesh
+  parent: null
+  description: 3D-Modeling · page 82
+- id: source-model-p083
+  title: Golden fruit mesh
+  parent: null
+  description: 3D-Modeling · page 83
+panels:
+- id: asset-p056
+  group: source-asset-p056
+  image: media/asset-p056.avif
+  caption: Fruit varieties
+  notes:
+    action: Asset Design and Specification · page 56
+    caption: |2
+                                      3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                      JUNGLE RASCAL
+      COLLECTIBLES | JR-COL-FRT                                                          PROPOSED FRUIT STANDARD
+
+
+                                              Fruit varieties
+
+      Game Concept p. 11 makes fruit the regular collectible. Preserve the two clearly illustrated red and
+      golden-yellow whole fruit forms; the proposed variants below share the same collection behaviour.
+
+
+                              Red fruit and golden fruit • front and side views
+
+
+
+
+            R01 • FRONT                  R01 • SIDE                Y01 • FRONT                   Y01 • SIDE
+
+
+
+                    Proposed metric blockout • metres; one instance = one fruit
+
+                    Feature                    Target                    Feature                     Target
+
+              R01 fruit body H / Ø           0.110 / 0.120            R01 stem L / Ø               0.035 / 0.012
+
+              Y01 fruit body H / Ø           0.140 / 0.120            Y01 stem L / Ø               0.030 / 0.010
+
+             R01 total H incl. stem             0.145             Y01 total H incl. stem              0.170
+
+             Ground fruit centre H               1.10                Ground X offset                   0.75
+
+           Canopy centre below grip              0.55                Canopy X offset                   0.70
+
+             Collection radius (XY)              0.85               Vertical tolerance                ±0.45
+
+              Origin / query centre        Fruit body centre        Stem attachment               Upper stem tip
+
+
+
+
+       Shape and material targets                              Common pickup contract
+       R01 rounded red fruit with a shallow stem               Use actual attached stems and page-57 host
+       dimple and short stalk. Y01 slightly oval golden        plants. p. 19 and p. 24 F01–04 are example
+       fruit with gently amber underside. Whole fruit          anchor IDs, not variety IDs. Associate each with
+       bodies, no cut sections, floating icons or              its chosen fruit asset; collect independently,
+       permanent glow. Keep skin natural and                   remove the fruit only. No variety-specific score,
+       separately editable stalk.                              power or currency is established.
+
+
+       R01 #BE342C; Y01 #E5AA28; stalk #58613A.                Keep fruits nonblocking; preserve route query.
+
+
+
+                    JR-COL-FRT-R01 / JR-COL-FRT-Y01 • Same regular collectible role
+
+
+       Aurora Dreamiverse • Blender production reference                                                      56 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 56
+    heading: Fruit varieties
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 5a39d9275aa3f4faa80aca7b16158dbc5d94897e2ef8cfedf80d6fda7db3992c
+    mediaSha256: c156deff2694f405aef0876ba8c77a63c5a4adce7d58dd7de354eb3e31a70f3f
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-COL-FRT
+    printedReference: PROPOSED FRUIT STANDARD
+- id: model-p082
+  group: source-model-p082
+  image: media/model-p082.avif
+  caption: Red fruit mesh
+  notes:
+    action: 3D-Modeling · page 82
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                        JUNGLE RASCAL
+      FRUIT AND HERB MODELING | JR-MDL-082                                                             SOURCE: PDF 1, P. 56
+
+
+                                                  Red fruit mesh
+
+      Model the whole rounded red fruit with a shallow upper dimple, separate natural stalk and exact
+      body-centred origin. Keep the fruit interchangeable with Y01.
+
+
+                                    Red fruit • body and socket cross-section
+                                                                         Metric construction targets
+
+                                                                          Feature                           Source target
+
+                                                                          Body H / Ø                          .110 / .120 m
+
+                                                                          Stem L / Ø                          .035 / .012 m
+
+                                                                          Total H                                   .145 m
+
+                                                                          Ground centre H                           1.10 m
+                                                   Stem-tip socket
+                                                                          Canopy centre Z                          −0.55 m
+
+                                                                          Query XY / Z                         .85 / ±.45 m
+        Body centre / pivot                               Ø 0.120 m
+                                                                          Pivot                                Body centre
+                       Closed body, separate stalk
+                    One fruit = one independent pickup.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+         01 Body cage                 Loft horizontal rings around local Z; form rounded shoulders, a shallow stalk
+                                      dimple and subtly flattened base. Fit body H.110 and Ø.120 m.
+
+         02 Stalk                     Taper a separate stalk L.035/Ø.012 m upward; preserve total H.145. Set
+                                      upper-tip Empty at Z+.090 m relative to body centre.
+
+         03 Mesh finish               Close body poles and orient normals outward. Keep stalk editable and use a
+                                      natural skin material slot; no bite, cutaway or permanent glow.
+
+         04 Host fit                  Align actual stem tip to host socket (row 84/85). Body centre drives pickup
+                                      query; remove only this fruit. Test ±.45 m vertical tolerance.
+
+
+
+
+       Modeling contract                                              Verification performed
+       R01 #BE342C; stalk #58613A. Ground X offset                    Blender closed ring-loft fixture H.110/Ø.120;
+       .75 m; canopy .70 m. Nonblocking, same                         separate .035/.012 stalk, full bound H.145 and
+       regular collectible behaviour as Y01. F01–04                   upper tip Z+.090 m checked.
+       are anchor IDs, not variety IDs.
+
+
+       No variety-specific points or effects.                         Geometry fixture; surface sculpt and texture pending.
+
+
+
+                         JR-MDL-082 • JR-COL-FRT-R01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                    082 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 82
+    heading: Red fruit mesh
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: a1cd357a317870c3fd56817eacb09b4b11d5d168eb05235e34ce470c847c4ab9
+    mediaSha256: 2a682a7934b7afe739ad1d77fa5e52d33217ec3c2140272e57842d20d14997fe
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-082
+    printedReference: 'SOURCE: PDF 1, P. 56'
+    relatedSourcePanels:
+    - asset-p056
+- id: model-p083
+  group: source-model-p083
+  image: media/model-p083.avif
+  caption: Golden fruit mesh
+  notes:
+    action: 3D-Modeling · page 83
+    caption: |2
+                                      3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                        JUNGLE RASCAL
+      FRUIT AND HERB MODELING | JR-MDL-083                                                              SOURCE: PDF 1, P. 56
+
+
+                                               Golden fruit mesh
+
+      Build the slightly elongated golden-yellow whole fruit. Preserve its narrower stalk, oval silhouette,
+      separate stem and identical regular collectible behaviour to R01.
+
+
+                                 Golden fruit • body and socket cross-section
+                                                                          Metric construction targets
+
+                                                                           Feature                           Source target
+
+                                                                           Body H / Ø                          .140 / .120 m
+
+                                                                           Stem L / Ø                          .030 / .010 m
+
+                                                                           Total H                                   .170 m
+
+                                                                           Ground centre H                           1.10 m
+                                                    Stem-tip socket
+                                                                           Canopy centre Z                         −0.55 m
+
+                                                                           Query XY / Z                        .85 / ±.45 m
+        Body centre / pivot                                Ø 0.120 m
+                                                                           Pivot                                Body centre
+                   Oval whole fruit; no special power
+                    Body centre remains the query pivot.
+
+
+
+                        Blender modeling workflow • mesh construction and fit
+
+         01 Body cage                 Loft ring sections to H.140/Ø.120 m. Use taller oval proportions and natural
+                                      shoulders; maintain smooth taper at rounded bottom and top.
+
+         02 Stem mesh                 Create separate L.030/Ø.010 stalk; fit total H.170. Place upper-tip Empty at
+                                      Z+.100 m relative to fruit pivot.
+
+         03 Surface shape             Keep whole closed body and amber underside material region; avoid sharp
+                                      seams, cut sections or glowing pickup icon.
+
+         04 Host fit                  Snap stem-tip Empty to actual G01/C01 shoot end. Ground/canopy offsets
+                                      .75/.70 m; remove only fruit on pickup, not stem host.
+
+
+
+
+       Modeling contract                                               Verification performed
+       Y01 #E5AA28; stalk #58613A. Ground and                          Blender closed ring loft H.140/Ø.120; .030/.010
+       canopy query identical to R01. Distinguish                      stem; combined H.170, tip Z+.100 m verified.
+       from Goldenleaf through intact oval fruit
+       silhouette and no branching leaf stems.
+
+
+       No variety-specific scoring or power.                           Geometry fixture; final sculpt and texture pending.
+
+
+
+                        JR-MDL-083 • JR-COL-FRT-Y01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                    083 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 83
+    heading: Golden fruit mesh
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: b7cf27febecf44c3b7d83859dc5e7bd74de998fc2ced39fe249f033293c14d93
+    mediaSha256: 1bd51811254fb0dc8e6d883111f93424820894138982034d384e59baafdc6031
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-083
+    printedReference: 'SOURCE: PDF 1, P. 56'
+    relatedSourcePanels:
+    - asset-p056

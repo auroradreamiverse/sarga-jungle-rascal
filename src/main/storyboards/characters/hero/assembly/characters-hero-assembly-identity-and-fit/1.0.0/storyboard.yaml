@@ -1,0 +1,198 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-assembly-identity-and-fit
+  title: Hero Assembly — Identity And Fit
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: assembly
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: identity-and-fit
+  description: Jungle Rascal design reference for Hero Assembly — Identity And Fit.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Assembly — Identity And Fit.
+  tags:
+  - jungle-rascal
+  - identity-and-fit
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p029
+  title: Main character reference sheet
+  parent: null
+  description: Asset Design and Specification · page 29
+- id: source-model-p029
+  title: Complete hero modeling assembly
+  parent: null
+  description: 3D-Modeling · page 29
+panels:
+- id: asset-p029
+  group: source-asset-p029
+  image: media/asset-p029.avif
+  caption: Main character reference sheet
+  notes:
+    action: Asset Design and Specification · page 29
+    caption: |2
+                                      3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                    JUNGLE RASCAL
+      PLAYER | JR-CHR-HERO-01                                                PROPOSED MASTER TURNAROUND
+
+
+                             Main character reference sheet
+
+      Use the same original hero from the Game Concept in a neutral, three-view modeling reference.
+      This proposed turnaround establishes the visual identity for all later character sheets.
+
+
+                  Full-body master turnaround • consistent costume and identity
+
+
+
+
+                           FRONT                    RIGHT PROFILE                  REAR
+
+
+       Character identity                                   Costume orientation standard
+       Stylized adult male adventure hero with warm         Bare torso and feet; olive-green wrapped
+       medium-brown skin, broad athletic shoulders,         short trousers with folded cuffs; orange sash
+       defined chest and limbs, expressive eyebrows,        tied at anatomical left hip. Single tan leather
+       dark brown eyes, prominent nose, thick               strap from left shoulder to right-hip satchel;
+       dark-brown curls and short connected                 empty bag, no egg in master asset.
+       beard/moustache.
+
+       Proposed stature 1.80 m barefoot to skull            Concept art mirrors bag placement; use the
+       crown; head 0.24 m excluding hair. Neutral           front view as proposed standard. Generated
+       modeling pose differs from the 0.85 m runtime        visual reference, not a measured mesh; enforce
+       width (pp. 2, 30).                                   dimensions and orientation in modeling.
+
+
+
+          JR-CHR-HERO-01 • Source: Game Concept pp. 1, 13, 16 • Neutral visual reference
+
+
+       Aurora Dreamiverse • Blender production reference                                            29 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 29
+    heading: Main character reference sheet
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 5d892662daa7a49a8a7a082b0128e915e253f20918d222437b718c02f950bb8a
+    mediaSha256: 73d75cdb9987844304027273dae67433a006d360f8504ac53ad7a4ba126df4f2
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-CHR-HERO-01
+    printedReference: PROPOSED MASTER TURNAROUND
+- id: model-p029
+  group: source-model-p029
+  image: media/model-p029.avif
+  caption: Complete hero modeling assembly
+  notes:
+    action: 3D-Modeling · page 29
+    caption: |2
+                                    3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                      JUNGLE RASCAL
+      PLAYER MODELING | JR-MDL-029                                                            SOURCE: PDF 1, PP. 2, 29–35
+
+
+                           Complete hero modeling assembly
+
+      Assemble all modeled hero components under JR-CHR-HERO-01 with the original identity and
+      anatomical costume orientation. Prepare editable geometry for materials, rigging and animation.
+
+
+                   Master turnaround • editable mesh groups and fit acceptance
+                                                                    JR-CHR-HERO-01 • ROOT
+                                                                     BODY / FACE
+                                                                     Skin, lip edges, teeth, gums, tongue
+
+                                                                     EYES L/R
+                                                                     Globe, iris, sclera, cornea
+
+                                                                     HAIR / FACE HAIR
+                                                                     Scalp, curls, beard, moustache, brows
+
+                                                                     CLOTHING
+                                                                     Wrapped shorts, waistband, cuffs
+
+                                                                     ACCESSORIES
+                                                                     Sash knot/tails, strap, bag/flap, 2 fasteners
+
+                                                                    Use separate material slots: skin, lips, hair, beard,
+          Original master hero • front / right profile / rear       cloth, sash, leather, brass, eyes/cornea. Root at floor;
+                Anatomical skull 1.80 m; hair tip 1.865 m           +Y forward.
+
+
+
+                   Blender workflow • assembly and pre-rig modeling acceptance
+
+         01 Organize                Link modeled sub-assets (BODY, FACE, HAIR, CLOTH, ACC) into JR-CHR-HERO-01
+                                    source assembly; prefix object names by ID. Root Empty at floor origin.
+
+         02 Orientation             Check pose 20° A, skull 1.80 and hair 1.865 m. Sash knot anatomical left; single
+                                    strap left shoulder→right empty satchel. No egg or permanent prop.
+
+         03 Geometry checks         Apply scale, check normals, duplicate vertices, loops and disconnected shells.
+                                    Preserve intentional eye/hair/garment parts; check neutral fit in 3 views.
+
+         04 Handoff                 Retain editable mesh sources and named slots; do not combine accessories
+                                    permanently. Record pose-envelope and collision tests for rigging/animation.
+
+
+
+
+       Motion targets for later QA                               Verification performed
+       Runtime width 0.85 m; standing clearance 2.20             Blender assembly fixture: root with 24
+       m; slide 0.65 envelope / 0.80 clearance; roll             placeholder components, no permanent egg.
+       1.05 / 1.20 m; ordinary foot rise 0.90 m.                 Static hair clearance reserve 0.335 m, bag X
+       Hanging reach 2.25 m. Neutral A pose is                   reserve 55 mm and knot 135 mm. Source scale
+       intentionally wider than runtime envelope.                and orientation retained.
+
+       Animation/collision acceptance cannot be done on          Modeling guide complete; finished hero mesh and rig
+       static guides.                                            not created.
+
+
+                    JR-MDL-029 • JR-CHR-HERO-01 • Player modeling chapter handoff
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                        029 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 29
+    heading: Complete hero modeling assembly
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: f144b0c89a4e40142dd7032615fad33aae76b95b319c24e5f1acd75f55d42e50
+    mediaSha256: dad3322b7e0fb88eb10d2a5718a8f12e2df672648ba9ce2c34ea45bec4ab609b
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-029
+    printedReference: 'SOURCE: PDF 1, PP. 2, 29–35'
+    relatedSourcePanels:
+    - asset-p002
+    - asset-p029
+    - asset-p030
+    - asset-p031
+    - asset-p032
+    - asset-p033
+    - asset-p034
+    - asset-p035

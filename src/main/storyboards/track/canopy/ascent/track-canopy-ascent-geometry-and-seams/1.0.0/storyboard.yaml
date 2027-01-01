@@ -1,0 +1,219 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-canopy-ascent-geometry-and-seams
+  title: Ascent — Geometry And Seams
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track.canopy
+    id: ascent
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: geometry-and-seams
+  description: Jungle Rascal design reference for Ascent — Geometry And Seams.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Ascent — Geometry And Seams.
+  tags:
+  - jungle-rascal
+  - geometry-and-seams
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p020
+  title: Automatic canopy ascent section
+  parent: null
+  description: Asset Design and Specification · page 20
+- id: source-model-p104
+  title: Automatic canopy ascent module
+  parent: null
+  description: 3D-Modeling · page 104
+panels:
+- id: asset-p020
+  group: source-asset-p020
+  image: media/asset-p020.avif
+  caption: Automatic canopy ascent section
+  notes:
+    action: Asset Design and Specification · page 20
+    caption: |2
+                                             3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                             JUNGLE RASCAL
+      TRACK | JR-TRK-ASC-01                                                                                     PROPOSED ASSET DESIGN
+
+
+                                 Automatic canopy ascent section
+
+      The runner automatically climbs a rising, vine-covered tree structure into the connected overhead
+      network. Ground paths continue beneath it for the pursuer. Each trail has an authored ascent link.
+
+
+                              Ground-to-canopy transition • three compatible links
+                                                                                  SIDE ELEVATION • common height profile
+                          L         C    R
+
+                                                   Green:
+                                                   ascent
+                                                   grip                                                     C
+                                                   Brown:                                           B
+                                                   tree pivots                                                                        OUT
+
+
+
+
+                                                                 6.00 m nominal
+            30.00 m                                                                                Hanging foot envelope
+                                                                                       A
+
+
+
+
+                                                                                             Ground pursuit continuous
+                          L       C      R
+                               18.00 m                                     Green = lower grip contact; trees projected beside path.
+
+
+
+                                    Grip-contact construction stations • local metres
+
+                      Y         6              9            12                       16             20            25             30
+
+           X left             -6.056         -5.244        -5.308                   -5.675         -4.600       -5.500         -5.000
+
+          X centre            -0.412         -0.788        -0.251                   +0.525         -0.550       +0.200         +0.000
+
+           X right            +6.404         +5.196       +5.067                    +5.352         +5.800       +4.600         +5.000
+
+         Z contact            2.384          3.736         5.397                    6.079          5.900         6.050          6.000
+
+        Smoothstep height above grade = [2.25,3.50,5.20,6,6,6,6]; side offset = [0.75,0.65,0.35,0,0,0,0] m. L/C offset
+        −X, R +X from page-5 curves. Add page-6 Z(Y).
+
+
+
+       Automatic transition                                                        Tree and pursuer clearance
+       Approach Y=3–6; latch A, climb B,                                           Tree pivots at Y=9,22; X=path X ±2.15, root
+       hand-over-hand at C. Model irregular                                        radius ≤0.65. Minimum sampled path
+       branched vines; preserve run state.                                         margin 0.19 m. Keep low holds beside
+       C_OUT_L/C/R at Y=30, Z=6.00; G sockets                                      pursuit envelope; validate all chasers, grip
+       unchanged.                                                                  IK and no clipping.
+
+
+                          JR-TRK-ASC-01 • G → G+C • Reach 2.25 m → grip height 6.00 m
+
+
+       Aurora Dreamiverse • Blender production reference                                                                         20 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 20
+    heading: Automatic canopy ascent section
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: e061d2b549e8f25b3377c8802160ab9de5d9e5321483e874955560bbe5aba970
+    mediaSha256: 272fa46b119126de06c26ee41bd57d129467481a14730b56c2c846ed683d6532
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TRK-ASC-01
+    printedReference: PROPOSED ASSET DESIGN
+- id: model-p104
+  group: source-model-p104
+  image: media/model-p104.avif
+  caption: Automatic canopy ascent module
+  notes:
+    action: 3D-Modeling · page 104
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                         JUNGLE RASCAL
+      ADVANCED TRACK ASSEMBLY | JR-MDL-104                                                               SOURCE: PDF 1, P. 20
+
+
+                              Automatic canopy ascent module
+
+      Create three authored rising vine links from ground traversal to canopy, with uninterrupted
+      ground trails beneath. Lower grip contact uses the exact station geometry.
+
+
+                                       Ascent • three links and height profile
+                                                                            Metric construction targets
+
+                                                                             Feature                          Source target
+
+                                                                             Approach Y                                  3–6 m
+
+                                                                             Guide Y stations              6/9/12/16/20/25/30
+
+                                                                             Height above grade                 2.25→6.00 m
+
+                                                                             Grip seam X                        −5 / 0 / +5 m
+                                                         H 2.25 → 6.00       C_OUT Y / Z                          30 / 6.00 m
+
+                                                                             Tree Y pair                             9 / 22 m
+
+                                                                             Tree side / root r               ±2.15 / ≤.65 m
+        Grade / ground pursuit
+                       G → G+C • automatic climb                             Source path margin                    .19 m min
+            All source station values derived, not freely sculpted.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+         01 Guide construction Use ground X(y)+signed offset; offsets .75/.65/.35/0/0/0/0 at listed Y (L/C −X, R
+                               +X). Smoothstep per station.
+
+         02 Contact height              Smoothstep H: 2.25/3.50/5.20/6/6/6/6; Z=grade+H. Sweep V01 grip vine using
+                                        lower contact as guide; C_OUT at Y30 and Z6.
+
+         03 Support trees               Instance M01 supports at path X±2.15 and Y9/22, root r≤.65; constrain trunks,
+                                        vines and branches against ground and grip sweeps.
+
+         04 Traverse fit                Mark approach/latch/climb/handover Empty; preserve same ground line and G
+                                        sockets. Final IK, reach and pursuit clipping tests are mandatory.
+
+
+
+
+       Modeling contract                                                 Verification performed
+       Source p.20 station XYZ reproduced by exact                       Blender sampled three guide meshes, p.20
+       formula. Keep low holds beside pursuit                            rounded station coordinates and C_OUT frames
+       envelope; no teleport or falling between                          verified; guide-to-pivot minimum about 1.43
+       ground and canopy. Main ground terrain                            m.
+       remains continuous.
+
+       Player reach and climb animation are later                        Static guide fixture; animated reach pending.
+       rig/animation work.
+
+
+                          JR-MDL-104 • JR-TRK-ASC-01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                      104 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 104
+    heading: Automatic canopy ascent module
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 85ccabf68aa422e5230b7794d224d4820ea37914f850c3e15df0b424da19e90e
+    mediaSha256: 10840f25ce6a77429e0cfc757a513744ce699d0d897cb6229960e5ccdcd86494
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-104
+    printedReference: 'SOURCE: PDF 1, P. 20'
+    relatedSourcePanels:
+    - asset-p020

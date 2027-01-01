@@ -1,0 +1,121 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-canopy-descent-rig-integration
+  title: Descent — Automatic canopy descent
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track.canopy
+    id: descent
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: rig-integration
+  description: Jungle Rascal design reference for Descent — Automatic canopy descent.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Descent — Automatic canopy descent.
+  tags:
+  - jungle-rascal
+  - rig-integration
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p095
+  title: Automatic canopy descent
+  parent: null
+  description: Rigging and Skinning · page 95
+panels:
+- id: rig-p095
+  group: source-rig-p095
+  image: media/rig-p095.avif
+  caption: Automatic canopy descent
+  notes:
+    action: Rigging and Skinning · page 95
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      TRACK RIG INTEGRATION | JR-RIG-095                                                  SOURCE: PDF 1, P. 25; PDF 2 / PDF 3
+
+
+                                     Automatic canopy descent
+
+      Return from canopy to matching ground trail at reachable grip height. Release when feet are
+      actually supported; no fall or teleport.
+
+
+                   Existing source design                                     Rig construction schematic
+
+                                                                                            C_IN Y0 Z6
+
+                                                                                 Descending grip H5.20 / 3.50
+
+                                                                                    Y24 H2.25: support feet
+
+                                                                               Y24–27 merge to ground centre
+
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                          Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Y stations                       0 / 5 / 10 / 14 / 18 / 21 / 24
+
+        H above grade                    6 / 6 / 6 / 6 / 5.20 / 3.50 / 2.25
+
+        Offsets                          0/0/0/0/.35/.65/.75; L/C−X, R+X
+
+        Release                          Y24 feet support; offset smoothstep to zero at Y27
+
+        G seam                           Remain same actor; G_OUT Y30 Z0; ground path continues
+
+
+
+                                           Blender construction workflow
+
+        01 Align                         Enter C_IN matching source tangent, sample decreasing grip H from
+                                         route.
+
+        02 Solve                         Lower pelvis with contact hands; feet reach measured grade before
+                                         releasing grip.
+
+        03 Test                          Transition to run at Y24–27, left/centre/right; low holds clear ground
+                                         pursuer.
+
+
+       Source boundary                                               Acceptance gate
+       Source route coordinates, dimensions and                      No drop, teleport or unsupported release; actual
+       connectivity govern. Controls are rig integration             contact validated.
+       proposals; no new gameplay or motion timing.
+
+
+
+           JR-RIG-095 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                            095 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 95
+    heading: Automatic canopy descent
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 7c9b11a2b538fd153bf55d04498239cfc015ecffd031881f26da40557612b34f
+    mediaSha256: f3eb2077b79fa6bfdae46fc57f5f972e689e365a593cf58c1bcc7763f61fb880
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-095
+    printedReference: 'SOURCE: PDF 1, P. 25; PDF 2 / PDF 3'
+    relatedSourcePanels:
+    - asset-p025

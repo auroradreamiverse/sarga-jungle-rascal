@@ -1,0 +1,321 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-ground-curves-and-staggered-paths-materials-and-continuity
+  title: Curves And Staggered Paths — Materials And Continuity
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track.ground
+    id: curves-and-staggered-paths
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials-and-continuity
+  description: Jungle Rascal design reference for Curves And Staggered Paths — Materials And Continuity.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Curves And Staggered Paths — Materials And Continuity.
+  tags:
+  - jungle-rascal
+  - materials-and-continuity
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p098
+  title: Left-curving ground module
+  parent: null
+  description: Materials and Texturing · page 98
+- id: source-material-p099
+  title: Right-curving ground module
+  parent: null
+  description: Materials and Texturing · page 99
+- id: source-material-p100
+  title: Staggered ground paths
+  parent: null
+  description: Materials and Texturing · page 100
+panels:
+- id: material-p098
+  group: source-material-p098
+  image: media/material-p098.avif
+  caption: Left-curving ground module
+  notes:
+    action: Materials and Texturing · page 98
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                      JUNGLE RASCAL
+      TRACK MATERIAL ASSEMBLY | JR-TEX-098                                            SOURCE: PDF 1, P. 7; PDF 2, P. 8
+
+
+                                  Left-curving ground module
+
+      CURVE-L-01 uses the same three material layers on the authored 30 m centreline arc, rotated
+      +15° at exit. Keep tile scale in world metres.
+
+
+              Source appearance reference                                  Construction schematic
+
+                                                                                           Soil mask
+
+                                                                                           Plant zones
+
+
+
+
+                                                                                       Plan / +Y up
+                                                                                       Diagram only
+              Inherited illustration / model schematic
+                                                                             Diagram • proposed workflow
+
+
+
+                                                   Technical settings
+        Trail soil                 JR-MAT-SOIL-01 #8B6645 (row 10)
+
+        Moss zones                 JR-MAT-MOSS-01 #456548 (row 11)
+
+        Substrate                  JR-MAT-EARTH-01 #6D5235 (row 12)
+
+        Physical interface         R114.591559 m; exit yaw +15°; G→G
+
+        Mapping                    World XY 2 m tile; local linear blend masks
+
+
+
+                                          Blender construction workflow
+
+        01 Path masks                  Generate masks from arc-relative transverse path coordinates; maintain
+                                       2.40 m perpendicular to each path, 18 m transverse footprint.
+
+
+        02 Shared layers               Assign soil, moss and exposed earth using existing row 15/16 blend. Preserve
+                                       flush R04/D04 detail and keep geometric dressing outside sweeps.
+
+
+        03 Seam setup                  Use transformed world metric XY (row 17 proposal) and matched
+                                       path/vegetation masks at seam. No baked shadow or texture phase reset.
+
+
+
+       Source requirement                                        Acceptance
+       Retain PDF 1 exact path geometry, Z profile               Check left arc exits X −8.734/−3.905/.925 m;
+       and 2.40 m width; no new material-driven                  adjacent seam colour/normal match under
+       routes.                                                   same lighting.
+
+
+
+               JR-TEX-098 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                              098 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 98
+    heading: Left-curving ground module
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: a0690f030d9e7116346a9f031c54e84c8f8d840ee7c7995e72629285128c0e38
+    mediaSha256: 19e8a75184e0f1bd5d2a9288cb6870ddd02e08048a03229c70fcbbb27210920e
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-098
+    printedReference: 'SOURCE: PDF 1, P. 7; PDF 2, P. 8'
+    relatedSourcePanels:
+    - asset-p007
+    - model-p008
+- id: material-p099
+  group: source-material-p099
+  image: media/material-p099.avif
+  caption: Right-curving ground module
+  notes:
+    action: Materials and Texturing · page 99
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                      JUNGLE RASCAL
+      TRACK MATERIAL ASSEMBLY | JR-TEX-099                                            SOURCE: PDF 1, P. 8; PDF 2, P. 9
+
+
+                                Right-curving ground module
+
+      CURVE-R-01 is the authored right-turning 30 m arc with identical terrain layers and −15° exit
+      yaw. Do not mirror material highlights.
+
+
+              Source appearance reference                                  Construction schematic
+
+                                                                                           Soil mask
+
+                                                                                           Plant zones
+
+
+
+
+                                                                                       Plan / +Y up
+                                                                                       Diagram only
+              Inherited illustration / model schematic
+                                                                             Diagram • proposed workflow
+
+
+
+                                                   Technical settings
+        Trail soil                 JR-MAT-SOIL-01 #8B6645 (row 10)
+
+        Moss zones                 JR-MAT-MOSS-01 #456548 (row 11)
+
+        Substrate                  JR-MAT-EARTH-01 #6D5235 (row 12)
+
+        Physical interface         R114.591559 m; exit yaw −15°; G→G
+
+        Mapping                    World XY 2 m tile; local linear blend masks
+
+
+
+                                          Blender construction workflow
+
+        01 Path masks                  Use the actual right-arc transform of path curves; build linear soil mask
+                                       from their perpendicular distances. Preserve 18 m local cross-section.
+
+
+        02 Shared layers               Assign soil, moss and exposed earth using existing row 15/16 blend. Preserve
+                                       flush R04/D04 detail and keep geometric dressing outside sweeps.
+
+
+        03 Seam setup                  Use transformed world metric XY (row 17 proposal) and matched
+                                       path/vegetation masks at seam. No baked shadow or texture phase reset.
+
+
+
+       Source requirement                                        Acceptance
+       Retain PDF 1 exact path geometry, Z profile               Check right arc exits X −.925/3.905/8.734 m
+       and 2.40 m width; no new material-driven                  and matched edge weights; no mirrored
+       routes.                                                   lighting or phase break.
+
+
+
+               JR-TEX-099 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                              099 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 99
+    heading: Right-curving ground module
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 747fc9d90949bc31a65a034f380242dbcca15e2ed2248f66de09aa4b95a85a5b
+    mediaSha256: 522cbb81343912e811afaacbf300655be47e393eca08c67a7f359bc577f71aa4
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-099
+    printedReference: 'SOURCE: PDF 1, P. 8; PDF 2, P. 9'
+    relatedSourcePanels:
+    - asset-p008
+    - model-p009
+- id: material-p100
+  group: source-material-p100
+  image: media/material-p100.avif
+  caption: Staggered ground paths
+  notes:
+    action: Materials and Texturing · page 100
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                      JUNGLE RASCAL
+      TRACK MATERIAL ASSEMBLY | JR-TEX-100                                           SOURCE: PDF 1, P. 9; PDF 2, P. 10
+
+
+                                      Staggered ground paths
+
+      STG-01 paths bend at separate longitudinal stations. Soil masks follow the three independent
+      authored splines; no unmodeled opening can appear.
+
+
+              Source appearance reference                                  Construction schematic
+
+                                                                                           Soil mask
+
+                                                                                           Plant zones
+
+
+
+
+                                                                                       Plan / +Y up
+                                                                                       Diagram only
+              Inherited illustration / model schematic
+                                                                             Diagram • proposed workflow
+
+
+
+                                                   Technical settings
+        Trail soil                 JR-MAT-SOIL-01 #8B6645 (row 10)
+
+        Moss zones                 JR-MAT-MOSS-01 #456548 (row 11)
+
+        Substrate                  JR-MAT-EARTH-01 #6D5235 (row 12)
+
+        Physical interface         30×18 m; G→G; straight seam tangents
+
+        Mapping                    World XY 2 m tile; local linear blend masks
+
+
+
+                                          Blender construction workflow
+
+        01 Path masks                  Derive each mask from its own Y-stations (p.9), never shift a common strip.
+                                       Sampled minimum centre distance 3.618 m leaves nominal 1.218 m separator.
+
+
+        02 Shared layers               Assign soil, moss and exposed earth using existing row 15/16 blend. Preserve
+                                       flush R04/D04 detail and keep geometric dressing outside sweeps.
+
+
+        03 Seam setup                  Use transformed world metric XY (row 17 proposal) and matched
+                                       path/vegetation masks at seam. No baked shadow or texture phase reset.
+
+
+
+       Source requirement                                        Acceptance
+       Retain PDF 1 exact path geometry, Z profile               Review all bend stations and separator texture
+       and 2.40 m width; no new material-driven                  at minimum gap; no continuous soil shortcut
+       routes.                                                   through greenery.
+
+
+
+               JR-TEX-100 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                              100 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 100
+    heading: Staggered ground paths
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 92bcc781b0fa04a74b72a5aaf821d2426c59f326fa61361986b65c3d873f7402
+    mediaSha256: 1219c61de471ec24fb00de8b079b1615eb9204abe0deca64ff11c88aea83ab40
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-100
+    printedReference: 'SOURCE: PDF 1, P. 9; PDF 2, P. 10'
+    relatedSourcePanels:
+    - asset-p009
+    - model-p010

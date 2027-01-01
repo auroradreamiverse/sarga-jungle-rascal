@@ -1,0 +1,121 @@
+---
+schemaVersion: 3
+metadata:
+  id: encounters-honey-heist-rig-integration
+  title: Honey Heist — Honey Heist — Bear
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.encounters
+    id: honey-heist
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: rig-integration
+  description: Jungle Rascal design reference for Honey Heist — Honey Heist — Bear.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Honey Heist — Honey Heist — Bear.
+  tags:
+  - jungle-rascal
+  - rig-integration
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p099
+  title: Honey Heist — Bear
+  parent: null
+  description: Rigging and Skinning · page 99
+panels:
+- id: rig-p099
+  group: source-rig-p099
+  image: media/rig-p099.avif
+  caption: Honey Heist — Bear
+  notes:
+    action: Rigging and Skinning · page 99
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      ENCOUNTER RIG INTEGRATION | JR-RIG-099                                SOURCE: PDF 1, P. 68; PDF 2, opening assets
+
+
+                                            Honey Heist — Bear
+
+      Move HNY-H01 from the root hollow to the hero’s proposed left forearm/chest hold. Same bear
+      remains the ground pursuer.
+
+
+                   Existing source design                                Rig construction schematic
+
+                                                                                Comb upright in stash
+
+                                                                                     Hero grip / lift
+
+                                                                                 Left forearm support
+
+                                                                                  Same bear pursuer
+
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                     Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        HERO / BEA                       H (−1.45,8,.204) yaw+90; BEA (.40,5,.12) yaw0
+
+        Stash / comb                     (−2.40,8,.204) / (−2.22,8,.424), yaw−90
+
+        Carry centre                     (−.18,.20,1.25); HNY .25×.30×.055
+
+        RUN / CHASE                      (.20,25,.05) / (−.55,20,−.10); yaw0
+
+        Stash                            Root radius≤.50; opening faces +X; comb independent
+
+
+
+                                           Blender construction workflow
+
+        01 Stage                         Fit root hollow S01 at source marker, separate intact upright comb in
+                                         cavity.
+
+        02 Attach                        Hand grips and lifts comb; create support coordinate hero-local and
+                                         preserve inverse transform.
+
+        03 Handoff                       Blend to R/P on C; verify comb shell/forearm, bear
+                                         sweep2.45×1.35×1.45; no carry rule added.
+
+
+       Source boundary                                            Acceptance gate
+       FWD-01 reserved unpopulated opening; same                  One comb moves, stash stays; source bear
+       selected pursuer for entire run. Stage markers not         identity and carry pose preserved.
+       tuned gap; ongoing carry undecided where stated.
+
+
+
+           JR-RIG-099 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                       099 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 99
+    heading: Honey Heist — Bear
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: dae7f36f325a37803d3c5253b5b0e2ea0282f6473b2bbc2f5dde79c9250f65a1
+    mediaSha256: 0e3fb38534e62489387c6c01051078b5558fb575dc1a66f055d5688db4d58a70
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-099
+    printedReference: 'SOURCE: PDF 1, P. 68; PDF 2, opening assets'
+    relatedSourcePanels:
+    - asset-p068

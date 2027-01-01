@@ -1,0 +1,411 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-movement-descent-and-run-reentry
+  title: Hero Movement — Descent And Run Reentry
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: movement
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: descent-and-run-reentry
+  description: Jungle Rascal design reference for Hero Movement — Descent And Run Reentry.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Movement — Descent And Run Reentry.
+  tags:
+  - jungle-rascal
+  - descent-and-run-reentry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p055
+  title: Automatic canopy descent
+  parent: null
+  description: Animation · page 55
+- id: source-animation-p056
+  title: Ground-contact preparation
+  parent: null
+  description: Animation · page 56
+- id: source-animation-p057
+  title: Vine release
+  parent: null
+  description: Animation · page 57
+- id: source-animation-p058
+  title: Descent-to-run transition
+  parent: null
+  description: Animation · page 58
+panels:
+- id: animation-p055
+  group: source-animation-p055
+  image: media/animation-p055.avif
+  caption: Automatic canopy descent
+  notes:
+    action: Animation · page 55
+    caption: |2
+                                         3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                         JUNGLE RASCAL
+      CANOPY MOVEMENT | JR-ANM-055                                                                        Asset 25; Rig 95
+
+
+                                      Automatic canopy descent
+
+      Descend on the authored vine route until the ground contact gate, keeping real supports and a
+      controlled foot approach.
+
+                  Existing design reference                                   Timing & control intent
+
+                                                                    DSC profile and actual contact; not a
+                                                                    timed drop.
+
+
+
+
+                                                                    Create a dedicated Action or transition strip; key
+                                                                    evaluated contact IK and body pose. Preview
+                                                                    against the exact route and costume.
+                  Source artwork • design identity only
+
+
+                             Key poses and event sequence | normalized phase
+
+                  0%                              50%                       85%                         100%
+
+
+
+
+                  Hang                         Descend                  Reach floor                    Prepare
+
+                  H6.00                      Hand transfers               Lower feet                 Ground near
+
+
+
+                                                      Animation contract
+
+        Profile                          Y0/5/10/14 H6.00; Y18 H5.20; Y21 H3.50
+
+
+        Release                          Y24 H2.25; feet supported before release
+
+
+        Offset                           Source offset .35/.65/.75 m; taper Y24–27
+
+
+        Support                          Hand IK on vine; use actual grade for feet
+
+
+
+
+       Acceptance gate                                            Design boundary
+       No free fall or release before feet can contact            Existing source route and rig dimensions govern;
+       actual ground.                                             phase guides are proposed. Motor owns
+                                                                  progress, eligibility and collisions.
+
+
+
+       JR-ANM-055 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                 055 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 55
+    heading: Automatic canopy descent
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: ae9eb40a444f6cfa0a4c76c7a994f8d8c07da9aed7b11c50109d5f7fdb964e1d
+    mediaSha256: 92f04241d7e435f4ad80b5e5c319e497d86d99686aca5c1a987167088c123f7a
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-055
+    printedReference: Asset 25; Rig 95
+    relatedSourcePanels:
+    - asset-p025
+    - rig-p095
+- id: animation-p056
+  group: source-animation-p056
+  image: media/animation-p056.avif
+  caption: Ground-contact preparation
+  notes:
+    action: Animation · page 56
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      CANOPY MOVEMENT | JR-ANM-056                                                                         Asset 25; Rig 95
+
+
+                                   Ground-contact preparation
+
+      Prepare the descending body for foot loading with soft knees, foot IK and supported arms.
+
+
+                Existing design reference                                     Timing & control intent
+
+                                                                    At DSC Y24 contact solve; retain grip
+                                                                    during settle.
+
+
+
+
+                                                                    Create a dedicated Action or transition strip; key
+                                                                    evaluated contact IK and body pose. Preview
+                                                                    against the exact route and costume.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                       0%                                     50%                                  100%
+
+
+
+
+                     Lower                                   Touch                                  Load
+
+                    Grip held                            Sole meets grade                        Feet support
+
+
+
+                                                     Animation contract
+
+        Ground                          Use actual grade and sole offsets
+
+
+        Legs                            No stretching; flex knees and ankle under pelvis
+
+
+        Hands                           Remain locked until ground stable
+
+
+        Root                            Blend route height and foot root continuously
+
+
+
+
+       Acceptance gate                                            Design boundary
+       Both floor contacts viable; no hovering, ground            Existing source route and rig dimensions govern;
+       penetration or overhead clipping.                          phase guides are proposed. Motor owns
+                                                                  progress, eligibility and collisions.
+
+
+
+       JR-ANM-056 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                  056 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 56
+    heading: Ground-contact preparation
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 4c6c58649891e6c57ba03f9880035eac8480ca0df26958ad9182f17f1c6e53c6
+    mediaSha256: a7fd1ba1a3e42de5df0ca8096aeb55a0be4ce807c3ebd4c3d37f13c4dbd0b6c8
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-056
+    printedReference: Asset 25; Rig 95
+    relatedSourcePanels:
+    - asset-p025
+    - rig-p095
+- id: animation-p057
+  group: source-animation-p057
+  image: media/animation-p057.avif
+  caption: Vine release
+  notes:
+    action: Animation · page 57
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      CANOPY MOVEMENT | JR-ANM-057                                                                        Asset 25; Rig 95
+
+
+                                                    Vine release
+
+      Release the final vine only when the descent motor confirms ground support. Restore hand
+      motion without relocating the body.
+
+                Existing design reference                                     Timing & control intent
+
+                                                                    Gate: supported feet at Y24 before
+                                                                    GRIP_OFF.
+
+
+
+
+                                                                    Create a dedicated Action or transition strip; key
+                                                                    evaluated contact IK and body pose. Preview
+                                                                    against the exact route and costume.
+                Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                      0%                                      50%                                  100%
+
+
+
+
+                     Hold                               Open fingers                              Release
+
+                  Hand fixed                             Feet loaded                              Hand free
+
+
+
+                                                    Animation contract
+
+        Event                          GRIP_OFF emitted once on actual release
+
+
+        Fingers                        Open around surface, no snap through vine
+
+
+        Root                           Foot support and motor grade continuous
+
+
+        Costume                        Settle swing without instantly restoring rest
+
+
+
+
+       Acceptance gate                                           Design boundary
+       No unsupported frame; no repeated release on              Existing source route and rig dimensions govern;
+       seam or after collision.                                  phase guides are proposed. Motor owns
+                                                                 progress, eligibility and collisions.
+
+
+
+       JR-ANM-057 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                   057 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 57
+    heading: Vine release
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 21119309f89106afe1bcb19115539ce9c91e3ac281fae1149de16106085e1b48
+    mediaSha256: 7ddfd2e3d6d45f36c6b320b86235a359d45e0b31562a252bbdc20d17fa0f0759
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-057
+    printedReference: Asset 25; Rig 95
+    relatedSourcePanels:
+    - asset-p025
+    - rig-p095
+- id: animation-p058
+  group: source-animation-p058
+  image: media/animation-p058.avif
+  caption: Descent-to-run transition
+  notes:
+    action: Animation · page 58
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      CANOPY MOVEMENT | JR-ANM-058                                                                     Asset 25; Rig 95
+
+
+                                     Descent-to-run transition
+
+      Settle onto the ground route, restore alternating running contacts and preserve chase continuity.
+
+
+                Existing design reference                                  Timing & control intent
+
+                                                                 DSC Y24–27 offsets taper; G_OUT Y30
+                                                                 Z0.
+
+
+
+
+                                                                 Create a dedicated Action or transition strip; key
+                                                                 evaluated contact IK and body pose. Preview
+                                                                 against the exact route and costume.
+                Source artwork • design identity only
+
+
+                           Key poses and event sequence | normalized phase
+
+                   0%                           35%                       70%                        100%
+
+
+
+
+            Ground load                      Push off                    Stride                       Run
+
+             Supported                        First step             Phase matched                 Continuous
+
+
+
+                                                    Animation contract
+
+        Route                          Smoothstep lateral offset to zero at Y27
+
+
+        Seam                           G_OUT Y30, Z0, lane X−5/0/+5
+
+
+        Collider                       Restore standing only on valid clearance
+
+
+        Chase                          Same pursuer, ground trajectory unaffected
+
+
+
+
+       Acceptance gate                                          Design boundary
+       Run resumes without teleport or gait restart at          Existing source route and rig dimensions govern;
+       following module.                                        phase guides are proposed. Motor owns
+                                                                progress, eligibility and collisions.
+
+
+
+       JR-ANM-058 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                              058 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 58
+    heading: Descent-to-run transition
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: ca9f218b2c64916310d1232a2a25e52be3af5ee57a49971547f9fbc904d1668c
+    mediaSha256: d49cc6a742b4395abe42636ac743ed7a9a4c6384b618ebc681588035a17b0bce
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-058
+    printedReference: Asset 25; Rig 95
+    relatedSourcePanels:
+    - asset-p025
+    - rig-p095

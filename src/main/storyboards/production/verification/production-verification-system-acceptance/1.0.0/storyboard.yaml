@@ -1,0 +1,96 @@
+---
+schemaVersion: 3
+metadata:
+  id: production-verification-system-acceptance
+  title: Verification — Verification | Functional, service and performance acceptance
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.production
+    id: verification
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: system-acceptance
+  description: Jungle Rascal design reference for Verification — Verification | Functional, service and performance acceptance.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Verification — Verification | Functional, service and performance acceptance.
+  tags:
+  - jungle-rascal
+  - system-acceptance
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1440
+      height: 1018
+    aspect_ratio: 1440:1018
+groups:
+- id: source-architecture-p036
+  title: Verification | Functional, service and performance acceptance
+  parent: null
+  description: System Architecture · page 36
+panels:
+- id: architecture-p036
+  group: source-architecture-p036
+  image: media/architecture-p036.avif
+  caption: Verification | Functional, service and performance acceptance
+  notes:
+    action: System Architecture · page 36
+    caption: |2
+       JUNGLE
+       RASCAL
+                          Jungle Rascal
+                           System Architecture • Technical design proposal
+
+
+
+
+        Verification | Functional, service and performance acceptance
+
+      A release is ready only when the approved concept plays correctly and the technical failure cases have verified outcomes.
+
+
+
+        Deterministic logic                 Same seed/versions + normalized input ticks reproduces route choices, encounter and abstract rule events; test across
+                                            supported builds.
+
+
+        Route and animation                 Three distinct paths, connector eligibility, all canopy entries/exits, ground pursuer continuity; no mesh penetration or hidden
+                                            hazards.
+
+
+        Collision and effects               Jump/slide/roll envelopes; deer/elephant motion; capture exactly once; fruit unique IDs; high-jump apply/reset.
+
+
+        Data and network                    Offline start/run/retry, process kill, lost response, duplicate ID and conflicting payload, stale revisions, auth/rate limits, corrupt
+                                            manifest.
+
+
+        Performance and release             Stress long runs, pool memory, frame-time/thermal profiles, update rollback, server load and tested restore.
+
+
+
+
+        Evidence                                                                               Implementation order
+        Capture test logs tied to build/content/rules versions, device profile,                1. Local vertical slice and correctness. 2. Streaming and performance.
+        seed and reproducible input. Track defects by subsystem and release.                   3. Packaging/release. 4. Enable only approved server features and
+                                                                                               verify operations.
+
+
+
+       Document reviewed as a design; game executable, server deployment and automated tests have not been implemented.
+
+
+      JUNGLE RASCAL / TECHNICAL DESIGN                                 Proposed architecture • 23 December 2026                                                                  36 / 37
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: architecture
+    page: 36
+    heading: Verification | Functional, service and performance acceptance
+    pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
+    renderedRgbSha256: 60e72bf2dbc8971996f816c436857eae4a43edca2c77e96f524767efdaa49213
+    mediaSha256: 996c7a763c38b893885a42da28fd5d785d8448207fdd9c8dbc8e056cb19235c1
+    avifQuality: 60
+    pixelWidth: 1440
+    pixelHeight: 1018

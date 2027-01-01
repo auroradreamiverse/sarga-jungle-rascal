@@ -1,0 +1,308 @@
+---
+schemaVersion: 3
+metadata:
+  id: props-honey-stash-geometry
+  title: Honey Stash — Geometry
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.props
+    id: honey-stash
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: geometry
+  description: Jungle Rascal design reference for Honey Stash — Geometry.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Honey Stash — Geometry.
+  tags:
+  - jungle-rascal
+  - geometry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p064
+  title: Honeycomb and tree-root stash
+  parent: null
+  description: Asset Design and Specification · page 64
+- id: source-model-p093
+  title: Honeycomb mesh
+  parent: null
+  description: 3D-Modeling · page 93
+- id: source-model-p094
+  title: Honey stash root hollow
+  parent: null
+  description: 3D-Modeling · page 94
+panels:
+- id: asset-p064
+  group: source-asset-p064
+  image: media/asset-p064.avif
+  caption: Honeycomb and tree-root stash
+  notes:
+    action: Asset Design and Specification · page 64
+    caption: |2
+                                        3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                       JUNGLE RASCAL
+      ENCOUNTER PROPS | JR-ENC-PRP-HNY                                                 PROPOSED OPENING PROP STANDARD
+
+
+                               Honeycomb and tree-root stash
+
+      Honey Heist begins when the runner takes a honeycomb from the bear’s food stash (Game Concept
+      p. 3). Match the amber hexagonal comb and hollow tree-root stash illustrated in the concept.
+
+
+               Honeycomb turnaround and root-hollow stash • independent scale
+
+
+
+
+             H01 • FRONT              H01 • SIDE               H01 • REAR                          S01 • STASH
+
+
+
+               Proposed metric blockout • metres; separate comb and stash insert
+
+                    Feature                         Target                        Feature                        Target
+
+           H01 body W × H × depth            0.25 × .30 × .055                  Comb plane                       Local XZ
+
+                Cell flat-to-flat              0.024–0.030                   Cell wall thickness            0.0015–0.0025
+
+               Cell cavity depth               0.014–0.020                  Central wax midrib                    0.008
+
+            Honey drip length max                   0.060                        H01 pivot                  Comb centre
+
+                S01 W × D × H                0.65 × .45 × .55               Stash opening W × H              0.40 × 0.38
+
+              Stash cavity depth                     0.28              Stash seat H above grade                   0.07
+
+             Stash origin / opening                Base / +Y          Carry candidate centre XYZ           −.18 / .20 / 1.25
+
+
+
+
+       Shape and material targets                                     Opening and attachment contract
+       Create an irregular intact rounded slab with                   Seat H01 upright inside S01; fit insert to a
+       patterned open hexagonal wax cells. Some                       scenic tree, outside playable/pursuit zones.
+       cells have amber honey; separate wax and                       Proposed carry in left forearm/chest as in
+       liquid material zones. Short downward honey                    source; orient face outward, test fingers, torso
+       drips are cosmetic only. S01 is a hollow root                  and strap. Do not bake comb into costume or
+       insert with moss and dry leaf floor.                           grant fruit credit.
+
+       Wax #F3C657; honey #C77B16; bark #603A2A.                      Page 68 defines assembly; ongoing carry undecided.
+
+
+
+          JR-ENC-PRP-HNY-H01 / JR-ENC-PRP-HNY-S01 • Encounter props, not regular fruit
+
+
+       Aurora Dreamiverse • Blender production reference                                                                  64 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 64
+    heading: Honeycomb and tree-root stash
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 879ba9f1a7155881ce2840e85a2553957f7c8c2d3ec863ec8fbc707d31dbc2bd
+    mediaSha256: e65b49b765e924b056568a74d73cf47aa4cd39c84f1e9800cc36fa5ff94cce65
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ENC-PRP-HNY
+    printedReference: PROPOSED OPENING PROP STANDARD
+- id: model-p093
+  group: source-model-p093
+  image: media/model-p093.avif
+  caption: Honeycomb mesh
+  notes:
+    action: 3D-Modeling · page 93
+    caption: |2
+                                     3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                       JUNGLE RASCAL
+      ENCOUNTER PROPS | JR-MDL-093                                                                   SOURCE: PDF 1, P. 64
+
+
+                                              Honeycomb mesh
+
+      Build an irregular intact amber wax slab with open hex cells on both faces. Keep the comb
+      independently editable and graspable, with short cosmetic drips.
+
+
+                                    Honeycomb • open hexagonal wax cells
+                                                                       Metric construction targets
+
+                                                                        Feature                           Source target
+
+                                                                        Body W × H × D                .25 × .30 × .055 m
+
+                                                                        Plane / pivot                         XZ / centre
+
+                                                                        Cell flat-to-flat                      24–30 mm
+
+                                                                        Wall thickness                       1.5–2.5 mm
+
+        Open cells                                      Wax walls       Cavity depth                           14–20 mm
+
+                                                                        Wax midrib                                 8 mm
+
+                                                                        Drip length max                           .060 m
+
+               Cell walls remain actual open geometry                   Carry centre XYZ                 −.18 / .20 / 1.25
+                     Honey regions separate from wax.
+
+
+
+                        Blender modeling workflow • mesh construction and fit
+
+         01 Slab guide               Create irregular rounded XZ slab envelope .25×.30×.055. Lay central wax
+                                     midrib .008 m thick; preserve independent pivot at body centre.
+
+         02 Open cells               Array hexagonal wall rings, nominal flat-to-flat .027, wall .002, cavity .017 m;
+                                     trim around silhouette and cap bases against midrib.
+
+         03 Honey zones              Separate amber honey cell-fill surfaces and drips L≤.060. Maintain wax wall
+                                     surfaces and real cavity depth; do not fill all cells flat.
+
+         04 Carry fit                Seat upright in S01, proposed carry centre (−.18,.20,1.25), face outward. Check
+                                     hand, torso and strap; carry duration undecided.
+
+
+
+
+       Modeling contract                                            Verification performed
+       Wax #F3C657; honey #C77B16. Source body                      Blender one open hex cell wall sample
+       thickness .055 permits 2×.020 cavity + .008                  flat-to-flat .027, wall .002, cavity .017, midrib
+       midrib = .048, leaving .007 for outer relief.                .008. Body envelope and max depth fit
+       Cosmetic honey only.                                         checked.
+
+
+       Independent encounter prop; no fruit credit.                 Cell fixture only; complete honeycomb not sculpted.
+
+
+
+                     JR-MDL-093 • JR-ENC-PRP-HNY-H01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                 093 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 93
+    heading: Honeycomb mesh
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: fa9178befc245e15cdcabd31311add1cbf388018112055d66129f5075ba0aceb
+    mediaSha256: 055757c65378d68d007301c20ade48fee7c97020764c60ca46b41cccb1d9fe1a
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-093
+    printedReference: 'SOURCE: PDF 1, P. 64'
+    relatedSourcePanels:
+    - asset-p064
+- id: model-p094
+  group: source-model-p094
+  image: media/model-p094.avif
+  caption: Honey stash root hollow
+  notes:
+    action: 3D-Modeling · page 94
+    caption: |2
+                                      3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                       JUNGLE RASCAL
+      ENCOUNTER PROPS | JR-MDL-094                                                                   SOURCE: PDF 1, P. 64
+
+
+                                       Honey stash root hollow
+
+      Create a hollow root insert with a visible open cavity and a dry leaf floor. Seat H01 upright and
+      attach the entire insert to an existing scenic tree.
+
+
+                                       Root stash • opening and comb seat
+                                                                       Metric construction targets
+
+                                                                        Feature                            Source target
+
+                                                                        W×D×H                           .65 × .45 × .55 m
+
+                                                                        Opening W × H                         .40 × .38 m
+
+                                                                        Cavity depth                                .28 m
+
+                                                                        Seat H                                      .07 m
+                                                      Opening +Y
+                                                                        Origin                          Base / +Y opening
+
+                                                                        Comb body W / H                        .25 / .30 m
+        Cavity seat
+                                                                        Comb insert                              One H01
+              Accessible cavity with separate honeycomb
+                          Opening faces local +Y.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+         01 Root cage                 Block hollow root arch W.65/D.45/H.55, carve opening W.40/H.38 on +Y face.
+                                      Maintain actual cavity depth .28.
+
+         02 Cavity wall               Model connected bark and interior rings to continuous back wall; keep floor seat
+                                      Z.07 with moss and dry leaves outside comb support.
+
+         03 Seat prop                 Place H01 standing upright. Nominal opening clearance .15 m width and .08 m
+                                      height before drips/irregular shape; validate actual silhouette.
+
+         04 Parent fit                Blend rear of insert to existing scenic tree, maintain separate S01 object and
+                                      H01 pivot. Keep out of traversal and wildlife sweeps.
+
+
+
+
+       Modeling contract                                           Verification performed
+       Bark #603A2A; moss and leaf floor follow                    Blender root envelope and opening gauges,
+       environment standards. Source p.68 opening                  cavity depth .28, seat .07, H01 upright
+       assembly. Stash persists after H01 pickup. No               W.25/H.30 checked, nominal width/height
+       recurring collectible spawn.                                reserves .15/.08.
+
+
+       Check drip clearance with actual H01 silhouette.            Static fit fixture; sculpted root and drips pending.
+
+
+
+                      JR-MDL-094 • JR-ENC-PRP-HNY-S01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                  094 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 94
+    heading: Honey stash root hollow
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: e353a3e396b0f9c2f9131190349876ad7f4041140cfa5d85b3c4c358ac38a8c7
+    mediaSha256: 30b507f11661b00d2e04a7be763df475a5cdf423c24e65953bc713829816223f
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-094
+    printedReference: 'SOURCE: PDF 1, P. 64'
+    relatedSourcePanels:
+    - asset-p064

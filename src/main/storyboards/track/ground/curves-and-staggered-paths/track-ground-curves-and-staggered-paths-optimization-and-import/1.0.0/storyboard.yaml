@@ -1,0 +1,633 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-ground-curves-and-staggered-paths-optimization-and-import
+  title: Curves And Staggered Paths — Optimization And Import
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track.ground
+    id: curves-and-staggered-paths
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import
+  description: Jungle Rascal design reference for Curves And Staggered Paths — Optimization And Import.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Curves And Staggered Paths — Optimization And Import.
+  tags:
+  - jungle-rascal
+  - optimization-and-import
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p072
+  title: Left-curving ground section
+  parent: null
+  description: Game Asset Optimization · page 72
+- id: source-optimization-p073
+  title: Right-curving ground section
+  parent: null
+  description: Game Asset Optimization · page 73
+- id: source-optimization-p074
+  title: Independently curved and staggered section
+  parent: null
+  description: Game Asset Optimization · page 74
+- id: source-integration-p076
+  title: Left-curving ground section
+  parent: null
+  description: Game Asset Export and Integration · page 76
+- id: source-integration-p077
+  title: Right-curving ground section
+  parent: null
+  description: Game Asset Export and Integration · page 77
+- id: source-integration-p078
+  title: Independently curved and staggered section
+  parent: null
+  description: Game Asset Export and Integration · page 78
+panels:
+- id: optimization-p072
+  group: source-optimization-p072
+  image: media/optimization-p072.avif
+  caption: Left-curving ground section
+  notes:
+    action: Game Asset Optimization · page 72
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      TRACK MODULES | JR-OPT-072                                                                            P1 7; P2 8; P3 98
+
+
+
+                                    Left-curving ground section
+
+      Optimize the referenced reusable module rather than altering its authored design. Base terrain is
+      one continuous shell; independent hazards, supports and query instances retain their own
+      budgets.
+
+                Existing design reference                                  Budget / measurement plan
+
+                                                                            Proposed triangle ceilings
+                                                                    LOD0                                         12,000
+
+
+                                                                    LOD1                                           6,000
+
+
+                                                                    LOD2                                           3,000
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                triangles / base render shell
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Geometry lock                 30 m arc, +15° exit yaw; R=30/(π/12)≈114.592 m; exits L(−8.734,28.364),
+                                      C(−3.905,29.658), R(.925,30.953).
+
+        Render budget                 Use fixed seam ring and adapt subdivision along source arc; maintain 18 m
+                                      transverse strip, not bounding box.
+
+        Physics / routes              Source θ=s/R, C=(R(cosθ−1),R sinθ); preserve local offset frame, grade and
+                                      rotated exit.
+
+        Assembly                      Keep typed local sockets, anchors and per-occurrence state. Count separately
+                                      instanced geometry once in scene metrics; no fused gameplay objects.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Preserve                              02 Derive                           03 Test
+        Lock source local frame, exact           Create render LODs and share        Sweep each permitted route and
+        guide splines, grade, sockets and        material batches; retain            motion; compare seams, bounds
+        anchor transforms.                       independent gameplay                and full camera sequence.
+                                                 geometry.
+
+
+
+       Acceptance gate                                            Design boundary
+       Correct exit yaw and position; no chord shortcut or        Proposed production budgets; actual meshes,
+       edge-width change.                                         device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-072 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                  072 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 72
+    heading: Left-curving ground section
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 7fa5e225d0efa516c77c5276a41e8d98264f96d8f3cfbde5382e56d23c7e8a64
+    mediaSha256: 381afdfa7d3c51856e4668f6c0252b3260099e73a6ab52af92c20a700316bc4a
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-072
+    printedReference: P1 7; P2 8; P3 98
+    relatedSourcePanels:
+    - asset-p007
+    - material-p098
+    - model-p008
+- id: optimization-p073
+  group: source-optimization-p073
+  image: media/optimization-p073.avif
+  caption: Right-curving ground section
+  notes:
+    action: Game Asset Optimization · page 73
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      TRACK MODULES | JR-OPT-073                                                                            P1 8; P2 9; P3 99
+
+
+
+                                  Right-curving ground section
+
+      Optimize the referenced reusable module rather than altering its authored design. Base terrain is
+      one continuous shell; independent hazards, supports and query instances retain their own
+      budgets.
+
+                Existing design reference                                  Budget / measurement plan
+
+                                                                            Proposed triangle ceilings
+                                                                    LOD0                                         12,000
+
+
+                                                                    LOD1                                           6,000
+
+
+                                                                    LOD2                                           3,000
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                triangles / base render shell
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Geometry lock                 30 m arc, −15° exit yaw; R≈114.592 m; exits L(−.925,30.953),
+                                      C(3.905,29.658), R(8.734,28.364).
+
+        Render budget                 Reuse mirrored construction only with correct outward normals, UVs and
+                                      tangent frame; preserve 18 m strip.
+
+        Physics / routes              Source θ=−s/R, C=(−R(cosθ−1),−R sinθ); full rotated seam frame; no route
+                                      rerouting.
+
+        Assembly                      Keep typed local sockets, anchors and per-occurrence state. Count separately
+                                      instanced geometry once in scene metrics; no fused gameplay objects.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Preserve                              02 Derive                           03 Test
+        Lock source local frame, exact           Create render LODs and share        Sweep each permitted route and
+        guide splines, grade, sockets and        material batches; retain            motion; compare seams, bounds
+        anchor transforms.                       independent gameplay                and full camera sequence.
+                                                 geometry.
+
+
+
+       Acceptance gate                                            Design boundary
+       Mirror preserves handedness, grade, collision and          Proposed production budgets; actual meshes,
+       exit sockets.                                              device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-073 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                  073 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 73
+    heading: Right-curving ground section
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: e57127b75fdb33ce1a5890420d70bcefc2e595317b9851e56e4f8ca83c2a9460
+    mediaSha256: d0ba4550d412107e3ce5e2b31b2e97c8e8449ea3ffd0166cabd1696f2047a305
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-073
+    printedReference: P1 8; P2 9; P3 99
+    relatedSourcePanels:
+    - asset-p008
+    - material-p099
+    - model-p009
+- id: optimization-p074
+  group: source-optimization-p074
+  image: media/optimization-p074.avif
+  caption: Independently curved and staggered section
+  notes:
+    action: Game Asset Optimization · page 74
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      TRACK MODULES | JR-OPT-074                                                                         P1 9; P2 10; P3 100
+
+
+
+                 Independently curved and staggered section
+
+      Optimize the referenced reusable module rather than altering its authored design. Base terrain is
+      one continuous shell; independent hazards, supports and query instances retain their own
+      budgets.
+
+                Existing design reference                                  Budget / measurement plan
+
+                                                                            Proposed triangle ceilings
+                                                                    LOD0                                         12,000
+
+
+                                                                    LOD1                                           6,000
+
+
+                                                                    LOD2                                           3,000
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                triangles / base render shell
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Geometry lock                 STG-01; distinct Y stations L0/4/10/17/24/30, C0/7/12/19/26/30,
+                                      R0/6/14/21/27/30; source X tables unchanged.
+
+        Render budget                 Adaptive mesh around each independent curve; never straighten common
+                                      infield or shift trail edges.
+
+        Physics / routes              Smoothstep within each own interval; min sampled centreline spacing 3.618
+                                      m; G seams unchanged. No connector.
+
+        Assembly                      Keep typed local sockets, anchors and per-occurrence state. Count separately
+                                      instanced geometry once in scene metrics; no fused gameplay objects.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Preserve                              02 Derive                           03 Test
+        Lock source local frame, exact           Create render LODs and share        Sweep each permitted route and
+        guide splines, grade, sockets and        material batches; retain            motion; compare seams, bounds
+        anchor transforms.                       independent gameplay                and full camera sequence.
+                                                 geometry.
+
+
+
+       Acceptance gate                                            Design boundary
+       Distinct internal curves remain separate, width            Proposed production budgets; actual meshes,
+       and clearance pass at every LOD.                           device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-074 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                  074 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 74
+    heading: Independently curved and staggered section
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 877dd8662858f379fea78d52d129d9db63af12151da192904b230771e0b0b453
+    mediaSha256: 477ff6e21c6701c8f64a9429e488a36e56c4558057450fdc7fd39ab154823ee6
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-074
+    printedReference: P1 9; P2 10; P3 100
+    relatedSourcePanels:
+    - asset-p009
+    - material-p100
+    - model-p010
+- id: integration-p076
+  group: source-integration-p076
+  image: media/integration-p076.avif
+  caption: Left-curving ground section
+  notes:
+    action: Game Asset Export and Integration · page 76
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      TRACK | JR-INT-076                                                                                     P1 7; P2 8; P3 98; P6 72
+
+
+
+                                           Left-curving ground section
+
+      Import the authored module shell and its independent assets. Assemble a reusable Unreal
+      actor/data definition with exact route, seam, placement and contact transforms; preserve the
+      original module topology.
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-TRK-GND-CURVE-L-01
+
+
+                                                                               UE PACKAGE
+                                                                               Shell + asset references
+
+
+                                                                               ROUTES
+                                                                               Typed graph + local anchors
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock (m)                      30 m arc, +15° exit yaw; R=30/(π/12)≈114.592 m; exits L(−8.734,28.364),
+                                              C(−3.905,29.658), R(.925,30.953).
+
+         Definition                           SM/DA_JR_TRK_GND_CURVE_L_01. Import 30 m actual arc shell, not straight
+                                              extrusion; endpoint frames from source .
+
+         UE local conversion                  UE exit L(2836.4,−873.4,0), C(2965.8,−390.5,0), R(3095.3,92.5,0) cm;
+                                              convert full rotated frame.
+
+         Runtime binding                      Keep source R114.592 m and source +15° turn; full transform conversion,
+                                              not raw yaw. Match next entry to rotated OUT.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                           03 Test
+        Stage shell, approved proxy and                   Assign shell LOD and material       Sweep each route, compare
+        typed local metadata;                             slots; construct module from        exact source seams, anchors and
+        independent assets remain refs.                   data.                               collision.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Correct exit yaw and position; no chord shortcut or                 Proposed implementation; actual asset export,
+        edge-width change.                                                  import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-076 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               076 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 76
+    heading: Left-curving ground section
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 1a9ad7da414483e9edb529ca1e278d343d0be5af6e596116aaa3c3dafdc096ec
+    mediaSha256: fe5c4bfb236ea72901b3b22dec1c3fbfb08fac98bfbe1de5fc4909e100c3614e
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-076
+    printedReference: P1 7; P2 8; P3 98; P6 72
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p007
+    - material-p098
+    - model-p008
+    - optimization-p072
+- id: integration-p077
+  group: source-integration-p077
+  image: media/integration-p077.avif
+  caption: Right-curving ground section
+  notes:
+    action: Game Asset Export and Integration · page 77
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      TRACK | JR-INT-077                                                                                     P1 8; P2 9; P3 99; P6 73
+
+
+
+                                         Right-curving ground section
+
+      Import the authored module shell and its independent assets. Assemble a reusable Unreal
+      actor/data definition with exact route, seam, placement and contact transforms; preserve the
+      original module topology.
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-TRK-GND-CURVE-R-01
+
+
+                                                                               UE PACKAGE
+                                                                               Shell + asset references
+
+
+                                                                               ROUTES
+                                                                               Typed graph + local anchors
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock (m)                      30 m arc, −15° exit yaw; R≈114.592 m; exits L(−.925,30.953),
+                                              C(3.905,29.658), R(8.734,28.364).
+
+         Definition                           SM/DA_JR_TRK_GND_CURVE_R_01; distinct mirrored source derivative, not
+                                              runtime negative-scale collision.
+
+         UE local conversion                  UE exit L(3095.3,−92.5,0), C(2965.8,390.5,0), R(2836.4,873.4,0) cm; convert
+                                              full frame.
+
+         Runtime binding                      Retain source −15° turn, arc R114.592 m, normal/winding and mask. Import
+                                              correct right-hand variant.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                           03 Test
+        Stage shell, approved proxy and                   Assign shell LOD and material       Sweep each route, compare
+        typed local metadata;                             slots; construct module from        exact source seams, anchors and
+        independent assets remain refs.                   data.                               collision.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Mirror preserves handedness, grade, collision and                   Proposed implementation; actual asset export,
+        exit sockets.                                                       import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-077 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               077 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 77
+    heading: Right-curving ground section
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 2f15368f793de9549e668013367627d98b3a3a453715e5db18607ed9d3f835f1
+    mediaSha256: 5541e263f05a5788d7cd693805a5576a714423ef68cd08cd41788023068948ad
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-077
+    printedReference: P1 8; P2 9; P3 99; P6 73
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p008
+    - material-p099
+    - model-p009
+    - optimization-p073
+- id: integration-p078
+  group: source-integration-p078
+  image: media/integration-p078.avif
+  caption: Independently curved and staggered section
+  notes:
+    action: Game Asset Export and Integration · page 78
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      TRACK | JR-INT-078                                                                                  P1 9; P2 10; P3 100; P6 74
+
+
+
+                    Independently curved and staggered section
+
+      Import the authored module shell and its independent assets. Assemble a reusable Unreal
+      actor/data definition with exact route, seam, placement and contact transforms; preserve the
+      original module topology.
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-TRK-GND-STG-01
+
+
+                                                                               UE PACKAGE
+                                                                               Shell + asset references
+
+
+                                                                               ROUTES
+                                                                               Typed graph + local anchors
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock (m)                      STG-01; distinct Y stations L0/4/10/17/24/30, C0/7/12/19/26/30,
+                                              R0/6/14/21/27/30; source X tables unchanged.
+
+         Definition                           SM/DA_JR_TRK_GND_STG_01; independent L/C/R station arrays, not a single
+                                              lane-offset spline.
+
+         UE local conversion                  Convert each source table independently: UE X =100 station Y; UE Y =100
+                                              authored lateral X; grade common.
+
+         Runtime binding                      Min sampled source spacing 3.618 m, exact 240 cm clear paths; no
+                                              connector. Shared G sockets.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                           03 Test
+        Stage shell, approved proxy and                   Assign shell LOD and material       Sweep each route, compare
+        typed local metadata;                             slots; construct module from        exact source seams, anchors and
+        independent assets remain refs.                   data.                               collision.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Distinct internal curves remain separate, width                     Proposed implementation; actual asset export,
+        and clearance pass at every LOD.                                    import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-078 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                              078 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 78
+    heading: Independently curved and staggered section
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: e37a3f24f4d367bf40d9a4474d625a88e73e12650506fae2b76bdd867154fe76
+    mediaSha256: e8842ff37d934fd3e937a9d56473f66c128a9542aacd8862bec680a4b6433238
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-078
+    printedReference: P1 9; P2 10; P3 100; P6 74
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p009
+    - material-p100
+    - model-p010
+    - optimization-p074

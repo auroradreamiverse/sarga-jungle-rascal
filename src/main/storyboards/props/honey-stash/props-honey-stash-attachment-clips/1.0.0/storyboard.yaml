@@ -1,0 +1,123 @@
+---
+schemaVersion: 3
+metadata:
+  id: props-honey-stash-attachment-clips
+  title: Honey Stash — Honeycomb attachment animation
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.props
+    id: honey-stash
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: attachment-clips
+  description: Jungle Rascal design reference for Honey Stash — Honeycomb attachment animation.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Honey Stash — Honeycomb attachment animation.
+  tags:
+  - jungle-rascal
+  - attachment-clips
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p124
+  title: Honeycomb attachment animation
+  parent: null
+  description: Animation · page 124
+panels:
+- id: animation-p124
+  group: source-animation-p124
+  image: media/animation-p124.avif
+  caption: Honeycomb attachment animation
+  notes:
+    action: Animation · page 124
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      ENCOUNTER ATTACHMENTS | JR-ANM-124                                                              Asset 64; Rig 99
+
+
+                           Honeycomb attachment animation
+
+      Move the rigid honeycomb from the existing stash anchor to the source held position while
+      preserving its shape.
+
+                Existing design reference                                  Timing & control intent
+
+                                                                 Grasp and lift after confirmed contact.
+
+
+
+
+                                                                 Author an individual Action with the source rig.
+                                                                 Preview contact targets, evaluated meshes and
+                                                                 envelope at the actual motor trajectory.
+                Source artwork • design identity only
+
+
+                           Key poses and event sequence | normalized phase
+
+                 0%                             35%                      70%                        100%
+
+
+                   1                             2                         3                           4
+
+
+                Stash                           Grip                      Lift                       Hold
+
+             Comb rests                     Hand closes                 Transfer                    Staged
+
+
+
+                                                     Animation contract
+
+        Comb                           .25 × .30 × .055 m; preserve orientation
+
+
+        Start                          (−2.22,8,.424) m yaw−90°
+
+
+        Carry                          Centre local (−.18,.20,1.25)
+
+
+        Transfer                       Parent switch with world matrix preserved
+
+
+
+
+       Acceptance gate                                          Design boundary
+       No duplicated comb, squash or unapproved                 Attachment staging from source; ongoing carry,
+       consumption.                                             scoring or consumption is not inferred.
+
+
+
+
+       JR-ANM-124 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                124 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 124
+    heading: Honeycomb attachment animation
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 9acd055a6a4fec3466bb5c313e2ee5efc9566f59e9051b7517a366f3332a7bc8
+    mediaSha256: 4341e7731d15ddc8d728a38c9871ad253c9b10733243a7ca2487b2a3fdf25983
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-124
+    printedReference: Asset 64; Rig 99
+    relatedSourcePanels:
+    - asset-p064
+    - rig-p099

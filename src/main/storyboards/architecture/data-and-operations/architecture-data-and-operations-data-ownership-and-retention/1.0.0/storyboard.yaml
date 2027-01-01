@@ -1,0 +1,229 @@
+---
+schemaVersion: 3
+metadata:
+  id: architecture-data-and-operations-data-ownership-and-retention
+  title: Data And Operations — Data Ownership And Retention
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.architecture
+    id: data-and-operations
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: data-ownership-and-retention
+  description: Jungle Rascal design reference for Data And Operations — Data Ownership And Retention.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Data And Operations — Data Ownership And Retention.
+  tags:
+  - jungle-rascal
+  - data-ownership-and-retention
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1440
+      height: 1018
+    aspect_ratio: 1440:1018
+groups:
+- id: source-architecture-p029
+  title: Data Architecture | Ownership and relational data model
+  parent: null
+  description: System Architecture · page 29
+- id: source-architecture-p030
+  title: Data Architecture | Profile revisions and shared-state conflict
+  parent: null
+  description: System Architecture · page 30
+- id: source-architecture-p031
+  title: Data Architecture | Data security, privacy and retention
+  parent: null
+  description: System Architecture · page 31
+panels:
+- id: architecture-p029
+  group: source-architecture-p029
+  image: media/architecture-p029.avif
+  caption: Data Architecture | Ownership and relational data model
+  notes:
+    action: System Architecture · page 29
+    caption: |2
+       JUNGLE
+       RASCAL
+                             Jungle Rascal
+                             System Architecture • Technical design proposal
+
+
+
+
+        Data Architecture | Ownership and relational data model
+
+      Keep publication metadata, optional player records and submission receipts in separate logical tables. Use foreign keys and transactions.
+
+
+
+
+        channel_release                          release_manifest                             manifest_artifact                        artifact
+        PK channel + platform                    PK manifest_id                               PK manifest_id + artifact_id             PK artifact_id
+        FK manifest_id                           content_id, rules_version                    FKs to both owners                       object_key; hash; bytes
+        activation_revision                      compatible build; digest
+
+                                                                    FK manifest
+
+
+
+        profile (optional)                       run_record (optional)                        result_receipt                           job_outbox
+        PK account_id                            PK account_id + run_id                       PK receipt_id                            PK job_id
+        provider subject (unique)                FK manifest_id; trust status                 Unique account_id + run_id               FK receipt_id; job kind
+        revision; preferences                    summary; payload_hash                        status; received_at                      status; retry_at; lease
+                                                       Release metadata (upper) • optional account records (lower)
+
+
+
+        Release owner                                                                         Player data owner
+        release_manifest is immutable after publication; signed pointer is the                If account features are enabled, restrict profile/run rows by verified
+        sole channel activation record. Content objects live outside the                      subject. Server stores submitted claims, not authoritative gameplay
+        database.                                                                             unless verified.
+
+
+
+       Do not create permanent inventory, entitlements, store or payment tables without confirmed product requirements.
+
+
+      JUNGLE RASCAL / TECHNICAL DESIGN                                Proposed architecture • 23 December 2026                                                         29 / 37
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: architecture
+    page: 29
+    heading: Data Architecture | Ownership and relational data model
+    pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
+    renderedRgbSha256: f882f7680bb0b0a6800d3c78b9af35ca2fe29744e02c2e48534196730b4baa40
+    mediaSha256: 20821e7977cfac4b361fd32da5f2b135bc07251a162bcae823755f322a745703
+    avifQuality: 60
+    pixelWidth: 1440
+    pixelHeight: 1018
+- id: architecture-p030
+  group: source-architecture-p030
+  image: media/architecture-p030.avif
+  caption: Data Architecture | Profile revisions and shared-state conflict
+  notes:
+    action: System Architecture · page 30
+    caption: |2
+       JUNGLE
+       RASCAL
+                          Jungle Rascal
+                          System Architecture • Technical design proposal
+
+
+
+
+        Data Architecture | Profile revisions and shared-state conflict
+
+      If account sync is approved, use server revisions and operation identity; never overwrite another device's changes with an old full snapshot.
+
+
+
+                   Device A                               Profile API                                    Database                          Device B
+
+                           Submit allowed operation + expected
+                                       revision R
+
+                                                                 Compare R and commit revision R+1
+
+
+                                                                         Return snapshot R+1
+
+
+                                                                                            Read or submit stale revision R
+
+
+                                                                            Return latest snapshot or conflict; rebase safe operation
+
+
+
+
+        Record merging                                                                     Local UI
+        Run summaries merge by immutable runId. User preferences require a                 Display cached snapshot as stale when offline. Apply acknowledged
+        per-field merge or explicit conflict policy; no automatic fruit balance            server revision monotonically; do not roll it back with delayed
+        merge.                                                                             responses.
+
+
+
+       Cloud profile and cross-device data are optional. Local preferences remain device-owned by default.
+
+
+      JUNGLE RASCAL / TECHNICAL DESIGN                             Proposed architecture • 23 December 2026                                                    30 / 37
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: architecture
+    page: 30
+    heading: Data Architecture | Profile revisions and shared-state conflict
+    pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
+    renderedRgbSha256: 55d245c8097353e85e41ee0c655caa3034b94679157b0c4284487babff023fcb
+    mediaSha256: afdeaf19d9cd5e3730b76a1a629870ee32886fb85ed83aaf13cd8a22541f3b52
+    avifQuality: 60
+    pixelWidth: 1440
+    pixelHeight: 1018
+- id: architecture-p031
+  group: source-architecture-p031
+  image: media/architecture-p031.avif
+  caption: Data Architecture | Data security, privacy and retention
+  notes:
+    action: System Architecture · page 31
+    caption: |2
+       JUNGLE
+       RASCAL
+                           Jungle Rascal
+                           System Architecture • Technical design proposal
+
+
+
+
+        Data Architecture | Data security, privacy and retention
+
+      Protect private records and operational credentials independently from public release artifacts.
+
+
+
+        Transport & access                  TLS; authenticate private calls; validate token purpose, subject and expiry. Enforce ownership before reads/writes.
+
+
+        Abuse resistance                    Bound payload, request rate and batch size. Reject unknown schema/IDs. Isolate parser and future replay jobs.
+
+
+        Secret management                   Deployment secrets outside source/builds; runtime least-privilege credentials; rotate keys and restrict publish access.
+
+
+        Minimize data                       No raw identity proof or token in logs. Collect only required gameplay diagnostic data; analytics requires appropriate
+                                            consent/policy.
+
+
+        Retention & deletion                Define retention by data purpose; remove account-scoped data and backups according to an approved deletion procedure.
+
+
+
+
+        Artifact integrity                                                                    Operational gate
+        Verify signed release metadata and artifact digests; use scoped                       Threat-model release compromise, token theft, replay abuse and
+        publication permissions. Keep signing keys out of distributed client                  cross-account access. Determine applicable privacy obligations before
+        builds.                                                                               launch.
+
+
+
+       Retention periods, identity provider, region and legal basis must be decided before enabling real player data.
+
+
+      JUNGLE RASCAL / TECHNICAL DESIGN                                Proposed architecture • 23 December 2026                                                       31 / 37
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: architecture
+    page: 31
+    heading: Data Architecture | Data security, privacy and retention
+    pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
+    renderedRgbSha256: 29e203169df2d8ba89188adb8ca42aa0eec72645880d3787bc4d0cffa7b37b9e
+    mediaSha256: 3cc2cb3ce9279cd0a4b73da9970238da634de5873c6537423ee57932b886a8be
+    avifQuality: 60
+    pixelWidth: 1440
+    pixelHeight: 1018

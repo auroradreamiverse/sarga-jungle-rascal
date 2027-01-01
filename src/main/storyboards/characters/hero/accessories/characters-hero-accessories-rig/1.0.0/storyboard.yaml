@@ -1,0 +1,213 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-accessories-rig
+  title: Hero Accessories — Rig
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: accessories
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: rig
+  description: Jungle Rascal design reference for Hero Accessories — Rig.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Accessories — Rig.
+  tags:
+  - jungle-rascal
+  - rig
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p032
+  title: Leather shoulder strap
+  parent: null
+  description: Rigging and Skinning · page 32
+- id: source-rig-p033
+  title: Leather satchel rig
+  parent: null
+  description: Rigging and Skinning · page 33
+panels:
+- id: rig-p032
+  group: source-rig-p032
+  image: media/rig-p032.avif
+  caption: Leather shoulder strap
+  notes:
+    action: Rigging and Skinning · page 32
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      PLAYER ACCESSORIES | JR-RIG-032                                             SOURCE: PDF 1, P. 34; PDF 2, PP. 26–28
+
+
+                                         Leather shoulder strap
+
+      Rig one continuous tan strap over the left shoulder down to the right-hip satchel. Retain the 40
+      mm width and 4 mm thickness.
+
+
+                    Existing source design                               Rig construction schematic
+
+
+
+
+                                                                           FRONT • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                     Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+         Shoulder                        X−.19; Z1.48; Y fitted to chest/back
+
+         Front chain                     (−.19,.021,1.48) → (0,.14,1.30) → (.30,.091,1.06)
+
+         Rear chain                      (−.19,−.021,1.48) → (0,−.14,1.30) → (.30,−.091,1.06)
+
+         Weight / constraint             Adjacent strap bones; endpoints constrained to chest and bag
+
+         Fitting rule                    Preserve cross-section and continuity; Y values proposed
+
+
+
+                                           Blender construction workflow
+
+         01 Fit                          Use front/rear guide chains on actual torso contour; share shoulder cap
+                                         continuously, parent to DEF-chest.
+
+         02 Drive                        Constrain bottom to bag attachments using fitted mechanism targets;
+                                         smooth bend along strap, avoid excessive stretch.
+
+         03 Test                         Move shoulders and pelvis oppositely in run and hanging pose. Check
+                                         front/rear joins, bag top alignment and chest clearance.
+
+
+       Source boundary                                            Acceptance gate
+       Source left-shoulder/right-hip orientation and             No detached ends, skin penetration, excessive
+       strap size exact; guide Y depth requires actual            leather deformation or texture stretching.
+       mesh fit.
+
+
+
+           JR-RIG-032 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                       032 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 32
+    heading: Leather shoulder strap
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 9930b66dfc94c633429175ec39d25af1f480f96d421eb6edeab97cd15916a576
+    mediaSha256: bc3dfe2c06afbdf0e2900796007083577ce3bb99aecffe9c449fa8f3a85bc58c
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-032
+    printedReference: 'SOURCE: PDF 1, P. 34; PDF 2, PP. 26–28'
+    relatedSourcePanels:
+    - asset-p034
+    - model-p026
+    - model-p027
+    - model-p028
+- id: rig-p033
+  group: source-rig-p033
+  image: media/rig-p033.avif
+  caption: Leather satchel rig
+  notes:
+    action: Rigging and Skinning · page 33
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      PLAYER ACCESSORIES | JR-RIG-033                                               SOURCE: PDF 1, P. 34; PDF 2, PP. 26–28
+
+
+                                             Leather satchel rig
+
+      Keep the right hip satchel independent with movable flap and two rigid brass fasteners. The
+      original master bag is empty.
+
+
+                   Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                            FRONT • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        DEF-bag                          DEF-pelvis | (0.3,0,1.06) → (0.3,0,0.93)
+
+        DEF-bag_flap                     DEF-bag | (0.34,0,1.06) → (0.37,0,0.99)
+
+        SOCKET-egg_bag                   DEF-bag | (0.3,0,1.055) → (0.3,0,1.115)
+
+        Bag bounds                       Centre (.30,0,.93); X .23–.37; Y/Z .26; top Z1.06
+
+        Control test                     Bag sway ±12°, flap 0–60° proposed; preserve ±.425 width
+
+
+
+                                           Blender construction workflow
+
+        01 Mount                         Parent bag support to pelvis; weight shell to bag and flap to flap hinge.
+                                         Fasteners rigidly follow their fitted flap or shell.
+
+        02 Attach                        Top strap endpoints follow bag. Egg socket (.30,0,1.055) is staged only;
+                                         empty master. Maintain hollow opening.
+
+        03 Test                          Use right hip sway, arm swing, slide/roll and bag-opening fixture. Confirm
+                                         flap/strap and prop clearance.
+
+
+       Source boundary                                            Acceptance gate
+       Source bag dimensions and empty neutral                    Neutral X reserve .055 m; validate animated
+       identity preserved. Flap hinge and sway test               bounds and carry fit in production.
+       proposals.
+
+
+
+           JR-RIG-033 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        033 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 33
+    heading: Leather satchel rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: fc4731b727bd6145d92d8f331ae732ecd37eb50a1f7504bdcbe17218b49ebdaa
+    mediaSha256: 6206120d2fc5ad093bc88d2b666248439b5691e42ae69c78cfaee40bdf345965
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-033
+    printedReference: 'SOURCE: PDF 1, P. 34; PDF 2, PP. 26–28'
+    relatedSourcePanels:
+    - asset-p034
+    - model-p026
+    - model-p027
+    - model-p028

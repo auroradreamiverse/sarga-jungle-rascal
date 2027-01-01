@@ -1,0 +1,219 @@
+---
+schemaVersion: 3
+metadata:
+  id: encounters-monkey-rescue-hero-and-response-clips
+  title: Monkey Rescue — Hero And Response Clips
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.encounters
+    id: monkey-rescue
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: hero-and-response-clips
+  description: Jungle Rascal design reference for Monkey Rescue — Hero And Response Clips.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Monkey Rescue — Hero And Response Clips.
+  tags:
+  - jungle-rascal
+  - hero-and-response-clips
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p078
+  title: Monkey Rescue — hero sequence
+  parent: null
+  description: Animation · page 78
+- id: source-animation-p079
+  title: Monkey Rescue — python reaction
+  parent: null
+  description: Animation · page 79
+panels:
+- id: animation-p078
+  group: source-animation-p078
+  image: media/animation-p078.avif
+  caption: Monkey Rescue — hero sequence
+  notes:
+    action: Animation · page 78
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      OPENING ENCOUNTERS | JR-ANM-078                                                                  Asset 69; Rig 100
+
+
+                              Monkey Rescue — hero sequence
+
+      Lift the original baby monkey with supported body contact, then settle it onto the anatomical-left
+      shoulder perch.
+
+                Existing design reference                                      Timing & control intent
+
+                                                                   Support before lift; attach only at
+                                                                   approved perch position.
+
+
+
+
+                                                                   Author an individual Action with the source rig.
+                                                                   Preview contact targets, evaluated meshes and
+                                                                   envelope at the actual motor trajectory.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                 0%                              35%                         65%                      100%
+
+
+
+
+               Approach                        Crouch                          Lift                   Perch
+
+            Monkey ahead                     Body support               Hands guide                  Shoulder
+
+
+
+                                                     Animation contract
+
+        Hero                            (-.739,8,.204), yaw−90°; MON feet (.011,8,.204)
+
+
+        Perch                           Pelvis (−.27,.02,1.45), yaw0
+
+
+        Envelope                        .38/.28/.45 m; tail non-load-bearing
+
+
+        Exit                            RUN (.20,25,.05) yaw0; actual path
+
+
+
+
+       Acceptance gate                                           Design boundary
+       Both hands support until perch settles; no tail           Opening staging and transfer are source-defined.
+       suspension or monkey teleport.                            Exact animation duration and carry beyond the
+                                                                 shown staging remain unapproved.
+
+
+
+       JR-ANM-078 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                               078 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 78
+    heading: Monkey Rescue — hero sequence
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 84367b2f1b4e9464485755735c98fb123bbc242cd16efc3e9957b30de68c0a9c
+    mediaSha256: 5a1e1162eafd8ed947c276109525a62304afa8619b60c25251a078ea734e3182
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-078
+    printedReference: Asset 69; Rig 100
+    relatedSourcePanels:
+    - asset-p069
+    - rig-p100
+- id: animation-p079
+  group: source-animation-p079
+  image: media/animation-p079.avif
+  caption: Monkey Rescue — python reaction
+  notes:
+    action: Animation · page 79
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      OPENING ENCOUNTERS | JR-ANM-079                                                                  Asset 69; Rig 100
+
+
+                            Monkey Rescue — python reaction
+
+      Orient the python along its staged ground path and start the source slither in response to the
+      confirmed rescue.
+
+                 Existing design reference                                    Timing & control intent
+
+                                                                   React after rescue; nose path and body
+                                                                   history continuous.
+
+
+
+
+                                                                   Author an individual Action with the source rig.
+                                                                   Preview contact targets, evaluated meshes and
+                                                                   envelope at the actual motor trajectory.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                  0%                             35%                        70%                       100%
+
+
+
+
+                 Rest                           Orient                    Advance                     Pursue
+
+                Grounded                      Nose track                 Wave begins                Tail follows
+
+
+
+                                                     Animation contract
+
+        Actor                           PYT nose (.4,5,.12); preserve full 4 m arc
+
+
+        Body                            39 guides; no tail shortening
+
+
+        Path                            Head follows ground reachability; tail follows history
+
+
+        Exit                            CHASE (−.55,20,−.10) yaw0; continuous
+
+
+
+
+       Acceptance gate                                            Design boundary
+       No coils around hero or monkey; full tail stays            Opening staging and transfer are source-defined.
+       on route.                                                  Exact animation duration and carry beyond the
+                                                                  shown staging remain unapproved.
+
+
+
+       JR-ANM-079 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                079 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 79
+    heading: Monkey Rescue — python reaction
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 17feaf3a90187fad53aa077c53dd6f7953f50d3d47400476a20686753a256153
+    mediaSha256: 6f5fee878842af5a5f4622c46cc73f38becb393d2ec85a5ccbf1ea192b7b5912
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-079
+    printedReference: Asset 69; Rig 100
+    relatedSourcePanels:
+    - asset-p069
+    - rig-p100

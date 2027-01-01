@@ -1,0 +1,224 @@
+---
+schemaVersion: 3
+metadata:
+  id: encounters-egg-snatch-assembly
+  title: Egg Snatch — Assembly
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.encounters
+    id: egg-snatch
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: assembly
+  description: Jungle Rascal design reference for Egg Snatch — Assembly.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Egg Snatch — Assembly.
+  tags:
+  - jungle-rascal
+  - assembly
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p066
+  title: Ostrich egg encounter assembly
+  parent: null
+  description: Asset Design and Specification · page 66
+- id: source-model-p114
+  title: Egg Snatch — ostrich opening
+  parent: null
+  description: 3D-Modeling · page 114
+panels:
+- id: asset-p066
+  group: source-asset-p066
+  image: media/asset-p066.avif
+  caption: Ostrich egg encounter assembly
+  notes:
+    action: Asset Design and Specification · page 66
+    caption: |2
+                                            3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                            JUNGLE RASCAL
+      ENCOUNTER ASSEMBLY | JR-ENC-01                                                             PROPOSED OPENING STAGE
+
+
+                                Ostrich egg encounter assembly
+
+      Confirmed opening: Egg Snatch → Ostrich. Assemble the selected encounter on a reserved,
+      unpopulated FWD-01 ground module; attach E01 to the hero only after the staged egg snatch.
+
+
+                           Opening stage plan and original concept chase reference
+
+                   L        C           R
+        30 m
+
+
+                                    R
+
+
+
+                                P
+
+
+
+
+                       N        H
+
+
+                                    O
+
+
+
+         0m                                           Original chase pose: speckled egg in satchel. Plan markers H/O =
+                   L        C           R             staged actors, N = nest with egg, R/P = sample running handoff
+                 PLAN • +Y upward                     poses. Art is not a map.
+
+
+
+                  Proposed Blender Empty markers • local XYZ metres, yaw about +Z
+
+               Marker suffix                   Asset / role                          X, Y, Z                    Yaw
+
+                 01_HERO                     JR-CHR-HERO-01                    -1.150, 8.00, +0.204             +90°
+
+                 02_OST                       JR-ANI-OST-01                   +0.400, 5.00, +0.120               0°
+
+                 03_NEST                     EGG-N01 (p. 63)                   -1.900, 8.00, +0.204              0°
+
+                 04_EGG                       EGG-E01 (laid)                   -1.900, 8.00, +0.272              0°*
+
+                 05_RUN                       Hero handoff R                  +0.200, 25.00, +0.050              0°
+
+                06_CHASE                     Ostrich handoff P                -0.550, 20.00, -0.100              0°
+
+
+
+
+       Staged opening                                                 Handoff and identity
+       Prefix A_ENC_C_. H crouches toward N; E01                      Blend to R and P on C; no teleport. Y=25/20
+       laid with local Z rotated to +Y (X −90°*). Lift                are staging targets, not tuned gap. Keep
+       to bag pose p. 63, turn and move to C.                         same ostrich; G_OUT_C=(0,30,0).
+
+
+
+        JR-ENC-01 • EncounterDef binds JR-ANI-OST-01 to the entire run (Architecture p. 8)
+
+
+       Aurora Dreamiverse • Blender production reference                                                          66 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 66
+    heading: Ostrich egg encounter assembly
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: ec4ec84778145c80b68d641ed7aecab95ab35e45ef17baed6c8a8f0b02e832d6
+    mediaSha256: 89e8844bb747a6262ed32316b60cc9cddcd93643fd6b39511c7225f143bf28ba
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ENC-01
+    printedReference: PROPOSED OPENING STAGE
+- id: model-p114
+  group: source-model-p114
+  image: media/model-p114.avif
+  caption: Egg Snatch — ostrich opening
+  notes:
+    action: 3D-Modeling · page 114
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                         JUNGLE RASCAL
+      OPENING ENCOUNTERS | JR-MDL-114                                                                  SOURCE: PDF 1, P. 66
+
+
+                                 Egg Snatch — ostrich opening
+
+      Assemble the original Egg Snatch opening in a reserved, unpopulated FWD-01. Model the stage
+      as independently editable props, hero, ostrich and exact local markers.
+
+
+                             Original chase art • opening and handoff markers
+                                                                         Metric construction targets
+
+                                                                          Feature                           Source target
+
+                                                                          01 HERO XYZ / yaw            −1.15/8/.204 / +90°
+
+                                                                          02 OST XYZ / yaw                 +.40/5/.120 / 0°
+
+                                                                          03 NEST XYZ                         −1.90/8/.204
+
+                                                                          04 EGG XYZ                          −1.90/8/.272
+
+        Stage markers                         Run / pursuit handoff       Egg laid rotation                 X−90°, yaw 0°
+                                         R
+                                    P
+                                                                          05 RUN XYZ                          +.20/25/.050
+                   Object
+                             H            A                               06 CHASE XYZ                      −.55/20/−.100
+
+          Stage plan (centre path); art is reference, not map             G_OUT_C                                    0 / 30 / 0
+            One chosen opening • same ostrich for the entire run.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+        01 Opening root                 Use reserved FWD-01 and prefix A_ENC_C_. Instance HERO-01, OST-01,
+                                        EGG-N01 and independent EGG-E01 at source markers.
+
+        02 Nest placement               Nest yaw0; place egg pivot .0675 above nest grade; rotate local +Z to +Y
+                                        (X−90°). Keep both props separate, aligned and in scenic pocket.
+
+        03 Grab pose                    Hero crouches toward egg, lifts to proposed upright bag pose (.30,0,1.055). No
+                                        permanently baked egg; check fingers, opening and strap.
+
+        04 Running handoff              Blend hero and same ostrich to RUN/CHASE markers, yaw0; verify actual
+                                        walk/run transition, chase body and outgoing C socket. No teleport.
+
+
+
+
+       Modeling contract                                              Verification performed
+       EncounterDef binds JR-ANI-OST-01 for entire                    Blender six local Empty guides, nest/egg
+       run. Y25 and Y20 handoff anchors are staging                   height .0675 (rounded .272), egg rotation from
+       targets, not tuned distance. Retain egg in bag                 +Z to +Y, handoff path positions and .75 m
+       only as staged pose; duration not established                  hero/nest offset verified.
+       by modeling.
+
+       Opening is not a recurring track chunk.                        Pose/animation/collision validation pending.
+
+
+
+                             JR-MDL-114 • JR-ENC-01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                   114 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 114
+    heading: Egg Snatch — ostrich opening
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 2db01e4d80663849712e080ff81c9029b0b096785d9c958c293a23e7ab78ae93
+    mediaSha256: bcb49cf01df36933962658389efe68d2090adc5ceff0b2ca8b716d84ff34dd1b
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-114
+    printedReference: 'SOURCE: PDF 1, P. 66'
+    relatedSourcePanels:
+    - asset-p066

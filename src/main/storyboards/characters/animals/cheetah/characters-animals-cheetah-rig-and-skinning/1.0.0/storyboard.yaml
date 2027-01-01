@@ -1,0 +1,490 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-cheetah-rig-and-skinning
+  title: Cheetah — Rig And Skinning
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: cheetah
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: rig-and-skinning
+  description: Jungle Rascal design reference for Cheetah — Rig And Skinning.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Cheetah — Rig And Skinning.
+  tags:
+  - jungle-rascal
+  - rig-and-skinning
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p040
+  title: Complete cheetah skeleton
+  parent: null
+  description: Rigging and Skinning · page 40
+- id: source-rig-p041
+  title: Spine, chest and pelvis rig
+  parent: null
+  description: Rigging and Skinning · page 41
+- id: source-rig-p042
+  title: Foreleg and hind-leg rig
+  parent: null
+  description: Rigging and Skinning · page 42
+- id: source-rig-p043
+  title: Head, ears, jaw and tail rig
+  parent: null
+  description: Rigging and Skinning · page 43
+- id: source-rig-p044
+  title: Skinning and deformation (Cheetah)
+  parent: null
+  description: Rigging and Skinning · page 44
+panels:
+- id: rig-p040
+  group: source-rig-p040
+  image: media/rig-p040.avif
+  caption: Complete cheetah skeleton
+  notes:
+    action: Rigging and Skinning · page 40
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      CHEETAH | JR-RIG-040                                                           SOURCE: PDF 1, P. 37; PDF 2, PP. 32–33
+
+
+                                    Complete cheetah skeleton
+
+      Rig the original athletic cheetah with flexible back, moving scapulae, four articulated limbs and six
+      tail segments.
+
+
+                    Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                              SIDE • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                       Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+         Neutral                         2.07 L / .42 W; shoulder .80; ear top .96
+
+         Core                            Nose-to-tail base 1.35; tail .72; chest .32×.36
+
+         Hierarchy                       Pelvis/spine/chest; 4 limb chains; neck/head, jaw/ears
+
+         Named blueprint                 49 DEF / 13 root + control/socket markers
+
+         Runtime L/W/H                   2.70 / .85 / 1.15 m
+
+
+
+                                           Blender construction workflow
+
+         01 Align                        Preserve source rest pose and pivot. Create ROOT-motion with applied
+                                         object transforms.
+
+         02 Build                        Create Edit Bones in parent order from next-page guides; mirror X.
+                                         Controls and solver bones never deform.
+
+         03 Bind                         Fit to source joint loops and rigid parts; record rest matrices. Validate
+                                         representative poses against the role envelope.
+
+
+       Source boundary                                             Acceptance gate
+       Source geometry and ground pursuer role                     Measure source joints and gallop sweep; tail
+       locked. New guide coordinates and controls are              remains fully retained.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-040 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                         040 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 40
+    heading: Complete cheetah skeleton
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 900141950d78767c213217bbb0a6613d20b1e2f744cadd307cab13737add5fc5
+    mediaSha256: 3f82904a01b12f4095fdad53d982f8100b95c2946b2ead56eecb7efd98c42cad
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-040
+    printedReference: 'SOURCE: PDF 1, P. 37; PDF 2, PP. 32–33'
+    relatedSourcePanels:
+    - asset-p037
+    - model-p032
+    - model-p033
+- id: rig-p041
+  group: source-rig-p041
+  image: media/rig-p041.avif
+  caption: Spine, chest and pelvis rig
+  notes:
+    action: Rigging and Skinning · page 41
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      CHEETAH | JR-RIG-041                                                         SOURCE: PDF 1, P. 37; PDF 2, PP. 32–33
+
+
+                                     Spine, chest and pelvis rig
+
+      Use pelvis and two articulated spine segments to preserve the long flexible profile, with separate
+      chest and scapular movement.
+
+
+                    Existing source design                                Rig construction schematic
+
+
+
+
+                                                                             SIDE • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+         DEF-pelvis                      ROOT-motion | (0,-0.58,0.7) → (0,-0.33,0.68)
+
+         DEF-spine.01                    DEF-pelvis | (0,-0.33,0.68) → (0,-0.06,0.685)
+
+         DEF-spine.02                    DEF-spine.01 | (0,-0.06,0.685) → (0,0.21,0.69)
+
+         DEF-chest                       DEF-spine.02 | (0,0.21,0.69) → (0,0.42,0.76)
+
+         Chest gauge                     .32 W / .36 vertical D; shoulder surface Z.80
+
+
+
+                                           Blender construction workflow
+
+         01 Fit                          Align pelvis and chest to core; scapula offsets fit actual shoulder blades.
+
+
+         02 Drive                        FK spine and pelvis control; distribute flexion across both spine segments,
+                                         no bone stretch.
+
+         03 Test                         Flex/extend gallop pose; scapula glide and pelvis pitch. Maintain surface
+                                         volume and chase width.
+
+
+       Source boundary                                             Acceptance gate
+       Source geometry and ground pursuer role                     Flexible back without scale, visible shoulder
+       locked. New guide coordinates and controls are              height stays source neutral.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-041 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        041 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 41
+    heading: Spine, chest and pelvis rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: bab502270fcd35d5e9eaf4018a101ef4dbed8ad70eafc1a198a8c0a3a96fb690
+    mediaSha256: fe2800c492885b29dd1c8c146b251067abf967dd702d08496f46ac7b306e1037
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-041
+    printedReference: 'SOURCE: PDF 1, P. 37; PDF 2, PP. 32–33'
+    relatedSourcePanels:
+    - asset-p037
+    - model-p032
+    - model-p033
+- id: rig-p042
+  group: source-rig-p042
+  image: media/rig-p042.avif
+  caption: Foreleg and hind-leg rig
+  notes:
+    action: Rigging and Skinning · page 42
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      CHEETAH | JR-RIG-042                                                          SOURCE: PDF 1, P. 37; PDF 2, PP. 32–33
+
+
+                                       Foreleg and hind-leg rig
+
+      Place fore shoulder/elbow/carpus and rear hip/stifle/hock at exact source heights. Four
+      independent paw contact targets.
+
+
+                   Existing source design                                  Rig construction schematic
+
+
+
+
+                                                                              SIDE • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                       Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Fore guides                      R: (.15,.26,.72)→(.15,.18,.45)→(.15,.30,.18)
+
+        Hind guides                      R: (.15,−.52,.70)→(.15,−.32,.47)→(.15,−.56,.20)
+
+        Paws                             Z.07; .145 × .095 m; independent toe/claw groups
+
+        Solve                            2-bone IK + paw orientation; stable poles; no stretch
+
+        Mirror                           Anatomical L = −X; front/rear contacts independent
+
+
+
+                                           Blender construction workflow
+
+        01 Place                         Create scapula or hip offset parent; fit exact Y guide to original profile.
+
+
+        02 Control                       Two-link IK from shoulder/hip to carpus/hock; rotate terminal paw; FK
+                                         free-flight pose.
+
+        03 Check                         Contact, extension and curled recovery; avoid toe drag and
+                                         hyperextension.
+
+
+       Source boundary                                             Acceptance gate
+       Source geometry and ground pursuer role                     Honor source six joint Z values and paw length;
+       locked. New guide coordinates and controls are              no slipping on contact.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-042 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                         042 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 42
+    heading: Foreleg and hind-leg rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 8e66b81477120e58ff29153acc3af19d04ca243d71e7fb9932eb91a3ec600b8b
+    mediaSha256: ce3864866d9182f20803043fa1f1eec581de5d2d5bc3e3968ffe13e2e37aa804
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-042
+    printedReference: 'SOURCE: PDF 1, P. 37; PDF 2, PP. 32–33'
+    relatedSourcePanels:
+    - asset-p037
+    - model-p032
+    - model-p033
+- id: rig-p043
+  group: source-rig-p043
+  image: media/rig-p043.avif
+  caption: Head, ears, jaw and tail rig
+  notes:
+    action: Rigging and Skinning · page 43
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      CHEETAH | JR-RIG-043                                                         SOURCE: PDF 1, P. 37; PDF 2, PP. 32–33
+
+
+                                    Head, ears, jaw and tail rig
+
+      Keep original face, rounded ears and long spotted tail; no new animal anatomy.
+
+
+
+                   Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                             SIDE • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Head                             W .18 / L .24; DEF-head parent DEF-neck
+
+        Face                             Eye pivots fit globe, jaw hinge at actual seam, lids shapes
+
+        Ears                             Rigid cartilage root; ear FK small independent rotation
+
+        Tail                             6 × .12 m; base (0,−.58,.70); neutral rear −Y
+
+        Limits                           Tail arclength .72; full sweep ≤2.70/.85/1.15
+
+
+
+                                           Blender construction workflow
+
+        01 Fit                           Align head capsule and eyes; ears offset-parent to head and lower jaw
+                                         hinge.
+
+        02 Rig                           Tail FK chain with optional spline IK fixed arc; smooth adjacent segments;
+                                         no scale.
+
+        03 Test                          Head tracking, jaw open, ears and tail counterbalance. Check spotted
+                                         texture stays continuous.
+
+
+       Source boundary                                            Acceptance gate
+       Source geometry and ground pursuer role                    Preserve full tail .72 m and original face; no tail
+       locked. New guide coordinates and controls are             beyond sweep.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-043 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        043 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 43
+    heading: Head, ears, jaw and tail rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: ba3d6c3fa846b38fd0836ac5362a08156765618faa77b2c464c1eb8ccb84db0f
+    mediaSha256: c2ccdfcd4410bf64974425975aaaa9c2e03584e90fb3cc3d823041734492e93c
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-043
+    printedReference: 'SOURCE: PDF 1, P. 37; PDF 2, PP. 32–33'
+    relatedSourcePanels:
+    - asset-p037
+    - model-p032
+    - model-p033
+- id: rig-p044
+  group: source-rig-p044
+  image: media/rig-p044.avif
+  caption: Skinning and deformation (Cheetah)
+  notes:
+    action: Rigging and Skinning · page 44
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      CHEETAH | JR-RIG-044                                                            SOURCE: PDF 1, P. 37; PDF 2, PP. 32–33
+
+
+                         Skinning and deformation (Cheetah)
+
+      Blend flexible back, limb joints and tail while retaining gold coat, spots and cream underside.
+
+
+
+                   Existing source design                                     Rig construction schematic
+                                                                                    A / B normalized blend
+
+
+
+
+                                                                  1.0 / 0.0                  0.5 / 0.5                    0.0 / 1.0
+
+                                                                              Illustrative weight ramp; fit actual mesh
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                       Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+         Spine                           Distributed 2–3 adjacent weights; avoid hard hinge
+
+         Scapula/hip                     Three-zone torso/offset/limb blend
+
+         Paws                            Pads and digits controlled; claws rigid on distal bones
+
+         Tail                            Normalize adjacent chain weights along .72 m
+
+         Clearance                       2.70/.85/1.15 m incl. all limbs and tail
+
+
+
+                                           Blender construction workflow
+
+         01 Bind                         Seed skin, manually isolate fore/hind chains; retain spot material and
+                                         continuous UV.
+
+         02 Correct                      Inspect shoulder extension, waist compression and hock flexion; add
+                                         measured pose shapes.
+
+         03 Test                         Neutral, reach, gallop tuck, stance and tail swing; verify complete
+                                         deformed bounds.
+
+
+       Source boundary                                             Acceptance gate
+       Source geometry and ground pursuer role                     No spot stretching from faulty weights, foot
+       locked. New guide coordinates and controls are              penetration or missing tail retention.
+       proposed. Fit to measured model.
+
+
+
+            JR-RIG-044 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                            044 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 44
+    heading: Skinning and deformation (Cheetah)
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: da4985b4baa63bfa9577b23ae5e070edb8a93dd681769a29672fa2e6697a6d4c
+    mediaSha256: 63e2b3e3ed5aab1267bdca7e6f34706fc88fe76d7a9a97e6666f80fbfb11c7e1
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-044
+    printedReference: 'SOURCE: PDF 1, P. 37; PDF 2, PP. 32–33'
+    relatedSourcePanels:
+    - asset-p037
+    - model-p032
+    - model-p033

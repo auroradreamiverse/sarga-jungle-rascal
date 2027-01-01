@@ -1,0 +1,215 @@
+---
+schemaVersion: 3
+metadata:
+  id: props-banana-pile-materials
+  title: Banana Pile — Materials
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.props
+    id: banana-pile
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: materials
+  description: Jungle Rascal design reference for Banana Pile — Materials.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Banana Pile — Materials.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p095
+  title: Banana bunch B01
+  parent: null
+  description: Materials and Texturing · page 95
+- id: source-material-p096
+  title: Banana food pile P01
+  parent: null
+  description: Materials and Texturing · page 96
+panels:
+- id: material-p095
+  group: source-material-p095
+  image: media/material-p095.avif
+  caption: Banana bunch B01
+  notes:
+    action: Materials and Texturing · page 95
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENCOUNTER PROP MATERIALS | JR-TEX-095                                            SOURCE: PDF 1, P. 65; PDF 2, P. 95
+
+
+                                             Banana bunch B01
+
+      B01 is a ripe eight-banana bunch with intact peels, darker tips and one shared graspable stalk.
+      Keep encounter prop separate from regular fruit.
+
+
+               Original asset appearance                                  Proposed texture-map study
+
+
+
+                                                                         Peel                Stalk                Tip
+                                                                       #F2C13F             #75823D             #63442C
+
+
+
+
+                                                                     Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                      Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              JR-MAT-BAN-PEEL; shared stalk; tips
+        Roughness / metallic        0.46 proposed / 0 proposed
+        UV / map size               Individual banana UV / 1024² atlas (proposal)
+        Maps and channels           BC, R, N; green stem-tip and dark tip masks
+        Shader proposal             Principled dielectric peel; no emission
+
+
+
+                                           Blender construction workflow
+
+        01 Peel                        Use #F2C13F ripe yellow, subtle green near each stem and #63442C
+                                       dark tip. UV longitudinally along curved banana; no exposed fruit flesh.
+
+
+        02 Stalk                       Use #75823D shared stalk with lengthwise grain. Preserve free grip
+                                       length .050 m, separate cut tip and no added geometry.
+
+
+        03 Assembly                    Use the same peel shader in both arcs and all 8 bananas; vary natural tones
+                                       subtly. Keep entire bunch grabbable as authored, no regular fruit credit.
+
+
+
+       Source requirement                                         Acceptance
+       p.65 8 bananas, curved L.19–.22/Ø.035–.045;                Confirm intact whole peels, exact count, dark
+       bunch .26×.16×.29; stalk L.060/Ø.035 m.                    tips and stalk grip; consistent appearance
+                                                                  before/after grab.
+
+
+
+                JR-TEX-095 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                    095 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 95
+    heading: Banana bunch B01
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 3d5d41346f4ee286e53707494193a3aff0e1bded7ddaef2fa2c844bfbfb50a64
+    mediaSha256: df7ae600aa71fde7eac667963814ca73cafde73a3ec63a6a98b0f177fc2fce45
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-095
+    printedReference: 'SOURCE: PDF 1, P. 65; PDF 2, P. 95'
+    relatedSourcePanels:
+    - asset-p065
+    - model-p095
+- id: material-p096
+  group: source-material-p096
+  image: media/material-p096.avif
+  caption: Banana food pile P01
+  notes:
+    action: Materials and Texturing · page 96
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENCOUNTER PROP MATERIALS | JR-TEX-096                                           SOURCE: PDF 1, P. 65; PDF 2, P. 96
+
+
+                                          Banana food pile P01
+
+      P01 is a green flat leaf mat supporting exactly two B01 bunches on a scenic root ledge. One
+      bunch is movable; no permanent fruit texture on mat.
+
+
+               Original asset appearance                                 Proposed texture-map study
+
+
+
+                                                                  Leaf upper      Underside         Bark           Peel
+                                                                   #355B28         #65763D        #603A2A        #F2C13F
+
+
+
+
+                                                                    Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                     Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              C04 leaf 50; root bark 48; two separate B01
+        Roughness / metallic        0.57 proposed / 0 proposed
+        UV / map size               Reuse broadleaf UV scaled to mat (proposal)
+        Maps and channels           BC, R, N; leaf veins and underside
+        Shader proposal             Principled leaf and bark; no displacement
+
+
+
+                                           Blender construction workflow
+
+        01 Mat                         Use inherited broadleaf green and underside tones on actual broad leaf
+                                       geometry. UV along central vein and retain .025 m max physical H.
+
+
+        02 Stash                       Reuse bark/root material beneath leaf mat at scenic ledge; no new root
+                                       shape. Place two separate B01 bunches with their own material.
+
+
+        03 Grab                        Only one B01 is movable. Keep remaining bunch and leaf mat unchanged
+                                       after grab; do not bake yellow banana silhouettes into mat.
+
+
+
+       Source requirement                                        Acceptance
+       p.65 P01 .55×.40 m H≤.025; two B01                        Check both bunches before grab and one after;
+       instances, one movable; scenic food pile.                 mat natural without baked prop shadow;
+                                                                 unchanged root footprint.
+
+
+
+                 JR-TEX-096 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                   096 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 96
+    heading: Banana food pile P01
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: f10ad369088a79c45674c144579389f1c2ad36bfcda3ccdf25fd2d1d8689fc1f
+    mediaSha256: f043a01268a46b7c0cf56cb373570bdec37e7facc21a30db9b622967ac7697f5
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-096
+    printedReference: 'SOURCE: PDF 1, P. 65; PDF 2, P. 96'
+    relatedSourcePanels:
+    - asset-p065
+    - model-p096

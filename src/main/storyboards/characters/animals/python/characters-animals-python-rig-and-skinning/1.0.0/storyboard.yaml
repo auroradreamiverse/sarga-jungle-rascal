@@ -1,0 +1,495 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-python-rig-and-skinning
+  title: Python — Rig And Skinning
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: python
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: rig-and-skinning
+  description: Jungle Rascal design reference for Python — Rig And Skinning.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Python — Rig And Skinning.
+  tags:
+  - jungle-rascal
+  - rig-and-skinning
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p050
+  title: Complete python skeleton
+  parent: null
+  description: Rigging and Skinning · page 50
+- id: source-rig-p051
+  title: Head, jaw and tongue rig
+  parent: null
+  description: Rigging and Skinning · page 51
+- id: source-rig-p052
+  title: Segmented body rig
+  parent: null
+  description: Rigging and Skinning · page 52
+- id: source-rig-p053
+  title: Path-following and tail controls
+  parent: null
+  description: Rigging and Skinning · page 53
+- id: source-rig-p054
+  title: Skinning and deformation (Python)
+  parent: null
+  description: Rigging and Skinning · page 54
+panels:
+- id: rig-p050
+  group: source-rig-p050
+  image: media/rig-p050.avif
+  caption: Complete python skeleton
+  notes:
+    action: Rigging and Skinning · page 50
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      PYTHON | JR-RIG-050                                                           SOURCE: PDF 1, P. 39; PDF 2, PP. 36–37
+
+
+                                     Complete python skeleton
+
+      Use a nose-rooted continuous snake rig. Rigid head, articulated lower jaw and flexible body retain
+      the full 4.00 m source arclength.
+
+
+                   Existing source design                                  Rig construction schematic
+
+
+
+
+                                                                              SIDE • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                       Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Head                             .26×.19×.12; neck station s=.27
+
+        Body                             39 body segments, stations incl. .27/.75/1.50/2.50/3.35/4
+
+        Path                             Nose at origin, +Y forward; body along −Y; controls sample arc
+
+        Named blueprint                  44 DEF / 9 root + control/socket markers
+
+        Runtime L/W/H                    arc 4.00; W1.40 / H.65 m
+
+
+
+                                           Blender construction workflow
+
+        01 Align                         Preserve source rest pose and pivot. Create ROOT-motion with applied
+                                         object transforms.
+
+        02 Build                         Create Edit Bones in parent order from next-page guides; mirror X.
+                                         Controls and solver bones never deform.
+
+        03 Bind                          Fit to source joint loops and rigid parts; record rest matrices. Validate
+                                         representative poses against the role envelope.
+
+
+       Source boundary                                              Acceptance gate
+       Source geometry and ground pursuer role                      Retain entire tail lifecycle and verify 4.00 m arc;
+       locked. New guide coordinates and controls are               no ground-to-canopy chase.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-050 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                         050 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 50
+    heading: Complete python skeleton
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 2415b6929effcb97af1b85a5c57273206f152b4c8edce6ae9d9c70a22c5ef8a4
+    mediaSha256: 8a9feae67ee7d1ff6f2bb51901445f0d6263cc48abf1c81ae0e235f43b9d6d81
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-050
+    printedReference: 'SOURCE: PDF 1, P. 39; PDF 2, PP. 36–37'
+    relatedSourcePanels:
+    - asset-p039
+    - model-p036
+    - model-p037
+- id: rig-p051
+  group: source-rig-p051
+  image: media/rig-p051.avif
+  caption: Head, jaw and tongue rig
+  notes:
+    action: Rigging and Skinning · page 51
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      PYTHON | JR-RIG-051                                                          SOURCE: PDF 1, P. 39; PDF 2, PP. 36–37
+
+
+                                      Head, jaw and tongue rig
+
+      Maintain the original head shape with separate jaw seam and small articulating tongue, using
+      actual mesh fit.
+
+
+                   Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                             SIDE • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        DEF-head                         ROOT-motion | (0,0,0.06) → (0,-0.27,0.07)
+
+        DEF-jaw                          DEF-head | (0,-0.2,0.045) → (0,-0.025,0.025)
+
+        DEF-tongue                       DEF-jaw | (0,-0.1,0.04) → (0,0.06,0.04)
+
+        DEF-eye.R                        DEF-head | (0.065,-0.06,0.08) → (0.065,-0.02,0.08)
+
+        Head gauge                       .26×.19×.12; neck Ø.14 at s=.27; mirror X
+
+
+
+                                           Blender construction workflow
+
+        01 Fit                           Rigid upper head; position jaw at anatomical seam; head link terminates
+                                         at neck station.
+
+        02 Control                       Jaw hinge and tongue FK visibility/extension fitted to supplied mesh; eyes
+                                         rigid, no artificial eyelid blink.
+
+        03 Test                          Neutral closed jaw, small opening and tongue display; preserve
+                                         head/neck junction.
+
+
+       Source boundary                                            Acceptance gate
+       Source geometry and ground pursuer role                    No new attack behaviour, no head stretching,
+       locked. New guide coordinates and controls are             original head dimensions.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-051 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        051 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 51
+    heading: Head, jaw and tongue rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 2096a235aab6f94433f4c5c0d8d108c9847e555d5146cc3aaefdad34ac4068f3
+    mediaSha256: e9f25f55c2bc337ee81acdeb4ae1ec9ecd655e40fa6aa2c2c677ba6d8df7dd1f
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-051
+    printedReference: 'SOURCE: PDF 1, P. 39; PDF 2, PP. 36–37'
+    relatedSourcePanels:
+    - asset-p039
+    - model-p036
+    - model-p037
+- id: rig-p052
+  group: source-rig-p052
+  image: media/rig-p052.avif
+  caption: Segmented body rig
+  notes:
+    action: Rigging and Skinning · page 52
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      PYTHON | JR-RIG-052                                                           SOURCE: PDF 1, P. 39; PDF 2, PP. 36–37
+
+
+                                            Segmented body rig
+
+      Use a constant arclength chain with exact diameter stations; body rings align by arclength rather
+      than arbitrary bone number.
+
+
+                   Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                             SIDE • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Body count                       39 spans from s=.27 to 4.00; each ≤.10 m
+
+        Stations s→Ø                     .27→.14; .75→.22; 1.50→.28; 2.50→.26
+
+        Taper                            3.35→.12; 4.00→.015 m; interpolate ring diameters
+
+        Rest guide                       Head to s=.27; body joint i=(0,−sᵢ,.070)
+
+        Fit                              Preserve 4.00 m arc; source neutral ventral contact Z0
+
+
+
+                                           Blender construction workflow
+
+        01 Build                         Subdivide each station interval evenly using ceil(Δs/.10); parent chain
+                                         head→body.01→tip.
+
+        02 Bind                          Match ring arclength to two adjacent deform joints. Preserve ventral
+                                         scute orientation.
+
+        03 Test                          Bend S-curve; avoid self-intersection and ring twist; verify arclength and
+                                         actual underside contact.
+
+
+       Source boundary                                            Acceptance gate
+       Source station diameters and arc exact.                    Rigid head guide projection .27; body 3.73 m; fit
+       Straight joint guide is a proposal; vertical fit to        vertical centerline without stretching.
+       mesh required.
+
+
+
+              JR-RIG-052 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        052 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 52
+    heading: Segmented body rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: e3fd976b3e455871cad0d7a5605e4d802ca32b22a2282a4ac1aff048953b309d
+    mediaSha256: 6bb71b9df44501e98a82d31ecd7f18d710d3c95662ee5bbf9ef4491403a5a43f
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-052
+    printedReference: 'SOURCE: PDF 1, P. 39; PDF 2, PP. 36–37'
+    relatedSourcePanels:
+    - asset-p039
+    - model-p036
+    - model-p037
+- id: rig-p053
+  group: source-rig-p053
+  image: media/rig-p053.avif
+  caption: Path-following and tail controls
+  notes:
+    action: Rigging and Skinning · page 53
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      PYTHON | JR-RIG-053                                                          SOURCE: PDF 1, P. 39; PDF 2, PP. 36–37
+
+
+                               Path-following and tail controls
+
+      Keep the whole body following a continuous ground-relative path, not separate spawned pieces.
+      Tail retention is mandatory.
+
+
+                   Existing source design                                 Rig construction schematic
+                                                                                Centreline ±.56 m limit
+
+
+
+
+                                                                     Nose                                             Tail
+
+
+
+                                                                              Top view • illustrative 4.00 m arc
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Drive                            Sample path by distance from nose; segment joints at same s
+
+        Lateral                          Centreline X within ±.56; max diameter .28
+
+        Sweep                            Width1.40 / H.65; canopy reserve3.00 m
+
+        Roll                             Parallel transport curve frame; preserve ventral orientation
+
+        Lifecycle                        Retain full 4 m arc across module seam until tail clears
+
+
+
+                                           Blender construction workflow
+
+        01 Solve                         Use equal-arc spline sampling of existing route; constrain MCH joints to
+                                         sampled transform; DEF copies it.
+
+        02 Limit                         Prevent local radius that causes ring overlap; solve terrain height with
+                                         measured body diameters.
+
+        03 Test                          Traverse straight/curve/grade seam; no tail pop, stretching or scale drift.
+
+
+
+       Source boundary                                            Acceptance gate
+       Source geometry and ground pursuer role                    Path phase continuous; whole tail retained and
+       locked. New guide coordinates and controls are             width/height within source.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-053 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                           053 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 53
+    heading: Path-following and tail controls
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 779755b877cfca78bf3fe67fdc2d6284fa30154c1907a917557bfcd4396e6736
+    mediaSha256: 640501650211f0710ae1c501b0d14c7189a9015fee8dfbd9886bbc41fa3377b2
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-053
+    printedReference: 'SOURCE: PDF 1, P. 39; PDF 2, PP. 36–37'
+    relatedSourcePanels:
+    - asset-p039
+    - model-p036
+    - model-p037
+- id: rig-p054
+  group: source-rig-p054
+  image: media/rig-p054.avif
+  caption: Skinning and deformation (Python)
+  notes:
+    action: Rigging and Skinning · page 54
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      PYTHON | JR-RIG-054                                                            SOURCE: PDF 1, P. 39; PDF 2, PP. 36–37
+
+
+                           Skinning and deformation (Python)
+
+      Bind the continuous snake mesh to the arclength chain and preserve patterned skin and ventral
+      scutes.
+
+
+                   Existing source design                                    Rig construction schematic
+                                                                                  A / B normalized blend
+
+
+
+
+                                                                 1.0 / 0.0                  0.5 / 0.5                    0.0 / 1.0
+
+                                                                             Illustrative weight ramp; fit actual mesh
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Head                             Rigid upper skull, lower jaw independent
+
+        Rings                            Adjacent normalized weight pairs by s; every station retained
+
+        Twist                            Preserve ventral seam; no cumulative local roll drift
+
+        Tail                             Taper Ø.015 at tip; terminal ring remains weighted
+
+        Sweep                            4.00 m arc, W1.40/H.65; check self-intersection
+
+
+
+                                           Blender construction workflow
+
+        01 Bind                          Map mesh longitudinal loop positions to rest arclength. Normalize 2–3
+                                         adjacent DEF influences.
+
+        02 Correct                       Check bend inner/outer ring compression; maintain circumference and
+                                         original blotches.
+
+        03 Validate                      Rest, left/right bend, grade seam, tail crossing; measure curve and entire
+                                         swept mesh.
+
+
+       Source boundary                                            Acceptance gate
+       Source geometry and ground pursuer role                    No seam roll, collapsed tip or detached ventral
+       locked. New guide coordinates and controls are             material.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-054 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                           054 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 54
+    heading: Skinning and deformation (Python)
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 6dceff0effeb222fb66caedfb7538bad4b410ca91550a2542e4989438df9b8e2
+    mediaSha256: 377ecf554c30ab6019266d174fbd78de05ea3792d158df2d8b2c742a7ae91253
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-054
+    printedReference: 'SOURCE: PDF 1, P. 39; PDF 2, PP. 36–37'
+    relatedSourcePanels:
+    - asset-p039
+    - model-p036
+    - model-p037

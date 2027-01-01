@@ -1,0 +1,550 @@
+---
+schemaVersion: 3
+metadata:
+  id: environment-trees-and-roots-geometry
+  title: Trees And Roots — Geometry · Part 1
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.environment
+    id: trees-and-roots
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: geometry
+  description: Jungle Rascal design reference for Trees And Roots — Geometry · Part 1.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Trees And Roots — Geometry · Part 1.
+  tags:
+  - jungle-rascal
+  - geometry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p045
+  title: Large jungle trees
+  parent: null
+  description: Asset Design and Specification · page 45
+- id: source-asset-p046
+  title: Medium and small jungle trees
+  parent: null
+  description: Asset Design and Specification · page 46
+- id: source-asset-p047
+  title: Tree roots and exposed roots
+  parent: null
+  description: Asset Design and Specification · page 47
+- id: source-model-p052
+  title: Buttress root flare variants
+  parent: null
+  description: 3D-Modeling · page 52
+- id: source-model-p053
+  title: Compact root flare variants
+  parent: null
+  description: 3D-Modeling · page 53
+- id: source-model-p054
+  title: Loose exposed root modeling
+  parent: null
+  description: 3D-Modeling · page 54
+panels:
+- id: asset-p045
+  group: source-asset-p045
+  image: media/asset-p045.avif
+  caption: Large jungle trees
+  notes:
+    action: Asset Design and Specification · page 45
+    caption: |2
+                                         3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                         JUNGLE RASCAL
+      ENVIRONMENT | JR-ENV-TRE-L                                                                PROPOSED TREE STANDARD
+
+
+                                              Large jungle trees
+
+      Use the concept’s massive tropical broadleaf trees, fissured bark, organic spreading branches and
+      moss-covered roots. Distinguish scenic giants from the precisely sized standing-tree obstacle.
+
+
+                     Three tree variants • natural silhouettes and root structures
+
+
+
+
+                            L01 • GIANT                        L02 • BROADLEAF                L03 • OBSTACLE
+
+
+
+                  Proposed metric envelope • trunk diameter at 1.30 m above grade
+
+              Variant           Height         Trunk Ø        Root Ø max         Crown Ø           Lowest major limb
+
+             L01 giant           18.00           2.60             8.00            13.50                  5.00 m Z
+
+          L02 broadleaf          14.00           1.70             4.20            10.00                  4.50 m Z
+
+           L03 obstacle          12.00           1.50             2.40             5.80                  4.20 m Z
+
+        All dimensions in metres. Illustration is a silhouette guide; trim roots to the stated maximum diameter.
+
+
+
+       Mesh and material design                                      Placement contract
+       Trunk, roots, main limbs, foliage clusters. Bark              L01/L02 scenic only: reserve whole footprint
+       #603A2A, moss #456548, leaves #355B28.                        outside routes. L03 matches page 14. Do not
+       Pivot at trunk base on grade; taper roots into                invade seam or grip volumes; support trees use
+       soil.                                                         page 46.
+
+
+         JR-ENV-TRE-L01/02/03 • Three large tree variants • Page 14 obstacle fit unchanged
+
+
+       Aurora Dreamiverse • Blender production reference                                                            45 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 45
+    heading: Large jungle trees
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: bb232ed14675f45a13869c3b0de155be10fdec1336b391848f068d2c6769504e
+    mediaSha256: d0adc5b16c9be658f36df5f3c484e5a48b8ad0283b00feee9ba54b67081b36b6
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ENV-TRE-L
+    printedReference: PROPOSED TREE STANDARD
+- id: asset-p046
+  group: source-asset-p046
+  image: media/asset-p046.avif
+  caption: Medium and small jungle trees
+  notes:
+    action: Asset Design and Specification · page 46
+    caption: |2
+                                        3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                        JUNGLE RASCAL
+      ENVIRONMENT | JR-ENV-TRE-M                                                              PROPOSED TREE STANDARD
+
+
+                               Medium and small jungle trees
+
+      Fill forest separators with compact-root understory trees and saplings. Use the narrow support
+      variant for the ascent, connected canopy and descent; retain the exact assigned tree pivots.
+
+
+                   Three compact tree variants • support, understory and sapling
+
+
+
+
+                         M01 • SUPPORT                  M02 • UNDERSTORY                 M03 • SAPLING
+
+
+
+                  Proposed metric envelope • trunk diameter at 1.30 m above grade
+
+              Variant          Height         Trunk Ø       Root Ø max        Crown Ø            Lowest major limb
+
+           M01 support          10.50           0.80            1.30             4.20                 7.00 m Z
+
+         M02 understory          7.50           0.55            1.00             3.20                 3.20 m Z
+
+           M03 sapling           3.80           0.22            0.48             1.45                 1.30 m Z
+
+        All dimensions in metres. M01 solid trunk and decorative wrap remain within Ø 0.90 m above root flare.
+
+
+
+       Support tree contract                                       Mesh and placement
+       M01 root radius ≤0.65; solid trunk radius                   Trunk, roots, branches and leaf clusters. Match
+       ≤0.45. Preserve page 20/22/25 pivots. 1.43 −                page 45 palette. Fit M02/M03 into tested
+       0.45 − 0.625 = 0.355 m sampled grip reserve.                pockets; keep all route, pursuit and grip
+                                                                   envelopes clear.
+
+
+         JR-ENV-TRE-M01/02/03 • M01 supports authored grip network • No socket changes
+
+
+       Aurora Dreamiverse • Blender production reference                                                         46 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 46
+    heading: Medium and small jungle trees
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 0a65908a834b041f7c1daf4b7170a3b8e02ebe0292c2942ddb3308237d118b04
+    mediaSha256: 770b08a28b0633f01162210c3be4631035378e6ff7ba15fe73bcd929bb3cd901
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ENV-TRE-M
+    printedReference: PROPOSED TREE STANDARD
+- id: asset-p047
+  group: source-asset-p047
+  image: media/asset-p047.avif
+  caption: Tree roots and exposed roots
+  notes:
+    action: Asset Design and Specification · page 47
+    caption: |2
+                                      3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                      JUNGLE RASCAL
+      ENVIRONMENT | JR-ENV-ROT                                                            PROPOSED ROOT STANDARD
+
+
+                                Tree roots and exposed roots
+
+      Match the mossy forest roots of Game Concept pp. 4–5. Four variants preserve the measured tree
+      footprints and trail clearance. Dimensions govern the blockout.
+
+
+                     Buttress flare, compact flare, loose root and surface patch
+
+
+
+
+              R01 • BUTTRESS             R02 • COMPACT          R03 • LOOSE ROOT             R04 • FLUSH PATCH
+
+
+
+                          Proposed metric envelope • metres; H above grade
+
+                    Feature                    Target                    Feature                     Target
+
+            R01 for giant L01 Ø / H           8.00 / 1.80        R01 broadleaf L02 Ø / H            4.20 / 0.85
+
+            R02 obstacle L03 Ø / H            2.40 / 0.35         R02 support M01 Ø / H             1.30 / 0.25
+
+             R02 understory M02 Ø                1.00              R02 sapling M03 Ø                   0.48
+
+                R03 L × W × H              1.80 × .65 × .22          R03 base / tip Ø              0.22 / 0.035
+
+                  R04 L × W                  1.20 × 0.70          R04 raised physical H                0.00
+
+               End burial target                 0.10                 R01/R02 pivot             Tree base on grade
+
+                   R03 pivot              Thick end at grade            R04 pivot              Patch centre on grade
+
+
+
+
+       Mesh and surface treatment                              Track and collision limits
+       Connect R01/R02 to the trunk with a closed              Preserve tree footprints from pp. 14, 45–46.
+       join. Taper tips below soil; conform to authored        R03 stays outside every travel, pursuit and
+       local grade. R03 extends +Y from its thick end;         canopy approach envelope. Inside usable
+       use irregular organic forks. R04 is a                   paths, R04 is flush to terrain with no raised
+       material/normal patch, not raised geometry.             collider. Never introduce a new trip obstacle.
+
+
+
+       Bark #603A2A; moss #456548; earth #8B6645.              All meshes must pass the route-clearance checks.
+
+
+
+             JR-ENV-ROT-R01/R02/R03/R04 • No additional root obstacles in usable trails
+
+
+       Aurora Dreamiverse • Blender production reference                                                      47 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 47
+    heading: Tree roots and exposed roots
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: e5c43cc9fa5de018f702308fe1abb52f4441529e02a74020cdada2828dcb4fcd
+    mediaSha256: c7a50e3c8cc0020441465ef4d23efc57b8838fe9441709745084c859ce539bd0
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ENV-ROT
+    printedReference: PROPOSED ROOT STANDARD
+- id: model-p052
+  group: source-model-p052
+  image: media/model-p052.avif
+  caption: Buttress root flare variants
+  notes:
+    action: 3D-Modeling · page 52
+    caption: |2
+                                      3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                        JUNGLE RASCAL
+      ENVIRONMENT MODELING | JR-MDL-052                                                                SOURCE: PDF 1, P. 47
+
+
+                                    Buttress root flare variants
+
+      Create the broad, deeply fluted roots for scenic giant and broadleaf trees. Each flare must join its
+      trunk without an open seam and remain inside the measured footprint.
+
+
+                               Original buttress root • radial taper schematic
+                                                                         Metric construction targets
+
+                                                                          Feature                            Source target
+
+                                                                          L01 root Ø / H                       8.00 / 1.80 m
+
+                                                                          L02 root Ø / H                       4.20 / 0.85 m
+
+                                                                          L01 trunk Ø at Z1.30                       2.60 m
+
+                                                                          L02 trunk Ø at Z1.30                       1.70 m
+        Root extent
+                                                                          Tip burial                                 0.10 m
+
+                                                        Trunk pivot       Origin                         Tree base on grade
+
+                Radial root layout from tree-base pivot
+            Proposed fork placement; exact diameter caps govern.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+         01 Flare profile             Create separate L01 and L02 radial cages around trunk base. Set exact footprint
+                                      Ø8.00/H1.80 and Ø4.20/H0.85; create irregular ridge directions.
+
+         02 Root extrusion            Extrude tapered ridges from trunk base toward measured radius 4.00 or 2.10 m;
+                                      lower distal tips to Z−0.10 relative to local terrain.
+
+         03 Trunk join                Bridge matching trunk loops or union then retopologize the junction; preserve
+                                      closed watertight surface and bark flow. Keep roots editable in master.
+
+         04 Grade and fit             Conform to authored grade; check maximum radius including bark and moss.
+                                      Scenic trees stay outside all running, pursuit and grip envelopes.
+
+
+
+
+       Modeling contract                                              Verification performed
+       Bark #603A2A, moss #456548, earth                              Blender radial flank samples have 8.00/4.20 m
+       #8B6645. Root flare joins trunk; do not identify               maximum diameter, 1.80/0.85 m top height
+       exposed roots as a new trip obstacle. Preserve                 and −0.10 m tip burial. Closed ring meshes
+       the two separate footprint/height targets.                     checked at neutral grade.
+
+
+       L01 and L02 are scenic-only.                                   Prototype radial geometry; actual trunk fit not tested.
+
+
+
+                        JR-MDL-052 • JR-ENV-ROT-R01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                    052 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 52
+    heading: Buttress root flare variants
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 5433fed5a24e3790c81a2a118652e2864f3fe5ddc06d432a1e0f0146a11cc4a4
+    mediaSha256: 769291f4f9a8f5bb0a2017532d9d5cb6dac17e3144c2c8c5d2dd537a1120bd1a
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-052
+    printedReference: 'SOURCE: PDF 1, P. 47'
+    relatedSourcePanels:
+    - asset-p047
+- id: model-p053
+  group: source-model-p053
+  image: media/model-p053.avif
+  caption: Compact root flare variants
+  notes:
+    action: 3D-Modeling · page 53
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                         JUNGLE RASCAL
+      ENVIRONMENT MODELING | JR-MDL-053                                                                  SOURCE: PDF 1, P. 47
+
+
+                                     Compact root flare variants
+
+      Build compact flares for obstacle, support, understory and sapling trees. Preserve each exact
+      footprint and avoid assuming unspecified flare heights for the smaller trees.
+
+
+                                Original compact roots • bounded radial layout
+                                                                            Metric construction targets
+
+                                                                             Feature                          Source target
+
+                                                                             L03 Ø / H                          2.40 / 0.35 m
+
+                                                                             M01 Ø / H                          1.30 / 0.25 m
+
+                                                                             M02 root Ø                                 1.00 m
+
+                                                                             M03 root Ø                                 0.48 m
+        Root extent
+                                                                             Tip burial                                 0.10 m
+
+                                                           Trunk pivot       Origin                        Tree base on grade
+
+                   Four parent-specific root variants
+               All tips conform below the local terrain surface.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+         01 Compact cage                Create distinct L03/M01/M02/M03 flares at the stated diameters. Use L03 H0.35
+                                        and M01 H0.25; M02/M03 flare heights remain design-unspecified.
+
+         02 Root topology               Extrude compact asymmetric radial lobes from lower trunk rings; add ridges and
+                                        taper below local grade by 0.10 m. Avoid protruding free ends.
+
+         03 Trunk integration           Bridge or retopologize closed trunk join; maintain each parent trunk
+                                        cross-section. M01 solid trunk and wrap above root flare fit Ø0.90 m.
+
+         04 Clearance                   Fit roots to local grade and exact pivots. L03 root radius≤1.20, M01≤0.65,
+                                        M02≤0.50, M03≤0.24 m; keep all usable routes clear.
+
+
+
+
+       Modeling contract                                                 Verification performed
+       R02 is a family, not a rescaled generic collider.                 Blender compact samples: L03/M01 radial
+       L03 obstacle root footprint governs row 97;                       diameter and height checked with −0.10 m tip
+       preserve support positions and full grip sweep.                   burial; M02/M03 diameter rings verified. No
+       M02/M03 use tested pockets only.                                  height assumed for those two variants.
+
+
+       No invented heights for M02/M03.                                  Actual parent tree joining remains untested.
+
+
+
+                         JR-MDL-053 • JR-ENV-ROT-R02 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                      053 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 53
+    heading: Compact root flare variants
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 6f1101753e65a93936a7a8d1f2834c2637b1af4c32856232e2faa0f6903174d0
+    mediaSha256: 861bcaedde587ab6486ea6248d3e666784ff4540194abdf726f2435efb2b3af5
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-053
+    printedReference: 'SOURCE: PDF 1, P. 47'
+    relatedSourcePanels:
+    - asset-p047
+- id: model-p054
+  group: source-model-p054
+  image: media/model-p054.avif
+  caption: Loose exposed root modeling
+  notes:
+    action: 3D-Modeling · page 54
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                         JUNGLE RASCAL
+      ENVIRONMENT MODELING | JR-MDL-054                                                                  SOURCE: PDF 1, P. 47
+
+
+                                   Loose exposed root modeling
+
+      Model the detached natural root as an irregular tapered fork with a thick grounded origin. It is
+      decorative only and must never introduce a new track obstacle.
+
+
+                               Original detached root • longitudinal fork layout
+                                                                           Metric construction targets
+
+                                                                            Feature                             Source target
+
+                                                                            Envelope L × W × H                 1.80 × .65 × .22
+
+                                                                            Base / tip Ø                         0.22 / 0.035 m
+
+                                                                            End burial                                  0.10 m
+
+                                                        Tapered forks       Axis                                            +Y
+        Thick end
+                                                                            Origin                           Thick end on grade
+
+                                 +Y 1.80 m
+
+                         Thick-end pivot, axis +Y
+            All exposed root relief must stay outside usable paths.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+         01 Centreline                  Start the main root at thick-end pivot, extending +Y to the 1.80 m total length
+                                        limit. Add irregular diverging forks inside W0.65 m.
+
+         02 Sweep mesh                  Build tapered rings from Ø0.22 m at base to Ø0.035 m distal tip. Bridge quads
+                                        along curved stems; blend forks through manifold remesh/retopology.
+
+         03 Grade fit                   Keep exposed H≤0.22 m. Seat thick end on grade and bury distal tips 0.10 m
+                                        relative to authored surface; trim all branch ends to the footprint.
+
+         04 Validate placement Inspect evaluated extents, normals and closed root junctions. Keep every branch
+                               outside all ground, pursuit, canopy approach and connector envelopes.
+
+
+
+
+       Modeling contract                                                Verification performed
+       Bark #603A2A, moss #456548, earth                                Blender L/W/H gauge 1.80/0.65/0.22 and
+       #8B6645. No hazard collider or jumping                           separate base/tip rings Ø0.22/0.035; 0.10 m
+       interaction. Use R04 flush material patch if                     burial marker. A taper cage prototype has 96
+       surface detail is needed within the playable                     side quads.
+       trail.
+
+       Never add a new trip obstacle.                                   Fixture, not complete forked root.
+
+
+
+                         JR-MDL-054 • JR-ENV-ROT-R03 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                       054 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 54
+    heading: Loose exposed root modeling
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: d822240b7e9ed219f1d62c684d1b00341f648d6e2d830fe6ad7a0487b040b57c
+    mediaSha256: 22950ba8436b27c3d76d6c2c32ff1f9d27017c07b3a8fa269609b61c68284d15
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-054
+    printedReference: 'SOURCE: PDF 1, P. 47'
+    relatedSourcePanels:
+    - asset-p047

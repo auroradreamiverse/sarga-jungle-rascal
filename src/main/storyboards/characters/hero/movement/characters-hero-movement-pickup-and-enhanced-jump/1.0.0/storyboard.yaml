@@ -1,0 +1,617 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-movement-pickup-and-enhanced-jump
+  title: Hero Movement — Pickup And Enhanced Jump · Part 1
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: movement
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: pickup-and-enhanced-jump
+  description: Jungle Rascal design reference for Hero Movement — Pickup And Enhanced Jump · Part 1.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Movement — Pickup And Enhanced Jump · Part 1.
+  tags:
+  - jungle-rascal
+  - pickup-and-enhanced-jump
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p059
+  title: Ground fruit collection
+  parent: null
+  description: Animation · page 59
+- id: source-animation-p060
+  title: Canopy fruit collection
+  parent: null
+  description: Animation · page 60
+- id: source-animation-p061
+  title: Ground Leapleaf collection
+  parent: null
+  description: Animation · page 61
+- id: source-animation-p062
+  title: Canopy Leapleaf collection
+  parent: null
+  description: Animation · page 62
+- id: source-animation-p063
+  title: Enhanced jump preparation
+  parent: null
+  description: Animation · page 63
+- id: source-animation-p064
+  title: Enhanced jump airborne movement
+  parent: null
+  description: Animation · page 64
+panels:
+- id: animation-p059
+  group: source-animation-p059
+  image: media/animation-p059.avif
+  caption: Ground fruit collection
+  notes:
+    action: Animation · page 59
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      PICKUPS AND ENHANCED JUMP | JR-ANM-059                                                   Asset 19, 24, 56; Rig 88, 104
+
+
+                                         Ground fruit collection
+
+      Keep the running pose during confirmed ground fruit collection; feedback follows the actual
+      source pickup position.
+
+                 Existing design reference                                     Timing & control intent
+
+                                                                     Confirm query before F01; no forced
+                                                                     hand reach.
+
+
+
+
+                                                                     Create a dedicated Action or transition strip; key
+                                                                     evaluated contact IK and body pose. Preview
+                                                                     against the exact route and costume.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                    Before                                   Event                                   After
+
+
+
+
+                      Run                                   Collect                                  Run
+
+                   Fruit ahead                           Query accepted                          Phase retained
+
+
+
+                                                     Animation contract
+
+        Anchor                          Fruit center H1.10, lateral .75 m
+
+
+        Query                           XY radius .85 m; Z ±.45 m; runner reference ground+1.00 m
+
+
+        Feedback                        F01 from confirmed fruit center, once
+
+
+        Motor                           Preserve gait and actual movement
+
+
+
+
+       Acceptance gate                                            Design boundary
+       No collection when outside query; visual fruit             Pickup confirmation belongs to gameplay. No
+       remains until confirmation.                                new effect value, duration, stacking rule or
+                                                                  gesture is defined.
+
+
+
+       JR-ANM-059 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                   059 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 59
+    heading: Ground fruit collection
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: c8ae55217c443ef6513c9debbbe2188fe415c48cde6d53e1aa0e3f28252460e4
+    mediaSha256: 4ac58ba0d5f430f4e2842b3ba4e701e7f91b19dbfc3f874a858397034fc1cc0e
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-059
+    printedReference: Asset 19, 24, 56; Rig 88, 104
+    relatedSourcePanels:
+    - asset-p019
+    - asset-p024
+    - asset-p056
+    - rig-p088
+    - rig-p104
+- id: animation-p060
+  group: source-animation-p060
+  image: media/animation-p060.avif
+  caption: Canopy fruit collection
+  notes:
+    action: Animation · page 60
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      PICKUPS AND ENHANCED JUMP | JR-ANM-060                                                   Asset 19, 24, 56; Rig 88, 104
+
+
+                                         Canopy fruit collection
+
+      Collect a canopy fruit on the existing query while maintaining hand support. The fruit
+      presentation must not force hand release.
+
+                 Existing design reference                                     Timing & control intent
+
+                                                                     Confirm query; emit F01 from fruit
+                                                                     center.
+
+
+
+
+                                                                     Create a dedicated Action or transition strip; key
+                                                                     evaluated contact IK and body pose. Preview
+                                                                     against the exact route and costume.
+                 Source artwork • design identity only
+
+
+                             Key poses and event sequence | normalized phase
+
+                    Before                                   Event                                   After
+
+
+
+
+                      Grip                                  Collect                                  Grip
+
+                   Fruit near                              Confirmed                               Continue
+
+
+
+                                                     Animation contract
+
+        Anchor                          Fruit center .70 m lateral, .55 m below grip
+
+
+        Query                           XY .85 m; Z ±.45 m; runner reference grip−.80 m
+
+
+        Support                         Hand contacts unchanged; no extra hand reach
+
+
+        FX                              F01 once, cosmetic only
+
+
+
+
+       Acceptance gate                                            Design boundary
+       No support loss or collection outside actual               Pickup confirmation belongs to gameplay. No
+       query.                                                     new effect value, duration, stacking rule or
+                                                                  gesture is defined.
+
+
+
+       JR-ANM-060 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                   060 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 60
+    heading: Canopy fruit collection
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 7a4b3e563eda6a99ea98ce4d546db90f63c8ec58bc4726d3b2e86339d2f59245
+    mediaSha256: 92b2a7ad9d9c14e5350c17c6637a8e76b8a8c53f7d9d7cda0ed078944a3f3d49
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-060
+    printedReference: Asset 19, 24, 56; Rig 88, 104
+    relatedSourcePanels:
+    - asset-p019
+    - asset-p024
+    - asset-p056
+    - rig-p088
+    - rig-p104
+- id: animation-p061
+  group: source-animation-p061
+  image: media/animation-p061.avif
+  caption: Ground Leapleaf collection
+  notes:
+    action: Animation · page 61
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      PICKUPS AND ENHANCED JUMP | JR-ANM-061                                                   Asset 19, 24, 58; Rig 89, 104
+
+
+                                    Ground Leapleaf collection
+
+      Collect confirmed H01 Leapleaf during ground running without changing the existing gait
+      immediately.
+
+                 Existing design reference                                     Timing & control intent
+
+                                                                     H01 pickup triggers pulse; only actual
+                                                                     later enhanced jump uses J01.
+
+
+
+
+                                                                     Create a dedicated Action or transition strip; key
+                                                                     evaluated contact IK and body pose. Preview
+                                                                     against the exact route and costume.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                    Before                                   Event                                   After
+
+
+
+
+                      Run                                   Collect                                  Run
+
+                   H01 visible                           Query accepted                            Continue
+
+
+
+                                                     Animation contract
+
+        Anchor                          Ground base H.62, center .80; X .75 m
+
+
+        Query                           XY radius .85 m; Z ±.45 m; runner reference ground+1.00 m
+
+
+        Effect                          H01 pulse at confirmed plant base
+
+
+        State                           Higher-jump effect only, source authority
+
+
+
+
+       Acceptance gate                                           Design boundary
+       No premature enhanced-jump event or                       Pickup confirmation belongs to gameplay. No
+       fabricated buff timer.                                    new effect value, duration, stacking rule or
+                                                                 gesture is defined.
+
+
+
+       JR-ANM-061 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                   061 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 61
+    heading: Ground Leapleaf collection
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: c4705dc23cb9a0219d4e118519342534a7922083efb81cd1eb3012dd6db21116
+    mediaSha256: b222389c477889213652487ce15d2bf1521fb900eeab7d3996eb273a42e33f60
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-061
+    printedReference: Asset 19, 24, 58; Rig 89, 104
+    relatedSourcePanels:
+    - asset-p019
+    - asset-p024
+    - asset-p058
+    - rig-p089
+    - rig-p104
+- id: animation-p062
+  group: source-animation-p062
+  image: media/animation-p062.avif
+  caption: Canopy Leapleaf collection
+  notes:
+    action: Animation · page 62
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      PICKUPS AND ENHANCED JUMP | JR-ANM-062                                                  Asset 19, 24, 58; Rig 89, 104
+
+
+                                     Canopy Leapleaf collection
+
+      Use the approved canopy position and query while hanging; no extra pose or hand release is
+      required.
+
+                 Existing design reference                                    Timing & control intent
+
+                                                                    H01 confirmed pickup; canopy gait
+                                                                    continues.
+
+
+
+
+                                                                    Create a dedicated Action or transition strip; key
+                                                                    evaluated contact IK and body pose. Preview
+                                                                    against the exact route and costume.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                    Before                                  Event                                   After
+
+
+
+
+                     Hang                                   Collect                                 Hang
+
+                    H01 near                               Confirmed                               Support
+
+
+
+                                                     Animation contract
+
+        Anchor                          Base .83 m below grip; center .65 m below
+
+
+        Offset                          .70 m lateral from grip route
+
+
+        Query                           XY .85 m; Z ±.45 m; runner reference grip−.80 m
+
+
+        Feedback                        Pulse at base; no grip release
+
+
+
+
+       Acceptance gate                                            Design boundary
+       Canopy support maintained and H01 event fires              Pickup confirmation belongs to gameplay. No
+       only once.                                                 new effect value, duration, stacking rule or
+                                                                  gesture is defined.
+
+
+
+       JR-ANM-062 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                  062 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 62
+    heading: Canopy Leapleaf collection
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: f05f8f7f00fba5da7bf35607cc0da16e1569d5f66d9aa69f2bb1b967e0134b21
+    mediaSha256: 9aceaf08735b77604885152de34eff8dfd1b850c7e612744442ced280efaf950
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-062
+    printedReference: Asset 19, 24, 58; Rig 89, 104
+    relatedSourcePanels:
+    - asset-p019
+    - asset-p024
+    - asset-p058
+    - rig-p089
+    - rig-p104
+- id: animation-p063
+  group: source-animation-p063
+  image: media/animation-p063.avif
+  caption: Enhanced jump preparation
+  notes:
+    action: Animation · page 63
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      PICKUPS AND ENHANCED JUMP | JR-ANM-063                                                         Asset 58; Rig 90, 103
+
+
+                                   Enhanced jump preparation
+
+      Prepare the same hero jump only when the motor confirms the H01-enhanced trajectory.
+
+
+                 Existing design reference                                    Timing & control intent
+
+                                                                    Use accepted enhanced jump, not the
+                                                                    pickup frame.
+
+
+
+
+                                                                    Create a dedicated Action or transition strip; key
+                                                                    evaluated contact IK and body pose. Preview
+                                                                    against the exact route and costume.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                       0%                                     20%                                   35%
+
+
+
+
+                      Run                                 Compress                                Launch
+
+                    Approach                              Leg loading                            Motor event
+
+
+
+                                                     Animation contract
+
+        Motor                           Owns actual jump height and timing
+
+
+        Pose                            Compress and extend within limb lengths
+
+
+        Effect                          J01 only on confirmed enhanced launch
+
+
+        Collision                       No enlarged safe volume or new input
+
+
+
+
+       Acceptance gate                                           Design boundary
+       Enhanced launch synchronizes to actual takeoff;           Pickup confirmation belongs to gameplay. No
+       ordinary jump never emits J01.                            new effect value, duration, stacking rule or
+                                                                 gesture is defined.
+
+
+
+       JR-ANM-063 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                    063 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 63
+    heading: Enhanced jump preparation
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 29fe168a959e36c3038974b781d9b3a6624a4a298aa54da6685bf1d5696df60a
+    mediaSha256: fab4d1ad049d208ee9feaa6ee696d0b2c4ba1caa1bd3ed720b3b82f3012db0e9
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-063
+    printedReference: Asset 58; Rig 90, 103
+    relatedSourcePanels:
+    - asset-p058
+    - rig-p090
+    - rig-p103
+- id: animation-p064
+  group: source-animation-p064
+  image: media/animation-p064.avif
+  caption: Enhanced jump airborne movement
+  notes:
+    action: Animation · page 64
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      PICKUPS AND ENHANCED JUMP | JR-ANM-064                                                          Asset 58; Rig 90, 103
+
+
+                          Enhanced jump airborne movement
+
+      Show the confirmed higher trajectory with controlled leg and arm movement, without driving
+      position from the pose.
+
+                Existing design reference                                      Timing & control intent
+
+                                                                     Motor owns airborne time and height;
+                                                                     sample actual arc.
+
+
+
+
+                                                                     Create a dedicated Action or transition strip; key
+                                                                     evaluated contact IK and body pose. Preview
+                                                                     against the exact route and costume.
+                Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                     35%                                      50%                                    70%
+
+
+
+
+                     Rise                                     Apex                                   Fall
+
+                  Leave floor                           Controlled tuck                           Prepare feet
+
+
+
+                                                    Animation contract
+
+        Root                           Use actual enhanced trajectory, no arbitrary height
+
+
+        Pose                           Airborne foot FK; no ground IK
+
+
+        Clearance                      Check body, bag and sash along full sweep
+
+
+        FX                             J01 arc length max .50 m, .30 s
+
+
+
+
+       Acceptance gate                                           Design boundary
+       No visual ground contact before real descent;             Pickup confirmation belongs to gameplay. No
+       geometry remains collision-safe.                          new effect value, duration, stacking rule or
+                                                                 gesture is defined.
+
+
+
+       JR-ANM-064 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                      064 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 64
+    heading: Enhanced jump airborne movement
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 5bd7c6e67367bdfda4fe6792c965ecc01c3f4e7aaf81512006f9d2dd5425e549
+    mediaSha256: 1bc4d9164c60b1feb3476084ccc773d220001b436f75b8fb2c75b9617c383f46
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-064
+    printedReference: Asset 58; Rig 90, 103
+    relatedSourcePanels:
+    - asset-p058
+    - rig-p090
+    - rig-p103

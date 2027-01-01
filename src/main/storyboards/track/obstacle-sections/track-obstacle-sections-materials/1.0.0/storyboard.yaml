@@ -1,0 +1,627 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-obstacle-sections-materials
+  title: Obstacle Sections — Materials · Part 1
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track
+    id: obstacle-sections
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials
+  description: Jungle Rascal design reference for Obstacle Sections — Materials · Part 1.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Obstacle Sections — Materials · Part 1.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p105
+  title: Standing tree obstacle module
+  parent: null
+  description: Materials and Texturing · page 105
+- id: source-material-p106
+  title: Fallen log obstacle module
+  parent: null
+  description: Materials and Texturing · page 106
+- id: source-material-p107
+  title: Low branch module A
+  parent: null
+  description: Materials and Texturing · page 107
+- id: source-material-p108
+  title: Low branch module B
+  parent: null
+  description: Materials and Texturing · page 108
+- id: source-material-p109
+  title: Head-on animal approach module
+  parent: null
+  description: Materials and Texturing · page 109
+- id: source-material-p110
+  title: Sideways animal crossing module
+  parent: null
+  description: Materials and Texturing · page 110
+panels:
+- id: material-p105
+  group: source-material-p105
+  image: media/material-p105.avif
+  caption: Standing tree obstacle module
+  notes:
+    action: Materials and Texturing · page 105
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                      JUNGLE RASCAL
+      TRACK MATERIAL ASSEMBLY | JR-TEX-105                                           SOURCE: PDF 1, P. 14; PDF 2, P. 97
+
+
+                               Standing tree obstacle module
+
+      C is blocked by the original standing obstacle tree. Use L03 and R02 surfaces, retaining the visible
+      trunk, compact roots and open alternative routes.
+
+
+              Source appearance reference                                   Construction schematic
+
+                                                                                             Soil mask
+
+                                                                                             Plant zones
+
+                                                                                             Obstacle
+
+
+
+
+                                                                                         Plan / +Y up
+                                                                                         Diagram only
+              Inherited illustration / model schematic
+                                                                              Diagram • proposed workflow
+
+
+
+                                                   Technical settings
+        Ground                     FWD-01 soil/moss/substrate; rows 10–17
+
+        Independent asset          L03 row 59; R02 row 55
+
+        Anchor                     (+.650,15,+.100) base
+
+        Source fit                 Trunk Ø1.50; root Ø2.40 m max
+
+        Geometry                   No material displacement or collision edits
+
+
+
+                                          Blender construction workflow
+
+         01 Base assignment            Apply row 97 terrain and keep exact authored ground curves. Place
+                                       independent obstacle with assigned material slots, no baked object into shell.
+
+
+         02 Asset surface              Use row 48 bark, localized moss and leaf assignment from L03. Keep the
+                                       root/soil blend outside L/R paths. Do not expand bark with height maps.
+
+
+         03 Visibility                 Review natural obstacle contrast with approach and L/R routes in jungle
+                                       shade. Preserve model clearance and no bright painted gameplay cue.
+
+
+
+       Source requirement                                         Acceptance
+       p.14 C blocked; prior reachable C→L/R                      Check trunk readable before input cutoff; no
+       connector mandatory. L/R open.                             surface spill or root collider beyond fit.
+
+
+
+
+               JR-TEX-105 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                               105 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 105
+    heading: Standing tree obstacle module
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 72d3c3d5e7354be0a7c355d04d18046d7fe83f8fd89b76c82daa8cffe2e29fb0
+    mediaSha256: 99ee0ffe73920e002431266e9f552a1d53ce249975cd76e4c6b070cf4cb0f097
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-105
+    printedReference: 'SOURCE: PDF 1, P. 14; PDF 2, P. 97'
+    relatedSourcePanels:
+    - asset-p014
+    - model-p097
+- id: material-p106
+  group: source-material-p106
+  image: media/material-p106.avif
+  caption: Fallen log obstacle module
+  notes:
+    action: Materials and Texturing · page 106
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                      JUNGLE RASCAL
+      TRACK MATERIAL ASSEMBLY | JR-TEX-106                                           SOURCE: PDF 1, P. 15; PDF 2, P. 98
+
+
+                                   Fallen log obstacle module
+
+      Apply the W01 log materials to the centre-path jump obstacle with natural bark, pale ends and
+      moss. The ordinary jump remains the approved movement.
+
+
+             Source appearance reference                                    Construction schematic
+
+                                                                                             Soil mask
+
+                                                                                             Plant zones
+
+                                                                                             Obstacle
+
+
+
+
+                                                                                         Plan / +Y up
+                                                                                         Diagram only
+              Inherited illustration / model schematic
+                                                                              Diagram • proposed workflow
+
+
+
+                                                   Technical settings
+        Ground                     FWD-01 soil/moss/substrate; rows 10–17
+
+        Independent asset          W01 row 63; end grain row 49
+
+        Anchor                     (+.650,15,+.100) base
+
+        Source fit                 L3.20; max height/depth .65 m
+
+        Geometry                   No material displacement or collision edits
+
+
+
+                                          Blender construction workflow
+
+        01 Base assignment             Apply row 97 terrain and keep exact authored ground curves. Place
+                                       independent obstacle with assigned material slots, no baked object into shell.
+
+
+        02 Asset surface               Keep bark grain across axis +X; expose pale end grain only on actual
+                                       ends. Moss stays on log surface, not a raised material lip.
+
+
+        03 Visibility                  Review natural obstacle contrast with approach and L/R routes in jungle
+                                       shade. Preserve model clearance and no bright painted gameplay cue.
+
+
+
+       Source requirement                                         Acceptance
+       p.15 ordinary jump foot rise .90 m, .25 m                  Inspect takeoff/landing view, log shape and
+       nominal reserve; L/R open.                                 both ends; no physical material relief or extra
+                                                                  branch.
+
+
+
+               JR-TEX-106 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                               106 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 106
+    heading: Fallen log obstacle module
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 0b6a53da1cf92a8327c1f49558159d6b5521d3e3f15ad173a8cadd91106470b7
+    mediaSha256: d7745c7013416999d0b36e571a0c3cf58956b928c0fa22b4637d35a2de17cf9a
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-106
+    printedReference: 'SOURCE: PDF 1, P. 15; PDF 2, P. 98'
+    relatedSourcePanels:
+    - asset-p015
+    - model-p098
+- id: material-p107
+  group: source-material-p107
+  image: media/material-p107.avif
+  caption: Low branch module A
+  notes:
+    action: Materials and Texturing · page 107
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                      JUNGLE RASCAL
+      TRACK MATERIAL ASSEMBLY | JR-TEX-107                                            SOURCE: PDF 1, P. 16; PDF 2, P. 99
+
+
+                                         Low branch module A
+
+      A is the low living branch across C. Apply W02A material from row 64, keeping the slide-only
+      clearance exactly as authored.
+
+
+             Source appearance reference                                     Construction schematic
+
+                                                                                              Soil mask
+
+                                                                                              Plant zones
+
+                                                                                              Obstacle
+
+
+
+
+                                                                                          Plan / +Y up
+                                                                                          Diagram only
+              Inherited illustration / model schematic
+                                                                               Diagram • proposed workflow
+
+
+
+                                                   Technical settings
+        Ground                     FWD-01 soil/moss/substrate; rows 10–17
+
+        Independent asset          W02A row 64; shared bark 48
+
+        Anchor                     (−2.200,15,+.100) support
+
+        Source fit                 Underside .85; depth .40 m max
+
+        Geometry                   No material displacement or collision edits
+
+
+
+                                          Blender construction workflow
+
+        01 Base assignment             Apply row 97 terrain and keep exact authored ground curves. Place
+                                       independent obstacle with assigned material slots, no baked object into shell.
+
+
+        02 Asset surface               Match branch/trunk grain with no hanging moss, leaves or raised texture
+                                       protruding below underside. Natural bark contrast, no synthetic warning stripe.
+
+
+        03 Visibility                  Review natural obstacle contrast with approach and L/R routes in jungle
+                                       shade. Preserve model clearance and no bright painted gameplay cue.
+
+
+
+       Source requirement                                         Acceptance
+       p.16 .85 underside; .65 m slide envelope; .20              Check full clearance and empty centre floor,
+       m reserve; normal run blocked.                             open L/R; compare material on approach.
+
+
+
+
+               JR-TEX-107 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                                107 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 107
+    heading: Low branch module A
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 1d2cd18e9b94de15762a11992b57cceac9d9258ff6378316118cbfca780a932a
+    mediaSha256: 4e0e781d6c1cafa0b38ce6d0d3390fb40c08d1bd823d4426cde317373b40ef60
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-107
+    printedReference: 'SOURCE: PDF 1, P. 16; PDF 2, P. 99'
+    relatedSourcePanels:
+    - asset-p016
+    - model-p099
+- id: material-p108
+  group: source-material-p108
+  image: media/material-p108.avif
+  caption: Low branch module B
+  notes:
+    action: Materials and Texturing · page 108
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                      JUNGLE RASCAL
+      TRACK MATERIAL ASSEMBLY | JR-TEX-108                                          SOURCE: PDF 1, P. 16; PDF 2, P. 100
+
+
+                                         Low branch module B
+
+      B shares the natural living-branch material with A but uses the higher modeled underside. Keep
+      roll or slide clearance and never install A and B together.
+
+
+             Source appearance reference                                    Construction schematic
+
+                                                                                             Soil mask
+
+                                                                                             Plant zones
+
+                                                                                             Obstacle
+
+
+
+
+                                                                                         Plan / +Y up
+                                                                                         Diagram only
+              Inherited illustration / model schematic
+                                                                              Diagram • proposed workflow
+
+
+
+                                                   Technical settings
+        Ground                     FWD-01 soil/moss/substrate; rows 10–17
+
+        Independent asset          W02B row 65; shared bark 48
+
+        Anchor                     (−2.200,15,+.100) support
+
+        Source fit                 Underside 1.25; depth .40 m max
+
+        Geometry                   No material displacement or collision edits
+
+
+
+                                          Blender construction workflow
+
+        01 Base assignment             Apply row 97 terrain and keep exact authored ground curves. Place
+                                       independent obstacle with assigned material slots, no baked object into shell.
+
+
+        02 Asset surface               Use same source bark and roughness as A with metric UV and
+                                       independent mesh. No artificial colour-code or lower hanging detail.
+
+
+        03 Visibility                  Review natural obstacle contrast with approach and L/R routes in jungle
+                                       shade. Preserve model clearance and no bright painted gameplay cue.
+
+
+
+       Source requirement                                         Acceptance
+       p.16 1.25 underside; 1.05 m roll envelope; .20             Check B alone against A reference; no altered
+       m reserve. Slide also allowed.                             clearance, root intrusion or shaded fake
+                                                                  blockage.
+
+
+
+               JR-TEX-108 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                               108 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 108
+    heading: Low branch module B
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 85d7498fcfbaa7310726fd3443eba895267d4a53a9f393a5ca35f2de1184f47a
+    mediaSha256: 678fefda952f20d1b9e74c3097b900709bfee7312dd7d5982b80da008a1e2b73
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-108
+    printedReference: 'SOURCE: PDF 1, P. 16; PDF 2, P. 100'
+    relatedSourcePanels:
+    - asset-p016
+    - model-p100
+- id: material-p109
+  group: source-material-p109
+  image: media/material-p109.avif
+  caption: Head-on animal approach module
+  notes:
+    action: Materials and Texturing · page 109
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                      JUNGLE RASCAL
+      TRACK MATERIAL ASSEMBLY | JR-TEX-109                                             SOURCE: PDF 1, P. 17; PDF 2, P. 101
+
+
+                           Head-on animal approach module
+
+      The elephant or deer approaches against travel on C. Use the existing animal materials on the
+      independent moving actor, not a baked terrain silhouette.
+
+
+             Source appearance reference                                       Construction schematic
+
+                                                                                                Soil mask
+
+                                                                                                Plant zones
+
+                                                                                                Actor sweep
+
+
+
+
+                                                                                            Plan / +Y up
+                                                                                            Diagram only
+              Inherited illustration / model schematic
+                                                                                 Diagram • proposed workflow
+
+
+
+                                                   Technical settings
+        Ground                     FWD-01; soil and vegetation mask
+
+        Moving material            Elephant 40–41 or deer 42–43
+
+        Start A                    (+.122,24,+.034); −Y along C
+
+        Stop B                     (+.338,6,+.134); no seam crossing
+
+        Clearance                  Elephant 6×2.20×3.80 m; deer 2×1×1.80 m
+
+
+
+                                          Blender construction workflow
+
+        01 Scene layers                Use shared terrain masks. Keep moving animal material separate and
+                                       consistent across entire pursuit/obstacle library; no extra colours to identify
+                                       threat.
+
+        02 Swept path                  Clear full animated animal envelope of foliage. No fake animal shadow
+                                       painted into soil; use actual lighting and contact shadow.
+
+
+        03 Approach                    Ensure skin/coat silhouette visible in jungle shade before alternate-route
+                                       decision. Retain prior reachable connector, L/R open, no seam crossing.
+
+
+
+       Source requirement                                           Acceptance
+       p.17 animal uses exact C spline in reverse;                  Check visibility and material consistency in
+       same ground obstacles, not chasing animal.                   approaching poses, no hidden silhouette, false
+                                                                    path or extra effect.
+
+
+
+                 JR-TEX-109 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                                   109 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 109
+    heading: Head-on animal approach module
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 4994fa67bd6b41f14c5593758d42ffc39242d193a538e90bd5daf3e16146b800
+    mediaSha256: e58d01a83deb520a01f58b563d283d0c4676c7332b72d14a041ad3fc9522c096
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-109
+    printedReference: 'SOURCE: PDF 1, P. 17; PDF 2, P. 101'
+    relatedSourcePanels:
+    - asset-p017
+    - model-p101
+- id: material-p110
+  group: source-material-p110
+  image: media/material-p110.avif
+  caption: Sideways animal crossing module
+  notes:
+    action: Materials and Texturing · page 110
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                      JUNGLE RASCAL
+      TRACK MATERIAL ASSEMBLY | JR-TEX-110                                        SOURCE: PDF 1, P. 18; PDF 2, P. 102
+
+
+                            Sideways animal crossing module
+
+      Use the distinct wide-interior ground variation for an animal crossing C, with natural plant edges
+      outside the animated turning envelope. Staging bays are not routes.
+
+
+             Source appearance reference                                   Construction schematic
+
+                                                                                          Soil mask
+
+                                                                                          Plant zones
+
+                                                                                          Actor sweep
+
+
+
+
+                                                                                      Plan / +Y up
+                                                                                      Diagram only
+              Inherited illustration / model schematic
+                                                                            Diagram • proposed workflow
+
+
+
+                                                   Technical settings
+        Ground                     p.18 wider internal outer paths; common soil
+
+        Moving material            Elephant 40–41 or deer 42–43
+
+        A→P→B                      (−3.10,11.90) → (0,15) → (3.10,18.10)
+
+        Swept clearance            Sampled outer path edge ≥.38 m; Y8.90–21.10
+
+        Staging bays               Keep vegetation mask; not player connectors
+
+
+
+                                          Blender construction workflow
+
+        01 Path masks                  Use p.18 actual widened L/R and C station sets. Keep ordinary packed
+                                       soil on paths alone; no painted connector through A/B staging bays.
+
+
+        02 Swept area                  Reserve entire curved animal sweep from A to B, clear physical foliage
+                                       and use low flush soil/moss material inside staging area as needed.
+
+
+        03 Animal slots                Apply same elephant/deer skin/fur as head-on. Let real lighting provide
+                                       contact shadows; keep moving actor unobscured before decision.
+
+
+
+       Source requirement                                       Acceptance
+       p.18 centre route briefly occupied; L/R open;            Verify animal readability in each turning
+       sampled .38 m clearance; no seam crossing.               direction and no visual shortcut or
+                                                                material-driven obstruction.
+
+
+
+               JR-TEX-110 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                             110 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 110
+    heading: Sideways animal crossing module
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 99f2c86bfd7b4bd26c14c354caf84da1b9d5d9f20865a27cfb13808b458ba5d3
+    mediaSha256: 33a7216aaea8ceb346bac882db34f314e05c1c57adf9b83ad164c384c2ab4d42
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-110
+    printedReference: 'SOURCE: PDF 1, P. 18; PDF 2, P. 102'
+    relatedSourcePanels:
+    - asset-p018
+    - model-p102

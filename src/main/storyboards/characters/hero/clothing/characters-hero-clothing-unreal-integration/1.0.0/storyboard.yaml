@@ -1,0 +1,236 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-clothing-unreal-integration
+  title: Hero Clothing — Unreal Integration
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: clothing
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: unreal-integration
+  description: Jungle Rascal design reference for Hero Clothing — Unreal Integration.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Clothing — Unreal Integration.
+  tags:
+  - jungle-rascal
+  - unreal-integration
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-integration-p021
+  title: Olive shorts integration
+  parent: null
+  description: Game Asset Export and Integration · page 21
+- id: source-integration-p022
+  title: Orange sash integration
+  parent: null
+  description: Game Asset Export and Integration · page 22
+panels:
+- id: integration-p021
+  group: source-integration-p021
+  image: media/integration-p021.avif
+  caption: Olive shorts integration
+  notes:
+    action: Game Asset Export and Integration · page 21
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      PLAYER | JR-INT-021                                                                     P1 33,35; P2 25; P3 23,28; P4 30; P6 17
+
+
+
+                                                Olive shorts integration
+
+      Integrate this exact hero component into the canonical skeletal assembly. Preserve the source
+      identity and material/rig bindings; a part-specific reimport must not move any other component.
+
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-CHR-HERO-CLOTH-01
+
+
+                                                                               EXCHANGE
+                                                                               Reviewed skinned component
+
+
+                                                                               UE HERO
+                                                                               Canonical SK + correct slot
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock                         Waistband Z110 cm; cuff bottom72; thickness .2–.3 cm; front overlap
+                                             left→right, cuff fold.
+
+         Export / import                     Export skinned shorts LOD3k/1.5k/.75k; bind pelvis/thighs; preserve separate
+                                             material slot, exact UV and cuff geometry.
+
+         Material                            Olive #687132, rough .78, metallic0; 2048²→1024² fabric trial; 1–2 mm
+                                             weave target.
+
+         Pose / attachment                   Check waistband/pelvis, thigh deformation and all extreme poses; preserve
+                                             folds, no exposed underlying body.
+
+
+
+                                                    Build and integration workflow
+
+        01 Resolve                                        02 Integrate                        03 Replay
+        Select exact component and                        Use canonical skeleton/slot         Check source pose and all
+        existing source mesh revision.                    mapping; compare rest               relevant in-game extreme poses.
+                                                          geometry.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        No altered garment length, disconnected cuff,                       Proposed implementation; actual asset export,
+        body clipping or changed collision.                                 import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-021 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX skeletal mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               021 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 21
+    heading: Olive shorts integration
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 3a862889f2fbda655511aacd33b66ddea645f6fa3a5e030ecb79d762ecfa2a01
+    mediaSha256: 9a62dd7dfb4c7cc84a70b2805973ef10ace119f9c884777d6bb342dca4a584c2
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-021
+    printedReference: P1 33,35; P2 25; P3 23,28; P4 30; P6 17
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-skeletal-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p033
+    - asset-p035
+    - material-p023
+    - material-p028
+    - model-p025
+    - optimization-p017
+    - rig-p030
+- id: integration-p022
+  group: source-integration-p022
+  image: media/integration-p022.avif
+  caption: Orange sash integration
+  notes:
+    action: Game Asset Export and Integration · page 22
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      PLAYER | JR-INT-022                                                                        P1 34–35; P2 26; P3 24; P4 31; P6 18
+
+
+
+                                                Orange sash integration
+
+      Integrate this exact hero component into the canonical skeletal assembly. Preserve the source
+      identity and material/rig bindings; a part-specific reimport must not move any other component.
+
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-CHR-HERO-ACC-01 / sash
+
+
+                                                                               EXCHANGE
+                                                                               Reviewed skinned component
+
+
+                                                                               UE HERO
+                                                                               Canonical SK + correct slot
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock                         Sash Z99–108 cm, width9; knot X−24.5/Y3/Z103 cm; tails18/24 cm ×5.5 cm.
+
+
+         Export / import                     Export sash skinned or baked evaluated secondary chain under source rig,
+                                             LOD600/300/150 proposal; do not mirror costume.
+
+         Material                            Orange #C97722, rough .78, metallic0; 1024²→512² trial; distinct fabric slot.
+
+
+         Pose / attachment                   Attach knot left hip; tail motion remains within .85 m sweep; verify crossing
+                                             limbs and bag/strap.
+
+
+
+                                                    Build and integration workflow
+
+        01 Resolve                                        02 Integrate                        03 Replay
+        Select exact component and                        Use canonical skeleton/slot         Check source pose and all
+        existing source mesh revision.                    mapping; compare rest               relevant in-game extreme poses.
+                                                          geometry.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Knot remains anatomical left, no clipping or                        Proposed implementation; actual asset export,
+        changed costume.                                                    import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-022 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX skeletal mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               022 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 22
+    heading: Orange sash integration
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 8fdb6e953f9012c60bf41f0f7d5817c38d76814c0add44803322432f16e50914
+    mediaSha256: 87b826362b83f0412d6c35972d923997f683b3cabcce3ef5194408ff27027065
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-022
+    printedReference: P1 34–35; P2 26; P3 24; P4 31; P6 18
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-skeletal-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p034
+    - asset-p035
+    - material-p024
+    - model-p026
+    - optimization-p018
+    - rig-p031

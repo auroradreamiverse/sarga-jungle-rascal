@@ -1,0 +1,151 @@
+---
+schemaVersion: 3
+metadata:
+  id: game-run-lifecycle-unreal-encounter-synchronization
+  title: Run Lifecycle — Encounter animations, attachments and event synchronization
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.game
+    id: run-lifecycle
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: unreal-encounter-synchronization
+  description: Jungle Rascal design reference for Run Lifecycle — Encounter animations, attachments and event synchronization.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Run Lifecycle — Encounter animations, attachments and event synchronization.
+  tags:
+  - jungle-rascal
+  - unreal-encounter-synchronization
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-integration-p120
+  title: Encounter animations, attachments and event synchronization
+  parent: null
+  description: Game Asset Export and Integration · page 120
+panels:
+- id: integration-p120
+  group: source-integration-p120
+  image: media/integration-p120.avif
+  caption: Encounter animations, attachments and event synchronization
+  notes:
+    action: Game Asset Export and Integration · page 120
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      ANIMATION | JR-INT-120                                                  P1 66–70; P4 97–101; P5 72–81,123–125,140–141; P6 116
+
+
+       Encounter animations, attachments and event synchronization
+
+      Synchronize the five staged encounter clip pairs with verified prop or rescue attachment events.
+      The opening sequence must hand over physically to the same RunContext and same pursuer.
+
+
+                    Existing design reference                                                Integration flow
+
+                                                                               ENCOUNTER DEF
+                                                                               Exact selected pair / markers
+
+
+                                                                               TRANSFER
+                                                                               Confirmed source event + socket
+
+
+                                                                               HANDOFF
+                                                                               Motor owns ongoing run
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Clip pairs                          Egg/OST, Rabbit/CHE, Honey/BEA, Monkey/PYT, Banana/GOR. Unique
+                                             actor/prop transforms and named source clips.
+
+         Event map                           Clip, normalized phase, required support/socket, event type and occurrence ID.
+                                             Animation Notifies may signal presentation, confirmed event ownership stays runtime.
+
+
+         Attach                              Keep original prop independent; convert entire local socket frame, validate
+                                             contact before transfer. No ongoing carry beyond defined stage.
+
+         Handoff                             At actual supported RUN/CHASE stage, preserve selected animal and
+                                             RunContext. Try Again clears attachments/events and selects new opening.
+
+
+
+                                                    Build and integration workflow
+
+        01 Import                                         02 Sync                              03 Replay
+        Load all five matching clip sets                  Use source support and event         Test contact, exact transfer,
+        and original marker/attachment                    adapter, no fabricated second        terminal result and reset.
+        definitions.                                      pickup.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        No duplicate transfer, unsupported prop, swapped                    Proposed implementation; actual asset export,
+        animal or teleport.                                                 import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-120 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • Animation Blueprints (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                                120 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 120
+    heading: Encounter animations, attachments and event synchronization
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 33ed369a54029874a1ef1d507158ff0cda83e7c151fe7da9f3e8e71a3b096fdb
+    mediaSha256: 5c59aad00d540daa1ab67781494245afdd065e06cebe3248beb4044570633351
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-120
+    printedReference: P1 66–70; P4 97–101; P5 72–81,123–125,140–141; P6 116
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/animation-blueprints-in-unreal-engine
+    relatedSourcePanels:
+    - animation-p072
+    - animation-p073
+    - animation-p074
+    - animation-p075
+    - animation-p076
+    - animation-p077
+    - animation-p078
+    - animation-p079
+    - animation-p080
+    - animation-p081
+    - animation-p123
+    - animation-p124
+    - animation-p125
+    - animation-p140
+    - animation-p141
+    - asset-p066
+    - asset-p067
+    - asset-p068
+    - asset-p069
+    - asset-p070
+    - optimization-p116
+    - rig-p097
+    - rig-p098
+    - rig-p099
+    - rig-p100
+    - rig-p101

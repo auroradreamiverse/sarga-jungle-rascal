@@ -1,0 +1,215 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-cheetah-materials
+  title: Cheetah — Materials
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: cheetah
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: materials
+  description: Jungle Rascal design reference for Cheetah — Materials.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Cheetah — Materials.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p032
+  title: Cheetah coat
+  parent: null
+  description: Materials and Texturing · page 32
+- id: source-material-p033
+  title: Cheetah facial and paw details
+  parent: null
+  description: Materials and Texturing · page 33
+panels:
+- id: material-p032
+  group: source-material-p032
+  image: media/material-p032.avif
+  caption: Cheetah coat
+  notes:
+    action: Materials and Texturing · page 32
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ANIMAL MATERIALS | JR-TEX-032                                                     SOURCE: PDF 1, P. 37; PDF 2, P. 32
+
+
+                                                   Cheetah coat
+
+      JR-ANI-CHE-01 keeps a single coherent golden spotted coat, cream underside and long ringed tail.
+      Solid spots must read correctly across torso and limbs.
+
+
+               Original asset appearance                                  Proposed texture-map study
+
+
+
+                                                                     Golden coat          Solid spots      Cream underside
+                                                                      #D39A4D              #33251B             #EBD9B6
+
+
+
+
+                                                                      Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                       Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Body fur coat; cream underside; ringed tail
+        Roughness / metallic        0.65 proposed / 0 proposed
+        UV / map size               Unique body UV / 2048² (proposal)
+        Maps and channels           BC, R, N; hand-painted spots/underside mask
+        Shader proposal             Principled short fur; directional fine normal
+
+
+
+                                           Blender construction workflow
+
+        01 Coat palette                Start #D39A4D with #33251B solid irregular spots and #EBD9B6 cream.
+                                       No rosettes or new colour variants.
+
+
+        02 Pattern placement           Paint unique torso and limb UVs; flow spots around shoulders and hips without
+                                       stretching. Align ringed tail marks around circumference; seam on underside.
+
+
+        03 Fur detail                  Apply short directional fur grain at shared metric scale; avoid geometry
+                                       exceeding sweep. Preserve source coat through extreme body deformation.
+
+
+
+       Source requirement                                          Acceptance
+       p.37 coat colours and solid spots; single                   Check front, profile, rear and gallop pose later;
+       original cheetah, ground-only during Rabbit                 reject broken spots at UV seam, painted
+       Rescue.                                                     shadows or rosette patterns.
+
+
+
+                JR-TEX-032 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                     032 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 32
+    heading: Cheetah coat
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: db7cbb2c32a7fea23bb2f1f3d906f3972cbaafefdcd1fe838de18ab19d62de69
+    mediaSha256: 0f73c26e56ba1eac0be1e0ff2f1120adcc189282b2b2aa93a512cc04a8b44a72
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-032
+    printedReference: 'SOURCE: PDF 1, P. 37; PDF 2, P. 32'
+    relatedSourcePanels:
+    - asset-p037
+    - model-p032
+- id: material-p033
+  group: source-material-p033
+  image: media/material-p033.avif
+  caption: Cheetah facial and paw details
+  notes:
+    action: Materials and Texturing · page 33
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ANIMAL MATERIALS | JR-TEX-033                                                     SOURCE: PDF 1, P. 37; PDF 2, P. 33
+
+
+                               Cheetah facial and paw details
+
+      Preserve the original dark tear stripes, rounded ears, cream muzzle and paw detail. Reuse the
+      same golden coat rather than creating a separate face colour.
+
+
+               Original asset appearance                                 Proposed texture-map study
+
+
+
+                                                                    Golden coat          Tear stripes           Cream
+                                                                     #D39A4D               #33251B             #EBD9B6
+
+
+
+
+                                                                     Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                      Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Face fur, ear/muzzle, nose, eyes, paw pads/claws
+        Roughness / metallic        0.60 proposed / 0 proposed
+        UV / map size               Unique head/paws UV / 1024² (proposal)
+        Maps and channels           BC, R, N; tear-mark mask; eye/pad region
+        Shader proposal             Principled skin and short fur; separate clear eye
+
+
+
+                                           Blender construction workflow
+
+        01 Face pattern                Paint #33251B solid tear stripe from eye toward jaw/muzzle according to
+                                       original art; keep cream #EBD9B6 and golden #D39A4D.
+
+
+        02 Ear/paw zones               Distinct ear interior, nose, pads, claws and eye slots; use source reference
+                                       appearance where exact values are unspecified. Keep textures separate from
+                                       fur.
+
+        03 UV continuity               Keep facial stripe contiguous across cheek; hide seams behind ears and
+                                       inner paws. Match neck to body coat; preserve tail ring pattern.
+
+
+
+       Source requirement                                         Acceptance
+       p.37 original golden coat, dark tear stripes and           Inspect front/profile and mouth pose; confirm
+       cream; 0.145×0.095 m paws. No new                          stripes remain distinct, padded feet and eyes
+       anatomy.                                                   not painted onto fur.
+
+
+
+                JR-TEX-033 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                    033 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 33
+    heading: Cheetah facial and paw details
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 8db6acfc018dab6d94c40b8c1163a45fbd665b922118506da4aac6bf5244931f
+    mediaSha256: 938de0ec2b5e52bf4ac7b80cf2fa140385244dfa318e3e69bffd687fd754170b
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-033
+    printedReference: 'SOURCE: PDF 1, P. 37; PDF 2, P. 33'
+    relatedSourcePanels:
+    - asset-p037
+    - model-p033

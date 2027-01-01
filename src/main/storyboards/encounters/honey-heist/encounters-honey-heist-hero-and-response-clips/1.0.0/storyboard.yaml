@@ -1,0 +1,219 @@
+---
+schemaVersion: 3
+metadata:
+  id: encounters-honey-heist-hero-and-response-clips
+  title: Honey Heist — Hero And Response Clips
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.encounters
+    id: honey-heist
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: hero-and-response-clips
+  description: Jungle Rascal design reference for Honey Heist — Hero And Response Clips.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Honey Heist — Hero And Response Clips.
+  tags:
+  - jungle-rascal
+  - hero-and-response-clips
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p076
+  title: Honey Heist — hero sequence
+  parent: null
+  description: Animation · page 76
+- id: source-animation-p077
+  title: Honey Heist — bear reaction
+  parent: null
+  description: Animation · page 77
+panels:
+- id: animation-p076
+  group: source-animation-p076
+  image: media/animation-p076.avif
+  caption: Honey Heist — hero sequence
+  notes:
+    action: Animation · page 76
+    caption: |2
+                                         3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                         JUNGLE RASCAL
+      OPENING ENCOUNTERS | JR-ANM-076                                                                    Asset 68; Rig 99
+
+
+                                  Honey Heist — hero sequence
+
+      Lift the specified honeycomb from the stash and enter the authored run while preserving its
+      staged grip.
+
+                 Existing design reference                                    Timing & control intent
+
+                                                                    Reach → grasp → confirmed transfer →
+                                                                    run.
+
+
+
+
+                                                                    Author an individual Action with the source rig.
+                                                                    Preview contact targets, evaluated meshes and
+                                                                    envelope at the actual motor trajectory.
+                  Source artwork • design identity only
+
+
+                             Key poses and event sequence | normalized phase
+
+                  0%                              35%                         65%                      100%
+
+
+
+
+               Approach                          Reach                        Lift                      Run
+
+               Stash ahead                   Comb contact                Grip secured                Carry stage
+
+
+
+                                                      Animation contract
+
+        Hero                             (-1.45,8,.204), yaw+90°
+
+
+        Stash                            (-2.40,8,.204); comb (−2.22,8,.424), yaw−90°
+
+
+        Carry                            Comb centre (−.18,.20,1.25) m; .25/.30/.055 m
+
+
+        Exit                             RUN (.20,25,.05) yaw0; no teleport
+
+
+
+
+       Acceptance gate                                             Design boundary
+       One comb, source scale and rigid transfer; no               Opening staging and transfer are source-defined.
+       invented consumption or effect.                             Exact animation duration and carry beyond the
+                                                                   shown staging remain unapproved.
+
+
+
+       JR-ANM-076 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                076 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 76
+    heading: Honey Heist — hero sequence
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 1fd4fc62d98bcf1ebb8ebd401259c6d770b9102650268136d17e506a492ed55e
+    mediaSha256: bbaa012cf5f79591e11eec39900c265f0ab2022721c9d6c5139b38c2a261e826
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-076
+    printedReference: Asset 68; Rig 99
+    relatedSourcePanels:
+    - asset-p068
+    - rig-p099
+- id: animation-p077
+  group: source-animation-p077
+  image: media/animation-p077.avif
+  caption: Honey Heist — bear reaction
+  notes:
+    action: Animation · page 77
+    caption: |2
+                                         3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                         JUNGLE RASCAL
+      OPENING ENCOUNTERS | JR-ANM-077                                                                     Asset 68; Rig 99
+
+
+                                    Honey Heist — bear reaction
+
+      React to the confirmed honey transfer with head orientation and a grounded acceleration into
+      pursuit.
+
+                 Existing design reference                                     Timing & control intent
+
+                                                                     Reaction event after transfer; forward
+                                                                     motion from motor.
+
+
+
+
+                                                                     Author an individual Action with the source rig.
+                                                                     Preview contact targets, evaluated meshes and
+                                                                     envelope at the actual motor trajectory.
+                  Source artwork • design identity only
+
+
+                             Key poses and event sequence | normalized phase
+
+                  0%                              35%                         70%                       100%
+
+
+
+
+                 Stand                           Alert                       Drive                       Run
+
+               Stash watch                     Head rises                 Paw support                 Gait match
+
+
+
+                                                      Animation contract
+
+        Actor                            BEA (.4,5,.12), grounded; only selected chase
+
+
+        Torso                            Keep weight shift over support paws
+
+
+        Paws                             Five digits; no claw strikes or rearing in chase
+
+
+        Exit                             CHASE (−.55,20,−.10) yaw0; continuous
+
+
+
+
+       Acceptance gate                                             Design boundary
+       No new aggression rules or oversized                        Opening staging and transfer are source-defined.
+       movement; pursuit remains grounded.                         Exact animation duration and carry beyond the
+                                                                   shown staging remain unapproved.
+
+
+
+       JR-ANM-077 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                 077 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 77
+    heading: Honey Heist — bear reaction
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 581c4f763430cd8be60737992cdef3232c0c2b192245a1365dcf7abed53e19ce
+    mediaSha256: e95425cf760f05c05273161b99f5899d9a152b0be4f6a89d75adf771362063ca
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-077
+    printedReference: Asset 68; Rig 99
+    relatedSourcePanels:
+    - asset-p068
+    - rig-p099

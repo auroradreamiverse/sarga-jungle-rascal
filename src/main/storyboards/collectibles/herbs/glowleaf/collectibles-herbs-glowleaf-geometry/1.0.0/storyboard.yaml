@@ -1,0 +1,210 @@
+---
+schemaVersion: 3
+metadata:
+  id: collectibles-herbs-glowleaf-geometry
+  title: Glowleaf — Geometry
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.collectibles.herbs
+    id: glowleaf
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: geometry
+  description: Jungle Rascal design reference for Glowleaf — Geometry.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Glowleaf — Geometry.
+  tags:
+  - jungle-rascal
+  - geometry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p061
+  title: Glowleaf — hazard highlighting
+  parent: null
+  description: Asset Design and Specification · page 61
+- id: source-model-p089
+  title: Glowleaf candidate herb geometry
+  parent: null
+  description: 3D-Modeling · page 89
+panels:
+- id: asset-p061
+  group: source-asset-p061
+  image: media/asset-p061.avif
+  caption: Glowleaf — hazard highlighting
+  notes:
+    action: Asset Design and Specification · page 61
+    caption: |2
+                                       3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                       JUNGLE RASCAL
+      COLLECTIBLES | JR-COL-HRB-H04                                          CANDIDATE • EFFECT NOT APPROVED
+
+
+                              Glowleaf — hazard highlighting
+
+      Game Concept p. 12 proposes highlighting upcoming trunks, low branches and moving animals to
+      make hazards easier to see. The Glowleaf plant and its effect both remain proposals for review.
+
+
+                       Glowleaf • wide dark leaves with distinctive amber veins
+
+
+
+
+               FRONT                   RIGHT PROFILE                 REAR                       LEAF DETAIL
+
+
+
+                   Proposed metric blockout • metres; canopy Z relative to grip
+
+                    Feature                    Target                  Feature                       Target
+
+            Plant H / foliage Ø max           0.30 / 0.36         Root crown radius                    0.06
+
+               Upper leaf L × W              0.18 × 0.13           Lower leaf L × W                0.10 × 0.075
+
+               Leaf count target                 6–8               Main stem max Ø                    0.023
+
+             Main vein band width            0.003–0.005         Side vein band width              0.001–0.002
+
+           Pick-up centre above base             0.15         Candidate ground base H                  0.65
+
+           Candidate canopy base Z              −0.80             Target centre H / Z              0.80 / −0.65
+
+               Root crown origin           Host attachment    Runtime spawn eligibility              Disabled
+
+
+
+
+       Shape and material targets                            Candidate contract only
+       Match lower-left concept herb: broad dark             Fit a nonblocking rooted plant to a host only for
+       green leaves, several upper spreading leaves          prototype review. Heights show compatibility,
+       and small lower leaves. Amber branching veins         not assignment to H01 anchors. Hazard
+       use a dedicated material mask, not raised             highlight range, duration, eligible hazards and
+       wires. Keep glow within veins; no full-leaf           rendering treatment need approval. No spawn
+       emission or particles.                                or gameplay activation.
+
+       Leaf #285132; vein #FFB541; stem #76613A.             No substitution for Leapleaf or normal fruit.
+
+
+
+          JR-COL-HRB-H04 • Proposed only • Exclude from the active herb generation pool
+
+
+       Aurora Dreamiverse • Blender production reference                                                      61 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 61
+    heading: Glowleaf — hazard highlighting
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 58a61a90c2454ec4b07aadc493d2b6c53e34a0cecc3397fb3928cd10f2f11bd8
+    mediaSha256: 1314fa9b4d0f48d18c5b4b0734fbd913ee3ac6f8a133f411bba92fa842e9e6cd
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-COL-HRB-H04
+    printedReference: CANDIDATE • EFFECT NOT APPROVED
+- id: model-p089
+  group: source-model-p089
+  image: media/model-p089.avif
+  caption: Glowleaf candidate herb geometry
+  notes:
+    action: 3D-Modeling · page 89
+    caption: |2
+                                         3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                          JUNGLE RASCAL
+      FRUIT AND HERB MODELING | JR-MDL-089                                                              SOURCE: PDF 1, P. 61
+
+
+                             Glowleaf candidate herb geometry
+
+      Build the broad dark-green leaves and amber vein mask as a review candidate only. Do not model
+      raised glowing wires, particles or hazard-highlight logic.
+
+
+                                      Glowleaf • wide blades and vein topology
+                                                                            Metric construction targets
+
+                                                                             Feature                        Source target
+
+                                                                             H / foliage Ø                      .30 / .36 m
+
+                                                                             Crown radius / stem Ø           .06 / ≤.023 m
+
+                                                                             Upper leaf L × W                  .18 × .13 m
+
+                                                                             Lower leaf L × W                 .10 × .075 m
+
+                                                                             Leaf count                                6–8
+                                                         Pickup centre       Main / side vein W               3–5 / 1–2 mm
+
+                                                                             Centre above base                       .15 m
+        Crown pivot
+                 Vein widths define material region                          Candidate base H / Z             .65 / −.80 m
+                      Runtime spawn eligibility: disabled.
+
+
+
+                          Blender modeling workflow • mesh construction and fit
+
+         01 Blade cages                 Shape broad oval spreading leaves with curved margins; upper L.18/W.13 and
+                                        lower L.10/W.075 m. Preserve natural bends.
+
+         02 Crown fit                   Assemble 6–8 leaves, crown radius .06, stem Ø≤.023. Fit H.30/Ø.36 m; use
+                                        upper/lower staggered attachment sites.
+
+         03 Vein mask                   Mark width .003–.005 main and .001–.002 side bands via UV/mask or face
+                                        attributes; zero extra raised wire geometry.
+
+         04 Review only                 Local centre +.15; candidate base .65/−.80 gives .80/−.65. Do not assign H01
+                                        anchors or enable highlights.
+
+
+
+
+       Modeling contract                                                 Verification performed
+       Leaf #285132; vein #FFB541; stem #76613A.                         Blender seven leaf fixtures, source blade sizes,
+       Restrict proposed glow to vein mask. Hazard                       crown and centre coordinates measured;
+       highlight range, duration, eligible hazards and                   main/side mask width gauges .004/.0015 m; no
+       rendering treatment need approval.                                raised vein mesh.
+
+
+       Runtime spawn disabled.                                           Candidate geometry fixture only.
+
+
+
+                         JR-MDL-089 • JR-COL-HRB-H04 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                   089 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 89
+    heading: Glowleaf candidate herb geometry
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 46049f261213c6151c4ae7c6f00f5b0b33c62dfdeb4032caef066beed0e0648e
+    mediaSha256: 5644acd6bde4569ba9dc68915fcea007e873ca61d14dbdaa0f7559ef3ca515ef
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-089
+    printedReference: 'SOURCE: PDF 1, P. 61'
+    relatedSourcePanels:
+    - asset-p061

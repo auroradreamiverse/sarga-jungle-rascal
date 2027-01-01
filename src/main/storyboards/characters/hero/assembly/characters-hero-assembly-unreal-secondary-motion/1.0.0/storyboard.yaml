@@ -1,0 +1,153 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-assembly-unreal-secondary-motion
+  title: Hero Assembly — Facial, clothing and secondary movement integration
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: assembly
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: unreal-secondary-motion
+  description: Jungle Rascal design reference for Hero Assembly — Facial, clothing and secondary movement integration.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Assembly — Facial, clothing and secondary movement integration.
+  tags:
+  - jungle-rascal
+  - unreal-secondary-motion
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-integration-p119
+  title: Facial, clothing and secondary movement integration
+  parent: null
+  description: Game Asset Export and Integration · page 119
+panels:
+- id: integration-p119
+  group: source-integration-p119
+  image: media/integration-p119.avif
+  caption: Facial, clothing and secondary movement integration
+  notes:
+    action: Game Asset Export and Integration · page 119
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      ANIMATION | JR-INT-119                                                   P1 29–35; P4 25–33; P5 66–71,118,122,126–128; P6 115
+
+
+
+        Facial, clothing and secondary movement integration
+
+      Drive source facial expressions, outfit deformation and secondary movement without introducing
+      different costumes, uncontrolled simulation or new gameplay collision.
+
+
+                    Existing design reference                                               Integration flow
+
+                                                                              SOURCE
+                                                                              Face / sash / strap / bag
+
+
+                                                                              ABP LAYERS
+                                                                              Approved baked tracks / curves
+
+
+                                                                              VERIFY
+                                                                              Exact costume and support
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Facial                              Source gaze, blink, brow, jaw/mouth and expression controls; import tested
+                                             morph curves or evaluated DEF channels; do not invent face rig.
+
+         Costume                             Olive shorts, left sash, left strap to right satchel; source garment/strap/bag
+                                             control bindings. Preserve asymmetric layout and actual prop support.
+
+         Secondary                           Use validated baked movement; optional visual-only far update trial (P6), no
+                                             collision changes. No unsupported cloth physics replacing source.
+
+         Integration                         Maintain named material slots, source local bone/socket/shape identities and
+                                             phase; test extremes, close-up and full movement.
+
+
+
+                                                    Build and integration workflow
+
+        01 Inspect                                        02 Blend                            03 Verify
+        Compare each track/channel and                    Connect only approved layers        Replay face, run, slide, roll, climb
+        rest attachment with source rig.                  and baked deformation on            and actual supported prop.
+                                                          canonical SKEL.
+
+
+
+
+        Acceptance gate                                                    Design boundary
+        No changed identity, clipping or lost source                       Proposed implementation; actual asset export,
+        attachment.                                                        import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-119 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • Animation Blueprints (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               119 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 119
+    heading: Facial, clothing and secondary movement integration
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 9d2b9fbfebf8101f8a5f1159c0fb7c85956b0668ddb45e3077f84e11e5fd7f34
+    mediaSha256: 9fa48b988ff41aa0aba01b85f6f8cf4a6a306fd0ab7e95549e52bd4b9e3e09ae
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-119
+    printedReference: P1 29–35; P4 25–33; P5 66–71,118,122,126–128; P6 115
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/animation-blueprints-in-unreal-engine
+    relatedSourcePanels:
+    - animation-p066
+    - animation-p067
+    - animation-p068
+    - animation-p069
+    - animation-p070
+    - animation-p071
+    - animation-p118
+    - animation-p122
+    - animation-p126
+    - animation-p127
+    - animation-p128
+    - asset-p029
+    - asset-p030
+    - asset-p031
+    - asset-p032
+    - asset-p033
+    - asset-p034
+    - asset-p035
+    - optimization-p115
+    - rig-p025
+    - rig-p026
+    - rig-p027
+    - rig-p028
+    - rig-p029
+    - rig-p030
+    - rig-p031
+    - rig-p032
+    - rig-p033

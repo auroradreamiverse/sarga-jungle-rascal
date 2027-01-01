@@ -1,0 +1,122 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-endless-assembly-materials
+  title: Endless Assembly — Endless track material continuity
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track
+    id: endless-assembly
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials
+  description: Jungle Rascal design reference for Endless Assembly — Endless track material continuity.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Endless Assembly — Endless track material continuity.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p121
+  title: Endless track material continuity
+  parent: null
+  description: Materials and Texturing · page 121
+panels:
+- id: material-p121
+  group: source-material-p121
+  image: media/material-p121.avif
+  caption: Endless track material continuity
+  notes:
+    action: Materials and Texturing · page 121
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                      JUNGLE RASCAL
+      TRACK MATERIAL ASSEMBLY | JR-TEX-121                                           SOURCE: PDF 1, P. 28; PDF 2, P. 113
+
+
+                            Endless track material continuity
+
+      A finite validated library repeats indefinitely. Reuse the same material families and continuous
+      metric coordinates across all ground and canopy interface signatures.
+
+
+             Source appearance reference                                     Construction schematic
+                                                                                     Matched seam
+
+
+
+
+                                                                                A                       B
+
+              Inherited illustration / model schematic
+                                                                               Diagram • proposed workflow
+
+
+
+                                                   Technical settings
+        G seam                     X−5,0,+5; Z0; G→G and mixed signatures
+
+        C seam                     Same X at Z6.00; C input/output when present
+
+        Frame match                T_next = T_current × T_out × inverse(T_in)
+
+        Tolerance                  Position ≤.01 m, tangent ≤.1°; no deliberate gap
+
+        Texture phase              World XY; exact matching mask endpoints; V01 arc seam
+
+
+
+                                          Blender construction workflow
+
+        01 Shared library              Reuse all rows 10–17 terrain layers and asset materials independent of
+                                       chunk; transform world-space mapping consistently when origin shifts.
+
+
+        02 Interface tests             Compare 64 base GND pair combinations and compatible ASC/CAN/DSC pairs,
+                                       including yawed seams. Match masks, UV/tangent normals and lighting.
+
+
+        03 Lifecycle                   Stage ahead, recycle behind both actors only. Stable tint by instance
+                                       identity; no sudden reset, baked seam lighting, visible pop or duplicate faces.
+
+
+
+       Source requirement                                         Acceptance
+       p.28 worked 240 m assembly                                 Check 8-module reference and repeated
+       FWD/L/ASC/CAN/DSC/GND-LINK/R/FWD; repeat                   variants, including C seam contacts and ground
+       without finite limit.                                      continuity. Actual engine runtime tests pending.
+
+
+
+               JR-TEX-121 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                                121 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 121
+    heading: Endless track material continuity
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 38d69eba228bd2c48d60e6ddf87360ba607c9fe24bdfb6630a5dc1717bc4b997
+    mediaSha256: 5f55ceba2638c1b37d4d8443ab7a7fdca229be020dd2a6d39498e90666ac2d10
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-121
+    printedReference: 'SOURCE: PDF 1, P. 28; PDF 2, P. 113'
+    relatedSourcePanels:
+    - asset-p028
+    - model-p113

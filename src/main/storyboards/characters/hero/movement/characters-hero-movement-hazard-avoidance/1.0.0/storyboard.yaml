@@ -1,0 +1,527 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-movement-hazard-avoidance
+  title: Hero Movement — Hazard Avoidance
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: movement
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: hazard-avoidance
+  description: Jungle Rascal design reference for Hero Movement — Hazard Avoidance.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Movement — Hazard Avoidance.
+  tags:
+  - jungle-rascal
+  - hazard-avoidance
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p034
+  title: Fallen trunk jump
+  parent: null
+  description: Animation · page 34
+- id: source-animation-p035
+  title: Low branch slide
+  parent: null
+  description: Animation · page 35
+- id: source-animation-p036
+  title: Low branch roll
+  parent: null
+  description: Animation · page 36
+- id: source-animation-p037
+  title: Blocked-path avoidance
+  parent: null
+  description: Animation · page 37
+- id: source-animation-p038
+  title: Moving animal avoidance
+  parent: null
+  description: Animation · page 38
+panels:
+- id: animation-p034
+  group: source-animation-p034
+  image: media/animation-p034.avif
+  caption: Fallen trunk jump
+  notes:
+    action: Animation · page 34
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      HERO GROUND MOVEMENT | JR-ANM-034                                                       Asset 15; Rig 91; Concept 7
+
+
+                                              Fallen trunk jump
+
+      Validate ordinary jump over the exact fallen trunk. The raised feet and full swept costume must
+      clear the log across its complete depth.
+
+                Existing design reference                                    Timing & control intent
+
+                                                                    Use pages 23–27 with source obstacle
+                                                                    positions; no fixed approach time
+
+
+
+
+                                                                    Create the named Action or pose strip. Key
+                                                                    ROOT-motion reference, CTRL targets and matching
+                                                                    FK; evaluate DEF chains and full costume.
+                Source artwork • design identity only
+
+
+                           Key poses and event sequence | normalized phase
+
+                    Y12.5                                     Y15                                 Y17.5
+
+
+
+
+                   Approach                              Clear apex                              Recover
+
+                   Read log                               Log H.65                               Contact
+
+
+
+                                                    Animation contract
+
+        Log                            Centre +.65, Y15, grade .10; L3.20 along +X
+
+
+        Obstacle                       Peak .65 above grade; max Y-depth .65
+
+
+        Jump                           Ordinary feet rise target .90; nominal reserve .25
+
+
+        Test                           Source initial Y12.5–17.5 window; measure continuous sweep
+
+
+
+
+       Acceptance gate                                          Design boundary
+       No full-body or accessory collision; horizontal          Asset p.15 contains the exact log geometry. Test
+       jump timing validated in motor.                          stations are proposal, not fixed trigger distance.
+
+
+
+
+       JR-ANM-034 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                034 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 34
+    heading: Fallen trunk jump
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: bd147c4761115c2e9f516284df0b09360050dee1e26cea146f19519ade68ee32
+    mediaSha256: fd1a0d2a1d99ff11b6fd4de984a5dfd93dae6e2cc05298cd17c54e7c47c1597a
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-034
+    printedReference: Asset 15; Rig 91; Concept 7
+    relatedSourcePanels:
+    - asset-p015
+    - concept-p007
+    - rig-p091
+- id: animation-p035
+  group: source-animation-p035
+  image: media/animation-p035.avif
+  caption: Low branch slide
+  notes:
+    action: Animation · page 35
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      HERO GROUND MOVEMENT | JR-ANM-035                                                         Asset 16; Rig 91; Concept 8
+
+
+                                               Low branch slide
+
+      Use the feet-first slide to pass branch variant A. The entire body stays under the branch
+      underside until clear.
+
+                Existing design reference                                      Timing & control intent
+
+                                                                      Use slide pages 28–30; entry/exit tied
+                                                                      to physical obstruction
+
+
+
+
+                                                                      Create the named Action or pose strip. Key
+                                                                      ROOT-motion reference, CTRL targets and matching
+                                                                      FK; evaluate DEF chains and full costume.
+                Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                    Entry                                   Under                                    Exit
+
+
+
+
+                    Lower                                     Slide                                  Rise
+
+                 H decreases                                  H≤.65                              Clear branch
+
+
+
+                                                    Animation contract
+
+        Branch A                       Underside .85 m above grade; depth max .40
+
+
+        Slide                          H .65; nominal reserve .20; minimum clearance .80
+
+
+        Placement                      Source support X−2.20/Y15; branch spans to X+2.40
+
+
+        Gate                           Variant A accepts slide only; continue alternate route if invalid
+
+
+
+
+       Acceptance gate                                            Design boundary
+       Measure entire costume and sweep; cannot                   Existing design and rig dimensions govern;
+       substitute forward roll or standing.                       phases are proposed normalized authoring
+                                                                  guides. No gameplay timing or speed is fixed.
+
+
+
+       JR-ANM-035 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                  035 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 35
+    heading: Low branch slide
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 7859ec5e2195859728996deaf9f2e29c95d003f77c44a6ad02e323141b3b77d7
+    mediaSha256: f17d634800dfeb24d638239071a9be1aa40d09580ae217736e51db01f60f5d91
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-035
+    printedReference: Asset 16; Rig 91; Concept 8
+    relatedSourcePanels:
+    - asset-p016
+    - concept-p008
+    - rig-p091
+- id: animation-p036
+  group: source-animation-p036
+  image: media/animation-p036.avif
+  caption: Low branch roll
+  notes:
+    action: Animation · page 36
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      HERO GROUND MOVEMENT | JR-ANM-036                                                    Asset 16; Rig 91; Concept 8
+
+
+                                                 Low branch roll
+
+      Use the forward roll through the taller branch variant B while preserving the original
+      rounded-back movement.
+
+                Existing design reference                                  Timing & control intent
+
+                                                                 Use roll pages 31–33; gate clearance
+                                                                 before restoring run
+
+
+
+
+                                                                 Create the named Action or pose strip. Key
+                                                                 ROOT-motion reference, CTRL targets and matching
+                                                                 FK; evaluate DEF chains and full costume.
+                Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                    Entry                                  Under                                  Exit
+
+
+
+
+                     Tuck                                 Rotate                              Unfold
+
+                    Lower                                 H≤1.05                            Feet support
+
+
+
+                                                    Animation contract
+
+        Branch B                       Underside1.25 m; depth max .40; slide also valid
+
+
+        Roll                           H1.05; nominal reserve .20; minimum clearance1.20
+
+
+        Placement                      Same source anchor, never both branch variants installed
+
+
+        Gate                           No standing run under branch; input gesture open
+
+
+
+
+       Acceptance gate                                          Design boundary
+       Continuous swept body clears branch; do not              Existing design and rig dimensions govern;
+       turn B into higher-jump obstacle.                        phases are proposed normalized authoring
+                                                                guides. No gameplay timing or speed is fixed.
+
+
+
+       JR-ANM-036 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                              036 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 36
+    heading: Low branch roll
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: dc69b7282820dd41b7f68a4cfe0b1ec5b191d13279e2c382e5a7502f518042b9
+    mediaSha256: b52b57a716e0d9715d383f9b76c1874b38fb23709e3ced44e0bd66e9bc7056d7
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-036
+    printedReference: Asset 16; Rig 91; Concept 8
+    relatedSourcePanels:
+    - asset-p016
+    - concept-p008
+    - rig-p091
+- id: animation-p037
+  group: source-animation-p037
+  image: media/animation-p037.avif
+  caption: Blocked-path avoidance
+  notes:
+    action: Animation · page 37
+    caption: |2
+                                          3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                          JUNGLE RASCAL
+      HERO GROUND MOVEMENT | JR-ANM-037                                                        Asset 14; Arch 9, 14; Rig 91
+
+
+                                          Blocked-path avoidance
+
+      When a source trunk blocks the route, move through a real eligible neighboring connector. Never
+      pass through solid terrain or treat a blocked trunk as a jump.
+
+                   Existing design reference                                  Timing & control intent
+
+                                                                    Route intent accepted before
+                                                                    connector; gait continues
+
+
+
+
+                                                                    Create the named Action or pose strip. Key
+                                                                    ROOT-motion reference, CTRL targets and matching
+                                                                    FK; evaluate DEF chains and full costume.
+                   Source artwork • design identity only
+
+
+                              Key poses and event sequence | normalized phase
+
+                      Detect                                 Switch                                 Merge
+
+
+      L                                           L                                  L
+      C                                           C                                  C
+      R                                           R                                  R
+
+                   Blocked path                             Connector                              Open trail
+
+                    Trunk ahead                            Real opening                             Continue
+
+
+
+                                                       Animation contract
+
+           Tree                           Trunk Ø1.50; .45 side gaps < .85 runner width
+
+
+           Route                          C blocked at Y15; L/R open alternatives
+
+
+           Pose                           Use running connector page 19–22; no dodge teleport
+
+
+           Motor                          Collision ends run if unavoidable contact; no immunity
+
+
+
+
+          Acceptance gate                                          Design boundary
+          All selected routes physically passable, actual          Existing design and rig dimensions govern;
+          branch entry window valid.                               phases are proposed normalized authoring
+                                                                   guides. No gameplay timing or speed is fixed.
+
+
+
+       JR-ANM-037 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+          Aurora Dreamiverse • Blender animation specification                                                  037 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 37
+    heading: Blocked-path avoidance
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: ccb0ed1b9fc05dfcda0b3e6cb44cda43d6af1a79af1595ee843d028f1359e0aa
+    mediaSha256: 6b2db634deb8e1025310722f25bb16ccf627e1acdd0b99e478228e0fb1c28d84
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-037
+    printedReference: Asset 14; Arch 9, 14; Rig 91
+    relatedSourcePanels:
+    - architecture-p009
+    - architecture-p014
+    - asset-p014
+    - rig-p091
+- id: animation-p038
+  group: source-animation-p038
+  image: media/animation-p038.avif
+  caption: Moving animal avoidance
+  notes:
+    action: Animation · page 38
+    caption: |2
+                                          3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                          JUNGLE RASCAL
+      HERO GROUND MOVEMENT | JR-ANM-038                                                  Concept 10; Asset 17–18; Rig 61–70
+
+
+                                        Moving animal avoidance
+
+      Avoid elephant or deer moving on authored head-on/crossing paths by choosing reachable open
+      routes. These animals are obstacles, not the permanent chaser.
+
+                   Existing design reference                                  Timing & control intent
+
+                                                                    Motor hazard time and route position
+                                                                    own eligibility; pose adaptive to
+                                                                    connector
+
+
+
+                                                                    Create the named Action or pose strip. Key
+                                                                    ROOT-motion reference, CTRL targets and matching
+                                                                    FK; evaluate DEF chains and full costume.
+                   Source artwork • design identity only
+
+
+                               Key poses and event sequence | normalized phase
+
+                        Read                                 Choose                                  Pass
+
+
+      L                                           L                                  L
+      C                                           C                                  C
+      R                                           R                                  R
+
+                   Hazard ahead                            Eligible link                          Other trail
+
+                     Moving actor                          Path remains                           Same chase
+
+
+
+                                                       Animation contract
+
+           Animals                        ELE L/W/H6/2.20/3.80; DEE2/1/1.80
+
+
+           Route                          Head-on and sideways source splines; crossing R3.10
+
+
+           Hero                           Gait remains continuous; directional lean follows connector
+
+
+           Collision                      Terminal collision once; no evasion animation immunity
+
+
+
+
+          Acceptance gate                                          Design boundary
+          Actual swept volumes, alternate routes and               Existing design and rig dimensions govern;
+          visibility tested against movement.                      phases are proposed normalized authoring
+                                                                   guides. No gameplay timing or speed is fixed.
+
+
+
+       JR-ANM-038 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+          Aurora Dreamiverse • Blender animation specification                                                  038 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 38
+    heading: Moving animal avoidance
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 3cc065ec5f315d86d268e139d9fc8b169f757e5a968ff2ef35160d57b0f174d8
+    mediaSha256: 725685ba98171906c1cec3477a7711a09949691d9f35a9b59bdc02607459f54d
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-038
+    printedReference: Concept 10; Asset 17–18; Rig 61–70
+    relatedSourcePanels:
+    - asset-p017
+    - asset-p018
+    - concept-p010
+    - rig-p061
+    - rig-p062
+    - rig-p063
+    - rig-p064
+    - rig-p065
+    - rig-p066
+    - rig-p067
+    - rig-p068
+    - rig-p069
+    - rig-p070

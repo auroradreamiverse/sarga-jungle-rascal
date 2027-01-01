@@ -1,0 +1,490 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-ostrich-rig-and-skinning
+  title: Ostrich — Rig And Skinning
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: ostrich
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: rig-and-skinning
+  description: Jungle Rascal design reference for Ostrich — Rig And Skinning.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Ostrich — Rig And Skinning.
+  tags:
+  - jungle-rascal
+  - rig-and-skinning
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p035
+  title: Complete ostrich skeleton
+  parent: null
+  description: Rigging and Skinning · page 35
+- id: source-rig-p036
+  title: Head, beak and neck rig
+  parent: null
+  description: Rigging and Skinning · page 36
+- id: source-rig-p037
+  title: Torso, wings and tail rig
+  parent: null
+  description: Rigging and Skinning · page 37
+- id: source-rig-p038
+  title: Leg and toe rig
+  parent: null
+  description: Rigging and Skinning · page 38
+- id: source-rig-p039
+  title: Skinning and deformation (Ostrich)
+  parent: null
+  description: Rigging and Skinning · page 39
+panels:
+- id: rig-p035
+  group: source-rig-p035
+  image: media/rig-p035.avif
+  caption: Complete ostrich skeleton
+  notes:
+    action: Rigging and Skinning · page 35
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      OSTRICH | JR-RIG-035                                                          SOURCE: PDF 1, P. 36; PDF 2, PP. 30–31
+
+
+                                     Complete ostrich skeleton
+
+      Rig the original long-necked ostrich in upright rest. Ground chase only; wings folded, no flight or
+      canopy interaction.
+
+
+                    Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                              SIDE • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                       Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+         Neutral                         H2.40; body L1.30 / W1.05; Z .90–1.65
+
+         Hierarchy                       Pelvis→torso→6 neck segments→head; wing and tail branches
+
+         Feet                            Hip/knee/hock/toe Z1.26/.98/.63/.06; X±.145
+
+         Named blueprint                 34 DEF / 5 root + control/socket markers
+
+         Runtime L/W/H                   2.40 / 1.65 / 2.50 m
+
+
+
+                                           Blender construction workflow
+
+         01 Align                        Preserve source rest pose and pivot. Create ROOT-motion with applied
+                                         object transforms.
+
+         02 Build                        Create Edit Bones in parent order from next-page guides; mirror X.
+                                         Controls and solver bones never deform.
+
+         03 Bind                         Fit to source joint loops and rigid parts; record rest matrices. Validate
+                                         representative poses against the role envelope.
+
+
+       Source boundary                                             Acceptance gate
+       Source geometry and ground pursuer role                     Preserve two toes per foot, upright 2.40 m and
+       locked. New guide coordinates and controls are              full pursuit sweep.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-035 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                         035 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 35
+    heading: Complete ostrich skeleton
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: d425724bea74806ef652dfe0cacae4c11c82761f46a0f4ef5ed30d86c93bc26d
+    mediaSha256: 0fc46eb763f437bbad494f639fefc42f944b66f9ed92ad9adfbae3a36b019b3d
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-035
+    printedReference: 'SOURCE: PDF 1, P. 36; PDF 2, PP. 30–31'
+    relatedSourcePanels:
+    - asset-p036
+    - model-p030
+    - model-p031
+- id: rig-p036
+  group: source-rig-p036
+  image: media/rig-p036.avif
+  caption: Head, beak and neck rig
+  notes:
+    action: Rigging and Skinning · page 36
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      OSTRICH | JR-RIG-036                                                         SOURCE: PDF 1, P. 36; PDF 2, PP. 30–31
+
+
+                                       Head, beak and neck rig
+
+      Use a measured neck centreline with six bend segments; head, beak and jaw maintain the original
+      cream crest and expressive face.
+
+
+                   Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                             SIDE • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Neck guide                       6 × .155 m = .930 m arc; base (0,.31,1.48)
+
+        Rest bend                        Pitch 25°,21°,17°,13°,9°,5° from +Z (proposed)
+
+        Head                             W/L/H .26/.33/.30; head pivot at neck tip
+
+        Beak / jaw                       Beak .13 × .11 m; upper fixed; lower hinge on seam
+
+        Eyes                             Rigid globe each; eyelids pose shapes; crest head-bound
+
+
+
+                                           Blender construction workflow
+
+        01 Curve                         Fit six equal arclength spans on neutral neck; head follows tip; local bend
+                                         axes stable.
+
+        02 Rig                           Chain FK and optional spline IK, arc length locked; hinge lower beak,
+                                         independent gaze.
+
+        03 Test                          Check neck extension/retraction, head look, beak opening. No silhouette
+                                         or height outside source chase bounds.
+
+
+       Source boundary                                            Acceptance gate
+       Source geometry and ground pursuer role                    Measure neck arc .93 m and non-pinching beak
+       locked. New guide coordinates and controls are             seam; no out-of-sweep head.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-036 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        036 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 36
+    heading: Head, beak and neck rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: bc1b1c598732bdd1f2b3a9e4a974862b9c1572b3f23910d6aa66592606475d74
+    mediaSha256: 507cbeb61afcb76f5ce902d896cdfff3c843b499eec1e603e37fa250c913e58b
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-036
+    printedReference: 'SOURCE: PDF 1, P. 36; PDF 2, PP. 30–31'
+    relatedSourcePanels:
+    - asset-p036
+    - model-p030
+    - model-p031
+- id: rig-p037
+  group: source-rig-p037
+  image: media/rig-p037.avif
+  caption: Torso, wings and tail rig
+  notes:
+    action: Rigging and Skinning · page 37
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      OSTRICH | JR-RIG-037                                                         SOURCE: PDF 1, P. 36; PDF 2, PP. 30–31
+
+
+                                       Torso, wings and tail rig
+
+      Keep rounded feather body as a continuous deform core. Folded wings and cream tail feathers
+      follow small separate controls.
+
+
+                   Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                             SIDE • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        DEF-pelvis                       ROOT-motion | (0,-0.25,1.26) → (0,0,1.38)
+
+        DEF-torso                        DEF-pelvis | (0,0,1.38) → (0,0.31,1.48)
+
+        DEF-wing_upper.R                 DEF-torso | (0.28,0.17,1.47) → (0.47,-0.05,1.32)
+
+        DEF-wing_fold.R                  DEF-wing_upper.R | (0.47,-0.05,1.32) → (0.39,-0.42,1.28)
+
+        DEF-tail                         DEF-pelvis | (0,-0.48,1.42) → (0,-0.64,1.46)
+
+
+
+                                           Blender construction workflow
+
+        01 Fit                           Position pelvis and chest inside body; mirror wing guides; use
+                                         independently folded wing and tail mesh.
+
+        02 Bind                          Weight wing roots smoothly to torso, distal feathers to folded wing. Tail
+                                         root blend to pelvis; crest follows head.
+
+        03 Test                          Run body pitch ±12° proposed and wing-fold ±15°; check no fake flight
+                                         or wing flare.
+
+
+       Source boundary                                            Acceptance gate
+       Source geometry and ground pursuer role                    Body neutral Z .90–1.65; width 1.05; full chase
+       locked. New guide coordinates and controls are             W≤1.65.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-037 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        037 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 37
+    heading: Torso, wings and tail rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 6bc0233a18255445e0872e42d8050de56a1c268b917a7ba4c67ecf94552045a2
+    mediaSha256: 53e4c993baf49434ef41ebe350a8ccd1603cd2438f0efe156f170e1a1c63c315
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-037
+    printedReference: 'SOURCE: PDF 1, P. 36; PDF 2, PP. 30–31'
+    relatedSourcePanels:
+    - asset-p036
+    - model-p030
+    - model-p031
+- id: rig-p038
+  group: source-rig-p038
+  image: media/rig-p038.avif
+  caption: Leg and toe rig
+  notes:
+    action: Rigging and Skinning · page 38
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      OSTRICH | JR-RIG-038                                                         SOURCE: PDF 1, P. 36; PDF 2, PP. 30–31
+
+
+                                                 Leg and toe rig
+
+      Use true avian knee and hock articulation; maintain two toes per foot and source spread.
+
+
+
+                   Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                             SIDE • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        DEF-thigh.R                      DEF-pelvis | (0.145,-0.2,1.26) → (0.145,0.04,0.98)
+
+        DEF-shank.R                      DEF-thigh.R | (0.145,0.04,0.98) → (0.145,-0.15,0.63)
+
+        DEF-tarsus.R                     DEF-shank.R | (0.145,-0.15,0.63) → (0.145,-0.02,0.06)
+
+        DEF-foot.R                       DEF-tarsus.R | (0.145,-0.02,0.06) → (0.145,0.09,0.025)
+
+        Foot/ toes                       L .23; two toe chains / foot; centre X±.145; mirror X
+
+
+
+                                           Blender construction workflow
+
+        01 Fit                           Keep true knee Z.98, hock .63, toe .06; fit guide Y to source leg
+                                         silhouette.
+
+        02 Solve                         Foot target at toe joint; hock chain solver with stable bend axes; toe FK
+                                         separate. No scale stretch.
+
+        03 Test                          Stance, lifted recovery, running toe-off. Keep toe/claw contact level Z0
+                                         and source spread.
+
+
+       Source boundary                                            Acceptance gate
+       Source geometry and ground pursuer role                    Two toes per foot, correct true knee vs hock
+       locked. New guide coordinates and controls are             motion; no foot inversion.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-038 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        038 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 38
+    heading: Leg and toe rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 3ecb8d6ec4cae70b476808135d12c7f56bbb207f7dc2b4642e6ad80b48b1698e
+    mediaSha256: 8d57ea2074d27dc6f2f08580ed3019e42f4d79d79aa4ca8465ae4ef6aa00c45a
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-038
+    printedReference: 'SOURCE: PDF 1, P. 36; PDF 2, PP. 30–31'
+    relatedSourcePanels:
+    - asset-p036
+    - model-p030
+    - model-p031
+- id: rig-p039
+  group: source-rig-p039
+  image: media/rig-p039.avif
+  caption: Skinning and deformation (Ostrich)
+  notes:
+    action: Rigging and Skinning · page 39
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      OSTRICH | JR-RIG-039                                                           SOURCE: PDF 1, P. 36; PDF 2, PP. 30–31
+
+
+                          Skinning and deformation (Ostrich)
+
+      Blend neck and torso skin continuously; preserve feather silhouette, pale neck and coral legs.
+
+
+
+                   Existing source design                                    Rig construction schematic
+                                                                                   A / B normalized blend
+
+
+
+
+                                                                 1.0 / 0.0                  0.5 / 0.5                    0.0 / 1.0
+
+                                                                             Illustrative weight ramp; fit actual mesh
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Neck                             Normalized adjacent 2–3 guide weights; preserve neck diameter
+
+        Torso                            Pelvis/torso blend; wing roots isolated
+
+        Feet                             Tarsus and toe hinge loops; claws rigid on distal bone
+
+        Feathers                         Local feather meshes follow nearest anatomical branch
+
+        Sweep                            L/W/H ≤2.40/1.65/2.50 m; canopy gap 1.15 m
+
+
+
+                                           Blender construction workflow
+
+        01 Transfer                      Apply armature to core; manually paint soft neck rings, body wings and
+                                         toes; retain original texture slots.
+
+        02 Correct                       Fix neck bend compression and thigh crease with pose correctives only if
+                                         required.
+
+        03 Validate                      Neutral, run, head turn, toe-off and wing-fold fixture; record actual
+                                         deformed mesh bounds.
+
+
+       Source boundary                                            Acceptance gate
+       Source geometry and ground pursuer role                    No exposed neck gaps or flying poses; source
+       locked. New guide coordinates and controls are             moving envelope must pass.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-039 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                           039 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 39
+    heading: Skinning and deformation (Ostrich)
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 66ee93d75b48673c5d37abfd26877ff5d7811b58f94e9c9c5a003f98a1c1d703
+    mediaSha256: ce7f7d7c0a5cb201b5d46e3215d81487a4b2aad882f315bc202ae0be58b1a25a
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-039
+    printedReference: 'SOURCE: PDF 1, P. 36; PDF 2, PP. 30–31'
+    relatedSourcePanels:
+    - asset-p036
+    - model-p030
+    - model-p031

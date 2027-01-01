@@ -1,0 +1,441 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-canopy-vine-network-collectible-lane
+  title: Vine Network — Collectible Lane
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track.canopy
+    id: vine-network
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: collectible-lane
+  description: Jungle Rascal design reference for Vine Network — Collectible Lane.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Vine Network — Collectible Lane.
+  tags:
+  - jungle-rascal
+  - collectible-lane
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p024
+  title: Canopy fruit and herb collection section
+  parent: null
+  description: Asset Design and Specification · page 24
+- id: source-model-p109
+  title: Canopy collectible module
+  parent: null
+  description: 3D-Modeling · page 109
+- id: source-optimization-p092
+  title: Canopy fruit and herb collection section
+  parent: null
+  description: Game Asset Optimization · page 92
+- id: source-integration-p096
+  title: Canopy fruit and herb collection section
+  parent: null
+  description: Game Asset Export and Integration · page 96
+panels:
+- id: asset-p024
+  group: source-asset-p024
+  image: media/asset-p024.avif
+  caption: Canopy fruit and herb collection section
+  notes:
+    action: Asset Design and Specification · page 24
+    caption: |2
+                                                     3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                                     JUNGLE RASCAL
+      TRACK | JR-TRK-CAN-COL-01                                                                                               PROPOSED ASSET DESIGN
+
+
+                                Canopy fruit and herb collection section
+
+      Fruit hangs from growing branches beside the connected grip network. Distinctive herbs grow in
+      nearby canopy foliage. Collect from the selected route while hand-over-hand movement continues.
+
+
+                                     Canopy collection routes and branch attachment detail
+                                                                             FRONT SECTION • fruit beside handhold
+                                 L         C     R                                                                                   Branch anchor
+
+                                                           Amber:
+                                                           fruit
+                                                           Jade: herb                                          Grip
+                                                 H01       Green:
+
+
+                                                                                                                                           0.55 m
+
+
+
+
+                                                                                     2.25 m hanging envelope
+                                                           vines
+
+
+
+
+           30.00 m
+                                                     F03
+                                                                                                                            0.70 m side offset
+                                                                                                                         Query point
+                                F02
+
+
+                          F01
+
+                                     F04
+
+
+
+                                 L       C       R                      Only soft, nonblocking peduncle/leaves/fruit extend below
+                                      18.00 m                           the supporting branch.
+
+
+                                           Example canopy collection anchors • local metres
+
+                     ID                Route                Y           Grip X                                  Grip Z    Pickup X         Pickup Z
+
+                 F01                        L              8.00         -4.987                                  6.214       -5.687                  5.664
+
+                 F02                        LC             10.00        -2.118                                  6.320       -2.818                  5.770
+
+                 F03                        R              15.00        +4.650                                  6.220      +5.350                   5.670
+
+                 F04                        C              3.00         +0.324                                  6.045       -0.376                  5.495
+
+                H01                        RC              22.00        +3.417                                  5.885      +4.117                   5.235
+
+       Branch anchor: X=grip X ±1.15 (pickup side), Z=grip+0.35, same Y. H01 = higher-jump herb.
+
+
+
+       Pickup interaction                                                        Asset assembly
+       Use route-filtered query reference                                        Attach fruit or rooted epiphytic herb to its
+       Z=grip−0.80 m; proposed horizontal radius                                 branch; remove pickup on collection, not
+       0.85 m and vertical tolerance ±0.45 m.                                    support. Reserve hand/body sweep. F02 and
+       Collection preserves grip and state; verify at                            H01 use real cross-links, not arbitrary
+       all speeds.                                                               airborne travel.
+
+
+                          JR-TRK-CAN-COL-01 • G+C → G+C • Fruit anchors F01–04 + herb H01
+
+
+       Aurora Dreamiverse • Blender production reference                                                                                              24 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 24
+    heading: Canopy fruit and herb collection section
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: ddf6c1febed5f87055afd1445b6e19ffcd257d973a1c97242a5fbb82a23d011e
+    mediaSha256: 4fb256dfff1a9a08840eea869a75539fa6006184248a3de3f6b6e321b2492f42
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TRK-CAN-COL-01
+    printedReference: PROPOSED ASSET DESIGN
+- id: model-p109
+  group: source-model-p109
+  image: media/model-p109.avif
+  caption: Canopy collectible module
+  notes:
+    action: 3D-Modeling · page 109
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                        JUNGLE RASCAL
+      ADVANCED TRACK ASSEMBLY | JR-MDL-109                                                               SOURCE: PDF 1, P. 24
+
+
+                                    Canopy collectible module
+
+      Attach four fruit and one Leapleaf to the living canopy network, including actual cross-links.
+      Source pickup positions use lower-grip contact, not world floor.
+
+
+                              Canopy pickups • main and lateral route anchors
+                                                                           Metric construction targets
+
+                                                                            Feature                            Source target
+
+                                                                            F01 L pickup XYZ                −5.687 / 8 / 5.664
+
+                                                                            F02 LC pickup XYZ              −2.818 / 10 / 5.770
+
+                                                                            F03 R pickup XYZ               +5.350 / 15 / 5.670
+
+                                                                            F04 C pickup XYZ                 −.376 / 3 / 5.495
+
+        +Y                                                Grip guides       H01 RC pickup XYZ              +4.117 / 22 / 5.235
+
+                                                                            Host anchor X / Z                ±1.15 / +.35 rel.
+
+                                                                            Query XY / Z                         .85 / ±.45 m
+                          L         C          R
+                       F02 uses LC; H01 uses RC                             Player query Z                        Grip−.80 m
+                   Use real branch/epiphyte attachment.
+
+
+
+                        Blender modeling workflow • mesh construction and fit
+
+         01 Link canopy              Use full row108 guide graph. F01 L, F02 LC, F03 R, F04 C, H01 RC. Sample exact
+                                     grip point at each listed Y.
+
+         02 Host offsets             At same Y, C01 branch anchor=grip X±1.15 on pickup side and Z+0.35. Fruit
+                                     centre X±.70/Z−.55; H01 X±.70/Z−.65.
+
+         03 Attach assets            Seat C01 shoot on exact fruit stem tip; H01 epiphyte crown .18 below pickup
+                                     centre. Exclude all four candidate herb models from active anchors.
+
+         04 Preserve traversal       Keep rigid supports outside hand/body sweep. Route-filtered query .85 XY/±.45
+                                     Z from grip−.80; remove pickup only, keep support.
+
+
+
+
+       Modeling contract                                                Verification performed
+       Exact source p.24 placement anchors. Fruit                       Blender five pickup and five host anchor Empty
+       vertical query delta .25 m; herb .15 m; X .70 m                  fixtures derived from sampled source curves.
+       each. No airborne pickup across unconnected                      Rounded XYZ, query offsets and stem/host
+       routes. Grip and state remain active.                            positions checked.
+
+
+       Final collection and speed testing pending.                      Static anchor fixtures; final hand/body sweep pending.
+
+
+
+                     JR-MDL-109 • JR-TRK-CAN-COL-01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                      109 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 109
+    heading: Canopy collectible module
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 917d25fda7bc18d9d13986b237fca7c114b27737e608b077d406e373d86debf4
+    mediaSha256: 3c4f5b690036bd24b571073f073ea9537d958b535bbdcda7afbf43cccea3471e
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-109
+    printedReference: 'SOURCE: PDF 1, P. 24'
+    relatedSourcePanels:
+    - asset-p024
+- id: optimization-p092
+  group: source-optimization-p092
+  image: media/optimization-p092.avif
+  caption: Canopy fruit and herb collection section
+  notes:
+    action: Game Asset Optimization · page 92
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      TRACK MODULES | JR-OPT-092                                                                P1 24,56–58; P2 109; P3 117
+
+
+
+                      Canopy fruit and herb collection section
+
+      Optimize the referenced reusable module rather than altering its authored design. Base terrain is
+      one continuous shell; independent hazards, supports and query instances retain their own
+      budgets.
+
+                Existing design reference                                  Budget / measurement plan
+
+                                                                            Proposed triangle ceilings
+                                                                    LOD0                                         12,000
+
+
+                                                                    LOD1                                           6,000
+
+
+                                                                    LOD2                                           3,000
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                triangles / base render shell
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Geometry lock                 F01 L Y8, F02 LC Y10, F03 R Y15, F04 C Y3, H01 RC Y22; preserve exact
+                                      source grip and pickup X/Z table.
+
+        Render budget                 CAN base + attached host and query meshes separately; no merged pickup
+                                      or new rope branch.
+
+        Physics / routes              Fruit offset X.70/Z−.55, herb Z−.65; query ref grip−.80, .85 XY/±.45 Z.
+                                      Branch anchor X±1.15/Z+.35.
+
+        Assembly                      Keep typed local sockets, anchors and per-occurrence state. Count separately
+                                      instanced geometry once in scene metrics; no fused gameplay objects.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Preserve                              02 Derive                           03 Test
+        Lock source local frame, exact           Create render LODs and share        Sweep each permitted route and
+        guide splines, grade, sockets and        material batches; retain            motion; compare seams, bounds
+        anchor transforms.                       independent gameplay                and full camera sequence.
+                                                 geometry.
+
+
+
+       Acceptance gate                                            Design boundary
+       Pickup retains grip state; F02/H01 require actual          Proposed production budgets; actual meshes,
+       links, support stays.                                      device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-092 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                  092 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 92
+    heading: Canopy fruit and herb collection section
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: b4813ed871e9fc4e01158da6a835ef9967947635ffc2f9f7d9e4ccd3901f57a1
+    mediaSha256: 6c1f9e42512cbd2324be837cff4ff7eb1b5581c139a9e2744dfaf3a8d0914471
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-092
+    printedReference: P1 24,56–58; P2 109; P3 117
+    relatedSourcePanels:
+    - asset-p024
+    - asset-p056
+    - asset-p057
+    - asset-p058
+    - material-p117
+    - model-p109
+- id: integration-p096
+  group: source-integration-p096
+  image: media/integration-p096.avif
+  caption: Canopy fruit and herb collection section
+  notes:
+    action: Game Asset Export and Integration · page 96
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      TRACK | JR-INT-096                                                                          P1 24,56–58; P2 109; P3 117; P6 92
+
+
+
+                          Canopy fruit and herb collection section
+
+      Import the authored module shell and its independent assets. Assemble a reusable Unreal
+      actor/data definition with exact route, seam, placement and contact transforms; preserve the
+      original module topology.
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-TRK-CAN-COL-01
+
+
+                                                                               UE PACKAGE
+                                                                               Shell + asset references
+
+
+                                                                               ROUTES
+                                                                               Typed graph + local anchors
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock (m)                      F01 L Y8, F02 LC Y10, F03 R Y15, F04 C Y3, H01 RC Y22; preserve exact
+                                              source grip and pickup X/Z table.
+
+         Definition                           DA_JR_TRK_CAN_COL_01; source F01–04 + H01 typed route anchors. Use
+                                              actual canopy branch/host refs and grip metadata.
+
+         UE local conversion                  UE X800 L,1000 LC,1500 R,300 C,2200 RC; fruit X-side70 cm /55 below grip;
+                                              H01 65 below. Exact source X/Z table.
+
+         Runtime binding                      Query ref grip−80 cm, 85 XY / ±45 Z; branch anchor side115/Z+35. Pickup
+                                              does not release grip; host/support retained.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                           03 Test
+        Stage shell, approved proxy and                   Assign shell LOD and material       Sweep each route, compare
+        typed local metadata;                             slots; construct module from        exact source seams, anchors and
+        independent assets remain refs.                   data.                               collision.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Pickup retains grip state; F02/H01 require actual                   Proposed implementation; actual asset export,
+        links, support stays.                                               import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-096 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                              096 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 96
+    heading: Canopy fruit and herb collection section
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 7aaecd0e5b5b069b8c2e1ab273053c867cc166a133a704ae7edd68da768868ad
+    mediaSha256: 0b8fa252740b35a497dbf3a17b443589f2fe301b41ca641c45f53ec3c8521c54
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-096
+    printedReference: P1 24,56–58; P2 109; P3 117; P6 92
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p024
+    - asset-p056
+    - asset-p057
+    - asset-p058
+    - material-p117
+    - model-p109
+    - optimization-p092

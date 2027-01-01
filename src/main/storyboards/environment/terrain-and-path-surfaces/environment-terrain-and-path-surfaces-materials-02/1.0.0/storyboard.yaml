@@ -1,0 +1,335 @@
+---
+schemaVersion: 3
+metadata:
+  id: environment-terrain-and-path-surfaces-materials-02
+  title: Terrain And Path Surfaces — Materials · Part 2
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.environment
+    id: terrain-and-path-surfaces
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials/part-2
+  description: Jungle Rascal design reference for Terrain And Path Surfaces — Materials · Part 2.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Terrain And Path Surfaces — Materials · Part 2.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p016
+  title: Trail-edge transitions
+  parent: null
+  description: Materials and Texturing · page 16
+- id: source-material-p017
+  title: Terrain UV and seam continuity
+  parent: null
+  description: Materials and Texturing · page 17
+- id: source-material-p081
+  title: Moss-covered stone ST01
+  parent: null
+  description: Materials and Texturing · page 81
+panels:
+- id: material-p016
+  group: source-material-p016
+  image: media/material-p016.avif
+  caption: Trail-edge transitions
+  notes:
+    action: Materials and Texturing · page 16
+    caption: |2
+                              3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      TERRAIN MATERIALS | JR-TEX-016                                    SOURCE: PDF 1, PP. 5–6, 53–54; PDF 2, PP. 7–14
+
+
+                                          Trail-edge transitions
+
+      Blend compacted soil into moss and exposed earth around the exact authored path curves.
+      Natural-looking edges must not visually shrink or obscure the usable trail.
+
+
+               Source appearance reference                                  Construction schematic
+
+
+
+
+                                                                                  2.40 m usable soil
+
+
+
+
+                                                                              Visual blend beyond path
+               Inherited illustration / model schematic
+                                                                             Diagram • proposed workflow
+
+
+
+                                                    Technical settings
+        Usable trail                2.40 m width; source p.5
+
+        Separator                   At least 0.80 m; source p.5
+
+        Transition proposal         0.10–0.20 m outside usable path edge, where space permits
+
+        Mask                        Distance to authored path curves, clipped to corridor
+
+        Raised detail               None within travel envelopes
+
+
+
+                                           Blender construction workflow
+
+        01 Distance field               Measure distance to each exact path centerline. Keep packed-earth
+                                        interior within ±1.20 m from center; preserve connector openings.
+
+
+        02 Blend edge                   Outside defined path boundary, blend soil into moss and exposed substrate
+                                        using stored falloff. Adjust only where available scenic width permits.
+
+
+        03 Surface detail               Use flush R04/D04 inside trail if needed; keep geometric grass, roots,
+                                        shrubs and raised litter entirely outside actual actor sweeps.
+
+
+
+       Proposal boundary                                           Acceptance
+       The 0.10–0.20 m blend is a visual width only,               Check all three trajectories and connectors;
+       not a change to usable width, separator or                  readable edges without parallel artificial
+       obstacle geometry.                                          stripes, abrupt mask jumps or new path hints.
+
+
+
+               JR-TEX-016 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                              016 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 16
+    heading: Trail-edge transitions
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 673eb658fe2327d2f7dcce4725a41bacc170616e380018a2f69141d763beab19
+    mediaSha256: 1f6fb7975be872326ed11c0a2c6c17b510d56d428141abfbfa7fd25e56c0b304
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-016
+    printedReference: 'SOURCE: PDF 1, PP. 5–6, 53–54; PDF 2, PP. 7–14'
+    relatedSourcePanels:
+    - asset-p005
+    - asset-p006
+    - asset-p053
+    - asset-p054
+    - model-p007
+    - model-p008
+    - model-p009
+    - model-p010
+    - model-p011
+    - model-p012
+    - model-p013
+    - model-p014
+- id: material-p017
+  group: source-material-p017
+  image: media/material-p017.avif
+  caption: Terrain UV and seam continuity
+  notes:
+    action: Materials and Texturing · page 17
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                      JUNGLE RASCAL
+      TERRAIN MATERIALS | JR-TEX-017                                      SOURCE: PDF 1, PP. 4–13, 28, 54; PDF 2, P. 15
+
+
+                              Terrain UV and seam continuity
+
+      All modular terrain skins share metric tile scale and matched seam mask values. Material
+      continuity must hold on straight modules, rotated curves, staggered tracks and connectors.
+
+
+             Source appearance reference                                    Construction schematic
+                                                                                     Matched seam
+
+
+
+
+                                                                                 A                    B
+
+              Inherited illustration / model schematic
+                                                                              Diagram • proposed workflow
+
+
+
+                                                   Technical settings
+        Module footprint           30 × 18 m; three 2.40 m trails
+
+        Seam sockets               X −5, 0, +5; local seam Z=0
+
+        Coordinate proposal        World-space XY at instance origin; 2 m tile
+
+        Normal detail              Same metric scale and tangent treatment
+
+        QA pairs                   All 64 base GND pair combinations (PDF 2 p.15)
+
+
+
+                                          Blender construction workflow
+
+        01 Tiling                      Use continuous transformed world XY for terrain layers; avoid restarting
+                                       coordinates by module or random colour phase. Match texture frequencies
+                                       across variants.
+
+        02 Seam masks                  Evaluate both modules at coincident transformed seam samples.
+                                       Compare weights and normals; hold all path and separator endpoints.
+
+
+        03 Verify                      Test 64 base GND pairs and mixed-yaw examples; inspect texture and
+                                       normal seams at render distance. Check GND/ASC/CAN/DSC later on p.121.
+
+
+
+       Source requirement                                         Acceptance
+       No geometric changes. 0.01 m / 0.1° interface              Render adjacent modules with same light;
+       limits remain in PDF 2. World-space colour                 reject abrupt texture offset, repeated baked
+       phase is a material proposal.                              shadow, visible discontinuity or seam overlay.
+
+
+
+               JR-TEX-017 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                               017 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 17
+    heading: Terrain UV and seam continuity
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 362541da114efc2dd17680fd0c94b3bd94614d48b18356bb984343432e9e2a5f
+    mediaSha256: 44b2c5ea576e3f668b71587df4370e61345998404a1fc005e9b26ac67719a910
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-017
+    printedReference: 'SOURCE: PDF 1, PP. 4–13, 28, 54; PDF 2, P. 15'
+    relatedSourcePanels:
+    - asset-p004
+    - asset-p005
+    - asset-p006
+    - asset-p007
+    - asset-p008
+    - asset-p009
+    - asset-p010
+    - asset-p011
+    - asset-p012
+    - asset-p013
+    - asset-p028
+    - asset-p054
+    - model-p015
+- id: material-p081
+  group: source-material-p081
+  image: media/material-p081.avif
+  caption: Moss-covered stone ST01
+  notes:
+    action: Materials and Texturing · page 81
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT MATERIALS | JR-TEX-081                                               SOURCE: PDF 1, P. 54; PDF 2, P. 81
+
+
+                                     Moss-covered stone ST01
+
+      ST01 is a moss-covered scenic stone, never a new track obstacle. The source fixes the moss tint;
+      stone colour is a proposed muted grey-brown matching the original art.
+
+
+               Original asset appearance                                  Proposed texture-map study
+
+
+
+                                                                        Stone*               Moss                Earth
+                                                                       #81725B             #456548             #8B6645
+
+
+
+
+                                                                     Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                      Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Stone* proposed base; moss row 11; earth
+        Roughness / metallic        0.88 proposed / 0 proposed
+        UV / map size               Unique stone UV / 1024² (proposal)
+        Maps and channels           BC, R, N; moss / ground contact masks
+        Shader proposal             Principled matte stone; no displacement
+
+
+
+                                           Blender construction workflow
+
+        01 Stone base                  Use proposed #81725B grey-brown (not an exact source swatch); compare
+                                       original art under neutral light. Add fine mineral texture without physical
+                                       change.
+
+        02 Moss mask                   Use exact #456548 moss on sheltered upper surface, feather into base
+                                       stone and earth at bottom; keep organic edge with no raised moss.
+
+
+        03 Placement                   Apply materials on original stone only; preserve base pivot on grade and
+                                       full footprint outside travel/pursuit envelope.
+
+
+
+       Source requirement                                         Acceptance
+       p.54 ST01 .60×.45×.35 m. Moss is inherited;                Check neutral-light stone and moss contrast,
+       *stone base is proposed. Scenic only.                      no displacement, collider or extra route
+                                                                  obstacle.
+
+
+
+                JR-TEX-081 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                    081 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 81
+    heading: Moss-covered stone ST01
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: dc841e1088279515b46b83e5948ed18e8fe7039efb4425c8b423881be86f7c74
+    mediaSha256: b9410e0c4e5b7bd2b43eb6d9da1932b259c854986f6e6455163e357b60ee03d2
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-081
+    printedReference: 'SOURCE: PDF 1, P. 54; PDF 2, P. 81'
+    relatedSourcePanels:
+    - asset-p054
+    - model-p081

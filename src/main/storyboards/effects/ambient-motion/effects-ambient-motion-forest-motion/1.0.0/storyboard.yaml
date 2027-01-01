@@ -1,0 +1,324 @@
+---
+schemaVersion: 3
+metadata:
+  id: effects-ambient-motion-forest-motion
+  title: Ambient Motion — Forest Motion
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.effects
+    id: ambient-motion
+    version: 1.0.0
+  type: sarga.storyboard.visual-effects-design
+  aspect: forest-motion
+  description: Jungle Rascal design reference for Ambient Motion — Forest Motion.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Ambient Motion — Forest Motion.
+  tags:
+  - jungle-rascal
+  - forest-motion
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p126
+  title: Tree and canopy foliage animation
+  parent: null
+  description: Animation · page 126
+- id: source-animation-p127
+  title: Shrub and fern animation
+  parent: null
+  description: Animation · page 127
+- id: source-animation-p128
+  title: Grass and drifting leaf animation
+  parent: null
+  description: Animation · page 128
+panels:
+- id: animation-p126
+  group: source-animation-p126
+  image: media/animation-p126.avif
+  caption: Tree and canopy foliage animation
+  notes:
+    action: Animation · page 126
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      ENVIRONMENT & EFFECTS | JR-ANM-126                                                  Asset 45–46, 49–50, 55; Rig 82–85
+
+
+                            Tree and canopy foliage animation
+
+      Animate only decorative crown, branch spray and leaf tips inside their existing envelopes; never
+      move load-bearing vine grips.
+
+                Existing design reference                                      Timing & control intent
+
+                                                                      Proposed slow cyclic local sway; phase
+                                                                      varies by instance, continuity in world.
+
+
+
+
+                                                                      Key tip offsets or shader sway, root attachment
+                                                                      fixed. Test extreme sway using source placement
+                                                                      bounds.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+              0%                       25%                    50%                       75%                 100%
+
+
+
+
+            Neutral                   Sway                  Return                 Opposite                Neutral
+
+        Branch base fixed            Leaf tips               Centre                 Leaf tips               Match
+
+
+
+                                                     Animation contract
+
+        C01/C02                         2.40/1.80/1.25 m; .95/.65/.45 m full envelope
+
+
+        C03/C04                         .40/.28/.22 m; leaf .18/.085 m; petiole pivot
+
+
+        Reserve                         Leaf lower tips ≥ grip Z+.30; M01 crown Ø4.20
+
+
+        Vines                           V01 graspable static; V02/03 decorative only
+
+
+
+
+       Acceptance gate                                            Design boundary
+       No foliage enters grip/body/camera corridor,               Wind period/angle proposed during
+       seam gap or hazard silhouette.                             implementation; no gameplay or grip motion.
+
+
+
+
+       JR-ANM-126 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                  126 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 126
+    heading: Tree and canopy foliage animation
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 4247670eade31b756e6ef5fe9df8c8c95817efc0c02054d5cebb8c464d1c595b
+    mediaSha256: 0bcba0f5840ef0d61705bc5a42fa3b8bd0e4ee830dd1bf56d4739844b071a11d
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-126
+    printedReference: Asset 45–46, 49–50, 55; Rig 82–85
+    relatedSourcePanels:
+    - asset-p045
+    - asset-p046
+    - asset-p049
+    - asset-p050
+    - asset-p055
+    - rig-p082
+    - rig-p083
+    - rig-p084
+    - rig-p085
+- id: animation-p127
+  group: source-animation-p127
+  image: media/animation-p127.avif
+  caption: Shrub and fern animation
+  notes:
+    action: Animation · page 127
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      ENVIRONMENT & EFFECTS | JR-ANM-127                                                           Asset 51–52; Rig 86
+
+
+                                      Shrub and fern animation
+
+      Use small decorative local stem/frond sway inside the existing source pockets. Root crowns
+      remain fixed on grade.
+
+                 Existing design reference                                   Timing & control intent
+
+                                                                   Offset phase per instance; loop
+                                                                   continuity, no route state changes.
+
+
+
+
+                                                                   Animate local tip rotation or constrained
+                                                                   deformation. Test max sway and pocket size
+                                                                   against route geometry.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                   0%                            33%                        67%                      100%
+
+
+
+
+                 Rest                           Sway                       Return                    Rest
+
+              Root fixed                      Tip bends                  Tip passes                  Match
+
+
+
+                                                     Animation contract
+
+        Shrubs                          S01 .45/.60 H/Ø; S02 .90/1.10; S03 .60/.95; S04 .55/.70
+
+
+        Plants                          G01 .28/.48; G02 .50/.90; G03 .22/.40; G04 .60/.45/.10
+
+
+        Reserve                         Full sway + .10 m from usable travel envelope
+
+
+        Identity                        No false fruit or herb markers; no collision body
+
+
+
+
+       Acceptance gate                                            Design boundary
+       Roots fixed; stems/fronds never encroach usable            Sway ranges await fitted assets; source
+       ground or grip volume.                                     dimensions and visual distinctions remain fixed.
+
+
+
+
+       JR-ANM-127 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                              127 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 127
+    heading: Shrub and fern animation
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: d2aea97faea8fb6efd309bdaa2ac972150b8ab9dbe696a7e4e6e82429a724e75
+    mediaSha256: d35102814a007f3743f53f224aa180701df63b6bee7696f3725648acc7eb3785
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-127
+    printedReference: Asset 51–52; Rig 86
+    relatedSourcePanels:
+    - asset-p051
+    - asset-p052
+    - rig-p086
+- id: animation-p128
+  group: source-animation-p128
+  image: media/animation-p128.avif
+  caption: Grass and drifting leaf animation
+  notes:
+    action: Animation · page 128
+    caption: |2
+                                         3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                         JUNGLE RASCAL
+      ENVIRONMENT & EFFECTS | JR-ANM-128                                                              Asset 53, 71; Rig 87
+
+
+                              Grass and drifting leaf animation
+
+      Keep grounded grass sway separate from sparse airborne leaf flutter. Preserve clear ground route
+      and flush trail detail.
+
+                  Existing design reference                                     Timing & control intent
+
+                                                                    A01 life 2–4 s, .40–.80 m/s; D01 grass
+                                                                    sway proposed.
+
+
+
+
+                                                                    Preview shader/mesh sway and drifting A01
+                                                                    instance lifecycle; keep world-space continuity at
+                                                                    seams.
+                  Source artwork • design identity only
+
+
+                             Key poses and event sequence | normalized phase
+
+                  0%                              33%                        67%                        100%
+
+
+
+
+               Spawn                              Drift                     Fade                      Recycle
+
+           Outside sweep                       Mild flutter               Keep clear                 No collision
+
+
+
+                                                      Animation contract
+
+        Grass D01                        H≤.25, Ø≤.30; blade roots fixed; reserve .10
+
+
+        D02/D03                          Moss/litter outside travel; D04 raised height zero
+
+
+        A01                              Length .06–.10 m; ≤6 active leaves per module
+
+
+        Effects                          Cosmetic only; no collision or query
+
+
+
+
+       Acceptance gate                                             Design boundary
+       No raised trail debris, visible spawn pop or                Pre-existing source cosmetic parameters, no new
+       leaves masking grips/hazards.                               hazard behavior.
+
+
+
+
+       JR-ANM-128 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                 128 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 128
+    heading: Grass and drifting leaf animation
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 275a4c7a4eec3f621049ca6b49045cc9fbe43db311742424b211f07d3ef038ec
+    mediaSha256: 4375e4d81741ead0bc7f03a433c90f441fc7432c8deca90a98fe80e7b2713dbd
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-128
+    printedReference: Asset 53, 71; Rig 87
+    relatedSourcePanels:
+    - asset-p053
+    - asset-p071
+    - rig-p087

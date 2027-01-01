@@ -1,0 +1,128 @@
+---
+schemaVersion: 3
+metadata:
+  id: encounters-monkey-rescue-materials
+  title: Monkey Rescue — Monkey Rescue — Python
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.encounters
+    id: monkey-rescue
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: materials
+  description: Jungle Rascal design reference for Monkey Rescue — Monkey Rescue — Python.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Monkey Rescue — Monkey Rescue — Python.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p125
+  title: Monkey Rescue — Python
+  parent: null
+  description: Materials and Texturing · page 125
+panels:
+- id: material-p125
+  group: source-material-p125
+  image: media/material-p125.avif
+  caption: Monkey Rescue — Python
+  notes:
+    action: Materials and Texturing · page 125
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                      JUNGLE RASCAL
+      OPENING ENCOUNTER MATERIALS | JR-TEX-125                                       SOURCE: PDF 1, P. 69; PDF 2, P. 117
+
+
+                                     Monkey Rescue — Python
+
+      Use unchanged python dorsal and ventral scales and baby monkey fur/skin. Preserve identity and
+      material continuity across the shoulder lift and the python’s full-body chase.
+
+
+             Source appearance reference                                     Construction schematic
+
+                                                                               MATERIAL INSTANCE FLOW
+
+
+                                                                                   Monkey on ground
+
+
+                                                                              Same monkey at 04_PERCH
+
+
+                                                                                Same PYT-01 continues
+
+                                                                              World light + FWD-01 unchanged
+              Inherited illustration / model schematic
+                                                                               Diagram • proposed workflow
+
+
+
+                                                   Technical settings
+        Hero slots                 Rows 18–29; hair, strap and cloth
+
+        Python slots               Rows 36–37; dorsal scale pattern, belly/head
+
+        Monkey slots               Rows 46–47; fur, face, ears, hands/feet
+
+        04_PERCH hero-local        (−.27,.02,1.45) m; yaw 0°
+
+        Python guide               4.00 m arc; 1.40 m sweep; nose pivot
+
+
+
+                                          Blender construction workflow
+
+        01 Stage bodies                Keep python UV along full body and ventral band; preserve scale-phase
+                                       continuity from head to tail. Monkey remains independent of hero.
+
+
+        02 Shoulder pose               Use identical fur/skin in lift and perch. Inspect grip/feet, hair, tail and
+                                       strap; no fur painted into hero, no extra contact geometry.
+
+
+        03 Chase handoff               Retain same python material as tail follows nose along C. No head-only
+                                       reset or texture-phase restart; world light remains constant.
+
+
+
+       Source requirement                                          Acceptance
+       JR-ENC-04; same python, full body state.                    Review body bends, scale seams, head/eye
+       Ongoing monkey carry undecided; no new                      slots and perch contact. No stretched scales or
+       ability.                                                    disappearing tail at handoff.
+
+
+
+               JR-TEX-125 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                                125 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 125
+    heading: Monkey Rescue — Python
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 4e3196c9783deac0673a55c71287c9552a05bca6f6b5c03e3958cb5bcb772d12
+    mediaSha256: fc66721f042b868b6bba0d9e1cc61ca3113d62ed8a0acde646e24b1308733119
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-125
+    printedReference: 'SOURCE: PDF 1, P. 69; PDF 2, P. 117'
+    relatedSourcePanels:
+    - asset-p069
+    - model-p117

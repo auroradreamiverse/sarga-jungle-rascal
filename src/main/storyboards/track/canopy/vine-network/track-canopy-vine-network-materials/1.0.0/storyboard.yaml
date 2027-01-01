@@ -1,0 +1,327 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-canopy-vine-network-materials
+  title: Vine Network — Materials
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track.canopy
+    id: vine-network
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials
+  description: Jungle Rascal design reference for Vine Network — Materials.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Vine Network — Materials.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p113
+  title: Standard canopy travel module
+  parent: null
+  description: Materials and Texturing · page 113
+- id: source-material-p116
+  title: Connected overhead vine mesh
+  parent: null
+  description: Materials and Texturing · page 116
+- id: source-material-p117
+  title: Canopy collectible module
+  parent: null
+  description: Materials and Texturing · page 117
+panels:
+- id: material-p113
+  group: source-material-p113
+  image: media/material-p113.avif
+  caption: Standard canopy travel module
+  notes:
+    action: Materials and Texturing · page 113
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                      JUNGLE RASCAL
+      TRACK MATERIAL ASSEMBLY | JR-TEX-113                                          SOURCE: PDF 1, P. 21; PDF 2, P. 105
+
+
+                              Standard canopy travel module
+
+      CAN-01 is one organic connected network with three longitudinal grip guides. Reuse shared vine
+      and tree materials without depicting three manufactured ropes.
+
+
+             Source appearance reference                                     Construction schematic
+
+                                                                                             V01 grip
+
+                                                                                             Lateral link
+
+                                                                                             Foliage zone
+
+
+
+
+                                                                                         Plan / +Y up
+                                                                                         Diagram only
+              Inherited illustration / model schematic
+                                                                               Diagram • proposed workflow
+
+
+
+                                                   Technical settings
+        Ground                     Shared soil/moss/substrate; row 97
+
+        Grip material              V01 stem/bark row 67; exposed contact mask
+
+        Support and leaves         M01 row 60; V02/03 rows 68–69, foliage 50–53
+
+        Guide fit                  H5.90–6.15; seam Z6.00; feet H≥3.65
+
+        Interface                  G+C→G+C; same L/C/R seam slots
+
+
+
+                                          Blender construction workflow
+
+        01 Material assignment Use bare woody V01 on actual contact curves, V02 on wraps, V03 decorative
+                                       shoots only. Match M01 bark and source natural foliage, not rope colour code.
+
+
+        02 Grip continuity             Align V01 grain along all true curved contact arcs; use consistent
+                                       bare-grip treatment and join V01 segments at natural intersections.
+
+
+        03 Clearance                   Retain M01 and foliage clearance, grip reserve and independent ground
+                                       routes. No tall moving hazards below occupied canopy by default.
+
+
+
+       Source requirement                                         Acceptance
+       p.21 guide geometry and p.22–23 real links; no             Check three travel guides and lower/outward
+       new contact surface.                                       contact readability; no discontinuity, parallel-rope
+                                                                  appearance or decorative fake route.
+
+
+
+               JR-TEX-113 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                                113 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 113
+    heading: Standard canopy travel module
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: c2e86491f401be5cf317370adf34b4a54c97164279942c5b8c17adfbe0593553
+    mediaSha256: 5d0cf63f793fe1923dc16c863a9ea32565166bf766e7d8959741b2fc416a25a6
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-113
+    printedReference: 'SOURCE: PDF 1, P. 21; PDF 2, P. 105'
+    relatedSourcePanels:
+    - asset-p021
+    - model-p105
+- id: material-p116
+  group: source-material-p116
+  image: media/material-p116.avif
+  caption: Connected overhead vine mesh
+  notes:
+    action: Materials and Texturing · page 116
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                      JUNGLE RASCAL
+      TRACK MATERIAL ASSEMBLY | JR-TEX-116                                          SOURCE: PDF 1, P. 50; PDF 2, P. 108
+
+
+                               Connected overhead vine mesh
+
+      Combine the three longitudinal grips and four forward lateral links into the same organic canopy
+      assembly. Keep decorative vines separate from traversable geometry.
+
+
+             Source appearance reference                                      Construction schematic
+
+                                                                                             V01 grip
+
+                                                                                             Lateral link
+
+                                                                                             Foliage zone
+
+
+
+
+                                                                                         Plan / +Y up
+                                                                                         Diagram only
+              Inherited illustration / model schematic
+                                                                               Diagram • proposed workflow
+
+
+
+                                                   Technical settings
+        Ground                     Shared soil/moss/substrate; row 97
+
+        Grip material              V01 stem/bark row 67; exposed contact mask
+
+        Support and leaves         M01 row 60; V02/03 rows 68–69, foliage 50–53
+
+        Guide fit                  3 main guides + 4 directed lateral links
+
+        Interface                  C_IN/OUT X−5,0,+5; Z6.00
+
+
+
+                                          Blender construction workflow
+
+        01 Material assignment Use bare woody V01 on actual contact curves, V02 on wraps, V03 decorative
+                                       shoots only. Match M01 bark and source natural foliage, not rope colour code.
+
+
+        02 Grip continuity             Assign V01 to actual guide surfaces; continuous UV along curves, match
+                                       end tint and normals at joints. V02/V03 remain decorative only.
+
+
+        03 Clearance                   Maintain support Y L9/22, C7/24, R12/22 and all clearances. Keep leaf
+                                       tips above grip Z+.30 or outside full sweeps.
+
+
+
+       Source requirement                                         Acceptance
+       p.50 one connected assembly; min H5.90; no                 Inspect all seven curves and both seams; no
+       new routes from decorative mesh.                           material breaks at intersections, blocked hand
+                                                                  contacts or new route hints.
+
+
+
+               JR-TEX-116 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                                116 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 116
+    heading: Connected overhead vine mesh
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: f4e0c767064ae299a58183d916644a3876b9e5e0e42849c67f98547be685968d
+    mediaSha256: d20e9840414261ff13f07245fa728702f25b8c02dd2313ec69dcaf31197bf819
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-116
+    printedReference: 'SOURCE: PDF 1, P. 50; PDF 2, P. 108'
+    relatedSourcePanels:
+    - asset-p050
+    - model-p108
+- id: material-p117
+  group: source-material-p117
+  image: media/material-p117.avif
+  caption: Canopy collectible module
+  notes:
+    action: Materials and Texturing · page 117
+    caption: |2
+                              3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      TRACK MATERIAL ASSEMBLY | JR-TEX-117                                         SOURCE: PDF 1, P. 24; PDF 2, P. 109
+
+
+                                     Canopy collectible module
+
+      Attach fruit and Leapleaf to living canopy branch hosts beside the real grip network. Keep all
+      pickup and support materials independent from grip mesh.
+
+
+               Source appearance reference                                  Construction schematic
+
+                                                                                            V01 grip
+
+                                                                                            Lateral link
+
+                                                                                            Foliage zone
+
+                                                                                            Fruit
+
+                                                                                            Leapleaf
+                                                                                        Plan / +Y up
+                                                                                        Diagram only
+               Inherited illustration / model schematic
+                                                                              Diagram • proposed workflow
+
+
+
+                                                    Technical settings
+        Canopy                      V01 row 67; foliage / M01
+
+        Fruit host                  C01 row 85; R01/Y01 rows 82–83
+
+        Herb                        H01 row 86; candidate H02–05 disabled
+
+        Anchors                     F01 L8, F02 LC10, F03 R15, F04 C3, H01 RC22
+
+        Offsets/query               Fruit X±.70, Z−.55; query XY.85/Z±.45
+
+
+
+                                           Blender construction workflow
+
+        01 Host materials               Use ordinary bark and leaves on C01 branch, separate attached fruit.
+                                        Keep rooted H01 distinctive; supports remain after collection.
+
+
+        02 Grip protection              No solid branch or material relief in hanging/hand sweep; only soft
+                                        nonblocking shoot/leaves/fruit extend below support.
+
+
+        03 Pickup visibility            Check all five exact anchors from selected route, especially F02/H01 actual
+                                        lateral links. Preserve attached/removed states and same materials.
+
+
+
+       Source requirement                                         Acceptance
+       p.24 fruit centre below grip .55; H01 .65;                 Review all five pickups and empty hosts, same
+       route-filtered query and unchanged grip state.             jungle light; no floating icons or accidental
+                                                                  additional route.
+
+
+
+               JR-TEX-117 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                               117 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 117
+    heading: Canopy collectible module
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: f734c34d8655e40085f2635f765532835b586319cb14fd6a81df66142b8901ed
+    mediaSha256: a32cca38d5d95fb94777721c80c514fae4d165af431644553a372327adff5f9f
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-117
+    printedReference: 'SOURCE: PDF 1, P. 24; PDF 2, P. 109'
+    relatedSourcePanels:
+    - asset-p024
+    - model-p109

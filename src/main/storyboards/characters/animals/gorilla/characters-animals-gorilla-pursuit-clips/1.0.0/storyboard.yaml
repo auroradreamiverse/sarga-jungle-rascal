@@ -1,0 +1,540 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-gorilla-pursuit-clips
+  title: Gorilla — Pursuit Clips
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: gorilla
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: pursuit-clips
+  description: Jungle Rascal design reference for Gorilla — Pursuit Clips.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Gorilla — Pursuit Clips.
+  tags:
+  - jungle-rascal
+  - pursuit-clips
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p102
+  title: Gorilla knuckle-running cycle
+  parent: null
+  description: Animation · page 102
+- id: source-animation-p103
+  title: Gorilla arm, hand and leg movement
+  parent: null
+  description: Animation · page 103
+- id: source-animation-p104
+  title: Gorilla turning and path changes
+  parent: null
+  description: Animation · page 104
+- id: source-animation-p105
+  title: Gorilla canopy-underpass pursuit
+  parent: null
+  description: Animation · page 105
+- id: source-animation-p106
+  title: Gorilla capture sequence
+  parent: null
+  description: Animation · page 106
+panels:
+- id: animation-p102
+  group: source-animation-p102
+  image: media/animation-p102.avif
+  caption: Gorilla knuckle-running cycle
+  notes:
+    action: Animation · page 102
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      GORILLA PURSUIT | JR-ANM-102                                                                    Asset 40; Rig 55–60
+
+
+                                Gorilla knuckle-running cycle
+
+      Knuckle-run with alternating forelimb load and hind-foot drive, keeping the original robust
+      shoulder silhouette.
+
+                Existing design reference                                    Timing & control intent
+
+                                                                    Normalized cycle; fit preview period to
+                                                                    measured motor travel.
+
+
+
+
+                                                                    Author an individual Action with the source rig.
+                                                                    Preview contact targets, evaluated meshes and
+                                                                    envelope at the actual motor trajectory.
+                Source artwork • design identity only
+
+
+                           Key poses and event sequence | normalized phase
+
+               0%                     25%                     50%                    75%                  100%
+
+
+
+
+         Knuckle load             Hind drive              Transfer                 Recover            Cycle repeat
+
+          Fore support              Feet push            Other hand               Next support          Match pose
+
+
+
+                                                    Animation contract
+
+        Rig landmarks                  Shoulder H1.36; elbow .96; wrist .52; nominal arms .43/.43
+
+
+        Support                        Hip/knee/ankle .75/.40/.10; foot .30/.16
+
+
+        Body                           Hand .25/.15; source .43/.44 discrepancy unresolved
+
+
+        Sweep                          2.00/1.55/1.75; ground motor, no double displacement
+
+
+
+
+       Acceptance gate                                           Design boundary
+       Run at least three repeats; retain full GOR               Proposed animation keys only; existing source
+       envelope, stable contact and continuous route.            actor, dimensions and gameplay roles remain
+                                                                 unchanged.
+
+
+
+       JR-ANM-102 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                102 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 102
+    heading: Gorilla knuckle-running cycle
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 7d6e49e625e652516d4e36488b972ed309deec307ec24aedcc2cdb776799e685
+    mediaSha256: a7d21b5acaa6d57c0e980e8292e6a114c39703b8d0a2043c49939a5a5aad1e1a
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-102
+    printedReference: Asset 40; Rig 55–60
+    relatedSourcePanels:
+    - asset-p040
+    - rig-p055
+    - rig-p056
+    - rig-p057
+    - rig-p058
+    - rig-p059
+    - rig-p060
+- id: animation-p103
+  group: source-animation-p103
+  image: media/animation-p103.avif
+  caption: Gorilla arm, hand and leg movement
+  notes:
+    action: Animation · page 103
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      GORILLA PURSUIT | JR-ANM-103                                                                   Asset 40; Rig 55–60
+
+
+                             Gorilla arm, hand and leg movement
+
+      Coordinate knuckle support, wrist orientation and hind foot propulsion while preserving the
+      original five-digit hands.
+
+                 Existing design reference                                   Timing & control intent
+
+                                                                   Key local controls relative to evaluated
+                                                                   support phases.
+
+
+
+
+                                                                   Author an individual Action with the source rig.
+                                                                   Preview contact targets, evaluated meshes and
+                                                                   envelope at the actual motor trajectory.
+                 Source artwork • design identity only
+
+
+                             Key poses and event sequence | normalized phase
+
+                  0%                             35%                        70%                       100%
+
+
+
+
+               Knuckles                         Drive                     Switch                      Repeat
+
+               Wrist loads                  Hind feet push             Other knuckle               Contact match
+
+
+
+                                                     Animation contract
+
+        Forelimb                        Upper/forearm .43/.43; 10 mm source discrepancy noted
+
+
+        Hand                            .25 × .15 m; knuckles contact surface
+
+
+        Hind                            Hip/knee/ankle .75/.40/.10; foot .30/.16
+
+
+        Torso                           Knuckle pose L1.65/W1.05/H1.42; chasing envelope 2/1.55/1.75
+
+
+
+
+       Acceptance gate                                            Design boundary
+       No mesh stretch, joint flips, contact drift or             Proposed animation keys only; existing source
+       silhouette change.                                         actor, dimensions and gameplay roles remain
+                                                                  unchanged.
+
+
+
+       JR-ANM-103 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                               103 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 103
+    heading: Gorilla arm, hand and leg movement
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 2e14a791a7293238adbaf9273325c5283cd34df2f86d1d10139e039221014679
+    mediaSha256: b21bd3715fa6ecef45abcca84b2860a258bfcf5ea993fe661555c8da28851fa3
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-103
+    printedReference: Asset 40; Rig 55–60
+    relatedSourcePanels:
+    - asset-p040
+    - rig-p055
+    - rig-p056
+    - rig-p057
+    - rig-p058
+    - rig-p059
+    - rig-p060
+- id: animation-p104
+  group: source-animation-p104
+  image: media/animation-p104.avif
+  caption: Gorilla turning and path changes
+  notes:
+    action: Animation · page 104
+    caption: |2
+                                          3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                          JUNGLE RASCAL
+      GORILLA PURSUIT | JR-ANM-104                                                           Asset 40; Rig 55–60; Asset 10–13
+
+
+                               Gorilla turning and path changes
+
+      Gorilla follows the reachable ground route and existing connectors. Rotate continuously with the
+      tangent; preserve source anatomy and contact order.
+
+                   Existing design reference                                    Timing & control intent
+
+                                                                       Motor chooses valid ground link; keep
+                                                                       phase/history on merge.
+
+
+
+
+                                                                       Author an individual Action with the source rig.
+                                                                       Preview contact targets, evaluated meshes and
+                                                                       envelope at the actual motor trajectory.
+                   Source artwork • design identity only
+
+
+                               Key poses and event sequence | normalized phase
+
+                       Entry                                   Curve                                   Exit
+
+
+      L                                           L                                     L
+      C                                           C                                     C
+      R                                           R                                     R
+
+                   Current lane                             Connector                               New lane
+
+                      Approach                             Tangent follows                           Continue
+
+
+
+                                                       Animation contract
+
+           Sweep                          2.00/1.55/1.75; validate actual curved swept volume
+
+
+           Contact                        Hip/knee/ankle .75/.40/.10; foot .30/.16
+
+
+           Body                           Hand .25/.15; source .43/.44 discrepancy unresolved
+
+
+           Route                          No jumping across paths or shortcuts; actual grade
+
+
+
+
+          Acceptance gate                                           Design boundary
+          GOR negotiates left/right connectors without              Proposed animation keys only; existing source
+          teleport, foot slide or clipping.                         actor, dimensions and gameplay roles remain
+                                                                    unchanged.
+
+
+
+       JR-ANM-104 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+          Aurora Dreamiverse • Blender animation specification                                                  104 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 104
+    heading: Gorilla turning and path changes
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: d72afd5c8d85e4e06008b06386c9bacff2fe784bd7d941fbf353423c6ef620fb
+    mediaSha256: c30b2c24791fa14be14360a6e74783b5476b20043d343e52c110090ba7c57c84
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-104
+    printedReference: Asset 40; Rig 55–60; Asset 10–13
+    relatedSourcePanels:
+    - asset-p010
+    - asset-p011
+    - asset-p012
+    - asset-p013
+    - asset-p040
+    - rig-p055
+    - rig-p056
+    - rig-p057
+    - rig-p058
+    - rig-p059
+    - rig-p060
+- id: animation-p105
+  group: source-animation-p105
+  image: media/animation-p105.avif
+  caption: Gorilla canopy-underpass pursuit
+  notes:
+    action: Animation · page 105
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      GORILLA PURSUIT | JR-ANM-105                                                        Asset 40; Rig 55–60; Asset 26
+
+
+                            Gorilla canopy-underpass pursuit
+
+      While the hero traverses canopy grips, gorilla continues only on the connected ground graph
+      below. No climbing or chaser switching.
+
+                Existing design reference                                  Timing & control intent
+
+                                                                 Preserve same actor and route
+                                                                 progress across ASC/CAN/DSC.
+
+
+
+
+                                                                 Author an individual Action with the source rig.
+                                                                 Preview contact targets, evaluated meshes and
+                                                                 envelope at the actual motor trajectory.
+                Source artwork • design identity only
+
+
+                           Key poses and event sequence | normalized phase
+
+                 ASC                            CAN                       DSC                         GND
+
+
+
+
+           Ground chase                     Underpass                   Follow                     Continue
+
+             Hero climbs                    Ground route             Hero descends                 Same actor
+
+
+
+                                                    Animation contract
+
+        Chase sweep                    2.00/1.55/1.75
+
+
+        Canopy                         Main grip H5.90–6.15; nominal foot H≥3.65
+
+
+        Route                          Reachable ground projection; ground graph remains continuous
+
+
+        Collision                      No catch from distance or height projection
+
+
+
+
+       Acceptance gate                                          Design boundary
+       GOR remains grounded; no foliage/branch                  Proposed animation keys only; existing source
+       penetration, false catch or actor switch.                actor, dimensions and gameplay roles remain
+                                                                unchanged.
+
+
+
+       JR-ANM-105 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                              105 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 105
+    heading: Gorilla canopy-underpass pursuit
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: f5bcfd5eef81754457aee61983fe6c89e8b05d3a202088068ab7fcba090ef0c1
+    mediaSha256: 7707f489c90a2415746e660f51eeac2801b5b2200127af27b455e39467cc6a64
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-105
+    printedReference: Asset 40; Rig 55–60; Asset 26
+    relatedSourcePanels:
+    - asset-p026
+    - asset-p040
+    - rig-p055
+    - rig-p056
+    - rig-p057
+    - rig-p058
+    - rig-p059
+    - rig-p060
+- id: animation-p106
+  group: source-animation-p106
+  image: media/animation-p106.avif
+  caption: Gorilla capture sequence
+  notes:
+    action: Animation · page 106
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      GORILLA PURSUIT | JR-ANM-106                                                       Concept 18; Asset 40; Rig 55–60
+
+
+                                       Gorilla capture sequence
+
+      Present a playful nonviolent terminal reaction by the same gorilla once actual collision between
+      the runner and pursuer is confirmed.
+
+                 Existing design reference                                  Timing & control intent
+
+                                                                  Confirmed terminal event → pose →
+                                                                  result. Duration not fixed.
+
+
+
+
+                                                                  Author an individual Action with the source rig.
+                                                                  Preview contact targets, evaluated meshes and
+                                                                  envelope at the actual motor trajectory.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+               Collision                        React                      Hold                       Result
+
+
+
+
+            Confirmed                           Settle                Capture pose                  Transition
+
+               Motor ends                      No harm                   One event                   Terminal
+
+
+
+                                                     Animation contract
+
+        Actor                           GOR only; same selected pursuer
+
+
+        Contact                         Actual collision; no distance-based capture
+
+
+        Pose                            Stop locomotion, orient, hold expressive pose; no attacks
+
+
+        Result                          Freeze simulation; transition exactly once
+
+
+
+
+       Acceptance gate                                           Design boundary
+       No biting, striking, second collision, health rule        Capture outcome is confirmed; pose/staging is a
+       or change of pursuer.                                     nonviolent proposal, not an approved scripted
+                                                                 gesture.
+
+
+
+       JR-ANM-106 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                               106 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 106
+    heading: Gorilla capture sequence
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 3c90620e2f2f061ef57fbfa6253145a6b0a13c76bf29babebdad71068cdb1d5a
+    mediaSha256: fcc33c21e2867f9bd4db30b47ce15a815091222c1ddeea3a2266934d8ed1cfa4
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-106
+    printedReference: Concept 18; Asset 40; Rig 55–60
+    relatedSourcePanels:
+    - asset-p040
+    - concept-p018
+    - rig-p055
+    - rig-p056
+    - rig-p057
+    - rig-p058
+    - rig-p059
+    - rig-p060

@@ -1,0 +1,293 @@
+---
+schemaVersion: 3
+metadata:
+  id: production-verification-modeling-acceptance
+  title: Verification — Modeling Acceptance
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.production
+    id: verification
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: modeling-acceptance
+  description: Jungle Rascal design reference for Verification — Modeling Acceptance.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Verification — Modeling Acceptance.
+  tags:
+  - jungle-rascal
+  - modeling-acceptance
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-model-p121
+  title: Modeling verification and acceptance gates
+  parent: null
+  description: 3D-Modeling · page 121
+- id: source-model-p122
+  title: Complete modeling tracker and handoff
+  parent: null
+  description: 3D-Modeling · page 122
+panels:
+- id: model-p121
+  group: source-model-p121
+  image: media/model-p121.avif
+  caption: Modeling verification and acceptance gates
+  notes:
+    action: 3D-Modeling · page 121
+    caption: |2
+                                    3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                     JUNGLE RASCAL
+      FINAL VALIDATION | JR-MDL-121                                                          SOURCE: PDF 1, PP. 1–73
+
+
+                 Modeling verification and acceptance gates
+
+      Audit the illustrated modeling plan against the locked source specification. Geometry fixtures
+      establish measurable construction contracts; they are not final production assets.
+
+
+
+                         Verified document and representative Blender fixtures
+
+        Documentation               120 fixture logs contain JR_QA; 120 ordered row IDs, labels and bookmarks
+                                    checked. All source PDFs present: 73 + 20 + 37 pages.
+
+
+        Ground seams                64 ordered GND pairs; maximum sampled seam error 0.000002 m; heading
+                                    error 0°. Eight-module sequence has seven joins.
+
+
+        Canopy continuity           Seven-guide graph: 2,579 vertices, 2,580 edges, one component; nine
+                                    directed route pairs. Ground ostrich reserve 1.15 m.
+
+
+        Identity & fit              Hero 1.80 m; satchel left shoulder to right hip. Preserve source animal
+                                    dimensions, opening chaser identity, fruit/herb and FX contracts.
+
+
+
+
+                      Required acceptance gates for actual Blender production
+
+        01 Schema                   Measure evaluated assets in metres; verify applied scale, origins, socket
+                                    labels, local +Y forward and versioned asset IDs.
+
+
+        02 Mesh integrity           Check normals, duplicate vertices, stray faces, intentional open seams,
+                                    nonmanifold edges, modifier evaluation and silhouette.
+
+
+        03 Assembly fit             Assemble GND / ASC / CAN / DSC; verify grade, seams ≤.01 m / .1°, occupied
+                                    clearances and all full-body swept poses.
+
+
+        04 Downstream               Check material-slot and UV-ready topology, rig deformation and clothing fit;
+                                    set budgets/LODs in PDF 6 and engine tests in PDF 7.
+
+
+
+
+       Source precedence                                        Open modeling decisions
+       CAN pivots: p.22 overrides p.21. Ostrich                 Row 25 proposes 2.5 mm shorts relief; row 38
+       animated H2.50 m overrides nominal H2.40;                retains 10 mm gorilla discrepancy. Resolve in
+       elephant excluded below occupied canopy.                 fit tests, not by changing source.
+
+       Source pp.22, 26, 36, 73 govern.                         Proposals and validation limits remain labelled.
+
+
+
+         JR-MDL-121 • Documentation and fixture audit complete; production tests remain.
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                              121 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 121
+    heading: Modeling verification and acceptance gates
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: d2dc6beb8ab46a16379f575618a953afb26bf869fcba322698ad6d307e636c1c
+    mediaSha256: 56d698c307b20207048fb1432324b3ad1fe1a415fadd184c67b5d0a66930ffea
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-121
+    printedReference: 'SOURCE: PDF 1, PP. 1–73'
+    relatedSourcePanels:
+    - asset-p001
+    - asset-p002
+    - asset-p003
+    - asset-p004
+    - asset-p005
+    - asset-p006
+    - asset-p007
+    - asset-p008
+    - asset-p009
+    - asset-p010
+    - asset-p011
+    - asset-p012
+    - asset-p013
+    - asset-p014
+    - asset-p015
+    - asset-p016
+    - asset-p017
+    - asset-p018
+    - asset-p019
+    - asset-p020
+    - asset-p021
+    - asset-p022
+    - asset-p023
+    - asset-p024
+    - asset-p025
+    - asset-p026
+    - asset-p027
+    - asset-p028
+    - asset-p029
+    - asset-p030
+    - asset-p031
+    - asset-p032
+    - asset-p033
+    - asset-p034
+    - asset-p035
+    - asset-p036
+    - asset-p037
+    - asset-p038
+    - asset-p039
+    - asset-p040
+    - asset-p041
+    - asset-p042
+    - asset-p043
+    - asset-p044
+    - asset-p045
+    - asset-p046
+    - asset-p047
+    - asset-p048
+    - asset-p049
+    - asset-p050
+    - asset-p051
+    - asset-p052
+    - asset-p053
+    - asset-p054
+    - asset-p055
+    - asset-p056
+    - asset-p057
+    - asset-p058
+    - asset-p059
+    - asset-p060
+    - asset-p061
+    - asset-p062
+    - asset-p063
+    - asset-p064
+    - asset-p065
+    - asset-p066
+    - asset-p067
+    - asset-p068
+    - asset-p069
+    - asset-p070
+    - asset-p071
+    - asset-p072
+    - asset-p073
+- id: model-p122
+  group: source-model-p122
+  image: media/model-p122.avif
+  caption: Complete modeling tracker and handoff
+  notes:
+    action: 3D-Modeling · page 122
+    caption: |2
+                                   3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                    JUNGLE RASCAL
+      FINAL VALIDATION | JR-MDL-122                                                           SOURCE: PDF 1, P. 73
+
+
+                    Complete modeling tracker and handoff
+
+      All 122 ordered modeling specifications are complete. Use the row numbers and linked source
+      pages as the production checklist for each Blender asset family.
+
+
+                Complete modeling catalogue • PDF 2 rows and PDF 1 references
+
+        Section                                             PDF 2 rows        PDF 1 pages          Complete
+
+        Blender production standards                              1–5             1–2, 4               5/5
+
+        Base track modeling                                      6–15            3–13, 28            10/10
+
+        Player modeling                                          16–29            29–35              14/14
+
+        Animal modeling                                          30–47            36–44              18/18
+
+        Environment modeling                                     48–81            45–55              34/34
+
+        Fruit and herb modeling                                  82–90            56–62                9/9
+
+        Encounter props                                          91–96            63–65                6/6
+
+        Advanced track assembly                                 97–113          14–28, 50            17/17
+
+        Opening encounters                                      114–118           66–70                5/5
+
+        Visual effects geometry                                 119–120           71–72                2/2
+
+        Final validation                                        121–122             73                 2/2
+
+        TOTAL                                                   1–122             1–73              122/122
+
+
+
+                   Remaining production documents • keep the approved design
+
+        PDF 3 Materials            Material IDs, PBR maps, UV layout, palette, texel-density and texture
+                                   workflow. Preserve reference silhouettes.
+
+
+        PDFs 4–5 Motion            Rigging/skinning: skeletons, weights, constraints, sockets. Animation: source
+                                   actions, carry/locomotion and transitions.
+
+
+        PDFs 6–7 Delivery          Optimization: measured budgets, LODs, collision. Export: Blender to Unreal,
+                                   validation and asset registry integration.
+
+
+
+
+       Handoff status: 122/122 documentation rows complete. The 120 fixture checks support the proposed
+       geometry constraints. Production .blend meshes, final materials, rigs, animations, performance and
+       runtime acceptance are separate work.
+
+
+
+                122 / 122 • Modeling guide complete • One cumulative illustrated PDF
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                          122 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 122
+    heading: Complete modeling tracker and handoff
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: ec5a835ea471fe826578b2dd23914671b2cb8d47145be3874f4e3cb47a910c7c
+    mediaSha256: 68aecc8ecc0c3aa0da00335664345b4bbe7d023ca45278528196f737316856b4
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-122
+    printedReference: 'SOURCE: PDF 1, P. 73'
+    relatedSourcePanels:
+    - asset-p073

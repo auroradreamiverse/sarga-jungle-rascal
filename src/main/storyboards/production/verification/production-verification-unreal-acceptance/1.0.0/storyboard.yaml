@@ -1,0 +1,751 @@
+---
+schemaVersion: 3
+metadata:
+  id: production-verification-unreal-acceptance
+  title: Verification — Unreal Acceptance
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.production
+    id: verification
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: unreal-acceptance
+  description: Jungle Rascal design reference for Verification — Unreal Acceptance.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Verification — Unreal Acceptance.
+  tags:
+  - jungle-rascal
+  - unreal-acceptance
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-integration-p128
+  title: Static and skeletal mesh import verification
+  parent: null
+  description: Game Asset Export and Integration · page 128
+- id: source-integration-p129
+  title: Material, texture and visual consistency verification
+  parent: null
+  description: Game Asset Export and Integration · page 129
+- id: source-integration-p130
+  title: Skeleton, animation and attachment verification
+  parent: null
+  description: Game Asset Export and Integration · page 130
+- id: source-integration-p131
+  title: Track seams, collision and movement verification
+  parent: null
+  description: Game Asset Export and Integration · page 131
+- id: source-integration-p132
+  title: Combined scene and device performance verification
+  parent: null
+  description: Game Asset Export and Integration · page 132
+- id: source-integration-p133
+  title: Complete Unreal asset catalogue and dependency verification
+  parent: null
+  description: Game Asset Export and Integration · page 133
+panels:
+- id: integration-p128
+  group: source-integration-p128
+  image: media/integration-p128.avif
+  caption: Static and skeletal mesh import verification
+  notes:
+    action: Game Asset Export and Integration · page 128
+    caption: |2
+                            3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                              JUNGLE RASCAL
+      VALIDATION | JR-INT-128                                                      P1 4,29–72; P2 121–122; P4 105–108; P6 120–125
+
+
+
+                    Static and skeletal mesh import verification
+
+      Run an import acceptance matrix for every source mesh family, including variant-specific LODs
+      and skeletons. A successful import alone is not evidence that the object matches its source.
+
+
+                   Existing design reference                                              Integration flow
+
+                                                                            EXPECTED
+                                                                            Source asset registry / bounds
+
+
+                                                                            IMPORT CHECK
+                                                                            UE asset inspection / metrics
+
+
+                                                                            COMPARE
+                                                                            Report per source ID
+           Existing source art / schematic; not an engine capture
+
+
+
+                         Export / import contract | implementation and source lock
+
+         Static                             Test unit/axes fixture, origin, exact measured bounding box, topology/triangles,
+                                            UV sets, material slots, LODs, collider and socket/anchor map.
+
+         Skeletal                           Test source rest matrices, parent hierarchy, deform weights, root and named
+                                            contact/socket list, anim compatibility and pose regression.
+
+         Matrix                             All hero parts, nine animals, environment/props/pickups and every module
+                                            variant; P6 caps are proposed, compare actual measured counts.
+
+         Evidence                           Source revision/hash, export file/hash, UE build/profile, actual counts,
+                                            dimensions, errors, images, pass/fail and reviewer; log discrepancy not auto-fix.
+
+
+
+                                                  Build and integration workflow
+
+        01 Generate                                     02 Inspect                          03 Diff
+        Create fixtures and manifest                    Import each actual file with        Require exact source identity,
+        expected values from reviewed                   pinned profile; read measured       dimensions, role and contact;
+        source.                                         values.                             record actual result.
+
+
+
+
+        Acceptance gate                                                   Design boundary
+        All required assets checked; no missing, wrong,                   Verification plan only. No actual Blender export,
+        duplicate or unreviewed metric.                                   Unreal import, packaged game or device test is
+                                                                          claimed.
+
+
+
+                                  JR-INT-128 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • Automation Test Framework (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                            128 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 128
+    heading: Static and skeletal mesh import verification
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: a194818f07c1e770591563d27e99d3b7e13cd348d3502ed53b9776e30b0e4284
+    mediaSha256: 82667fff46ed5f88d4638b6abae0178f74349f7a304455bd3fe6f91ae1de7532
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-128
+    printedReference: P1 4,29–72; P2 121–122; P4 105–108; P6 120–125
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/automation-test-framework-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p004
+    - asset-p029
+    - asset-p030
+    - asset-p031
+    - asset-p032
+    - asset-p033
+    - asset-p034
+    - asset-p035
+    - asset-p036
+    - asset-p037
+    - asset-p038
+    - asset-p039
+    - asset-p040
+    - asset-p041
+    - asset-p042
+    - asset-p043
+    - asset-p044
+    - asset-p045
+    - asset-p046
+    - asset-p047
+    - asset-p048
+    - asset-p049
+    - asset-p050
+    - asset-p051
+    - asset-p052
+    - asset-p053
+    - asset-p054
+    - asset-p055
+    - asset-p056
+    - asset-p057
+    - asset-p058
+    - asset-p059
+    - asset-p060
+    - asset-p061
+    - asset-p062
+    - asset-p063
+    - asset-p064
+    - asset-p065
+    - asset-p066
+    - asset-p067
+    - asset-p068
+    - asset-p069
+    - asset-p070
+    - asset-p071
+    - asset-p072
+    - model-p121
+    - model-p122
+    - optimization-p120
+    - optimization-p121
+    - optimization-p122
+    - optimization-p123
+    - optimization-p124
+    - optimization-p125
+    - rig-p105
+    - rig-p106
+    - rig-p107
+    - rig-p108
+- id: integration-p129
+  group: source-integration-p129
+  image: media/integration-p129.avif
+  caption: Material, texture and visual consistency verification
+  notes:
+    action: Game Asset Export and Integration · page 129
+    caption: |2
+                            3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                              JUNGLE RASCAL
+      VALIDATION | JR-INT-129                                                                        P3 1–8,133–135; P6 7–9,118,124
+
+
+
+          Material, texture and visual consistency verification
+
+      Compare the original art/material specification with imported Unreal material and texture outputs
+      under consistent lighting and camera. Include normal orientation, masks, seams and distant
+      mips.
+
+                   Existing design reference                                                Integration flow
+
+                                                                               SOURCE
+                                                                               Palette / PBR / map registry
+
+
+                                                                               UE FIXTURE
+                                                                               Matched lighting and pose
+
+
+                                                                               DIFF
+                                                                               Source / actual / accepted
+           Existing source art / schematic; not an engine capture
+
+
+
+                         Export / import contract | implementation and source lock
+
+         Texture checks                     Source IDs, dimensions, color space and data channel packing; normal
+                                            orientation, mip chain, compression, alpha/cutout and texel scale.
+
+         Material checks                    Exact slot map and approved PBR palette/surface parameters; shared
+                                            compatible material instances, no automatic duplicate palette.
+
+         Visual cases                       Hero face/cloth/leather, species coats/scales, bark, foliage, fruit/herb, terrain
+                                            seams and all FX; compare close/medium/far and lighting continuity.
+
+         Evidence                           Source/render screenshots and actual device format/residency; record
+                                            deviations and approved resolution. No invented measured quality threshold.
+
+
+
+                                                  Build and integration workflow
+
+        01 Capture                                      02 Compare                            03 Record
+        Set fixed camera, light L01 and                 Inspect source vs imported            Log exact discrepancy, actual
+        source representative pose.                     texture/material at all visible       resident bytes and reviewer
+                                                        distances.                            approval.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        No incorrect map, material swap, wrong colour,                      Verification plan only. No actual Blender export,
+        missing texture or unacceptable mip/lighting                        Unreal import, packaged game or device test is
+        change.                                                             claimed.
+
+
+
+                                  JR-INT-129 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • Automation Test Framework (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                             129 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 129
+    heading: Material, texture and visual consistency verification
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 7b69cf16af1c81ff20ea4f09fbe6cdeda0e4f6093a770f7d70a4a2e405c3c69a
+    mediaSha256: dad449647a1798ca44175052381808a6fdb2b073c2a2e8beb22e2cb3119c2bed
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-129
+    printedReference: P3 1–8,133–135; P6 7–9,118,124
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/automation-test-framework-in-unreal-engine
+    relatedSourcePanels:
+    - material-p001
+    - material-p002
+    - material-p003
+    - material-p004
+    - material-p005
+    - material-p006
+    - material-p007
+    - material-p008
+    - material-p133
+    - material-p134
+    - material-p135
+    - optimization-p007
+    - optimization-p008
+    - optimization-p009
+    - optimization-p118
+    - optimization-p124
+- id: integration-p130
+  group: source-integration-p130
+  image: media/integration-p130.avif
+  caption: Skeleton, animation and attachment verification
+  notes:
+    action: Game Asset Export and Integration · page 130
+    caption: |2
+                            3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                              JUNGLE RASCAL
+      VALIDATION | JR-INT-130                                                              P4 105–108; P5 139–144; P6 112–116,120
+
+
+
+              Skeleton, animation and attachment verification
+
+      Verify runtime skeletons and imported clips against evaluated Blender motion. Required event,
+      support and source local frame are as important as rendered pose.
+
+
+                   Existing design reference                                              Integration flow
+
+                                                                             RIG
+                                                                             Original hierarchy / bind / sockets
+
+
+                                                                             ANIMATION
+                                                                             Compare evaluated tracks / phase
+
+
+                                                                             SUPPORT
+                                                                             Exact contact and event ownership
+           Existing source art / schematic; not an engine capture
+
+
+
+                         Export / import contract | implementation and source lock
+
+         Bind                               Source rest parent and bone IDs, normalized weights and source scale; detect
+                                            extra root, flipped axes, missing helper or unapproved gorilla length change.
+
+         Motion                             Loop phase, clip timing, contact markers, in-place motor ownership, source
+                                            gait/pose; P6 free-track .005 m / .5° compression trial, actual supports exact.
+
+         Attachments                        All 5 staged opening contact transfers, hero bag/left hand/forearm/shoulder,
+                                            rabbit/monkey support, tail not load-bearing. Foot/grip sockets verified.
+
+         Evidence                           Record expected/actual matrix, clip duration, contact distance, event IDs, visual
+                                            frames and collision/result. Fail if unsupported release or duplicate transfer.
+
+
+
+                                                  Build and integration workflow
+
+        01 Compare                                      02 Replay                            03 Verify
+        Record fitted source rig and                    Run imported clips with actual       Diff contact, phase, pose, events
+        exact clip/anchor matrices.                     motor/route, all opening             and all LODs; reject silent
+                                                        transfers.                           change.
+
+
+
+
+        Acceptance gate                                                   Design boundary
+        Same source joints, no drift/slip, unsupported                    Verification plan only. No actual Blender export,
+        contact, wrong clip, capture/transfer or hierarchy                Unreal import, packaged game or device test is
+        mismatch.                                                         claimed.
+
+
+
+                                  JR-INT-130 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • Automation Test Framework (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                            130 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 130
+    heading: Skeleton, animation and attachment verification
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 617776ca3b93aaa93385d3926f83f8e41d28b7128ebd8cbe74ae7be97c8cd8ef
+    mediaSha256: 3be26cb1a0d44ba1a4ba739da0bbe550d20666596338117db18b10f6758f7eee
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-130
+    printedReference: P4 105–108; P5 139–144; P6 112–116,120
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/automation-test-framework-in-unreal-engine
+    relatedSourcePanels:
+    - animation-p139
+    - animation-p140
+    - animation-p141
+    - animation-p142
+    - animation-p143
+    - animation-p144
+    - optimization-p112
+    - optimization-p113
+    - optimization-p114
+    - optimization-p115
+    - optimization-p116
+    - optimization-p120
+    - rig-p105
+    - rig-p106
+    - rig-p107
+    - rig-p108
+- id: integration-p131
+  group: source-integration-p131
+  image: media/integration-p131.avif
+  caption: Track seams, collision and movement verification
+  notes:
+    action: Game Asset Export and Integration · page 131
+    caption: |2
+                            3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                              JUNGLE RASCAL
+      VALIDATION | JR-INT-131                                                                       P1 4–28; PA 9–15; P6 95–96,120
+
+
+
+             Track seams, collision and movement verification
+
+      Exercise every authored module and allowed connection in Unreal. Validate the actual continuous
+      terrain/grip support, not just screenshots or nominal spline endpoints.
+
+
+                   Existing design reference                                               Integration flow
+
+                                                                              PAIR MATRIX
+                                                                              Every compatible G/C seam
+
+
+                                                                              SWEEP
+                                                                              Ground / canopy / moving hazards
+
+
+                                                                              EVENT DIFF
+                                                                              Same source route outcome
+           Existing source art / schematic; not an engine capture
+
+
+
+                         Export / import contract | implementation and source lock
+
+         Seam                               G/C full frame matching, snap≤1 cm, tangent≤.1°; zero deliberate gap;
+                                            correct curved exit orientation, continuous grade/grip and soil mask.
+
+         Ground                             Width240 cm, normal clearance220; hero85; branch85/125, slide65/roll105;
+                                            log peak65, jump rise90 trial. All feasible/blocked cases.
+
+         Canopy                             Actual grip target, main step50/offset20 and branch45/15,
+                                            hang225/sweep62.5; supported ascent/release, same pursuer below.
+
+         Test set                           All movement states and LODs, both curves, directed links, moving animal
+                                            paths, exact placement/query, slow-load fault and safe continuation.
+
+
+
+                                                  Build and integration workflow
+
+        01 Assemble                                     02 Sweep                             03 Diff
+        Generate all legal pair                         Run deterministic                    Log route, contact, event and
+        combinations and explicit source                movement/input and exact             terminal result vs expected.
+        fixtures.                                       collision/query in every state.
+
+
+
+
+        Acceptance gate                                                    Design boundary
+        Zero illegal route, invalid seam, false/missed                     Verification plan only. No actual Blender export,
+        collision/pickup or unsupported release.                           Unreal import, packaged game or device test is
+                                                                           claimed.
+
+
+
+                                  JR-INT-131 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • Automation Test Framework (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                            131 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 131
+    heading: Track seams, collision and movement verification
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 2ebdf8e6240a06c3b9a09c3244a963443619102274040cf4f6716a3acaa67990
+    mediaSha256: 24f9d5c751e3d5def9948db1328e36739c071c51c6d478794cf0d1352675dacc
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-131
+    printedReference: P1 4–28; PA 9–15; P6 95–96,120
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/automation-test-framework-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p004
+    - asset-p005
+    - asset-p006
+    - asset-p007
+    - asset-p008
+    - asset-p009
+    - asset-p010
+    - asset-p011
+    - asset-p012
+    - asset-p013
+    - asset-p014
+    - asset-p015
+    - asset-p016
+    - asset-p017
+    - asset-p018
+    - asset-p019
+    - asset-p020
+    - asset-p021
+    - asset-p022
+    - asset-p023
+    - asset-p024
+    - asset-p025
+    - asset-p026
+    - asset-p027
+    - asset-p028
+    - optimization-p095
+    - optimization-p096
+    - optimization-p120
+- id: integration-p132
+  group: source-integration-p132
+  image: media/integration-p132.avif
+  caption: Combined scene and device performance verification
+  notes:
+    action: Game Asset Export and Integration · page 132
+    caption: |2
+                            3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                              JUNGLE RASCAL
+      VALIDATION | JR-INT-132                                                                            PA 18–19; P6 3–9,121–123
+
+
+
+        Combined scene and device performance verification
+
+      Run actual packaged-build profiling only after the asset and gameplay verification gates. Measure
+      whole-scene active overlap and device thermal limits rather than treating per-asset ceilings as
+      results.
+
+                   Existing design reference                                             Integration flow
+
+                                                                           FIXTURE
+                                                                           Fixed build / device / seed
+
+
+                                                                           PROFILE
+                                                                           CPU / GPU / memory / thermal
+
+
+                                                                           GATE
+                                                                           Measured trace + design consistency
+           Existing source art / schematic; not an engine capture
+
+
+
+                         Export / import contract | implementation and source lock
+
+         Trial budgets                      30 fps/33.33 ms; CPU and GPU p95 each≤25 ms, p99 present≤33.33 ms trial;
+                                            250k triangles /350 draws, 96 MiB active textures.
+
+         Cases                              Five openings, all pursuers, ELE/DEE hazards, dense ground/canopy,
+                                            ascent/descent, maximum overlap, long soak and repeated Try Again.
+
+         Device                             Minimum/target OS/GPU/RAM/resolution/renderer pending approval; log actual
+                                            device, battery/ambient, cold and sustained tests, worst streaming and memory.
+
+         Evidence                           P6 proposed 30-minute sustained, 2h soak and ≥10k simulated joins; actual results
+                                            needed. Fail crash, invalid state, leak or unacceptable measured degradation.
+
+
+
+                                                  Build and integration workflow
+
+        01 Baseline                                     02 Run                             03 Review
+        Pin build, device settings, seed                Record actual frame timing,        Compare gameplay/visual trace
+        and comparison scenario.                        counts, memory, thermals and       and approved measured budget.
+                                                        load latency.
+
+
+
+
+        Acceptance gate                                                  Design boundary
+        Verified device results required; no performance                 Verification plan only. No actual Blender export,
+        outcome asserted by document.                                    Unreal import, packaged game or device test is
+                                                                         claimed.
+
+
+
+                                  JR-INT-132 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • Automation Test Framework (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                            132 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 132
+    heading: Combined scene and device performance verification
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 2a45df6e811b561271942c2f6ddc29f1523f9b77f67ce950aeef51ec1f774e4c
+    mediaSha256: ea9a9d5c78fc609ec0a9f6ee259df57c96dac8b345ad33f6a0f0dea92dc48766
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-132
+    printedReference: PA 18–19; P6 3–9,121–123
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/automation-test-framework-in-unreal-engine
+    relatedSourcePanels:
+    - optimization-p003
+    - optimization-p004
+    - optimization-p005
+    - optimization-p006
+    - optimization-p007
+    - optimization-p008
+    - optimization-p009
+    - optimization-p121
+    - optimization-p122
+    - optimization-p123
+- id: integration-p133
+  group: source-integration-p133
+  image: media/integration-p133.avif
+  caption: Complete Unreal asset catalogue and dependency verification
+  notes:
+    action: Game Asset Export and Integration · page 133
+    caption: |2
+                            3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                              JUNGLE RASCAL
+      VALIDATION | JR-INT-133                                                 P1 73; P2 122; P3 135; P4 108; P5 142–144; P6 124–125
+
+
+       Complete Unreal asset catalogue and dependency verification
+
+      Create one canonical register of all imported asset families and their source references. Confirm
+      every module, encounter and runtime presentation resolves only approved assets and
+      dependencies.
+
+                   Existing design reference                                                Integration flow
+
+                                                                              CATALOGUE
+                                                                              Stable source ID / revision
+
+
+                                                                              UE ASSET
+                                                                              Path / class / dependencies
+
+
+                                                                              AUDIT
+                                                                              Missing / duplicate / stale refs
+           Existing source art / schematic; not an engine capture
+
+
+
+                         Export / import contract | implementation and source lock
+
+         Coverage                           Hero and costume, nine animals, environment, pickup/host, all track variants,
+                                            encounter props/openings, FX, clips and runtime definitions. H02–H05 inactive.
+
+         Fields                             Source ID/revision/page, .blend/FBX/map hash, UE package path/class, import profile,
+                                            exact metric/LOD, slot, skeleton, socket, collision, dependency and test status.
+
+
+         Verification                       Compare asset registry and cooked references, expected vs actual count by family,
+                                            canonical shared assets, no stale soft refs/duplicates, no active reserved herbs.
+
+         Evidence                           Link actual import, screenshot, mesh/rig/route and performance records;
+                                            unresolved issues stay open, not marked complete until measured.
+
+
+
+                                                  Build and integration workflow
+
+        01 Crosswalk                                    02 Audit                              03 Resolve
+        Generate expected registry from                 Inspect actual UE registry,           Record each missing/duplicate
+        all prior PDFs and import                       referenced dependency paths           mismatch and verify after
+        manifests.                                      and cooked assets.                    approved repair.
+
+
+
+
+        Acceptance gate                                                   Design boundary
+        All specified source IDs represented in planned                   Verification plan only. No actual Blender export,
+        register; actual catalogue populated only after                   Unreal import, packaged game or device test is
+        import.                                                           claimed.
+
+
+
+                                  JR-INT-133 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • Automation Test Framework (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                                133 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 133
+    heading: Complete Unreal asset catalogue and dependency verification
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 39fa3815d872b25b88a6d09b4d38fb9cd5c88d8942258d4f5a1f7781ebb8166e
+    mediaSha256: d0fdf7d3e512b620a3527eae5e8e998946d96049ab76b90f8a042125a3ac7c4a
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-133
+    printedReference: P1 73; P2 122; P3 135; P4 108; P5 142–144; P6 124–125
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/automation-test-framework-in-unreal-engine
+    relatedSourcePanels:
+    - animation-p142
+    - animation-p143
+    - animation-p144
+    - asset-p073
+    - material-p135
+    - model-p122
+    - optimization-p124
+    - optimization-p125
+    - rig-p108

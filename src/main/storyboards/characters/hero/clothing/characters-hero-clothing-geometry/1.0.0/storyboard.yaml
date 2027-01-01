@@ -1,0 +1,304 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-clothing-geometry
+  title: Hero Clothing — Geometry
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: clothing
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: geometry
+  description: Jungle Rascal design reference for Hero Clothing — Geometry.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Clothing — Geometry.
+  tags:
+  - jungle-rascal
+  - geometry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p033
+  title: Player clothing design
+  parent: null
+  description: Asset Design and Specification · page 33
+- id: source-model-p025
+  title: Hero olive wrapped shorts
+  parent: null
+  description: 3D-Modeling · page 25
+- id: source-model-p026
+  title: Hero orange sash and knot
+  parent: null
+  description: 3D-Modeling · page 26
+panels:
+- id: asset-p033
+  group: source-asset-p033
+  image: media/asset-p033.avif
+  caption: Player clothing design
+  notes:
+    action: Asset Design and Specification · page 33
+    caption: |2
+                                      3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                      JUNGLE RASCAL
+      PLAYER | JR-CHR-HERO-CLOTH-01                                                PROPOSED GARMENT STANDARD
+
+
+                                      Player clothing design
+
+      The hero wears olive-green wrapped short trousers, bare torso and bare feet. Isolated garment
+      views temporarily omit the orange sash and leather satchel so the construction is visible.
+
+
+                  Garment sculpt reference • front overlap, profile and rear seam
+
+
+
+
+                    FRONT                            RIGHT PROFILE                          REAR
+
+
+                     Proposed garment measurements • metres, neutral A pose
+
+                    Feature                     Target                   Feature                   Target
+
+            Waistband top / height            1.10 / 0.035      Waist exterior W × D             0.37 × 0.24
+
+             Pelvis exterior W × D            0.44 × 0.29       Crotch / cuff bottom Z           0.86 / 0.72
+
+             Waist-to-cuff / inseam           0.38 / 0.14       Cuff height / outer W            0.05 / 0.23
+
+               Cuff outer depth                  0.23            Cuff centre spread                 0.30
+
+            Cuff outer W, pair max               0.53           Main cloth thickness            0.002–0.003
+
+            Neutral body clearance           0.005–0.015             Folded cuff build          0.008–0.012
+
+
+
+       Garment construction                                  Fit and deformation contract
+       Continuous woven waistband, diagonal front            Match page 30 waist, pelvis and hip
+       overlap from anatomical left hip toward the           landmarks. Keep the waistband fixed around
+       right-front leg, closed crotch, two distinct legs,    the torso; allow separate left/right leg
+       rear centre seam, side and inner-leg seams.           deformation. Retain the overlap and rolled
+       Fold each hem outward into a single broad             cuffs without opening or exposing body mesh.
+       cuff.
+
+       One clothing asset with visible folds and inner       Validate running, jump, feet-first slide, roll and
+       surfaces. Matte olive fabric; detailed materials on   hanging poses; avoid overlap with page 34 sash
+       page 35.                                              and bag.
+
+
+            JR-CHR-HERO-CLOTH-01 • Olive wrapped shorts • Proposed fit to 1.80 m hero
+
+
+       Aurora Dreamiverse • Blender production reference                                                   33 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 33
+    heading: Player clothing design
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 4dfae27b83fb4b9d8d1bd7437374ad35f64c8a188f5cfbf5e680555db13cba34
+    mediaSha256: 80d357315cfadf46c5a3775359ca08348136d3672c9a1fa932101e3036a6b893
+    avifQuality: 80
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-CHR-HERO-CLOTH-01
+    printedReference: PROPOSED GARMENT STANDARD
+- id: model-p025
+  group: source-model-p025
+  image: media/model-p025.avif
+  caption: Hero olive wrapped shorts
+  notes:
+    action: 3D-Modeling · page 25
+    caption: |2
+                                      3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                       JUNGLE RASCAL
+      PLAYER MODELING | JR-MDL-025                                                             SOURCE: PDF 1, PP. 30, 33
+
+
+                                    Hero olive wrapped shorts
+
+      Model the master olive-green wrapped short trousers: continuous waistband, diagonal front
+      overlap, closed crotch, two distinct legs and broad folded cuffs. Keep cloth separate from skin.
+
+
+                      Garment reference • exact exterior shape and seam details
+
+
+
+                                                                                                                  Waist 1.100
+                                                                                                                  Band base
+
+
+
+
+             Original front / profile / rear garment                                                              Crotch 0.860
+
+        Waist exterior W/D 0.37/0.24 m; pelvis W/D
+                                                                                                                  Cuff top
+        0.44/0.29 m. Cuff exterior W/D 0.23/0.23 m; pair
+        spread 0.30 m and max outer W 0.53 m. Main cloth                                                          Cuff 0.720
+        2–3 mm; folded cuff 8–12 mm.
+                                                                            0.53 m cuff-pair width
+
+                                                                          FRONT • anatomical left is page-right
+
+
+
+                        Blender workflow • garment topology, thickness and fit
+
+         01 Garment cage             Fit separate shell over row-17 pelvis and row-19 thighs. Establish waist Z=1.10,
+                                     cuff bottom 0.72, crotch 0.86; closed inner-leg topology.
+
+         02 Seams / wrap             Model continuous 35 mm waistband; diagonal overlap from anatomical left hip
+                                     to right-front leg. Add side, inner-leg and rear-centre seams.
+
+         03 Cuffs and shell          Roll each hem outward 50 mm height; cuff build 8–12 mm. Apply main cloth
+                                     thickness 2–3 mm; keep garment inner surfaces and smooth folds.
+
+         04 Fit checks               Measure outer W/D per table; maintain inner clearance 5–15 mm. Pelvis exterior
+                                     includes fold relief; avoid opening crotch or exposing body.
+
+
+
+
+       Modeling contract                                          Verification performed
+       Waist-to-cuff 0.38 m; inseam 0.14 m. Maintain              Blender gauge: cuff pair width 0.53 m, cuff
+       5–15 mm body clearance and 2–3 mm cloth.                   height 0.05 m, exact waist/pelvis envelopes. At
+       Plain concentric pelvis gives 17.5 mm                      2.5 mm cloth, waist axis gap 12.5 mm; pelvis
+       clearance at 2.5 mm cloth: fit inner cloth first,          requires ≥2.5 mm additional outward fold
+       then reach exterior W/D via fold relief.                   relief at max W/D.
+
+       Preserve both source dimensions; relief is a modeling      No finished cloth mesh or simulated fit verified yet.
+       proposal.
+
+
+                  JR-MDL-025 • JR-CHR-HERO-CLOTH-01 • Wrapped shorts, folded cuffs
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                     025 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 25
+    heading: Hero olive wrapped shorts
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: f57a43f14ed7993f691a213fc42dbec6a6ab09adbbf18436e521fba7199bd9a5
+    mediaSha256: 8fb9b4eb553ac10c07bc41991ef0f9cc30d70ae86b5796ca2ca0a177a56631ce
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-025
+    printedReference: 'SOURCE: PDF 1, PP. 30, 33'
+    relatedSourcePanels:
+    - asset-p030
+    - asset-p033
+- id: model-p026
+  group: source-model-p026
+  image: media/model-p026.avif
+  caption: Hero orange sash and knot
+  notes:
+    action: 3D-Modeling · page 26
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                        JUNGLE RASCAL
+      PLAYER MODELING | JR-MDL-026                                                                SOURCE: PDF 1, PP. 29, 34
+
+
+                                    Hero orange sash and knot
+
+      Model the orange wrapped fabric sash on the hero’s anatomical left hip. Keep the 0.09 m wrap
+      height, exact knot placement and two asymmetrical tails; do not mirror the costume.
+
+
+                     Original left-hip knot • exact placement and tail dimensions
+
+
+
+
+                                                                Z 1.080
+                                                                                                                  Knot
+                                                                Z 0.990
+
+
+
+
+                                                                 0.18 m tail
+            Original front: knot at anatomical LEFT              0.24 m tail
+
+       Sash wrap Z=0.99–1.08 m; thickness 8–14 mm.
+       Knot center (−0.245, +0.030, 1.030) m; dimensions                          Each tail width 55 mm
+       0.09 × 0.08 × 0.07 m (X/Y/Z).                                      FRONT • −X (anatomical left) is page-right
+
+
+
+                 Blender workflow • continuous wrap, knot and flexible tail meshes
+
+         01 Wrap shell                Fit around row-25 shorts and lower torso, Z 0.99–1.08 m. Build folded cloth strips
+                                      within 8–14 mm thickness; preserve waist silhouette.
+
+         02 Left-hip knot             Model layered knot loops around center X−0.245 / Y+0.03 / Z1.03. Envelope
+                                      90×80×70 mm; ensure wraps feed physically into knot.
+
+         03 Tail ribbons              Create two folded mesh ribbons from knot with centreline arc lengths 0.18 and
+                                      0.24 m, width 0.055 m. Taper only shape ends per source.
+
+         04 Fit checks                Inspect bag/strap/hand/shorts contact; reserve ±0.425 m runtime width. Add
+                                      lengthwise edge loops for later deformation; no simulated cloth yet.
+
+
+
+
+       Modeling contract                                           Verification performed
+       Sash knot belongs on anatomical left; right hip             Blender gauge: knot center and 90×80×70
+       is reserved for satchel. Keep orange sash                   mm dimensions exact, 90 mm wrap height, 11
+       distinct from olive shorts and tan strap. Neutral           mm example thickness. Ribbon guides 180/240
+       tails point down and asymmetrically outward;                mm arc length and 55 mm width; neutral guide
+       exact routing fits body and source silhouette.              inside ±0.425 m.
+
+       Tail routing is a proposed fit guide, not new source        Animated clearance / cloth deformation not yet tested.
+       dimensions.
+
+
+                  JR-MDL-026 • JR-CHR-HERO-ACC-01 • Anatomical left hip orange sash
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                     026 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 26
+    heading: Hero orange sash and knot
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 4876ac5ff468a4d7944617b20cc60c414e1de13a5392b1de9eb2bb714746680e
+    mediaSha256: 746b7e0b8e90f3ac2ee1dd5c97c020dc09bb89da29014b9a7b7e7b6995f88991
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-026
+    printedReference: 'SOURCE: PDF 1, PP. 29, 34'
+    relatedSourcePanels:
+    - asset-p029
+    - asset-p034

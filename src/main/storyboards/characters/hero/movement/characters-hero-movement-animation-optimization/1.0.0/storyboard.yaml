@@ -1,0 +1,283 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-movement-animation-optimization
+  title: Hero Movement — Animation Optimization
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: movement
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: animation-optimization
+  description: Jungle Rascal design reference for Hero Movement — Animation Optimization.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Movement — Animation Optimization.
+  tags:
+  - jungle-rascal
+  - animation-optimization
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p112
+  title: Hero ground animation sampling and compression
+  parent: null
+  description: Game Asset Optimization · page 112
+- id: source-optimization-p113
+  title: Canopy animation and hand-contact preservation
+  parent: null
+  description: Game Asset Optimization · page 113
+panels:
+- id: optimization-p112
+  group: source-optimization-p112
+  image: media/optimization-p112.avif
+  caption: Hero ground animation sampling and compression
+  notes:
+    action: Game Asset Optimization · page 112
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      ANIMATION OPTIMIZATION | JR-OPT-112                                                        P5 3–8,12–38,136; P4 90–91
+
+
+
+          Hero ground animation sampling and compression
+
+      Use the source 30 fps authoring grid and normalized phase while preserving motor-owned route
+      movement. Compress derived runtime tracks only after checking evaluated contacts and
+      geometry.
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                      BAKE
+                                                                      30 fps source trial
+
+
+                                                                      REDUCE
+                                                                      Per-channel error bounds
+
+
+                                                                      REPLAY
+                                                                      Contacts / exact events
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Timing lock                   Source 30 fps authoring, f1–31 =1 s example; normalized phase, closing key
+                                      not replayed twice. Actual durations motor-owned.
+
+        Compression trial             Compare 30 fps vs adaptive reduced keys; candidate positional error≤.005 m
+                                      / joint angle≤.5° except critical supports.
+
+        Critical motions              Jump launch/landing, foot stance, slide/roll envelope and recovery contacts
+                                      evaluated at full rate; no key removal if event/contact changes.
+
+        Ownership                     In-place locomotion; actual trajectory, accepted action and event phase
+                                      remain authoritative. No double root motion.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Bake                                  02 Reduce                            03 Compare
+        Store reference evaluated DEF            Remove redundant keys per            Replay loops, all transitions and
+        transforms and source event              channel within proposed error        full swept collisions at variable
+        markers.                                 bounds.                              presentation FPS.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       No foot drift, pose pop, altered motor timing,              Proposed production budgets; actual meshes,
+       clearance or duplicate events.                              device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-112 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                112 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 112
+    heading: Hero ground animation sampling and compression
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: ed8273c7ceb4160f45acf07e7695e8e845b90234831ad14e8bc9823c5d32f6a8
+    mediaSha256: 7d3f3795d5d64c1971c3d8107ab8fb4aa38df77d77c3c4c332c31dfbff07e6f1
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-112
+    printedReference: P5 3–8,12–38,136; P4 90–91
+    relatedSourcePanels:
+    - animation-p003
+    - animation-p004
+    - animation-p005
+    - animation-p006
+    - animation-p007
+    - animation-p008
+    - animation-p012
+    - animation-p013
+    - animation-p014
+    - animation-p015
+    - animation-p016
+    - animation-p017
+    - animation-p018
+    - animation-p019
+    - animation-p020
+    - animation-p021
+    - animation-p022
+    - animation-p023
+    - animation-p024
+    - animation-p025
+    - animation-p026
+    - animation-p027
+    - animation-p028
+    - animation-p029
+    - animation-p030
+    - animation-p031
+    - animation-p032
+    - animation-p033
+    - animation-p034
+    - animation-p035
+    - animation-p036
+    - animation-p037
+    - animation-p038
+    - animation-p136
+    - rig-p090
+    - rig-p091
+- id: optimization-p113
+  group: source-optimization-p113
+  image: media/optimization-p113.avif
+  caption: Canopy animation and hand-contact preservation
+  notes:
+    action: Game Asset Optimization · page 113
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      ANIMATION OPTIMIZATION | JR-OPT-113                                                      P1 20–25; P4 92–95; P5 39–58
+
+
+
+           Canopy animation and hand-contact preservation
+
+      Keep animated hand-over-hand traversal, branch transfers and supported descent physically
+      linked to actual vine contacts. Reject compression or lower pose-update rates that cause drift.
+
+
+                Existing design reference                                 Budget / measurement plan
+
+                                                                     SOLVE
+                                                                     Actual vine surface targets
+
+
+                                                                     SAMPLE
+                                                                     Preserve contact frames
+
+
+                                                                     VERIFY
+                                                                     No unsupported release
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source limits                 Grip step≤.50 main, lateral≤.20; links .45/±.15; hanging 2.25 m, r.625.
+                                      ASC/DSC source stations and release preserved.
+
+        Compression trial             30 fps bake reference; reduce only free motion where ≤.005 m / .5°;
+                                      preserve exact event and required hand/foot support samples.
+
+        Runtime update                Near and interacting hero full pose/contact evaluation; never decouple hand
+                                      solve from motor route or drop supporting constraint.
+
+        Seams / transitions           Source tangent matches, actual grip surface, no unsupported release or
+                                      duplicated contact; ground support at DSC Y24.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Record                                02 Reduce                          03 Sweep
+        Capture evaluated IK hand                Keep every contact transition;     Compare real contact distances,
+        targets, chest, pelvis and feet on       reduce only provably redundant     clearance and supported release
+        all guides.                              free channels.                     on all branches.
+
+
+
+
+       Acceptance gate                                            Design boundary
+       Exact same hand/foot support and traversal                 Proposed production budgets; actual meshes,
+       outcomes; no stretched limbs.                              device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-113 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                               113 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 113
+    heading: Canopy animation and hand-contact preservation
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 6bd646ef3c343cec24fe95d3dc2af08fab3d9460902687d99d91afc6faef6404
+    mediaSha256: 75eaffbfa401c3adba02760b1214d4702b6401d1e4b94fa25be2d896d90997c3
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-113
+    printedReference: P1 20–25; P4 92–95; P5 39–58
+    relatedSourcePanels:
+    - animation-p039
+    - animation-p040
+    - animation-p041
+    - animation-p042
+    - animation-p043
+    - animation-p044
+    - animation-p045
+    - animation-p046
+    - animation-p047
+    - animation-p048
+    - animation-p049
+    - animation-p050
+    - animation-p051
+    - animation-p052
+    - animation-p053
+    - animation-p054
+    - animation-p055
+    - animation-p056
+    - animation-p057
+    - animation-p058
+    - asset-p020
+    - asset-p021
+    - asset-p022
+    - asset-p023
+    - asset-p024
+    - asset-p025
+    - rig-p092
+    - rig-p093
+    - rig-p094
+    - rig-p095

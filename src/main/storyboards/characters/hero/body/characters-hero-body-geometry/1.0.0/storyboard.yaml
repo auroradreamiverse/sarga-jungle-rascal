@@ -1,0 +1,511 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-body-geometry
+  title: Hero Body — Geometry
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: body
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: geometry
+  description: Jungle Rascal design reference for Hero Body — Geometry.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Body — Geometry.
+  tags:
+  - jungle-rascal
+  - geometry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p030
+  title: Body anatomy and proportions
+  parent: null
+  description: Asset Design and Specification · page 30
+- id: source-model-p016
+  title: Hero body • metric blockout
+  parent: null
+  description: 3D-Modeling · page 16
+- id: source-model-p017
+  title: Hero torso and pelvis • sculpt topology
+  parent: null
+  description: 3D-Modeling · page 17
+- id: source-model-p018
+  title: Hero arms and five-digit hands
+  parent: null
+  description: 3D-Modeling · page 18
+- id: source-model-p019
+  title: Hero legs and bare feet
+  parent: null
+  description: 3D-Modeling · page 19
+panels:
+- id: asset-p030
+  group: source-asset-p030
+  image: media/asset-p030.avif
+  caption: Body anatomy and proportions
+  notes:
+    action: Asset Design and Specification · page 30
+    caption: |2
+                                        3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                       JUNGLE RASCAL
+      PLAYER | JR-CHR-HERO-BODY-01                                                      PROPOSED METRIC BLOCKOUT
+
+
+                                Body anatomy and proportions
+
+      Preserve the master hero identity with accessories removed for body sculpting. Numerical targets
+      govern metric blockout; the generated anatomy views are illustrative.
+
+
+                        Anatomical sculpt reference • front, right side and rear
+
+
+
+
+                                    FRONT              RIGHT PROFILE                REAR
+
+
+
+                               Proposed metric body and joint targets • metres
+
+                   Landmarks and proportions                             Silhouette and limb geometry
+
+        Anatomical stature / chin Z                1.80 / 1.56   Outer shoulder width                         0.56
+
+        Head H × W × D                      0.24 × 0.17 × 0.20   Chest W × D                            0.50 × 0.28
+
+        Shoulder joint Z / spread                  1.45 / 0.43   Waist W × D                            0.34 × 0.21
+
+        Elbow / wrist Z (20° A pose)               1.16 / 0.90   Pelvis W × D                           0.40 × 0.25
+
+        Hip joint Z / stance spread                0.97 / 0.30   Upper arm / forearm lengths            0.31 / 0.28
+
+        Knee / ankle joint Z                       0.52 / 0.09   Hand length                                  0.19
+
+        Thigh / shank joint lengths                0.45 / 0.43   Foot L × W                             0.27 × 0.11
+
+
+       Modeling coordinate                                       Movement envelope validation
+       Floor origin; +Y forward; arms 20° from vertical; feet    Nominal reach 2.23 m + 0.02 shoulder lift = 2.25 m.
+       X=±0.15. Five digits.                                     Test page-2 movement envelopes.
+
+
+
+             JR-CHR-HERO-BODY-01 • 1.80 m anatomical height • 7.5 heads • 1 BU = 1 m
+
+
+       Aurora Dreamiverse • Blender production reference                                                    30 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 30
+    heading: Body anatomy and proportions
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: dc51dcd183c4b2db2f3c10baf5e7b854a9b72442de281f330e9b70ad48bb5724
+    mediaSha256: d32078aa6f3edf5f6cc936f144ce1516bd2cc252901ef5cb307c4a442df5c452
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-CHR-HERO-BODY-01
+    printedReference: PROPOSED METRIC BLOCKOUT
+- id: model-p016
+  group: source-model-p016
+  image: media/model-p016.avif
+  caption: Hero body • metric blockout
+  notes:
+    action: 3D-Modeling · page 16
+    caption: |2
+                                     3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                      JUNGLE RASCAL
+      PLAYER MODELING | JR-MDL-016                                                             SOURCE: PDF 1, PP. 29–30
+
+
+                                 Hero body • metric blockout
+
+      Build JR-CHR-HERO-BODY-01 beneath the master costume. Establish the metric anatomy first:
+      1.80 m barefoot to skull crown, 0.24 m head, 20° neutral A pose and five digits per hand/foot.
+
+
+                         Original hero reference • measured blockout controls
+
+
+                                                                                                 Crown 1.800
+
+                                                                                                 Chin 1.560
+                                                                                                 Shoulder 1.450
+
+                                                                                                 Elbow 1.160
+
+                                                                                                 Hip 0.970
+
+                                                                                                 Wrist 0.900
+
+
+                                                                                                 Knee 0.520
+
+
+
+                                                                                                 Ankle 0.090
+                                                                                                 Floor 0.000
+             Original anatomy turnaround (PDF 1, p. 30)
+                 Illustrative views; numeric targets govern.                   Joint guides • front view (metres)
+
+
+
+                      Blender workflow • reference alignment and first volumes
+
+         01 Guides                   Align three reference planes at floor Z=0 and scale using skull crown Z=1.80,
+                                     not hair. Use numeric landmarks if art conflicts.
+
+         02 Joint empties            Create mirrored shoulder X=±0.215, hip/foot X=±0.15; set Z from diagram. Use
+                                     20° arm chains (0.31 + 0.28 m).
+
+         03 Blockout                 Add separate head (0.17 × 0.20 × 0.24 m), chest, pelvis and limb volumes.
+                                     Mirror across X=0; check silhouettes before sculpting.
+
+         04 Body mesh                Keep bare torso and feet. Merge/retopologize into continuous anatomy; retain
+                                     hands, feet and face detail for the following rows.
+
+
+
+
+       Modeling contract                                          Verification performed
+       7.5 anatomical heads; outer shoulders 0.56 m.              Blender metric fixture: 1.800 m stature, head
+       The 20° arm-chain calculation yields elbow                 0.170 × 0.200 × 0.240 m (X/Y/Z); 0.31/0.28 m
+       Z=1.159 and wrist Z=0.896; source landmarks                arm and 0.45/0.43 m leg segments. Joint
+       are rounded. Neutral pose width is not the 0.85            guides pass ±5 mm rounding check.
+       m runtime envelope.
+
+       Hair, shorts, sash and bag remain separate asset           No finished body sculpt, rig or runtime deformation yet.
+       meshes.
+
+
+          JR-MDL-016 • JR-CHR-HERO-BODY-01 • Exact metric anatomy and neutral A pose
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                   016 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 16
+    heading: Hero body • metric blockout
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: f2a19ebfd47f0a5016aaa2512ac13387ac306d215c85b991cc3c6591fce691e6
+    mediaSha256: 59859ec7eeae11d54cd183f28579626c65942085ccc1c588b6e2900a80c985fd
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-016
+    printedReference: 'SOURCE: PDF 1, PP. 29–30'
+    relatedSourcePanels:
+    - asset-p029
+    - asset-p030
+- id: model-p017
+  group: source-model-p017
+  image: media/model-p017.avif
+  caption: Hero torso and pelvis • sculpt topology
+  notes:
+    action: 3D-Modeling · page 17
+    caption: |2
+                                    3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                     JUNGLE RASCAL
+      PLAYER MODELING | JR-MDL-017                                                                   SOURCE: PDF 1, P. 30
+
+
+                      Hero torso and pelvis • sculpt topology
+
+      Model the broad athletic torso and compact pelvis of the original hero. Keep the 0.56 m outer
+      shoulder silhouette, exact chest/waist/pelvis cross-sections and the symmetrical hip joints.
+
+
+               Torso modeling cages • source dimensions and proposed ring levels
+                                                                Required cross-section dimensions
+                                                Chest
+                                                                       Section               W (X)             D (Y)
+
+                                                                         Chest              0.50 m            0.28 m
+
+                                                                         Waist              0.34 m            0.21 m
+
+                                                                         Pelvis             0.40 m            0.25 m
+                                           Waist
+                                                                Source shoulder & hip landmarks
+
+                                                                Shoulder joints X=±0.215, Z=1.45 m; outer width
+                                             Pelvis
+                                                                0.56 m. Hip joints X=±0.15, Z=0.97 m. Proposed
+                                                                cage ring Z: chest 1.32, waist 1.10, pelvis 0.97 m;
+                                                                adjust non-specified levels to match the master
+                                                                silhouette.
+            32 vertices per ring • 64 bridging quads
+              Temporary metric cage, not final anatomy
+
+
+
+                  Blender workflow • continuous anatomy and deformation loops
+
+         01 Cage rings              Create 32-point elliptical loops with table W/D; bridge vertically. Mirror X. Add
+                                    intermediate loops around rib cage, abdomen and iliac crest.
+
+         02 Sculpt form             Shape distinct pectorals, deltoid transitions, abdomen, obliques, scapulae and
+                                    spine from source art. Preserve measured outer silhouette.
+
+         03 Retopologize            Route quads around armpit and shoulder into upper arm; groin loops transition
+                                    to each thigh. Avoid poles at hinge and stretch regions.
+
+         04 Fit checks              Measure W/D at landmarks in orthographic views. Leave skin under shorts
+                                    continuous; do not model garments into flesh. Verify silhouette front/back/profile.
+
+
+
+
+       Modeling contract                                          Verification performed
+       Maintain the original defined but stylized                 Blender cage fixture: 96 vertices and 64 bridge
+       anatomy: broad chest tapering to narrow waist              quads; measured chest 0.50×0.28, waist
+       and strong hips. No exaggerated new muscles.               0.34×0.21, pelvis 0.40×0.25 m. Exact
+       Preserve a connected body shell through neck,              cross-sections passed; shoulder and hip
+       arms and legs for later deformation.                       markers inherited from row 16.
+
+       Ring placement and 32-point count are modeling             Temporary open-ended cage; not finished retopology.
+       proposals.
+
+
+                   JR-MDL-017 • JR-CHR-HERO-BODY-01 • Torso / pelvis subassembly
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                  017 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 17
+    heading: Hero torso and pelvis • sculpt topology
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 304b96820cd7c1bed7784cae744c841797fd8f3fd706529c2022435178779680
+    mediaSha256: 9f8893ebff018aa9f16de27fd0e8585dc692d9cf50ed154c8cb9d72ff966986e
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-017
+    printedReference: 'SOURCE: PDF 1, P. 30'
+    relatedSourcePanels:
+    - asset-p030
+- id: model-p018
+  group: source-model-p018
+  image: media/model-p018.avif
+  caption: Hero arms and five-digit hands
+  notes:
+    action: 3D-Modeling · page 18
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                         JUNGLE RASCAL
+      PLAYER MODELING | JR-MDL-018                                                                 SOURCE: PDF 1, PP. 2, 30
+
+
+                                 Hero arms and five-digit hands
+
+      Sculpt athletic upper arms, tapered forearms and expressive five-digit hands. Preserve the 20°
+      A-pose chain, 0.31 m upper arm, 0.28 m forearm and 0.19 m hand length.
+
+
+                                   Arm chain • enlarged hand topology guide
+
+                                                                                          Middle
+                                Shoulder 1.450                               Index
+                                                                                                 Ring
+
+                         20°                                                                         Little
+             0.31 m
+
+
+
+
+                                                                                                         0.19 m hand
+                                    Elbow 1.160
+                                                                     Thumb
+
+                   0.28 m
+
+                                         Wrist 0.900
+
+                       0.19 m
+                                             Fingertip
+
+
+         Illustrative contour; source segment lengths govern.             Five branches; joint-aligned flexion loops
+
+
+
+                         Blender workflow • limb topology and grip-ready digits
+
+         01 Arm loops                  Bridge upper-arm and forearm rings along the measured A-pose chain. Sculpt
+                                       deltoid, biceps, triceps and tapered wrist; keep contours from p. 30.
+
+         02 Hinge regions              Add at least three loop rows around elbow and wrist as a modeling proposal.
+                                       Redirect poles away from crease and high-stretch regions.
+
+         03 Hand topology              Extrude palm into four fingers and opposable thumb. Build separate phalanx
+                                       loops at each flexion joint, knuckle and thumb web; no fused digits.
+
+         04 Grip checks                Mirror anatomically across X=0. Measure wrist-to-middle fingertip 0.19 m.
+                                       Reserve later fist/curl/open/grip pose validation; no rig in this PDF.
+
+
+
+
+       Modeling contract                                            Verification performed
+       Shoulder spread 0.43 m, elbow/wrist                          Blender guide fixture: 0.31/0.28/0.19 m
+       Z=1.16/0.90 m in 20° A pose. Nominal                         segments, five independent digit chains (three
+       overhead reach = 1.45+0.31+0.28+0.19 =                       joints per finger, two thumb phalanges),
+       2.23 m; 0.02 m shoulder lift gives 2.25 m.                   anatomical reach 2.23 m plus 0.02 m. No final
+       Preserve five digits and nail geometry.                      skin mesh or weights tested.
+
+       Finger proportions and loop counts are proposed, not         Grip and deformation acceptance belongs to
+       source dimensions.                                           rigging/animation.
+
+
+                     JR-MDL-018 • JR-CHR-HERO-BODY-01 • Arms / hands subassembly
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                          018 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 18
+    heading: Hero arms and five-digit hands
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 5eff15ddd21dcab163ea00c35c8ec2570f9629d8ab2b3b69e9b0dd9dc238c128
+    mediaSha256: 52865d2124bdab6fdc9492d006bcce1eef534f885b09776e6b33e203705f252b
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-018
+    printedReference: 'SOURCE: PDF 1, PP. 2, 30'
+    relatedSourcePanels:
+    - asset-p002
+    - asset-p030
+- id: model-p019
+  group: source-model-p019
+  image: media/model-p019.avif
+  caption: Hero legs and bare feet
+  notes:
+    action: 3D-Modeling · page 19
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                         JUNGLE RASCAL
+      PLAYER MODELING | JR-MDL-019                                                                     SOURCE: PDF 1, PP. 2, 30
+
+
+                                          Hero legs and bare feet
+
+      Sculpt the lower-body anatomy for the original barefoot runner. Preserve hip spread 0.30 m, 0.45
+      m thigh, 0.43 m shank, and each 0.27 × 0.11 m foot with five distinct toes.
+
+
+                            Metric leg chain • barefoot plan and ground contact
+                          0.30 m
+                                           Hip 0.970                                               Right foot • plan
+
+                                                                                                   Medial big toe toward body
+
+             0.45 m
+                                                                                             +Y    centre. Five toes; arch and
+                                                                                                   heel shaped from source art.
+                                                                                                   Heel-to-tip length 0.27 m,
+                                                                                                   width 0.11 m.
+
+                                                                     0.27 m
+                                           Knee 0.520
+
+                                                                                                   Neutral sole contact at Z=0;
+
+             0.43 m
+                                                                                                   ankle joint Z=0.09 m. Foot Y
+                                                                                                   extent shown as proposed
+                                                                                                   −0.07 to +0.20 m.
+
+                                           Ankle 0.090
+                                           Floor 0.000
+                                                                                0.11 m
+            Contour illustrative • joint dimensions exact                     Barefoot shell; no shoe or separate sole
+
+
+
+                       Blender workflow • knee, ankle and toe deformation topology
+
+         01 Leg cages                   Use row-16 hip/knee/ankle markers. Bridge rings into thigh and shank; sculpt
+                                        quadriceps, hamstrings, calf and Achilles from original reference.
+
+         02 Hinge regions               Place supporting loop rows around kneecap, back of knee and ankle. Flow quads
+                                        around joints; avoid concentrated poles at deep fold locations.
+
+         03 Foot mesh                   Build heel, arch, ball and five separate toes as part of body mesh. Keep toe
+                                        flexion loops and realistic medial big toe; mirror across X=0.
+
+         04 Fit checks                  Compare exact foot W/L and heel/ball/toe Z=0 in neutral stance; arch rises
+                                        naturally. Reserve toe bend, foot roll, jump, crouch and slide tests.
+
+
+
+
+       Modeling contract                                             Verification performed
+       Thigh/shank 0.45/0.43 m between joint                         Blender guides: both leg chains 0.45/0.43 m,
+       centres. Feet centred at X=±0.15; 0.30 m                      ankle Z=0.09, stance 0.30 m; foot gauge
+       neutral stance. Barefoot anatomy remains                      0.27×0.11 m with bottom at Z=0. Exact source
+       continuous with the body; maintain calf and                   length/width passed. Actual skin and sole
+       knee silhouette. No permanent footwear.                       deformation not yet built.
+
+       Unspecified foot contour and longitudinal origin are          Rigging and runtime clearance checks follow later
+       modeling proposals.                                           stages.
+
+
+                      JR-MDL-019 • JR-CHR-HERO-BODY-01 • Legs / bare feet subassembly
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                            019 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 19
+    heading: Hero legs and bare feet
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 5752e4bd914b4bbce3562f13c99d47cd6f54c27ae60abfd5f7c8de352c523c02
+    mediaSha256: c87c7c52bd261fea9d185ac7558a7cec3b20d1ccef13ef7c25654cbf85655ee5
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-019
+    printedReference: 'SOURCE: PDF 1, PP. 2, 30'
+    relatedSourcePanels:
+    - asset-p002
+    - asset-p030

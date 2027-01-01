@@ -1,0 +1,681 @@
+---
+schemaVersion: 3
+metadata:
+  id: production-authoring-standards-action-and-timing-standards
+  title: Authoring Standards — Action And Timing Standards · Part 1
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.production
+    id: authoring-standards
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: action-and-timing-standards
+  description: Jungle Rascal design reference for Authoring Standards — Action And Timing Standards · Part 1.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Authoring Standards — Action And Timing Standards · Part 1.
+  tags:
+  - jungle-rascal
+  - action-and-timing-standards
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p001
+  title: Master animation architecture
+  parent: null
+  description: Animation · page 1
+- id: source-animation-p002
+  title: Animation naming conventions
+  parent: null
+  description: Animation · page 2
+- id: source-animation-p003
+  title: Frame rate and timeline standards
+  parent: null
+  description: Animation · page 3
+- id: source-animation-p004
+  title: Root motion standards
+  parent: null
+  description: Animation · page 4
+- id: source-animation-p005
+  title: Animation loop standards
+  parent: null
+  description: Animation · page 5
+- id: source-animation-p006
+  title: Animation transition standards
+  parent: null
+  description: Animation · page 6
+panels:
+- id: animation-p001
+  group: source-animation-p001
+  image: media/animation-p001.avif
+  caption: Master animation architecture
+  notes:
+    action: Animation · page 1
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      ANIMATION STANDARDS | JR-ANM-001                                                   Concept 1–3; Arch 3, 11; Rig 1–9
+
+
+                                Master animation architecture
+
+      Use the approved game movement and selected encounter to drive original asset animations.
+      One persistent runner and one selected pursuer; animation presents motor state, not vice versa.
+
+                 Existing design reference                                  Timing & control intent
+
+                                                                  Runtime motor → evaluated animation
+                                                                  → rig → mesh/sockets
+
+
+
+
+                                                                  Blender Actions and NLA tracks are proposed
+                                                                  authoring units; export and integration are
+                                                                  defined in PDF 7.
+                 Source artwork • design identity only
+
+
+                              Key poses and event sequence | normalized phase
+
+                 Input                          State                      Pose                       Output
+
+
+                  1                               2                         3                            4
+
+
+          Motor validates                   Sample clip                Evaluate rig              Events + mesh
+
+            Eligible action                Phase and speed                IK + FK                 Contact checks
+
+
+
+                                                      Animation contract
+
+        Actors                          HERO; OST, CHE, BEA, PYT, GOR; ELE/DEE; RAB/MON
+
+
+        Asset contract                  Use source actor ID, rest matrices, clip ID, normalized phase and events
+
+
+        Ownership                       Motor owns routes, displacement, hit volumes and terminal collision
+
+
+        Scope                           Ground, canopy, pickups, five openings, capture, decorative FX
+
+
+
+
+       Acceptance gate                                           Design boundary
+       No duplicate actor, no rig-driven displacement            Architecture baseline is proposed; gameplay
+       that changes gameplay; animation matches all              mechanics are from the existing concept. No
+       existing roles.                                           runtime or Blender clip has been produced.
+
+
+
+       JR-ANM-001 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                  001 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 1
+    heading: Master animation architecture
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 20594275a23582774de59e0813b6fc414de35ec86b47565164d48059eae6288b
+    mediaSha256: c82e9647483fdc64463395dc75ae72a7037f85d8c11625b0b836b62bb2f7db8f
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-001
+    printedReference: Concept 1–3; Arch 3, 11; Rig 1–9
+    relatedSourcePanels:
+    - architecture-p003
+    - architecture-p011
+    - concept-p001
+    - concept-p002
+    - concept-p003
+    - rig-p001
+    - rig-p002
+    - rig-p003
+    - rig-p004
+    - rig-p005
+    - rig-p006
+    - rig-p007
+    - rig-p008
+    - rig-p009
+- id: animation-p002
+  group: source-animation-p002
+  image: media/animation-p002.avif
+  caption: Animation naming conventions
+  notes:
+    action: Animation · page 2
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      ANIMATION STANDARDS | JR-ANM-002                                                  Concept 1–3; Arch 3, 11; Rig 1–9
+
+
+                                Animation naming conventions
+
+      Register explicit clip names against stable existing asset identifiers. Separate animation Actions
+      from mesh, material and rig identities.
+
+                 Existing design reference                                 Timing & control intent
+
+                                                                 JR_ANM_<ACTOR>_<ACTION>_<VARIA
+                                                                 NT>_<VER>
+
+
+
+
+                                                                 Store exact action ID, skeleton version, fps, frame
+                                                                 range, loop flag and event markers in registry.
+
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+              Register                          Action                  Variant                     Release
+
+
+                  1                               2                        3                            4
+
+
+              Actor ID                        Clip type             Side / context              Version + notes
+
+            Source match                     Loop or shot              L, R, base               Unique reference
+
+
+
+                                                      Animation contract
+
+        Example hero                    JR_ANM_HERO_RUN_BASE_V001
+
+
+        Example canopy                  JR_ANM_HERO_GRIP_L_V001
+
+
+        Animal                          JR_ANM_OST_RUN_BASE_V001; preserve JR-ANI-OST-01 actor
+
+
+        Objects                         Use existing DEF/CTRL/MCH/SOCKET names; clip names are separate
+
+
+
+
+       Acceptance gate                                          Design boundary
+       Names unique, no spaces or duplicate .001                Naming convention is a production proposal and
+       suffixes; source asset IDs and role bindings             does not rename existing meshes or bones.
+       unchanged.
+
+
+
+       JR-ANM-002 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                 002 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 2
+    heading: Animation naming conventions
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 09da686ff8bc10836390cabc1989f08ced6f4a70dd4577fee235479def3e7a31
+    mediaSha256: 11639f987f472f66a417f1f454636fe17ee65647f16ba6f6ca1398b5d3f5b8bd
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-002
+    printedReference: Concept 1–3; Arch 3, 11; Rig 1–9
+    relatedSourcePanels:
+    - architecture-p003
+    - architecture-p011
+    - concept-p001
+    - concept-p002
+    - concept-p003
+    - rig-p001
+    - rig-p002
+    - rig-p003
+    - rig-p004
+    - rig-p005
+    - rig-p006
+    - rig-p007
+    - rig-p008
+    - rig-p009
+- id: animation-p003
+  group: source-animation-p003
+  image: media/animation-p003.avif
+  caption: Frame rate and timeline standards
+  notes:
+    action: Animation · page 3
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      ANIMATION STANDARDS | JR-ANM-003                                                   Concept 1–3; Arch 3, 11; Rig 1–9
+
+
+                            Frame rate and timeline standards
+
+      Choose a consistent editorial grid while keeping gameplay time and animation phase
+      independent. Frame numbers are authoring examples, not fixed movement durations.
+
+                 Existing design reference                                  Timing & control intent
+
+                                                                  Proposed authoring 30 fps; frames
+                                                                  1–31 = a 1.00 s preview interval
+
+
+
+
+                                                                  Set Blender scene fps 30 as proposed; key pose
+                                                                  times may be fractional. Bake only after fitted rig
+                                                                  tests.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                 0%                              25%                       50%                         100%
+
+
+                  1                               2                         3                            4
+
+
+              Frame 1                        Frame 8.5                  Frame 16                    Frame 31
+
+             Start pose                     Quarter phase                Midpoint                    End pose
+
+
+
+                                                      Animation contract
+
+        Phase mapping                   u=(f−1)/(N−1); N includes closing endpoint
+
+
+        Preview loop                    Sample [1,31); frame31 duplicates frame1 for 1 s example
+
+
+        Motor timing                    Speed, trajectory, action duration and herb effect remain configured
+
+
+        Events                          Record phase plus source event and ownership; sample actual evaluation
+
+
+
+
+       Acceptance gate                                           Design boundary
+       No extra hold at loop seam; pose/event                    The 30 fps authoring grid is not a guaranteed
+       sequence remains stable under variable                    game FPS target or approved gameplay duration.
+       presentation frame rate.
+
+
+
+       JR-ANM-003 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                  003 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 3
+    heading: Frame rate and timeline standards
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 55cd6ee1f56dceba66b607da88e11d147c74576a13914ababcc0f87b3b13e1ef
+    mediaSha256: 5a331e324c24e171214ced3d7a10d046794faa6c35366eb42215b6797ef9ffa3
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-003
+    printedReference: Concept 1–3; Arch 3, 11; Rig 1–9
+    relatedSourcePanels:
+    - architecture-p003
+    - architecture-p011
+    - concept-p001
+    - concept-p002
+    - concept-p003
+    - rig-p001
+    - rig-p002
+    - rig-p003
+    - rig-p004
+    - rig-p005
+    - rig-p006
+    - rig-p007
+    - rig-p008
+    - rig-p009
+- id: animation-p004
+  group: source-animation-p004
+  image: media/animation-p004.avif
+  caption: Root motion standards
+  notes:
+    action: Animation · page 4
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      ANIMATION STANDARDS | JR-ANM-004                                                   Concept 1–3; Arch 3, 11; Rig 1–9
+
+
+                                         Root motion standards
+
+      Keep source floor/nose pivots and route movement authoritative. Author in-place locomotion
+      where practical; retain staged shot displacement as an explicit authored reference.
+
+                Existing design reference                                    Timing & control intent
+
+                                                                    Runtime progress s(t) owns
+                                                                    displacement; evaluated ROOT-motion
+                                                                    is aligned to route
+
+
+
+                                                                    Preview displacement with path or helper Empty.
+                                                                    Export in-place and record any authored
+                                                                    translation separately.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                       0%                                     50%                                   100%
+
+
+                        1                                      2                                      3
+
+
+                 Route start                             Tangent sample                       Next sample
+
+                 Root on grade                             Visual pose                              No drift
+
+
+
+                                                     Animation contract
+
+        Axes                            +X right; +Y forward; +Z up; 1 BU = 1 m
+
+
+        Ground                          World root = spline tangent and grade, not armature drift
+
+
+        Canopy                          Root driven by grip reach and motor route; hands solve real targets
+
+
+        Opening/capture                 Staged path and contact reference; terminal state stays authoritative
+
+
+
+
+       Acceptance gate                                             Design boundary
+       Reset rest pose matches source pivot; repeated              No gameplay speed, stride distance,
+       loops do not double-apply translation or rotate             independent catch rule or root-motion authority
+       path seams.                                                 is invented.
+
+
+
+       JR-ANM-004 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                    004 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 4
+    heading: Root motion standards
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: f2838b102a5f11356fac8975163cb509f654517d523846365587b3081aef7742
+    mediaSha256: e2e3398f254337cb17a870b4dc2d597ab8a619aeff0e08069a24c9ec1a12c582
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-004
+    printedReference: Concept 1–3; Arch 3, 11; Rig 1–9
+    relatedSourcePanels:
+    - architecture-p003
+    - architecture-p011
+    - concept-p001
+    - concept-p002
+    - concept-p003
+    - rig-p001
+    - rig-p002
+    - rig-p003
+    - rig-p004
+    - rig-p005
+    - rig-p006
+    - rig-p007
+    - rig-p008
+    - rig-p009
+- id: animation-p005
+  group: source-animation-p005
+  image: media/animation-p005.avif
+  caption: Animation loop standards
+  notes:
+    action: Animation · page 5
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      ANIMATION STANDARDS | JR-ANM-005                                                   Concept 1–3; Arch 3, 11; Rig 1–9
+
+
+                                     Animation loop standards
+
+      Build seamless cycles with explicit left/right contact phases and matching first/last transforms.
+      Use cyclic curves only when phases truly repeat.
+
+                Existing design reference                                   Timing & control intent
+
+                                                                  Preview one cycle, normalized 0–100%;
+                                                                  closing key not replayed twice
+
+
+
+
+                                                                  Use cyclic F-curves for repeating channels; match
+                                                                  tangents at seams. Scrub three cycles with motor
+                                                                  reference.
+                Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                  0%                            25%                       50%                          100%
+
+
+                   1                             2                          3                             4
+
+
+               Pose A                       Transition                   Pose B                       Pose A
+
+            Start contact                     Transfer                Other support               Same transforms
+
+
+
+                                                     Animation contract
+
+        Loop invariants                Same local pose, velocities and phase at end/start
+
+
+        Root                           In-place locomotion; route motion external; no accumulated drift
+
+
+        Contact                        Sticky world support during stance; swing moves free limb
+
+
+        Variants                       Separate mirrored side labels; asymmetric clothes/props not mirrored blindly
+
+
+
+
+       Acceptance gate                                          Design boundary
+       No visible pop, pause, duplicate event or foot           Normalized cycle phases are suggested
+       slip at seam; retain all source dimensions.              authoring guides; tune gait period against actual
+                                                                motor speed.
+
+
+
+       JR-ANM-005 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                   005 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 5
+    heading: Animation loop standards
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 9616b4c6526c3e43b720a4b28ba1e8f6b08c2460fb2e97952f807234d2bbe8ec
+    mediaSha256: 62179e7d5db444d5f9ecd625bc15abec4374971f571bee81fdc36f3e72a3e29b
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-005
+    printedReference: Concept 1–3; Arch 3, 11; Rig 1–9
+    relatedSourcePanels:
+    - architecture-p003
+    - architecture-p011
+    - concept-p001
+    - concept-p002
+    - concept-p003
+    - rig-p001
+    - rig-p002
+    - rig-p003
+    - rig-p004
+    - rig-p005
+    - rig-p006
+    - rig-p007
+    - rig-p008
+    - rig-p009
+- id: animation-p006
+  group: source-animation-p006
+  image: media/animation-p006.avif
+  caption: Animation transition standards
+  notes:
+    action: Animation · page 6
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      ANIMATION STANDARDS | JR-ANM-006                                                     Concept 1–3; Arch 3, 11; Rig 1–9
+
+
+                                Animation transition standards
+
+      Transition only when the motor accepts a change. Match outgoing pose, phase and contact
+      before blending into the incoming action.
+
+                Existing design reference                                    Timing & control intent
+
+                                                                   Blend interval chosen by
+                                                                   implementation tests; no fixed
+                                                                   gameplay duration
+
+
+
+                                                                   Create explicit transition strips/pose matching;
+                                                                   synchronize support switch with actual contact.
+
+                 Source artwork • design identity only
+
+
+                             Key poses and event sequence | normalized phase
+
+                 0%                              35%                        70%                          100%
+
+
+                  1                               2                           3                            4
+
+
+             Outgoing                           Align                      Blend                       Incoming
+
+          Contact retained                 Match endpoints             Transfer support              Accepted state
+
+
+
+                                                      Animation contract
+
+        Ground                          RUN→jump/slide/roll→RUN; valid connector changes only
+
+
+        Canopy                          RUN→ASC→CAN→DSC→RUN; automatic transitions
+
+
+        Motor gate                      Check eligibility, ground support, route clearance; reject invalid requests
+
+
+        Terminal                        Collision→capture→result; no animation-driven second outcome
+
+
+
+
+       Acceptance gate                                            Design boundary
+       No root teleport, unsupported hand release or              Blend values are production proposals. Roll
+       restored standing collider under a branch.                 gesture and action chaining policy remain open.
+
+
+
+
+       JR-ANM-006 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                    006 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 6
+    heading: Animation transition standards
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 8115446a1d536c2b3457dd5a1eb5a5db9d5b22656ee16b58fa39f0c7a0a6401a
+    mediaSha256: c3e835b5699059153107d10555dcbc240d6053290ff9025f7b8dd83ae73e9724
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-006
+    printedReference: Concept 1–3; Arch 3, 11; Rig 1–9
+    relatedSourcePanels:
+    - architecture-p003
+    - architecture-p011
+    - concept-p001
+    - concept-p002
+    - concept-p003
+    - rig-p001
+    - rig-p002
+    - rig-p003
+    - rig-p004
+    - rig-p005
+    - rig-p006
+    - rig-p007
+    - rig-p008
+    - rig-p009

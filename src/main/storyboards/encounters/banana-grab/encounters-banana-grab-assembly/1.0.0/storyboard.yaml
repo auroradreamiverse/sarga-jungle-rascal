@@ -1,0 +1,223 @@
+---
+schemaVersion: 3
+metadata:
+  id: encounters-banana-grab-assembly
+  title: Banana Grab — Assembly
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.encounters
+    id: banana-grab
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: assembly
+  description: Jungle Rascal design reference for Banana Grab — Assembly.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Banana Grab — Assembly.
+  tags:
+  - jungle-rascal
+  - assembly
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p070
+  title: Gorilla banana encounter assembly
+  parent: null
+  description: Asset Design and Specification · page 70
+- id: source-model-p118
+  title: Banana Grab — gorilla opening
+  parent: null
+  description: 3D-Modeling · page 118
+panels:
+- id: asset-p070
+  group: source-asset-p070
+  image: media/asset-p070.avif
+  caption: Gorilla banana encounter assembly
+  notes:
+    action: Asset Design and Specification · page 70
+    caption: |2
+                                           3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                           JUNGLE RASCAL
+      ENCOUNTER ASSEMBLY | JR-ENC-05                                                             PROPOSED OPENING STAGE
+
+
+                           Gorilla banana encounter assembly
+
+      Confirmed opening: Banana Grab → Gorilla. Use the reserved FWD-01 opening module and the
+      two-bunch leaf-lined food pile from p. 65; the hero takes only one bunch.
+
+
+                        Opening stage plan and original concept chase reference
+
+                   L       C           R
+        30 m
+
+
+                                   R
+
+
+
+                               P
+
+
+
+
+                    F          H
+
+
+                                   G
+
+
+
+        0m                                            Original chase pose: hero holds stalk in left hand. H/G = actors, F
+                   L       C           R              = food pile, R/P = sample running handoff poses. Art is not a map.
+                 PLAN • +Y upward
+
+
+                  Proposed Blender Empty markers • local XYZ metres, yaw about +Z
+
+               Marker suffix                   Asset / role                         X, Y, Z                     Yaw
+
+                 01_HERO                     JR-CHR-HERO-01                   -1.450, 8.14, +0.209              +90°
+
+                 02_GOR                       JR-ANI-GOR-01                   +0.400, 5.00, +0.120               0°
+
+                 03_PILE                   BAN-P01 on root ledge              -2.150, 8.00, +0.384               0°
+
+                04_BUNCH                   BAN-B01 grab (stalk)               -2.150, 8.14, +0.669              −90°
+
+                 05_RUN                       Hero handoff R                 +0.200, 25.00, +0.050               0°
+
+                06_CHASE                     Gorilla handoff P                -0.550, 20.00, -0.100              0°
+
+
+
+
+       Staged opening                                                 Handoff and identity
+       Prefix A_ENC_C_. M02 at X−2.70, Y8. Level                      Grip p. 65; blend to R/P on C without teleport.
+       scenic ledge .50 × .65 m beside root; mat long                 Gorilla sweep 2.00 × 1.55 m.
+       axis +Y. Static B01 at pile Y−.14, same Z/yaw.                 G_OUT_C=(0,30,0). Ongoing carry undecided.
+
+
+
+        JR-ENC-05 • EncounterDef binds JR-ANI-GOR-01 to the entire run (Architecture p. 8)
+
+
+       Aurora Dreamiverse • Blender production reference                                                          70 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 70
+    heading: Gorilla banana encounter assembly
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: bbbc0a79720906086c257486b1a3797996062b3d5068416351e2b6686317276b
+    mediaSha256: 3b7f56e429493aab528b36611c4ba17111b7a977df654e805a21ce2d11ec4bca
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ENC-05
+    printedReference: PROPOSED OPENING STAGE
+- id: model-p118
+  group: source-model-p118
+  image: media/model-p118.avif
+  caption: Banana Grab — gorilla opening
+  notes:
+    action: 3D-Modeling · page 118
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                         JUNGLE RASCAL
+      OPENING ENCOUNTERS | JR-MDL-118                                                                   SOURCE: PDF 1, P. 70
+
+
+                                Banana Grab — gorilla opening
+
+      Assemble the two-bunch leaf-lined food pile on a scenic tree root ledge. Hero takes one
+      independent bunch; gorilla remains the same pursuer for the entire run.
+
+
+                             Original chase art • two bunches and grab handoff
+                                                                          Metric construction targets
+
+                                                                           Feature                            Source target
+
+                                                                           01 HERO XYZ / yaw           −1.45/8.14/.209 / +90°
+
+                                                                           02 GOR XYZ / yaw                  +.40/5/.120 / 0°
+
+                                                                           03 PILE XYZ / yaw                −2.15/8/.384 / 0°
+
+                                                                           04 BUNCH XYZ / yaw          −2.15/8.14/.669 / −90°
+
+        Stage markers                          Run / pursuit handoff       Ledge W × L                           .50 × .65 m
+                                         R
+                                    P
+                                                                           05 RUN XYZ                           +.20/25/.050
+                  Object
+                            H             A                                06 CHASE XYZ                       −.55/20/−.100
+
+          Stage plan (centre path); art is reference, not map              Gorilla sweep L/W                    2.00 / 1.55 m
+                One bunch taken; other remains with the pile.
+
+
+
+                           Blender modeling workflow • mesh construction and fit
+
+         01 Stage root ledge            Place M02 at X−2.70,Y8; local level ledge .50×.65 m beside root, P01 mat long
+                                        axis +Y at 03_PILE, yaw0, .18 above grade.
+
+         02 Two instances               Place grab B01 at 04_BUNCH, yaw−90; static B01 at Y7.86 same X/Z/yaw. Use
+                                        independent transforms, preserve two complete bunches.
+
+         03 Hand carry                  Grab one common stalk; fit p.65 left-hand grip (−.27,.24,1.20), check wrist,
+                                        fingers and body sweep. Keep static bunch and mat unchanged.
+
+         04 Handoff                     Use A_ENC_C_ prefix. Blend hero and same GOR to RUN/CHASE yaw0; verify
+                                        2×1.55 m sweep and G_OUT_C=(0,30,0). No teleport.
+
+
+
+
+       Modeling contract                                               Verification performed
+       EncounterDef binds JR-ANI-GOR-01 for entire                     Blender six source markers, root/ledge/leaf fit
+       run. Grab bunch only, not mat or other bunch.                   gauges, two stalk pivots Y8.14/7.86; proposed
+       Ongoing carry undecided. No regular fruit                       .18 m ledge elevation and same chaser
+       credit for this encounter.                                      handoff verified.
+
+
+       Static ledge and precise grip support need final pose           Blockout fixture; actual grip/animation not yet tested.
+       fit.
+
+
+                             JR-MDL-118 • JR-ENC-05 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                     118 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 118
+    heading: Banana Grab — gorilla opening
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 2ad33d6d63f676c267421f0d86bebf3511a9575a12cf3924cd1000bae2393249
+    mediaSha256: d1b4568be0bd314012ea598a3c2f3b2191a4611dbeb41b252c8c2a4594afc850
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-118
+    printedReference: 'SOURCE: PDF 1, P. 70'
+    relatedSourcePanels:
+    - asset-p070

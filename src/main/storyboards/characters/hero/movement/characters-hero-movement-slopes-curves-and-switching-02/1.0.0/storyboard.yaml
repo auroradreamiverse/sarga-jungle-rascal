@@ -1,0 +1,126 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-movement-slopes-curves-and-switching-02
+  title: Hero Movement — Slopes Curves And Switching · Part 2
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: movement
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: slopes-curves-and-switching/part-2
+  description: Jungle Rascal design reference for Hero Movement — Slopes Curves And Switching · Part 2.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Movement — Slopes Curves And Switching · Part 2.
+  tags:
+  - jungle-rascal
+  - slopes-curves-and-switching
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p022
+  title: Ground right-to-centre transition
+  parent: null
+  description: Animation · page 22
+panels:
+- id: animation-p022
+  group: source-animation-p022
+  image: media/animation-p022.avif
+  caption: Ground right-to-centre transition
+  notes:
+    action: Animation · page 22
+    caption: |2
+                                           3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                           JUNGLE RASCAL
+      HERO GROUND MOVEMENT | JR-ANM-022                                                              Asset 13; Rig 90; Arch 9
+
+
+                                Ground right-to-centre transition
+
+      Change from the right trail to the centre trail only on its authored forward connector. Keep one
+      uninterrupted running cycle throughout.
+
+                    Existing design reference                                   Timing & control intent
+
+                                                                       Motion phase follows connector
+                                                                       arclength s; motor validates entry
+                                                                       before blend
+
+
+
+                                                                       Create the named Action or pose strip. Key
+                                                                       ROOT-motion reference, CTRL targets and matching
+                                                                       FK; evaluate DEF chains and full costume.
+                    Source artwork • design identity only
+
+
+                                Key poses and event sequence | normalized phase
+
+                        Entry                                    Mid                                      Exit
+
+
+      L                                            L                                    L
+      C                                            C                                    C
+      R                                            R                                    R
+
+                      right trail                           Real connector                         centre trail
+
+                     Accept intent                          Tangent follows                        Merge phase
+
+
+
+                                                        Animation contract
+
+           Direction                       right → centre; no reversal or arbitrary cross-forest motion
+
+
+           Geometry                        Use exact source connector spline, endpoint tangents and Z(Y)
+
+
+           Motion                          Yaw along connector; lean from curvature; stance soles project to grade
+
+
+           Continuity                      Retain gait phase, speed state, selected pursuer, and root identity
+
+
+
+
+          Acceptance gate                                            Design boundary
+          All connector contacts and both entry/exit                 Existing design and rig dimensions govern;
+          tangents continuous; invalid switch retains                phases are proposed normalized authoring
+          original path.                                             guides. No gameplay timing or speed is fixed.
+
+
+
+       JR-ANM-022 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+          Aurora Dreamiverse • Blender animation specification                                                   022 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 22
+    heading: Ground right-to-centre transition
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: c2c5bdf15ccfd807eb336a398649cf96d1a8a7c67b1f15a278523932009c9bba
+    mediaSha256: 6d0c2d27c48ae36c9a7f2c7ca1fe9093f795a5b3d6962897bb18898fffa443d3
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-022
+    printedReference: Asset 13; Rig 90; Arch 9
+    relatedSourcePanels:
+    - architecture-p009
+    - asset-p013
+    - rig-p090

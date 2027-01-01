@@ -1,0 +1,127 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-head-and-hair-geometry-02
+  title: Hero Head And Hair — Geometry · Part 2
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: head-and-hair
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: geometry/part-2
+  description: Jungle Rascal design reference for Hero Head And Hair — Geometry · Part 2.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Head And Hair — Geometry · Part 2.
+  tags:
+  - jungle-rascal
+  - geometry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-model-p024
+  title: Hero beard, moustache and eyebrows
+  parent: null
+  description: 3D-Modeling · page 24
+panels:
+- id: model-p024
+  group: source-model-p024
+  image: media/model-p024.avif
+  caption: Hero beard, moustache and eyebrows
+  notes:
+    action: 3D-Modeling · page 24
+    caption: |2
+                                     3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                      JUNGLE RASCAL
+      PLAYER MODELING | JR-MDL-024                                                          SOURCE: PDF 1, PP. 31–32, 35
+
+
+                        Hero beard, moustache and eyebrows
+
+      Construct the master hero’s connected short beard, moustache and bold eyebrows as
+      independent mesh components. Preserve the thickness limits and facial expression clearances.
+
+
+                        Facial hair reference • local surface thickness controls
+                                                               Thickness measured normal to skin
+                                                                                  0     5    10     15   20
+                                                               Chin beard                                     12–20 mm
+
+
+                                                               Cheek beard                        5–10 mm
+
+
+                                                               Moustache                     4–8 mm
+
+
+                                                               Eyebrow                       ≤8 mm
+
+
+
+                                                               Chin Z=1.560 m
+           Connected beard • neutral front & profile
+
+        Curved moustache, short chin beard and sharp cheek     Lowest beard tip ≥Z=1.540 m. Keep brow at 157 mm
+             boundary. Separate facial hair from skin.         above chin and nose/lip openings unobstructed.
+
+
+
+                                 Blender workflow • fitted facial hair shells
+
+         01 Beard contact            Duplicate the cheek/jaw/chin skin region as a beard boundary guide. Shrinkwrap
+                                     the inner shell; sculpt outward thickness 5–10/12–20 mm.
+
+         02 Moustache                Build separate tapered clumps following upper lip to connected beard. Keep 4–8
+                                     mm thickness; preserve visible lip edge, mouth corners and nose.
+
+         03 Eyebrows                 Create L/R sculpted brow strips from neutral face; max thickness 8 mm.
+                                     Preserve the bold asymmetric expression-ready look without obscuring eyelids.
+
+         04 Fit checks               Inspect neutral front/profile, mouth closure, grin and open jaw references.
+                                     Maintain lowest beard Z ≥1.540 m; no skin gaps or penetrations.
+
+
+
+
+       Modeling contract                                          Verification performed
+       Keep four independent objects: beard,                      Blender thickness gauges: chin 12–20, cheek
+       moustache and L/R brows. Match original                    5–10, moustache 4–8, brow ≤8 mm. Beard
+       sculpted strand flow; preserve visually                    limit Z=1.540 m sits 20 mm below anatomical
+       connected beard and moustache without fusing               chin; lip and eyebrow reference levels
+       with skin. No eyebrow crossing the eye opening.            retained.
+
+       Actual strand texture and hair PBR work belong to PDF      Fit and expression tests require the finished hero
+       3.                                                         mesh.
+
+
+                JR-MDL-024 • JR-CHR-HERO-HAIR-01 • Independent facial hair geometry
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                   024 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 24
+    heading: Hero beard, moustache and eyebrows
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 5f570e0f3f5e3b6de03b2ab1f1131f3aa41b2e182f7c15d7058590e29d1f123c
+    mediaSha256: 82f1d699e152010e139b169d137b1fe0e221204d47effe73445ec94828cfb727
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-024
+    printedReference: 'SOURCE: PDF 1, PP. 31–32, 35'
+    relatedSourcePanels:
+    - asset-p031
+    - asset-p032
+    - asset-p035

@@ -1,0 +1,153 @@
+---
+schemaVersion: 3
+metadata:
+  id: game-route-generation-graphs-and-streaming
+  title: Route Generation — Graphs And Streaming
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.game
+    id: route-generation
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: graphs-and-streaming
+  description: Jungle Rascal design reference for Route Generation — Graphs And Streaming.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Route Generation — Graphs And Streaming.
+  tags:
+  - jungle-rascal
+  - graphs-and-streaming
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1440
+      height: 1018
+    aspect_ratio: 1440:1018
+groups:
+- id: source-architecture-p009
+  title: Gameplay Runtime | Ground path graph and route switching
+  parent: null
+  description: System Architecture · page 9
+- id: source-architecture-p010
+  title: Gameplay Runtime | Continuous route generation and streaming
+  parent: null
+  description: System Architecture · page 10
+panels:
+- id: architecture-p009
+  group: source-architecture-p009
+  image: media/architecture-p009.avif
+  caption: Gameplay Runtime | Ground path graph and route switching
+  notes:
+    action: System Architecture · page 9
+    caption: |2
+       JUNGLE
+       RASCAL
+                          Jungle Rascal
+                          System Architecture • Technical design proposal
+
+
+
+
+        Gameplay Runtime | Ground path graph and route switching
+
+      Represent three distinct curved natural paths as spline edges; lateral movement is valid only through authored connectors.
+
+
+
+                                                                                                                                                Forward progress
+                                                    Runner
+        Left path
+
+
+                                                     Connector A
+
+        Centre path
+
+                                                                                                     Connector B
+
+        Right path
+
+
+                                                   Vegetation separates paths • arrows mark explicit transitions
+
+
+
+
+        Runner position                                                                    Switch eligibility
+        Store edgeId, distance along edge, lateral offset and movement mode.               Accept a left/right action only if an upcoming connector is reachable in
+        Sample world transform from the spline; direction follows its tangent.             its entry window and its clearance is valid; otherwise retain current
+                                                                                           path.
+
+
+
+       Different routes are separated by vegetation. No instant teleport or arbitrary movement through trees.
+
+
+      JUNGLE RASCAL / TECHNICAL DESIGN                             Proposed architecture • 23 December 2026                                                      09 / 37
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: architecture
+    page: 9
+    heading: Gameplay Runtime | Ground path graph and route switching
+    pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
+    renderedRgbSha256: 827864d161f6ec7bc2a7aef2c8a060b920c6f54b0c98fcdde90e568d2c09f7dd
+    mediaSha256: 9c45fad55c1d9f2fcabe19d282e4afd42195004dc25284ddcd7af59858c8e02d
+    avifQuality: 63
+    pixelWidth: 1440
+    pixelHeight: 1018
+- id: architecture-p010
+  group: source-architecture-p010
+  image: media/architecture-p010.avif
+  caption: Gameplay Runtime | Continuous route generation and streaming
+  notes:
+    action: System Architecture · page 10
+    caption: |2
+       JUNGLE
+       RASCAL
+                          Jungle Rascal
+                          System Architecture • Technical design proposal
+
+
+
+
+        Gameplay Runtime | Continuous route generation and streaming
+
+      Assemble compatible authored chunks locally. The generator controls logical connectivity; the streaming layer manages real assets.
+
+
+
+
+        Plan ahead                                          Validate and stage                                        Advance and retire
+        Choose a template using seed, chunk                 Check traversable graph, clearance and                    Maintain loaded look-ahead; retain
+        index and matching entry/exit sockets.              reaction window. Async-load meshes and                    occupied/chaser chunks. Recycle behind
+        Compute hazard/pickup anchors.                      collision; activate atomically.                           both actors.
+
+
+
+
+        Template contract                                                                 Generation failure
+        ChunkDef includes sockets for all applicable paths, connector graph,              Use a prevalidated safe continuation if candidate validation fails. Pause
+        collision volumes, canopy entry/exit, spawn anchors, asset IDs and                safely if no valid ready chunk is available; never enter unloaded
+        difficulty tags.                                                                  geometry.
+
+
+
+       Proposed look-ahead distance ≥ maximum speed × worst measured load time + reaction and safety margins.
+
+
+      JUNGLE RASCAL / TECHNICAL DESIGN                            Proposed architecture • 23 December 2026                                                      10 / 37
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: architecture
+    page: 10
+    heading: Gameplay Runtime | Continuous route generation and streaming
+    pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
+    renderedRgbSha256: 7b2cd34586be638326264a5ab6d11591b1297eb3e3bddaedb4b356311ea6d13a
+    mediaSha256: 927a7cf9327280b9f603c207c5bb4d4806aa94d00a36ad24d1635fbfc9ba75e9
+    avifQuality: 60
+    pixelWidth: 1440
+    pixelHeight: 1018

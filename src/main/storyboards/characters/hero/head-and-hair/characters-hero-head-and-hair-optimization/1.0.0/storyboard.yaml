@@ -1,0 +1,234 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-head-and-hair-optimization
+  title: Hero Head And Hair — Optimization
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: head-and-hair
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: optimization
+  description: Jungle Rascal design reference for Hero Head And Hair — Optimization.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Head And Hair — Optimization.
+  tags:
+  - jungle-rascal
+  - optimization
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p015
+  title: Face, eyes and facial geometry optimization
+  parent: null
+  description: Game Asset Optimization · page 15
+- id: source-optimization-p016
+  title: Hair and beard optimization
+  parent: null
+  description: Game Asset Optimization · page 16
+panels:
+- id: optimization-p015
+  group: source-optimization-p015
+  image: media/optimization-p015.avif
+  caption: Face, eyes and facial geometry optimization
+  notes:
+    action: Game Asset Optimization · page 15
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      PLAYER | JR-OPT-015                                                               P1 31; P2 20–22; P3 19–20; P4 25–27
+
+
+
+                 Face, eyes and facial geometry optimization
+
+      Treat the hero’s face as identity-critical. Remove hidden scalp or redundant cheek detail only
+      where the original expression and eyelid closure remain unchanged.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                              Proposed triangle ceilings
+                                                                     LOD0                                        6,000
+
+
+                                                                     LOD1                                        3,000
+
+
+                                                                     LOD2                                        1,500
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                      triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source lock                   Eye spacing .067 m; pupil Z1.697; neutral mouth .055 m, grin .065 m.
+
+
+        Geometry                      Preserve lid rim, lip ring, nose, jaw and cheek loops; lower interior detail at
+                                      mid/far only.
+
+        Texture / slots               Head authoring 2048², iris 512²; propose 1024²/256–512² runtime. Separate
+                                      iris data and mouth interior only as needed.
+
+        Deformation /                 Keep source facial controls, blink and shape keys; do not reduce eyes into
+        collision                     painted geometry.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Lock                                  02 Retopo                           03 Compare
+        Record landmarks, closed lids            Simplify cranium and noncritical    Test gaze, blink, grin and capture
+        and mouth neutral/grin.                  interior, preserve rim rings.       at camera distance.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       No identity change, lid gaps or lip penetration;            Proposed production budgets; actual meshes,
+       exact facial landmarks maintained.                          device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-015 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                015 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 15
+    heading: Face, eyes and facial geometry optimization
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: feb2621b45b1f6a8273d46a028e7d5c4ba28e7ff3bd19c7414f84e244eaa5039
+    mediaSha256: 322f3b6b313bbf77bd93c1af46d7c0c144196d3541c9b9cf605685150b5918de
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-015
+    printedReference: P1 31; P2 20–22; P3 19–20; P4 25–27
+    relatedSourcePanels:
+    - asset-p031
+    - material-p019
+    - material-p020
+    - model-p020
+    - model-p021
+    - model-p022
+    - rig-p025
+    - rig-p026
+    - rig-p027
+- id: optimization-p016
+  group: source-optimization-p016
+  image: media/optimization-p016.avif
+  caption: Hair and beard optimization
+  notes:
+    action: Game Asset Optimization · page 16
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      PLAYER | JR-OPT-016                                                                  P1 32; P2 23–24; P3 21–22; P4 28
+
+
+
+                                   Hair and beard optimization
+
+      Maintain the swept-back original curly hair, hairline, beard and moustache silhouette. Reduce
+      unseen internal curl surfaces before changing outline or color.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                              Proposed triangle ceilings
+                                                                     LOD0                                        4,000
+
+
+                                                                     LOD1                                        2,000
+
+
+                                                                     LOD2                                        1,000
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                      triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source lock                   Hair crown 1.865 m; original curl and facial hair silhouette, rooted at
+                                      scalp/face.
+
+        Geometry                      Retain outer curl clumps and hairline; bake fine strand normal/roughness on
+                                      reduced clumps.
+
+        Texture / slots               Hair 2048² and beard 1024² authoring; propose 1024²/512² runtime; ≤2
+                                      compatible sections.
+
+        Deformation /                 Keep hair and beard deformation or bindings at source anchors; no new
+        collision                     collider or loose physics.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Inspect                               02 Reduce                           03 Evaluate
+        Mark silhouette and overlap with         Simplify interior clumps and bake   Check hair and beard motion,
+        head/ears.                               surface detail.                     face shapes and canopy poses.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       Profile view and hairline unchanged; no flickering          Proposed production budgets; actual meshes,
+       alpha or beard detachment.                                  device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-016 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                               016 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 16
+    heading: Hair and beard optimization
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 8c62f807f1169989d13093b11dc25e0a2b4bafa66ba0ee387a9b952d3a89dceb
+    mediaSha256: a46aab805e519b2aa9155d878fe520f771e2cd15218b6ddfe94d2e55d967f463
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-016
+    printedReference: P1 32; P2 23–24; P3 21–22; P4 28
+    relatedSourcePanels:
+    - asset-p032
+    - material-p021
+    - material-p022
+    - model-p023
+    - model-p024
+    - rig-p028

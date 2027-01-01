@@ -1,0 +1,124 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-body-skinning
+  title: Hero Body — Body skinning
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: body
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: skinning
+  description: Jungle Rascal design reference for Hero Body — Body skinning.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Body — Body skinning.
+  tags:
+  - jungle-rascal
+  - skinning
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p029
+  title: Body skinning
+  parent: null
+  description: Rigging and Skinning · page 29
+panels:
+- id: rig-p029
+  group: source-rig-p029
+  image: media/rig-p029.avif
+  caption: Body skinning
+  notes:
+    action: Rigging and Skinning · page 29
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      PLAYER | JR-RIG-029                                                            SOURCE: PDF 1, P. 30; PDF 2, PP. 16–19
+
+
+                                                  Body skinning
+
+      Skin the complete body to the defined skeleton. Use normalized regional weights and measured
+      corrective shapes while keeping all source texture slots.
+
+
+                   Existing source design                                    Rig construction schematic
+                                                                                  A / B normalized blend
+
+
+
+
+                                                                 1.0 / 0.0                  0.5 / 0.5                    0.0 / 1.0
+
+                                                                             Illustrative weight ramp; fit actual mesh
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Core                             Pelvis/chest/head cores high dominant weights; joint loops blended
+
+        Weights                          Σw=1; max 4 influence starting proposal; no CTRL/MCH
+
+        Shoulder / hip                   Blend 3 zones; test reach and deep crouch
+
+        Elbow / knee                     Adjacent bone ramp .75/.25, .5/.5, .25/.75
+
+        Correctives                      Named pose driver for actual mesh pinch only; UVs unchanged
+
+
+
+                                           Blender construction workflow
+
+        01 Bind                          Apply Armature modifier to body. Auto weights can seed; manually
+                                         inspect anatomy and joint axes. Keep eyes and mouth parts separate.
+
+        02 Refine                        Normalize, mirror anatomical body, clean tiny groups. Preserve twist
+                                         volume and local skin texture; correct hinge concavity.
+
+        03 Validate                      Evaluate neutral, run, slide, roll, jump, overhead reach. Record per-vertex
+                                         exceptions and material integrity.
+
+
+       Source boundary                                            Acceptance gate
+       No final skin mesh was supplied; numeric                   Check all weighted vertices, no missing groups,
+       weights are regional targets, not fabricated               no nonfinite transforms or visible seam
+       per-vertex values.                                         collapse.
+
+
+
+           JR-RIG-029 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                           029 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 29
+    heading: Body skinning
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 70b3b01997eb36c80a20fa0b08df0f9dfff22a9687ac90b8975dbd4d831af9b3
+    mediaSha256: 35bfabc21b225973d67877452b7c0b46fc8ed05c938da2f197d767e972993ad1
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-029
+    printedReference: 'SOURCE: PDF 1, P. 30; PDF 2, PP. 16–19'
+    relatedSourcePanels:
+    - asset-p030
+    - model-p016
+    - model-p017
+    - model-p018
+    - model-p019

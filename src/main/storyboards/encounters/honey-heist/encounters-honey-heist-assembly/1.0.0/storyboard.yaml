@@ -1,0 +1,224 @@
+---
+schemaVersion: 3
+metadata:
+  id: encounters-honey-heist-assembly
+  title: Honey Heist — Assembly
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.encounters
+    id: honey-heist
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: assembly
+  description: Jungle Rascal design reference for Honey Heist — Assembly.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Honey Heist — Assembly.
+  tags:
+  - jungle-rascal
+  - assembly
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p068
+  title: Bear honey encounter assembly
+  parent: null
+  description: Asset Design and Specification · page 68
+- id: source-model-p116
+  title: Honey Heist — bear opening
+  parent: null
+  description: 3D-Modeling · page 116
+panels:
+- id: asset-p068
+  group: source-asset-p068
+  image: media/asset-p068.avif
+  caption: Bear honey encounter assembly
+  notes:
+    action: Asset Design and Specification · page 68
+    caption: |2
+                                           3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                           JUNGLE RASCAL
+      ENCOUNTER ASSEMBLY | JR-ENC-03                                                           PROPOSED OPENING STAGE
+
+
+                                   Bear honey encounter assembly
+
+      Confirmed opening: Honey Heist → Bear. Use the reserved FWD-01 opening module, a compact
+      scenic tree-root stash and the separate honeycomb from p. 64.
+
+
+                        Opening stage plan and original concept chase reference
+
+                   L       C           R
+        30 m
+
+
+                                   R
+
+
+
+                               P
+
+
+
+
+                    S          H
+
+
+                                   B
+
+
+
+        0m                                          Original chase pose: honeycomb in left forearm. H/B = actors, S =
+                   L       C           R            stash and comb, R/P = sample running handoff poses. Art is not a
+                 PLAN • +Y upward                   map.
+
+
+
+                  Proposed Blender Empty markers • local XYZ metres, yaw about +Z
+
+               Marker suffix                  Asset / role                         X, Y, Z                    Yaw
+
+                 01_HERO                    JR-CHR-HERO-01                   -1.450, 8.00, +0.204             +90°
+
+                 02_BEA                      JR-ANI-BEA-01                  +0.400, 5.00, +0.120               0°
+
+                03_STASH                   M02 tree + HNY-S01                -2.400, 8.00, +0.204             −90°
+
+                04_COMB                    HNY-H01 (upright)                 -2.220, 8.00, +0.424             −90°
+
+                 05_RUN                      Hero handoff R                 +0.200, 25.00, +0.050              0°
+
+                06_CHASE                     Bear handoff P                 -0.550, 20.00, -0.100              0°
+
+
+
+
+       Staged opening                                               Handoff and identity
+       Prefix A_ENC_C_. Fit S01 to M02 root (r                      Blend to R/P on C without teleport. Bear
+       ≤0.50); opening faces +X. H takes H01 into                   sweep 2.45 × 1.35 m; same bear continues.
+       p. 64 carry pose. Check hollow and grip fit.                 G_OUT_C=(0,30,0). Ongoing carry undecided.
+
+
+
+        JR-ENC-03 • EncounterDef binds JR-ANI-BEA-01 to the entire run (Architecture p. 8)
+
+
+       Aurora Dreamiverse • Blender production reference                                                        68 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 68
+    heading: Bear honey encounter assembly
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 36fbf4f21e341efe45ba3a07c3585329f3b2ea03a91d13639005d1f438f97615
+    mediaSha256: d464bf04fee6aefd280423e92a2ca5e17efa44148ade1028d9d1d5177c33c8ad
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ENC-03
+    printedReference: PROPOSED OPENING STAGE
+- id: model-p116
+  group: source-model-p116
+  image: media/model-p116.avif
+  caption: Honey Heist — bear opening
+  notes:
+    action: 3D-Modeling · page 116
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                         JUNGLE RASCAL
+      OPENING ENCOUNTERS | JR-MDL-116                                                                 SOURCE: PDF 1, P. 68
+
+
+                                  Honey Heist — bear opening
+
+      Build the staged honey theft using compact M02 tree, root stash and detached comb. Reserve
+      FWD-01 without normal hazard or collectible placements.
+
+
+                               Original chase art • root stash and carry handoff
+                                                                         Metric construction targets
+
+                                                                          Feature                          Source target
+
+                                                                          01 HERO XYZ / yaw            −1.45/8/.204 / +90°
+
+                                                                          02 BEA XYZ / yaw                 +.40/5/.120 / 0°
+
+                                                                          03 STASH XYZ                        −2.40/8/.204
+
+                                                                          04 COMB XYZ                         −2.22/8/.424
+
+        Stage markers                         Run / pursuit handoff       Stash / comb yaw                            −90°
+                                         R
+                                    P
+                                                                          05 RUN XYZ                          +.20/25/.050
+                Object
+                           H              A                               06 CHASE XYZ                      −.55/20/−.100
+
+          Stage plan (centre path); art is reference, not map             Bear sweep L/W                     2.45 / 1.35 m
+                  Select Honey Heist and retain that bear.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+        01 Stage tree/stash             Instance M02 with root r≤.50, HNY-S01 at 03_STASH and yaw−90, opening to
+                                        +X. Keep stash insert and root separate; match grade.
+
+        02 Comb placement               HNY-H01 upright at 04_COMB yaw−90; centre .22 above grade and .18 +X from
+                                        stash. Seat .07+half .30 body; check drip clearance.
+
+        03 Carry interface              Hero takes independent comb from hollow, uses left forearm/chest pose
+                                        (−.18,.20,1.25) source p.64; test fingers, torso and strap.
+
+        04 Chase handoff                Blend HERO and same BEA to RUN/CHASE yaw0; check source 2.45×1.35 sweep
+                                        and G_OUT_C=(0,30,0). No teleport or baked actor.
+
+
+
+
+       Modeling contract                                              Verification performed
+       Prefix A_ENC_C_; EncounterDef binds                            Blender six local markers, S01 +Y opening
+       JR-ANI-BEA-01 throughout run. Stash stays in                   rotated to +X, H01 centre .22 above grade, .18
+       world. Ongoing carry is undecided; H01 comb                    horizontal insert offset and bear envelope
+       never counts as regular fruit.                                 verified.
+
+
+       Opening props only; no recurring stage spawns.                 Static anchor/pose gauges; grip and animation
+                                                                      pending.
+
+
+                            JR-MDL-116 • JR-ENC-03 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                   116 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 116
+    heading: Honey Heist — bear opening
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 46aaa9a82f9171b11f5f47bac29a86c8cb7f73c7fbaf9eaa02a05ba5ffb0f221
+    mediaSha256: f6603ae11d8119d72b659d56aa20325cbf92c0c7363f923aec80f0803381ea1c
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-116
+    printedReference: 'SOURCE: PDF 1, P. 68'
+    relatedSourcePanels:
+    - asset-p068

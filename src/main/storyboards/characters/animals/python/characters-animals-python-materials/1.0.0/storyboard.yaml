@@ -1,0 +1,215 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-python-materials
+  title: Python — Materials
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: python
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: materials
+  description: Jungle Rascal design reference for Python — Materials.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Python — Materials.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p036
+  title: Python body scales
+  parent: null
+  description: Materials and Texturing · page 36
+- id: source-material-p037
+  title: Python head details
+  parent: null
+  description: Materials and Texturing · page 37
+panels:
+- id: material-p036
+  group: source-material-p036
+  image: media/material-p036.avif
+  caption: Python body scales
+  notes:
+    action: Materials and Texturing · page 36
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ANIMAL MATERIALS | JR-TEX-036                                                     SOURCE: PDF 1, P. 39; PDF 2, P. 36
+
+
+                                             Python body scales
+
+      JR-ANI-PYT-01 uses a continuous 4.00 m tapered snake body, with golden-brown dorsal scales,
+      dark saddle blotches and broad pale ventral scutes.
+
+
+               Original asset appearance                                  Proposed texture-map study
+
+
+
+                                                                         Gold               Blotches              Belly
+                                                                       #B98438              #4C3428             #D8B36A
+
+
+
+
+                                                                      Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                       Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Dorsal/lateral scales; ventral scute band
+        Roughness / metallic        0.48 proposed / 0 proposed
+        UV / map size               Unique 4 m longitudinal UV / 2048² (proposal)
+        Maps and channels           BC, R, N; blotch and ventral masks
+        Shader proposal             Principled dielectric; directional scale-normal detail
+
+
+
+                                           Blender construction workflow
+
+        01 Longitudinal UV             Use body arc length s from nose to tail as UV longitudinal axis; seam
+                                       along belly. Keep scale shape tapering with body diameter.
+
+
+        02 Coat pattern                Use #B98438 gold, #4C3428 saddle blotches, #D8B36A broad belly
+                                       scutes. Paint consistent continuous markings across every body segment.
+
+
+        03 Microdetail                 Create staggered dorsal scales and wider transverse ventral scutes via
+                                       normal/roughness. Keep measured taper and no solid hidden displacement.
+
+
+
+       Source requirement                                          Acceptance
+       p.39 exact 4.00 m arc length and continuous                 Check tail taper and all body joins; no sudden
+       body; source palette, dark saddle blotches and              repeated pattern discontinuity or seam split in
+       broad ventral scutes.                                       flexed poses.
+
+
+
+                JR-TEX-036 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                     036 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 36
+    heading: Python body scales
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: e125e7d68873cd970fbc842e68a3eb9162580d12abea893fa6407da8edc873fe
+    mediaSha256: c8c27751bc7ff41e1cdfbe55f1c0600c4b88520de8a242c80bd9b6b4520387f2
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-036
+    printedReference: 'SOURCE: PDF 1, P. 39; PDF 2, P. 36'
+    relatedSourcePanels:
+    - asset-p039
+    - model-p036
+- id: material-p037
+  group: source-material-p037
+  image: media/material-p037.avif
+  caption: Python head details
+  notes:
+    action: Materials and Texturing · page 37
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ANIMAL MATERIALS | JR-TEX-037                                                    SOURCE: PDF 1, P. 39; PDF 2, P. 37
+
+
+                                            Python head details
+
+      Retain the golden-brown head, amber eyes and dark stripe from eye to jaw. Head texture
+      connects continuously to the body rather than creating a separate snake identity.
+
+
+               Original asset appearance                                 Proposed texture-map study
+
+
+
+                                                                         Gold          Eye-jaw stripe           Ventral
+                                                                       #B98438            #4C3428              #D8B36A
+
+
+
+
+                                                                     Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                      Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Head scales, jaw interior, tongue, eyes
+        Roughness / metallic        0.46 proposed / 0 proposed
+        UV / map size               Unique head UV / 1024² (proposal)
+        Maps and channels           BC, R, N; head stripe and ventral region masks
+        Shader proposal             Principled scales; clear eyes; separate mouth interior
+
+
+
+                                           Blender construction workflow
+
+        01 Head masks                  Paint inherited gold and blotch tones; place stripe from eye to jaw.
+                                       Preserve amber eye reference, with clear outer eye slot.
+
+
+        02 Scale pattern               Orient larger head scute regions along anatomy; align head-to-neck
+                                       transition to body UV. Keep ventral #D8B36A consistent.
+
+
+        03 Separate interior           Assign jaw interior and tongue surface separately; source artwork guides colour
+                                       where no exact values exist. No painted jaw gap or missing scale bands.
+
+
+
+       Source requirement                                         Acceptance
+       p.39 head .26×.19×.12 m; eye-jaw stripe and                Inspect head-to-body transition, stripe and jaw
+       inherited dorsal/belly colours; full body                  interior; compare open and closed mouth
+       remains same pursuer.                                      during later rig tests.
+
+
+
+                JR-TEX-037 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                    037 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 37
+    heading: Python head details
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: d21df4fa75f408ed351819c474bfc69ce64eeb6bfd157ecd18c87fd5a9733768
+    mediaSha256: 755b3224745d5598f0e1b01a0ff4c557e560e4568f3a1609dcb2b9570fe05beb
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-037
+    printedReference: 'SOURCE: PDF 1, P. 39; PDF 2, P. 37'
+    relatedSourcePanels:
+    - asset-p039
+    - model-p037

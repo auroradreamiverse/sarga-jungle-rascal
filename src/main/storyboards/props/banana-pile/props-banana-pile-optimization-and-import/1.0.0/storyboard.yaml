@@ -1,0 +1,235 @@
+---
+schemaVersion: 3
+metadata:
+  id: props-banana-pile-optimization-and-import
+  title: Banana Pile — Optimization And Import
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.props
+    id: banana-pile
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: optimization-and-import
+  description: Jungle Rascal design reference for Banana Pile — Optimization And Import.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Banana Pile — Optimization And Import.
+  tags:
+  - jungle-rascal
+  - optimization-and-import
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p099
+  title: Banana bunch and banana pile
+  parent: null
+  description: Game Asset Optimization · page 99
+- id: source-integration-p103
+  title: Banana bunch and banana pile
+  parent: null
+  description: Game Asset Export and Integration · page 103
+panels:
+- id: optimization-p099
+  group: source-optimization-p099
+  image: media/optimization-p099.avif
+  caption: Banana bunch and banana pile
+  notes:
+    action: Game Asset Optimization · page 99
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      ENCOUNTER PROPS | JR-OPT-099                                                            P1 65,70; P2 95–96; P3 95–96
+
+
+
+                                Banana bunch and banana pile
+
+      Preserve the exact original independent opening prop meshes and attachment surfaces. Optimize
+      close-up detail and runtime derivatives without merging the prop into the costume or converting
+      it into a regular collectible.
+
+                Existing design reference                                  Budget / measurement plan
+
+                                                                             Proposed triangle ceilings
+                                                                    LOD0                                           960
+
+
+                                                                    LOD1                                           480
+
+
+                                                                    LOD2                                           240
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                     triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source shape                  B01 eight bananas, curved L.19–.22/Ø.035–.045, bunch .26×.16×.29; stalk
+                                      L.060/Ø.035.
+
+        Render budget                 Per B01 ≤960/480/240, P01 mat ≤96/48/24; two bunches share one asset,
+                                      one moves. Retain stalk grip.
+
+        Material budget               1024² bunch atlas→512² trial, peel #F2C13F/stalk #75823D; mat shared
+                                      broadleaf.
+
+        Attachment                    Pivot stalk grip, free L.050, hang −Z; carry grip(−.27,.24,1.20), P01 mat
+                                      .55×.40/H≤.025.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Measure                               02 Derive                          03 Test
+        Record actual dimensions,                Create render LODs, bake minute    Inspect opening camera, held
+        centre, mesh count, material             surface detail, preserve contact   pose, hand contacts and prop
+        sections and sockets.                    surfaces.                          detach/reset.
+
+
+
+
+       Acceptance gate                                            Design boundary
+       Eight bananas remain in bunch; only selected B01           Proposed production budgets; actual meshes,
+       moves; no fruit credit.                                    device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-099 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                              099 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 99
+    heading: Banana bunch and banana pile
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 6765e69d42461e5fcf8e2b68321ffa71d3f9a995f3771dc20dd552db4faf0a1e
+    mediaSha256: 815dcee745b28f3cedcd048b933a70241e6ce6c7c731d1980afdec769e646ac7
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-099
+    printedReference: P1 65,70; P2 95–96; P3 95–96
+    relatedSourcePanels:
+    - asset-p065
+    - asset-p070
+    - material-p095
+    - material-p096
+    - model-p095
+    - model-p096
+- id: integration-p103
+  group: source-integration-p103
+  image: media/integration-p103.avif
+  caption: Banana bunch and banana pile
+  notes:
+    action: Game Asset Export and Integration · page 103
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      ENCOUNTER PROPS | JR-INT-103                                                               P1 65,70; P2 95–96; P3 95–96; P6 99
+
+
+
+                                       Banana bunch and banana pile
+
+      Export independent original encounter prop assets. Import each mesh with its exact source pivot
+      and material IDs, and bind it during the staged opening only at the validated support or grab
+      event.
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-ENC-PRP-BAN-B01/P01
+
+
+                                                                               UE IMPORT
+                                                                               SM_JR_ENC_PRP_BAN_B01/P01
+
+
+                                                                               ATTACH
+                                                                               Original prop / host transforms
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source (m)                           Bunch eight bananas .26×.16×.29; stalk Ø.035, free .050; mat
+                                              .55×.40/H≤.025.
+
+         Mesh / maps                          B01 960/480/240 each; mat96/48/24; two bunches share one mesh, one
+                                              moves. Atlas1024²→512² trial.
+
+         Attachment                           Bunch pivot stalk-grip centre, hanging −Z. Hero-local UE(24,−27,120) cm;
+                                              actual left hand grip, second bunch stays.
+
+         Runtime role                         Keep prop and scenery independent, no permanent costume prop or ordinary
+                                              fruit count. Exact event ownership; no unapproved ongoing carry.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                           03 Test
+        Stage source mesh, pivot,                         Assign canonical static mesh,       Inspect opening, actual
+        material slots and attachment                     explicit LOD and reviewed           grab/support, reset and host
+        marker.                                           material.                           retention.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Eight bananas, one grabbed bunch, second                            Proposed implementation; actual asset export,
+        remains; no regular fruit count.                                    import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-103 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                              103 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 103
+    heading: Banana bunch and banana pile
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 6d6e5aade76ae39ec55c5a9547bcda62a75e3816cb7992d30556a8f502ddfcca
+    mediaSha256: 7fa7672222e45fe333acaae5fa9fdf668dba91f8ebf55c1cbef2549657f9d720
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-103
+    printedReference: P1 65,70; P2 95–96; P3 95–96; P6 99
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p065
+    - asset-p070
+    - material-p095
+    - material-p096
+    - model-p095
+    - model-p096
+    - optimization-p099

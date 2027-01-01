@@ -1,0 +1,125 @@
+---
+schemaVersion: 3
+metadata:
+  id: effects-jungle-lighting-optimization
+  title: Jungle Lighting — Environmental daylight, shadows and lighting
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.effects
+    id: jungle-lighting
+    version: 1.0.0
+  type: sarga.storyboard.visual-effects-design
+  aspect: optimization
+  description: Jungle Rascal design reference for Jungle Lighting — Environmental daylight, shadows and lighting.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Jungle Lighting — Environmental daylight, shadows and lighting.
+  tags:
+  - jungle-rascal
+  - optimization
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p105
+  title: Environmental daylight, shadows and lighting
+  parent: null
+  description: Game Asset Optimization · page 105
+panels:
+- id: optimization-p105
+  group: source-optimization-p105
+  image: media/optimization-p105.avif
+  caption: Environmental daylight, shadows and lighting
+  notes:
+    action: Game Asset Optimization · page 105
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      EFFECTS AND LIGHTING | JR-OPT-105                                                               P1 71; P2 119; P3 127
+
+
+
+               Environmental daylight, shadows and lighting
+
+      Retain the source warm jungle daylight, clear paths and readable grip silhouette. Optimize
+      light/shadow and foliage shading by measuring actual GPU cost while keeping world-space
+      lighting continuous.
+
+                Existing design reference                                  Budget / measurement plan
+
+                                                                     SOURCE
+                                                                     5200 K; elevation 50°
+
+
+                                                                     PROFILE
+                                                                     Shadow / foliage GPU cost
+
+
+                                                                     VERIFY
+                                                                     World-space seam continuity
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Look lock                     L01 direct 5200 K, elevation 50°, source +X/+Y; ambient tint #A8C6A7. No
+                                      per-module sun rotation.
+
+        Lighting trial                One shared directional source; evaluate baked/static fill for static assets
+                                      where supported; no invented time-of-day.
+
+        Shadows                       Prioritize hero, pursuing animal, obstacle and grip visibility. Compare shadow
+                                      resolution/distance and masked foliage cost.
+
+        Budget                        Proposed lighting/shadow pass ≤6 ms p95 GPU within 25 ms GPU trial; record
+                                      actual device and resolution.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Compare                               02 Profile                          03 Review
+        Set source look and reference            Measure lighting/shadow and         Compare seams, foreground
+        camera sequence at day preset.           overdraw passes; vary one           visibility, weather-free daylight
+                                                 setting at a time.                  and shadow continuity.
+
+
+
+
+       Acceptance gate                                            Design boundary
+       Source palette, shadows and gameplay readability           Proposed production budgets; actual meshes,
+       retained; actual device profiling pending.                 device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-105 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                105 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 105
+    heading: Environmental daylight, shadows and lighting
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 56b7796f91c452b602718be906e6e878cced7ec762bb81f5290ac8b0c3a959b4
+    mediaSha256: 6812f16c05956ff3b44367cffce802549ece55919ae316d37dcdc6d124115d12
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-105
+    printedReference: P1 71; P2 119; P3 127
+    relatedSourcePanels:
+    - asset-p071
+    - material-p127
+    - model-p119

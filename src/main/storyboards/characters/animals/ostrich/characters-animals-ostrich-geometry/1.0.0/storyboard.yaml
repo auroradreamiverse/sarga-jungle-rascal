@@ -1,0 +1,293 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-ostrich-geometry
+  title: Ostrich — Geometry
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: ostrich
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: geometry
+  description: Jungle Rascal design reference for Ostrich — Geometry.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Ostrich — Geometry.
+  tags:
+  - jungle-rascal
+  - geometry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p036
+  title: Ostrich design
+  parent: null
+  description: Asset Design and Specification · page 36
+- id: source-model-p030
+  title: Ostrich body, neck and legs
+  parent: null
+  description: 3D-Modeling · page 30
+- id: source-model-p031
+  title: Ostrich head, feathers and two-toed feet
+  parent: null
+  description: 3D-Modeling · page 31
+panels:
+- id: asset-p036
+  group: source-asset-p036
+  image: media/asset-p036.avif
+  caption: Ostrich design
+  notes:
+    action: Asset Design and Specification · page 36
+    caption: |2
+                                         3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                         JUNGLE RASCAL
+      ANIMALS | JR-ANI-OST-01                                                            PROPOSED ANIMAL STANDARD
+
+
+                                                Ostrich design
+
+      Egg Snatch pursuer (Game Concept p. 3). Retain the original expressive ostrich: pale long neck,
+      dark feather body, cream wing and tail accents, coral-pink legs and orange beak.
+
+
+                       Neutral standing turnaround • front, right side and rear
+
+
+
+
+                              FRONT                     RIGHT PROFILE                    REAR
+
+
+                              Proposed metric blockout • metres, +Y forward
+                    Feature                       Target                    Feature                   Target
+           Upright head height (p. 2)              2.40             Neutral L × W (overall)         1.50 × 1.05
+           Body feather top / base Z            1.65 / 0.90               Body L × W                1.30 × 1.05
+                Hip / true knee Z               1.26 / 0.98           Visible hock / toe Z          0.63 / 0.06
+           Foot centre spread / length          0.29 / 0.23        Neck base-to-head length            0.93
+           Head W × L × H incl. crest       0.26 × 0.33 × 0.30        Beak length / width           0.13 / 0.11
+          Proposed chase sweep L/W/H         2.40 / 1.65 / 2.50   Path / canopy feet clearance    2.40 / 3.65 min.
+
+
+
+       Anatomy and appearance                                     Pursuit asset contract
+       Layered body feathers, folded wings, cream                 Ground-only chaser; head, beak, eyes, neck,
+       crest and two toes per foot. Body #44342A,                 wings, legs and toes articulate. Test running,
+       feathers #E1C7A4, neck #D8AC97, beak/legs                  turns and capture; no wing flare outside sweep.
+       #D88166.
+
+
+        JR-ANI-OST-01 • 2.40 m nominal height • Generated visual reference; metric targets
+
+
+       Aurora Dreamiverse • Blender production reference                                                      36 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 36
+    heading: Ostrich design
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: f7d203f30d85499cdd6c050489e9e60335fcaae72bc3c12d0a73ccd522fbb7dd
+    mediaSha256: 9397110196e4107fb9710da3a0ef400215719964da2ca1f8be72f56a312f3a41
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANI-OST-01
+    printedReference: PROPOSED ANIMAL STANDARD
+- id: model-p030
+  group: source-model-p030
+  image: media/model-p030.avif
+  caption: Ostrich body, neck and legs
+  notes:
+    action: 3D-Modeling · page 30
+    caption: |2
+                                     3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                       JUNGLE RASCAL
+      ANIMAL MODELING | JR-MDL-030                                                                SOURCE: PDF 1, P. 36
+
+
+                                  Ostrich body, neck and legs
+
+      Build the Egg Snatch ground pursuer around the original ostrich silhouette. Preserve a heavy
+      rounded feather body, pale long neck, coral legs and neutral upright height of 2.40 m.
+
+
+                 Original ostrich turnaround • body and joint-control dimensions
+                                                                     Metric construction targets
+
+                                                                      Feature                          Source target
+
+                                                                      Overall L / W / H            1.50 / 1.05 / 2.40 m
+
+                                                                      Body L × W                        1.30 × 1.05 m
+
+                                                                      Feather base/top Z                 0.90 / 1.65 m
+
+                                                                      Hip / true knee Z                  1.26 / 0.98 m
+
+                                                                      Hock / toe Z                       0.63 / 0.06 m
+
+                                                                      Foot centre spread                       0.29 m
+
+                                                                      Neck base-to-head L                      0.93 m
+
+                                                                      Chase L/W/H                  2.40 / 1.65 / 2.50 m
+                      Front • right profile • rear
+                Source p. 36; numerical dimensions govern.
+
+
+
+                       Blender modeling workflow • mesh construction and fit
+
+         01 Torso cage               Create elliptical body core under rounded feather masses; keep 1.30×1.05 m
+                                     body envelope and feathers between Z0.90 and 1.65.
+
+         02 Neck mesh                Build tapered 0.93 m centerline guide and cross-section loops; blend neck base
+                                     into torso and preserve upright head height 2.40 m.
+
+         03 Leg anatomy              Place hip/true knee/hock/toe guides at source Z; foot centers X±0.145. Sculpt
+                                     upper legs under feather body, backward hock and tapered shank.
+
+         04 Mesh checks              Maintain articulated neck and hip/hock topology. Keep wing/feather details
+                                     separate for row 31; inspect neutral footprint and head clearance.
+
+
+
+
+       Modeling contract                                          Verification performed
+       Ground-only pursuer. Body and neck are                     Blender fixture: 1.30×1.05 m body,
+       coherent deformable mesh; feather layers and               Z0.90–1.65; overall 1.50×1.05×2.40 m. Neck
+       folded wings remain distinct. Chase envelope               guide arc length 0.93 m; joint Z and 0.29 m
+       2.40×1.65×2.50 m; no wing flare outside it.                foot spread exact. Static canopy reserve 1.15
+       Canopy feet min Z=3.65 m, reserve 1.15 m.                  m.
+
+       Animated height 2.50 m governs, not nominal 2.40 m.        Temporary gauges, not a finished ostrich mesh.
+
+
+
+                                 JR-MDL-030 • JR-ANI-OST-01 • Body geometry
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                               030 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 30
+    heading: Ostrich body, neck and legs
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: d6961a45da17d5dfa62d9d3782047e0bb5c64a30f1c50282d111ec95a7d97eb4
+    mediaSha256: 564315ced172ad0edc0f004cf3197992d8ba8e9d5f262e812dac5d7a3ccfb593
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-030
+    printedReference: 'SOURCE: PDF 1, P. 36'
+    relatedSourcePanels:
+    - asset-p036
+- id: model-p031
+  group: source-model-p031
+  image: media/model-p031.avif
+  caption: Ostrich head, feathers and two-toed feet
+  notes:
+    action: 3D-Modeling · page 31
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                        JUNGLE RASCAL
+      ANIMAL MODELING | JR-MDL-031                                                                   SOURCE: PDF 1, P. 36
+
+
+                     Ostrich head, feathers and two-toed feet
+
+      Model the expressive cream-crested head, articulated orange beak, layered dark feathers and
+      cream folded wings. Use exactly two toes per foot even where the illustration is ambiguous.
+
+
+                 Original ostrich details • layered feather and articulated anatomy
+                                                                       Metric construction targets
+
+                                                                        Feature                           Source target
+
+                                                                        Head W × L × H              0.26 × 0.33 × 0.30 m
+
+                                                                        Beak L × W                         0.13 × 0.11 m
+
+                                                                        Foot L                                    0.23 m
+
+                                                                        Toe count                              2 per foot
+
+                                                                        Body top / base Z                   1.65 / 0.90 m
+
+                                                                        Neutral overall width                     1.05 m
+          Head / beak       Wing & feathers           Foot guide
+                                                                        Chase max width / H                 1.65 / 2.50 m
+              Detail crops from the original turnaround
+             Two toes per foot; source metric contract governs.
+
+
+
+                        Blender modeling workflow • mesh construction and fit
+
+         01 Head / beak               Sculpt round expressive head incl. cream crest; separate upper/lower beak on
+                                      jaw seam, preserve beak 0.13×0.11 m and head envelope.
+
+         02 Feather clumps            Model tapered curved vane strips; overlap rows from neck base to rump.
+                                      Separate folded L/R wing masses and cream tail/crest accents.
+
+         03 Eyes and feet             Separate globe and lid loops, nostril cavities and two distinct toe branches per
+                                      foot; add joint loops, curved claw caps and sole contact at Z0.
+
+         04 Fit checks                Inspect feather flow and seams in three views; maintain neutral 1.05 m W, chase
+                                      W≤1.65 and H≤2.50. Keep wings folded during pursuit.
+
+
+
+
+       Modeling contract                                            Verification performed
+       Keep dark body, cream wing/tail/crest, pale                  Blender fixture: head W/L/H 0.26/0.33/0.30 m,
+       neck and coral beak/legs as distinct zones                   beak 0.13×0.11 m, 0.23 m foot; four toe
+       (#44342A, #E1C7A4, #D8AC97, #D88166). No                     guides total. Curved feather-vane sample uses
+       wing extension beyond chase sweep; preserve                  10 quads. Detailed feather layer fit and toe
+       two-toed anatomy and original face.                          articulation remain untested.
+
+       Feather textures and material values follow PDF 3.           Geometry samples are not finished animal detail.
+
+
+
+                                  JR-MDL-031 • JR-ANI-OST-01 • Detail geometry
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                 031 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 31
+    heading: Ostrich head, feathers and two-toed feet
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: b9220b3601dc856a6c647719555aab23551db43e563977d4293a129caa419f53
+    mediaSha256: 3bc89b152ab8030273a91e72837a1bdb431d97864924f7451266ddce8250d83f
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-031
+    printedReference: 'SOURCE: PDF 1, P. 36'
+    relatedSourcePanels:
+    - asset-p036

@@ -1,0 +1,187 @@
+---
+schemaVersion: 3
+metadata:
+  id: game-pickups-and-effects-fruit-and-herb-rules
+  title: Pickups And Effects — Fruit And Herb Rules
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.game
+    id: pickups-and-effects
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: fruit-and-herb-rules
+  description: Jungle Rascal design reference for Pickups And Effects — Fruit And Herb Rules.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Pickups And Effects — Fruit And Herb Rules.
+  tags:
+  - jungle-rascal
+  - fruit-and-herb-rules
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-concept-p011
+  title: Fruits to Collect
+  parent: null
+  description: Game Requirements · page 11
+- id: source-concept-p012
+  title: Herbs and Special Abilities
+  parent: null
+  description: Game Requirements · page 12
+panels:
+- id: concept-p011
+  group: source-concept-p011
+  image: media/concept-p011.avif
+  caption: Fruits to Collect
+  notes:
+    action: Game Requirements · page 11
+    caption: |2
+                                                    GAME CONCEPT
+
+
+
+
+                       JUNGLE RASCAL
+                                            Fruits to Collect
+
+      Collectible fruits grow on selected plants among the forest's ordinary vegetation. Both
+       ground paths and suitable canopy sections offer fruit during the continuous chase.
+
+                                                                        FRUIT AMONG THE
+                                                                            FOLIAGE
+
+                                                                    Look for fruit-bearing bushes
+                                                                    and trees among ferns, shrubs
+                                                                    and tall trunks. Whole fruits
+                                                                    remain visibly attached to their
+                                                                    growing plants.
+
+
+
+
+                                                                      COLLECT DURING THE
+                                                                             RUN
+
+
+                        Ground fruit - front view                   Fruit is the regular collectible.
+                                                                    Position the runner along a
+                                                                    reachable path to collect it while
+                                                                    forward movement continues.
+
+
+
+
+                                                                      FRUIT IN THE CANOPY
+
+
+                                                                    Some branches near overhead
+                                                                    routes carry hanging fruit.
+                                                                    Continue hand-over-hand travel
+                                                                    and change position within the
+                                                                    connected mesh to reach it.
+
+                         Canopy fruit - rear view
+
+
+
+
+                      Find fruit among the forest growth while the chase continues.
+
+
+      Jungle Rascal                                 Game concept                                11
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: concept
+    page: 11
+    heading: Fruits to Collect
+    pdfSha256: fa519b7929ebbaaab15caa4d2dbcde32bbf4ff1c4fe4e96477e42d85729ed15e
+    renderedRgbSha256: d2e0c10c6b169a450f2878e76b55d98558a47fff44305a752256916decb1c732
+    mediaSha256: d22931db9d58c4330307f04f4422bc8979b0cc5c8bb6889a23625d5814a023c4
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+- id: concept-p012
+  group: source-concept-p012
+  image: media/concept-p012.avif
+  caption: Herbs and Special Abilities
+  notes:
+    action: Game Requirements · page 12
+    caption: |2
+                                                 GAME CONCEPT
+
+
+
+
+                        JUNGLE RASCAL
+                                Herbs and Special Abilities
+
+           Distinctive fictional herbs give the runner special abilities. Higher jumping is
+      established; four additional powers are proposed here for deciding the game's herb set.
+                      HERB SET FOR REVIEW — plant names and appearances are proposed.
+
+
+                                 LEAPLEAF                                                Confirmed effect
+
+
+                                 Higher jump. Raises jump height so the runner can clear higher obstacles
+                                 while continuing forward. Ordinary jumping remains the baseline
+                                 movement.
+
+
+                                 LURELEAF                                                   Proposed
+
+
+                                 Fruit attraction. Draws nearby collectible fruits toward the runner,
+                                 helping him gather fruit beside the path while keeping his chosen route.
+
+
+
+                                 TIMEFERN                                                   Proposed
+
+
+                                 Slow motion. Slows forward travel and moving animals, giving the player
+                                 more time to react while movement through the forest continues.
+
+
+
+                                 GLOWLEAF                                                   Proposed
+
+
+                                 Hazard highlighting. Highlights upcoming trunks, low branches and
+                                 moving animals, making hazards easier to read among the dense forest
+                                 vegetation.
+
+
+                                 GOLDENLEAF                                                 Proposed
+
+
+                                 Double fruit collection. Credits two fruits for each fruit pickup. The
+                                 collected fruit remains the same regular collectible used throughout the
+                                 run.
+
+
+
+
+                       Recognize the herb by its shape, colour and special ability.
+
+
+      Jungle Rascal                               Game concept                                         12
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: concept
+    page: 12
+    heading: Herbs and Special Abilities
+    pdfSha256: fa519b7929ebbaaab15caa4d2dbcde32bbf4ff1c4fe4e96477e42d85729ed15e
+    renderedRgbSha256: 8cd8437e816254c9c17ae23db41d985f31aaf72b542b014dd9e8497fd6e2065f
+    mediaSha256: ccd1f66c182905cfd640467de3a7cb48056813909c17083b7ae8fc9df85a074b
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440

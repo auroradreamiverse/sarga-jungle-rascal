@@ -1,0 +1,84 @@
+---
+schemaVersion: 3
+metadata:
+  id: game-input-and-movement-ground-and-canopy-transitions
+  title: Input And Movement — Moving Between Ground and Canopy
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.game
+    id: input-and-movement
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: ground-and-canopy-transitions
+  description: Jungle Rascal design reference for Input And Movement — Moving Between Ground and Canopy.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Input And Movement — Moving Between Ground and Canopy.
+  tags:
+  - jungle-rascal
+  - ground-and-canopy-transitions
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-concept-p016
+  title: Moving Between Ground and Canopy
+  parent: null
+  description: Game Requirements · page 16
+panels:
+- id: concept-p016
+  group: source-concept-p016
+  image: media/concept-p016.avif
+  caption: Moving Between Ground and Canopy
+  notes:
+    action: Game Requirements · page 16
+    caption: |2
+                                                         GAME CONCEPT
+
+
+
+
+                          JUNGLE RASCAL
+                           Moving Between Ground and Canopy
+
+        The runner moves automatically between a natural forest path and a canopy section as
+                    the route rises into a vine-covered tree or slopes back down.
+
+
+
+
+                  Side view, left to right: the same runner climbs, travels beneath vines, then resumes running.
+
+
+        AUTOMATIC CLIMB                            CONTINUE ABOVE                           AUTOMATIC RETURN
+
+
+      At a rising vine-covered tree,           Continue forward beneath the               Where the mesh slopes down,
+      the character automatically              mesh using the hands. Left,                the character automatically
+      climbs into the connected                centre and right travel areas              returns to a natural ground
+      overhead mesh while the                  remain naturally connected                 path and continues running
+      chase keeps moving.                      through the canopy section.                through the forest.
+
+
+
+
+                        The route changes height while forward movement continues.
+
+
+        Jungle Rascal                                     Game concept                                             16
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: concept
+    page: 16
+    heading: Moving Between Ground and Canopy
+    pdfSha256: fa519b7929ebbaaab15caa4d2dbcde32bbf4ff1c4fe4e96477e42d85729ed15e
+    renderedRgbSha256: 0a25c4162a91b9e17ee14b14d6a1eacd63c11bd69275456eb76fd1e209b03b88
+    mediaSha256: d4091f658484c5d36d60cfc478f8e77601290348704af6ecca2a7d375a33c291
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440

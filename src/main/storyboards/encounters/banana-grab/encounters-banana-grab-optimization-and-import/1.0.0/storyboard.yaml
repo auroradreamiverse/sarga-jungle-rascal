@@ -1,0 +1,235 @@
+---
+schemaVersion: 3
+metadata:
+  id: encounters-banana-grab-optimization-and-import
+  title: Banana Grab — Optimization And Import
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.encounters
+    id: banana-grab
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: optimization-and-import
+  description: Jungle Rascal design reference for Banana Grab — Optimization And Import.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Banana Grab — Optimization And Import.
+  tags:
+  - jungle-rascal
+  - optimization-and-import
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p104
+  title: Banana Grab - complete assembly
+  parent: null
+  description: Game Asset Optimization · page 104
+- id: source-integration-p108
+  title: Banana Grab - complete Unreal assembly
+  parent: null
+  description: Game Asset Export and Integration · page 108
+panels:
+- id: optimization-p104
+  group: source-optimization-p104
+  image: media/optimization-p104.avif
+  caption: Banana Grab - complete assembly
+  notes:
+    action: Game Asset Optimization · page 104
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      OPENING ENCOUNTERS | JR-OPT-104                                             P1 70; P2 118; P3 126; P4 101; P5 80–81,125
+
+
+
+                             Banana Grab - complete assembly
+
+      Optimize the complete original opening assembly on one reserved, unpopulated FWD-01 ground
+      module. Preserve the staged transforms, physical support and same pursuer through the running
+      handoff.
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                      STAGE
+                                                                      Exact source transforms
+
+
+                                                                      TRANSFER
+                                                                      Physical contact ownership
+
+
+                                                                      RUN
+                                                                      Same pursuer; no teleport
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Staged markers                Hero(−1.45,8.14,.209) yaw+90; GOR(.40,5,.12); pile(−2.15,8,.384);
+                                      grab(−2.15,8.14,.669), yaw−90.
+
+        Prop / rescued asset          One B01 grip(−.27,.24,1.20); stalk Ø.035, free L.050; second bunch stays on
+                                      pile.
+
+        Peak geometry                 Near: terrain12k + hero31k + GOR20k + 2×960 + mat96 =65,016 triangles
+                                      before dressing.
+
+        Handoff                       RUN (.200,25,.050), CHASE (−.550,20,−.100), yaw0; staging targets, not
+                                      tuned spacing. Keep same actor; reserve C route.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Stage                                 02 Optimize                           03 Replay
+        Use source typed A_ENC_C_                Keep near LOD through active          Check pose and contact timing,
+        markers; load opening assets             close-up/support; reuse shared        no premature switch, same
+        before playback.                         assets and clips.                     pursuer and reset.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       Real left-hand stalk support; only selected bunch           No carry behaviour beyond source staged opening
+       moves; same gorilla, no new reward rule.                    approved; budgets not measured.
+
+
+
+
+        JR-OPT-104 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                 104 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 104
+    heading: Banana Grab - complete assembly
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 1fc8b1dcad9999e3af5f7c2c8ffdf35aa4cb1506a957eddb858e83259eef2c7c
+    mediaSha256: f99d7e009ba9e611f5179c5f35160e1e0424286a8e0e5b6b1acd7c16ffee370c
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-104
+    printedReference: P1 70; P2 118; P3 126; P4 101; P5 80–81,125
+    relatedSourcePanels:
+    - animation-p080
+    - animation-p081
+    - animation-p125
+    - asset-p070
+    - material-p126
+    - model-p118
+    - rig-p101
+- id: integration-p108
+  group: source-integration-p108
+  image: media/integration-p108.avif
+  caption: Banana Grab - complete Unreal assembly
+  notes:
+    action: Game Asset Export and Integration · page 108
+    caption: |2
+                              3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      ENCOUNTERS | JR-INT-108                                                     P1 70; P2 118; P3 126; P4 101; P5 80–81,125; P6 104
+
+
+
+                         Banana Grab - complete Unreal assembly
+
+      Assemble the original opening on the reserved unpopulated FWD-01 module. Import stage assets
+      by canonical ID, convert every exact marker into the module frame and bind the selected pursuer
+      for the entire run.
+
+                    Existing design reference                                               Integration flow
+
+                                                                               STAGE
+                                                                               JR-ENC-05 / exact typed markers
+
+
+                                                                               TRANSFER
+                                                                               Physical contact / source event
+
+
+                                                                               HANDOFF
+                                                                               Same pursuer; motor takes over
+            Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         UE stage (cm)                        Hero(814,−145,20.9), GOR(500,40,12), pile(800,−215,38.4),
+                                              grab(814,−215,66.9); source hero +90, pile/grab−90° yaw.
+
+         Transfer                             Selected B01 stalk grip hero-local UE(24,−27,120), Ø3.5/free5 cm; actual
+                                              left-hand attach. Second bunch remains on mat.
+
+         EncounterDef                         JR-ENC-05 binds GOR-01; original grab, reaction, banana attachment clips;
+                                              arm discrepancy remains open.
+
+         Handoff                              UE RUN(2500,20,5), CHASE(2000,−55,−10), yaw0; exact staged targets, not
+                                              tuned distance. Blend physically; no teleport.
+
+
+
+                                                     Build and integration workflow
+
+        01 Assemble                                        02 Sequence                        03 Handoff
+        Load original module, hero,                        Use exact converted transforms     Retain same actor, route and
+        corresponding animal and source                    and validated pose/attachment      RunContext; replay Try Again
+        prop/rescued actor.                                events.                            reset.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        One selected bunch moves, exact grip and same                       Proposal for assembly only. Actual fitted animation
+        gorilla; no source geometry alteration.                             and carry beyond staged opening remain
+                                                                            unverified/undecided.
+
+
+
+                                   JR-INT-108 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • Animation Notifies (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               108 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 108
+    heading: Banana Grab - complete Unreal assembly
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 2e12421b3bad8cbaae12b26317f0b8b27aff936de2ae1ffb7cc20264a3f81f49
+    mediaSha256: 47900f1c7e7e9027374af711e9041b6dffc8cea8866214d1eef57ece03b7815a
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-108
+    printedReference: P1 70; P2 118; P3 126; P4 101; P5 80–81,125; P6 104
+    externalLinks:
+    - https://dev.epicgames.com/documentation/en-us/unreal-engine/animation-notifies-in-unreal-engine
+    relatedSourcePanels:
+    - animation-p080
+    - animation-p081
+    - animation-p125
+    - asset-p070
+    - material-p126
+    - model-p118
+    - optimization-p104
+    - rig-p101

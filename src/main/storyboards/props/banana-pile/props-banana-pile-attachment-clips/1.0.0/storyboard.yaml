@@ -1,0 +1,124 @@
+---
+schemaVersion: 3
+metadata:
+  id: props-banana-pile-attachment-clips
+  title: Banana Pile — Banana bunch attachment animation
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.props
+    id: banana-pile
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: attachment-clips
+  description: Jungle Rascal design reference for Banana Pile — Banana bunch attachment animation.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Banana Pile — Banana bunch attachment animation.
+  tags:
+  - jungle-rascal
+  - attachment-clips
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p125
+  title: Banana bunch attachment animation
+  parent: null
+  description: Animation · page 125
+panels:
+- id: animation-p125
+  group: source-animation-p125
+  image: media/animation-p125.avif
+  caption: Banana bunch attachment animation
+  notes:
+    action: Animation · page 125
+    caption: |2
+                                         3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                         JUNGLE RASCAL
+      ENCOUNTER ATTACHMENTS | JR-ANM-125                                                                 Asset 65; Rig 101
+
+
+                            Banana bunch attachment animation
+
+      Transfer exactly one eight-banana bunch by the approved stalk grip, retaining all other pile props.
+
+
+                  Existing design reference                                   Timing & control intent
+
+                                                                     Confirmed stalk contact; rigid bunch
+                                                                     follows hand.
+
+
+
+
+                                                                     Author an individual Action with the source rig.
+                                                                     Preview contact targets, evaluated meshes and
+                                                                     envelope at the actual motor trajectory.
+                  Source artwork • design identity only
+
+
+                             Key poses and event sequence | normalized phase
+
+                  0%                              35%                        70%                        100%
+
+
+                   1                               2                           3                           4
+
+
+                  Pile                           Stalk                        Lift                       Hold
+
+                Two props                         Grip                    One bunch                     Staged
+
+
+
+                                                       Animation contract
+
+        Bunch                            8 bananas; .26/.16/.29 m
+
+
+        Stalk                            Ø.035, free L.050 m; source B01 grab point
+
+
+        Grip                             Local (−.27,.24,1.20) m
+
+
+        Transfer                         One bunch only; other remains at pile
+
+
+
+
+       Acceptance gate                                              Design boundary
+       No prop duplication or stretching; actual contact            Attachment staging from source; ongoing carry,
+       preserved.                                                   scoring or consumption is not inferred.
+
+
+
+
+       JR-ANM-125 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                    125 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 125
+    heading: Banana bunch attachment animation
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: b2dd45660e6bf813b34aae33cdeab7f599f78bca66d8e5a56cb2f8d18d388204
+    mediaSha256: 90ce3a103d054a0e237d6f5d10aeb896baa515df77b04a4005797d8ad2dadbcb
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-125
+    printedReference: Asset 65; Rig 101
+    relatedSourcePanels:
+    - asset-p065
+    - rig-p101

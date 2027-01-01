@@ -1,0 +1,235 @@
+---
+schemaVersion: 3
+metadata:
+  id: props-nest-and-egg-optimization-and-import
+  title: Nest And Egg — Optimization And Import
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.props
+    id: nest-and-egg
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: optimization-and-import
+  description: Jungle Rascal design reference for Nest And Egg — Optimization And Import.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Nest And Egg — Optimization And Import.
+  tags:
+  - jungle-rascal
+  - optimization-and-import
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p097
+  title: Ostrich nest and egg
+  parent: null
+  description: Game Asset Optimization · page 97
+- id: source-integration-p101
+  title: Ostrich nest and egg
+  parent: null
+  description: Game Asset Export and Integration · page 101
+panels:
+- id: optimization-p097
+  group: source-optimization-p097
+  image: media/optimization-p097.avif
+  caption: Ostrich nest and egg
+  notes:
+    action: Game Asset Optimization · page 97
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      ENCOUNTER PROPS | JR-OPT-097                                                            P1 63,66; P2 91–92; P3 91–92
+
+
+
+                                            Ostrich nest and egg
+
+      Preserve the exact original independent opening prop meshes and attachment surfaces. Optimize
+      close-up detail and runtime derivatives without merging the prop into the costume or converting
+      it into a regular collectible.
+
+                Existing design reference                                  Budget / measurement plan
+
+                                                                             Proposed triangle ceilings
+                                                                    LOD0                                           360
+
+
+                                                                    LOD1                                           180
+
+
+                                                                    LOD2                                            90
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                    triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source shape                  E01 L.145/Ø.105, axis +Z, speckles .001–.004; N01 .84×.72, rim H≤.12, inner
+                                      .60×.48.
+
+        Render budget                 Egg ≤360/180/90; nest ≤900/450/225. Closed shell intact; reduce buried twig
+                                      detail.
+
+        Material budget               Egg 512² authoring→256–512², speckles baked; nest shared litter, soil atlas.
+
+
+        Attachment                    Nest seat H.015, laid centre .0675; bag pose(.30,0,1.055), nominal inner
+                                      X.132, reserve .027 before curvature.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Measure                               02 Derive                          03 Test
+        Record actual dimensions,                Create render LODs, bake minute    Inspect opening camera, held
+        centre, mesh count, material             surface detail, preserve contact   pose, hand contacts and prop
+        sections and sockets.                    surfaces.                          detach/reset.
+
+
+
+
+       Acceptance gate                                            Design boundary
+       Actual shell fits bag and nest, no clipping or             Proposed production budgets; actual meshes,
+       permanent costume egg.                                     device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-097 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                              097 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 97
+    heading: Ostrich nest and egg
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: f0885768648f2f69b8b3571011519b262602b52030306502863f430e1e8e3108
+    mediaSha256: 33e3792138d7c4ad9ca88b008e37ecae7eba53b0d6fb00bc9b6eed8bc8834f38
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-097
+    printedReference: P1 63,66; P2 91–92; P3 91–92
+    relatedSourcePanels:
+    - asset-p063
+    - asset-p066
+    - material-p091
+    - material-p092
+    - model-p091
+    - model-p092
+- id: integration-p101
+  group: source-integration-p101
+  image: media/integration-p101.avif
+  caption: Ostrich nest and egg
+  notes:
+    action: Game Asset Export and Integration · page 101
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      ENCOUNTER PROPS | JR-INT-101                                                               P1 63,66; P2 91–92; P3 91–92; P6 97
+
+
+
+                                                    Ostrich nest and egg
+
+      Export independent original encounter prop assets. Import each mesh with its exact source pivot
+      and material IDs, and bind it during the staged opening only at the validated support or grab
+      event.
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-ENC-PRP-EGG-E01/N01
+
+
+                                                                               UE IMPORT
+                                                                               SM_JR_ENC_PRP_EGG_E01/N01
+
+
+                                                                               ATTACH
+                                                                               Original prop / host transforms
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source (m)                           Egg L.145/Ø.105, laid centre .0675 above grade; nest .84×.72 m, rim≤.12,
+                                              inner .60×.48.
+
+         Mesh / maps                          Egg 360/180/90, nest900/450/225; shell512²→256–512², shared litter/soil;
+                                              ivory/speckles.
+
+         Attachment                           Lay egg local +Z rotated −90° X, nest retained. Hero-local bag (UE
+                                              0,30,105.5 cm); nominal inner13.2 cm vs egg10.5 cm.
+
+         Runtime role                         Keep prop and scenery independent, no permanent costume prop or ordinary
+                                              fruit count. Exact event ownership; no unapproved ongoing carry.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                           03 Test
+        Stage source mesh, pivot,                         Assign canonical static mesh,       Inspect opening, actual
+        material slots and attachment                     explicit LOD and reviewed           grab/support, reset and host
+        marker.                                           material.                           retention.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Exact nest and egg support; no duplicate, clipped                   Proposed implementation; actual asset export,
+        or baked-in egg.                                                    import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-101 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                              101 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 101
+    heading: Ostrich nest and egg
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: d10bcf4154bdf0211afc9e7cfa67645d7267cf71b48b6cfb8b5ce1d185c64c18
+    mediaSha256: 82b6298ccbdd5bf52f6df007235d66d3150b43109902fc78430c611122fa284e
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-101
+    printedReference: P1 63,66; P2 91–92; P3 91–92; P6 97
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p063
+    - asset-p066
+    - material-p091
+    - material-p092
+    - model-p091
+    - model-p092
+    - optimization-p097

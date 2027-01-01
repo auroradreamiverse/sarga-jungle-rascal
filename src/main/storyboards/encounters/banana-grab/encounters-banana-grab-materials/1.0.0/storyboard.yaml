@@ -1,0 +1,128 @@
+---
+schemaVersion: 3
+metadata:
+  id: encounters-banana-grab-materials
+  title: Banana Grab — Banana Grab — Gorilla
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.encounters
+    id: banana-grab
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: materials
+  description: Jungle Rascal design reference for Banana Grab — Banana Grab — Gorilla.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Banana Grab — Banana Grab — Gorilla.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p126
+  title: Banana Grab — Gorilla
+  parent: null
+  description: Materials and Texturing · page 126
+panels:
+- id: material-p126
+  group: source-material-p126
+  image: media/material-p126.avif
+  caption: Banana Grab — Gorilla
+  notes:
+    action: Materials and Texturing · page 126
+    caption: |2
+                               3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                        JUNGLE RASCAL
+      OPENING ENCOUNTER MATERIALS | JR-TEX-126                                        SOURCE: PDF 1, P. 70; PDF 2, P. 118
+
+
+                                          Banana Grab — Gorilla
+
+      Maintain two ripe bunches on the leaf-lined root ledge. Hero takes only the independent grab
+      bunch; the other bunch and food mat retain their original materials.
+
+
+             Source appearance reference                                       Construction schematic
+
+                                                                               MATERIAL INSTANCE FLOW
+
+
+                                                                                     Two B01 on mat
+
+
+                                                                                     One B01 in hand
+
+
+                                                                                 Same GOR-01 continues
+
+                                                                               World light + FWD-01 unchanged
+                Inherited illustration / model schematic
+                                                                                Diagram • proposed workflow
+
+
+
+                                                     Technical settings
+        Hero slots                   Rows 18–29; unchanged outfit
+
+        Gorilla slots                Rows 38–39; dark fur, face/chest skin
+
+        Props                        B01 peel/stalk/tips 95; P01 leaf mat 96
+
+        Scene support                M02 row 61; bark and leaves 48/50
+
+        Two stalk pivots             Y8.14 grab / Y7.86 static; same X/Z/yaw
+
+
+
+                                            Blender construction workflow
+
+        01 Pile assignment               Use two independent B01 instances with same peel family #F2C13F. Keep
+                                         stalk and dark tips separate. Place on existing leaf mat and root ledge.
+
+
+        02 Single grab                   Move only front grab bunch into staged left-hand grip. Do not bake either
+                                         bunch into mat. Keep remaining bunch and leaf appearance fixed.
+
+
+        03 Handoff                       Preserve gorilla fur/chest seam and face detail in source run poses. Reuse
+                                         shared terrain L01 look; no additional fruit pickup or material effect.
+
+
+
+       Source requirement                                          Acceptance
+       JR-ENC-05; one bunch remains. Same gorilla                  Check two-bunch stage and single-bunch
+       throughout run. Ongoing carry undecided; no                 removal; ensure no missing mat, baked
+       regular fruit credit.                                       shadow or recoloured gorilla.
+
+
+
+                JR-TEX-126 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                               126 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 126
+    heading: Banana Grab — Gorilla
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 8b039c4165005f164eb2ce4f5f6decb230397332ac0bd1963d92219e3b61a249
+    mediaSha256: 3c37dabd8a3841e42874ff0806864161fd1a6057d1197f63320c00cc395380d7
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-126
+    printedReference: 'SOURCE: PDF 1, P. 70; PDF 2, P. 118'
+    relatedSourcePanels:
+    - asset-p070
+    - model-p118

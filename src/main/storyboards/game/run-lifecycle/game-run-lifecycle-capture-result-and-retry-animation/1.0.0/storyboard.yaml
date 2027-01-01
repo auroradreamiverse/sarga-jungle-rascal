@@ -1,0 +1,226 @@
+---
+schemaVersion: 3
+metadata:
+  id: game-run-lifecycle-capture-result-and-retry-animation
+  title: Run Lifecycle — Capture Result And Retry Animation
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.game
+    id: run-lifecycle
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: capture-result-and-retry-animation
+  description: Jungle Rascal design reference for Run Lifecycle — Capture Result And Retry Animation.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Run Lifecycle — Capture Result And Retry Animation.
+  tags:
+  - jungle-rascal
+  - capture-result-and-retry-animation
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p134
+  title: Capture-to-result transition
+  parent: null
+  description: Animation · page 134
+- id: source-animation-p135
+  title: Try Again animation reset
+  parent: null
+  description: Animation · page 135
+panels:
+- id: animation-p134
+  group: source-animation-p134
+  image: media/animation-p134.avif
+  caption: Capture-to-result transition
+  notes:
+    action: Animation · page 134
+    caption: |2
+                                         3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                         JUNGLE RASCAL
+      INTEGRATION & VALIDATION | JR-ANM-134                                                      Concept 18; Arch 12–14
+
+
+                                     Capture-to-result transition
+
+      Complete the current run once after confirmed terminal collision and playful capture. Preserve
+      the selected pursuer, cause and final result through presentation.
+
+                 Existing design reference                                   Timing & control intent
+
+                                                                   Terminal event → short capture
+                                                                   presentation → result; duration open.
+
+
+
+
+                                                                   Use a single terminal animation transition with a
+                                                                   completion marker and coherent result flow.
+
+                  Source artwork • design identity only
+
+
+                             Key poses and event sequence | normalized phase
+
+                 Gate                           Present                    Finish                      Hold
+
+
+                   1                               2                         3                           4
+
+
+             Collision                         Capture                    Result                     Result UI
+
+            One terminal                       Same actor               Recorded run                  No sim
+
+
+
+                                                       Animation contract
+
+        Terminal                         Freeze gameplay; animation cannot resume run
+
+
+        Capture                          Same OST/CHE/BEA/PYT/GOR; playful nonviolent staging
+
+
+        Result                           Existing result data preserved; no new scoring
+
+
+        Trigger                          Completion marker once; no wait on network gate
+
+
+
+
+       Acceptance gate                                            Design boundary
+       Result shown exactly once; duplicate collisions            Exact terminal clip durations and gestures
+       cannot restart capture.                                    remain implementation proposals.
+
+
+
+
+       JR-ANM-134 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                  134 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 134
+    heading: Capture-to-result transition
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 8a7d37afdab855cb354d89793704173205d0198ce1f49ce0c3fa3f3212caa9f8
+    mediaSha256: b2610ff3b335bb86fc8aab640d545a510e43b8637127a7122484741123a250f7
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-134
+    printedReference: Concept 18; Arch 12–14
+    relatedSourcePanels:
+    - architecture-p012
+    - architecture-p013
+    - architecture-p014
+    - concept-p018
+- id: animation-p135
+  group: source-animation-p135
+  image: media/animation-p135.avif
+  caption: Try Again animation reset
+  notes:
+    action: Animation · page 135
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      INTEGRATION & VALIDATION | JR-ANM-135                                                     Concept 3, 18; Arch 12–14
+
+
+                                      Try Again animation reset
+
+      Reset evaluated rig, attachments, state and FX when Try Again starts a new random opening
+      encounter. Preserve the original game loop.
+
+                 Existing design reference                                   Timing & control intent
+
+                                                                   Reset before new opening; no old
+                                                                   animation event survives.
+
+
+
+
+                                                                   Reset Action/NLA state, constraints, sockets and
+                                                                   event deduplication by new run identity.
+
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                Result                          Reset                     Select                        Start
+
+
+                  1                               2                          3                            4
+
+
+               Try Again                        Clear                   Encounter                     Opening
+
+                Request                        Rig + FX                  New actor                      Stage
+
+
+
+                                                      Animation contract
+
+        Rig                             Restore source neutral / staged pose and zero phase
+
+
+        Prop                            Clear old attachments; spawn only the selected encounter props
+
+
+        FX                              Clear old bursts, dust, optional ambient instances safely
+
+
+        Actor                           Select new source encounter, one chase actor; no previous chase state
+
+
+
+
+       Acceptance gate                                           Design boundary
+       Cycle through all five openings; no carryover             No added retry cost, lives, economy or new
+       from previous capture, pickups or clip phase.             encounter.
+
+
+
+
+       JR-ANM-135 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                   135 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 135
+    heading: Try Again animation reset
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: c87345de2babe9bd93cc96d80b657c1b57a3878d1088cc8472e5b48fdf9e8ca8
+    mediaSha256: 60c784214f21c34ad5de3c095fe1383420f905bbd5885ba0e2310f27fb772629
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-135
+    printedReference: Concept 3, 18; Arch 12–14
+    relatedSourcePanels:
+    - architecture-p012
+    - architecture-p013
+    - architecture-p014
+    - concept-p003
+    - concept-p018

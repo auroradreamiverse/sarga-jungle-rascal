@@ -1,0 +1,497 @@
+---
+schemaVersion: 3
+metadata:
+  id: environment-branches-and-deadwood-materials
+  title: Branches And Deadwood — Materials
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.environment
+    id: branches-and-deadwood
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials
+  description: Jungle Rascal design reference for Branches And Deadwood — Materials.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Branches And Deadwood — Materials.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p049
+  title: Exposed wood and end grain
+  parent: null
+  description: Materials and Texturing · page 49
+- id: source-material-p063
+  title: Fallen log W01
+  parent: null
+  description: Materials and Texturing · page 63
+- id: source-material-p064
+  title: Living branch W02A
+  parent: null
+  description: Materials and Texturing · page 64
+- id: source-material-p065
+  title: Living branch W02B
+  parent: null
+  description: Materials and Texturing · page 65
+- id: source-material-p066
+  title: Decorative deadwood W03
+  parent: null
+  description: Materials and Texturing · page 66
+panels:
+- id: material-p049
+  group: source-material-p049
+  image: media/material-p049.avif
+  caption: Exposed wood and end grain
+  notes:
+    action: Materials and Texturing · page 49
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT MATERIALS | JR-TEX-049                                              SOURCE: PDF 1, P. 48; PDF 2, P. 62
+
+
+                                  Exposed wood and end grain
+
+      Use separate exposed end-grain on broken wood. Distinguish the natural pale cut/break surfaces
+      from dark longitudinal bark and moss.
+
+
+               Original asset appearance                                Proposed texture-map study
+
+
+
+                                                                    End grain               Bark                Moss
+                                                                     #A77D52              #603A2A              #456548
+
+
+
+
+                                                                    Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                     Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              JR-MAT-WOOD-END-01; bark; moss
+        Roughness / metallic        0.75 proposed / 0 proposed
+        UV / map size               Unique end UV / 1024² (proposal)
+        Maps and channels           BC, R, N; radial ring and break edge masks
+        Shader proposal             Principled dry wood; anisotropic grain normal
+
+
+
+                                           Blender construction workflow
+
+        01 End face                    Use #A77D52 exposed wood. Map the measured broken end into a planar
+                                       UV with irregular concentric growth-ring detail and small radial splits.
+
+
+        02 Side join                   Use row 48 bark around the curved surface; blend weathered border only.
+                                       Match side grain to actual broken shape; do not make a sawn circular disc.
+
+
+        03 Reuse                       Reuse end grain on W01 and exposed W03 broken wood; W02 living branches
+                                       retain living bark. No displacement or fake hole beyond modeled surface.
+
+
+
+       Source requirement                                        Acceptance
+       p.48 W01 natural pale broken ends #A77D52;                Inspect both ends and side seams, with actual
+       tube/L/H envelope remains fixed.                          source art as authority. Preserve the irregular
+                                                                 modeled break and non-metallic finish.
+
+
+
+                JR-TEX-049 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                   049 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 49
+    heading: Exposed wood and end grain
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: d2f4fa20011c6362f2428ead45c9cde59ca6906be4e4b7d9f16a700a65f3fb4a
+    mediaSha256: 94c5a4686fc4975b03efe2f8184a44c9545489897c519849677cce9772b13788
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-049
+    printedReference: 'SOURCE: PDF 1, P. 48; PDF 2, P. 62'
+    relatedSourcePanels:
+    - asset-p048
+    - model-p062
+- id: material-p063
+  group: source-material-p063
+  image: media/material-p063.avif
+  caption: Fallen log W01
+  notes:
+    action: Materials and Texturing · page 63
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT MATERIALS | JR-TEX-063                                              SOURCE: PDF 1, P. 48; PDF 2, P. 62
+
+
+                                                 Fallen log W01
+
+      W01 is the independent jump log. Keep fissured bark, moss and pale broken ends as specified; do
+      not alter its physical envelope.
+
+
+               Original asset appearance                                   Proposed texture-map study
+
+
+
+                                                                       Bark                 Moss              End grain
+                                                                      #603A2A             #456548              #A77D52
+
+
+
+
+                                                                    Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                     Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Bark row 48; moss row 11; end grain row 49
+        Roughness / metallic        0.81 proposed / 0 proposed
+        UV / map size               Metric bark tile + end UV (proposal)
+        Maps and channels           BC, R, N; contact and broken-end masks
+        Shader proposal             Shared bark/wood; no displacement
+
+
+
+                                           Blender construction workflow
+
+        01 Surface slots               Align longitudinal bark grain along wood axis or limb arc; assign shared
+                                       moss only on sheltered modeled surface.
+
+
+        02 Surface fit                 Map separate end-grain row 49 to both broken ends. Blend bark/moss at
+                                       upper and sheltered creases; preserve source dark brown bark.
+
+
+        03 Placement                   Keep C pivot (+0.650,15,+0.100) and nominal .25 m jump-foot reserve.
+                                       Texture normal does not raise physical log surface.
+
+
+
+       Source requirement                                        Acceptance
+       p.48 W01 L3.20, nominal Ø.60; max depth/H                 Inspect full log silhouette at approach angle.
+       .65; centre H.30 m; axis +X.                              Validate 0.65 m max H/depth and jump
+                                                                 clearance later.
+
+
+
+                JR-TEX-063 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                   063 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 63
+    heading: Fallen log W01
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: ec0cd415adf884c5bc44123cb998af2f1e2c598cec14211e1e4de7aa30341396
+    mediaSha256: 1e81be6b761ca40a99283e134c7ff113a5891607d4983e334718ad8e3a1f883c
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-063
+    printedReference: 'SOURCE: PDF 1, P. 48; PDF 2, P. 62'
+    relatedSourcePanels:
+    - asset-p048
+    - model-p062
+- id: material-p064
+  group: source-material-p064
+  image: media/material-p064.avif
+  caption: Living branch W02A
+  notes:
+    action: Materials and Texturing · page 64
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT MATERIALS | JR-TEX-064                                                SOURCE: PDF 1, P. 48; PDF 2, P. 63
+
+
+                                           Living branch W02A
+
+      W02A is the original low living branch requiring a slide. Matte living bark highlights the continuous
+      limb without adding material-driven height.
+
+
+               Original asset appearance                                   Proposed texture-map study
+
+
+
+                                                                              Bark                           Moss
+                                                                            #603A2A                        #456548
+
+
+
+
+                                                                      Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                       Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Bark row 48; moss row 11
+        Roughness / metallic        0.81 proposed / 0 proposed
+        UV / map size               Metric bark tile + end UV (proposal)
+        Maps and channels           BC, R, N; contact and broken-end masks
+        Shader proposal             Shared bark/wood; no displacement
+
+
+
+                                           Blender construction workflow
+
+         01 Surface slots              Align longitudinal bark grain along wood axis or limb arc; assign shared
+                                       moss only on sheltered modeled surface.
+
+
+         02 Surface fit                Continue bark grain from support trunk through living branch, no artificial
+                                       broken-end colour at join. No moss or detail extends beneath measured
+                                       underside.
+
+         03 Placement                  Retain support root radius .80 max and support pivot (-2.200,15,+.100).
+                                       A is slide-only; all L/R routes open.
+
+
+
+       Source requirement                                          Acceptance
+       p.48 span4.60, nominal Ø.40, max depth .40,                 Inspect full underside under grazing light and
+       underside .85 m; support trunk Ø1.10.                       measured .85 m gap. No downward twigs, masks
+                                                                   posing as alternate movement or extra thickness.
+
+
+
+                JR-TEX-064 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                     064 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 64
+    heading: Living branch W02A
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 882e07a5ca71f8b6091fa89d07b0556306e017712ec3faf3cb8147b2a7c15670
+    mediaSha256: 47daf5d6efc1e11d6185ece462056029cf24108370e30b48677081e469e91066
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-064
+    printedReference: 'SOURCE: PDF 1, P. 48; PDF 2, P. 63'
+    relatedSourcePanels:
+    - asset-p048
+    - model-p063
+- id: material-p065
+  group: source-material-p065
+  image: media/material-p065.avif
+  caption: Living branch W02B
+  notes:
+    action: Materials and Texturing · page 65
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT MATERIALS | JR-TEX-065                                              SOURCE: PDF 1, P. 48; PDF 2, P. 64
+
+
+                                           Living branch W02B
+
+      W02B shares the exact living-branch surface system with A, placed at the higher authored
+      underside for roll or slide.
+
+
+               Original asset appearance                                   Proposed texture-map study
+
+
+
+                                                                             Bark                          Moss
+                                                                            #603A2A                      #456548
+
+
+
+
+                                                                    Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                     Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Bark row 48; moss row 11
+        Roughness / metallic        0.81 proposed / 0 proposed
+        UV / map size               Metric bark tile + end UV (proposal)
+        Maps and channels           BC, R, N; contact and broken-end masks
+        Shader proposal             Shared bark/wood; no displacement
+
+
+
+                                           Blender construction workflow
+
+        01 Surface slots               Align longitudinal bark grain along wood axis or limb arc; assign shared
+                                       moss only on sheltered modeled surface.
+
+
+        02 Surface fit                 Reuse W02A shared material and metric UV; keep bark orientation across
+                                       the branch and trunk. Do not recolour to alter gameplay cues.
+
+
+        03 Placement                   Apply only to higher B modeled asset. Retain authored support pivot and
+                                       exact underside. No downward foliage or relief in roll/slide volume.
+
+
+
+       Source requirement                                        Acceptance
+       p.48 span4.60, nominal Ø.40; underside 1.25,              Compare A and B in same light. Verify B
+       centre 1.45 m; support root radius ≤.80.                  clearance, unchanged left/right paths and dark
+                                                                 bark readability.
+
+
+
+                JR-TEX-065 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                   065 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 65
+    heading: Living branch W02B
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 5817dfca8fa8875230afdfcee94cb610e17f2e5c09ef20de28fa10e314d3a55c
+    mediaSha256: d775bdc04727f8bddc53179b61cf6bef5035062fc074c4f8f1922a0f7c3b32b5
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-065
+    printedReference: 'SOURCE: PDF 1, P. 48; PDF 2, P. 64'
+    relatedSourcePanels:
+    - asset-p048
+    - model-p064
+- id: material-p066
+  group: source-material-p066
+  image: media/material-p066.avif
+  caption: Decorative deadwood W03
+  notes:
+    action: Materials and Texturing · page 66
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT MATERIALS | JR-TEX-066                                              SOURCE: PDF 1, P. 48; PDF 2, P. 65
+
+
+                                    Decorative deadwood W03
+
+      W03 is a small broken deadwood accent with dry grain and restrained moss. It is decorative only,
+      not a jump or slide hazard.
+
+
+               Original asset appearance                                   Proposed texture-map study
+
+
+
+                                                                       Bark                 Moss              End grain
+                                                                      #603A2A             #456548              #A77D52
+
+
+
+
+                                                                    Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                     Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Bark row 48; moss row 11; end grain row 49
+        Roughness / metallic        0.81 proposed / 0 proposed
+        UV / map size               Metric bark tile + end UV (proposal)
+        Maps and channels           BC, R, N; contact and broken-end masks
+        Shader proposal             Shared bark/wood; no displacement
+
+
+
+                                           Blender construction workflow
+
+        01 Surface slots               Align longitudinal bark grain along wood axis or limb arc; assign shared
+                                       moss only on sheltered modeled surface.
+
+
+        02 Surface fit                 Assign pale exposed end grain to actual broken surfaces and bark to
+                                       remaining sides; vary moss with stored mask at damp contact.
+
+
+        03 Placement                   Keep W03 entirely outside usable trails, approaches and pursuit volumes.
+                                       Do not use bright obstacle cues or introduce colliders.
+
+
+
+       Source requirement                                        Acceptance
+       p.48 W03 1.20×.45×.18 m; nominal base                     Check broken ends/ground contact, no extra
+       Ø.12. Scenic only.                                        forks from texture and no visible hazard inside
+                                                                 playable trails.
+
+
+
+                JR-TEX-066 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                   066 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 66
+    heading: Decorative deadwood W03
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 541e302f99b2283ee6cfab505a71b46e8dfc8a3d75c6fd140cf2dea5a138a110
+    mediaSha256: ccdc97ca8eeca7b56633ca5e2ac524af64d9a30b1ec10c2c365227a5113e5f97
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-066
+    printedReference: 'SOURCE: PDF 1, P. 48; PDF 2, P. 65'
+    relatedSourcePanels:
+    - asset-p048
+    - model-p065

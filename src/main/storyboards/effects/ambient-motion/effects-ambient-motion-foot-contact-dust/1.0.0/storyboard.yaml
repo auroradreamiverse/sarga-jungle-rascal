@@ -1,0 +1,123 @@
+---
+schemaVersion: 3
+metadata:
+  id: effects-ambient-motion-foot-contact-dust
+  title: Ambient Motion — Foot-contact dust animation
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.effects
+    id: ambient-motion
+    version: 1.0.0
+  type: sarga.storyboard.visual-effects-design
+  aspect: foot-contact-dust
+  description: Jungle Rascal design reference for Ambient Motion — Foot-contact dust animation.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Ambient Motion — Foot-contact dust animation.
+  tags:
+  - jungle-rascal
+  - foot-contact-dust
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p132
+  title: Foot-contact dust animation
+  parent: null
+  description: Animation · page 132
+panels:
+- id: animation-p132
+  group: source-animation-p132
+  image: media/animation-p132.avif
+  caption: Foot-contact dust animation
+  notes:
+    action: Animation · page 132
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      ENVIRONMENT & EFFECTS | JR-ANM-132                                                             Asset 71; Rig 102
+
+
+                                   Foot-contact dust animation
+
+      Emit a low ground dust burst from actual supported foot contact on the trail. Keep clear visibility
+      and do not spawn in suspended or airborne poses.
+
+                 Existing design reference                                    Timing & control intent
+
+                                                                  Source D01 FX life .35–.60 s; 6–10
+                                                                  particles.
+
+
+
+
+                                                                  Test on uphill/downhill and seam contact; align
+                                                                  burst to actual terrain normal.
+
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                  0%                             30%                         70%                     100%
+
+
+
+
+               Contact                         Spread                        Fade                   Recycle
+
+               Real grade                      Low dust                  Dissipate                 No residue
+
+
+
+                                                     Animation contract
+
+        Origin                          Actual sole socket/ground plane contact
+
+
+        Envelope                        .80/.60/.25 m L/W/H
+
+
+        Appearance                      #B18A61; 6–10 particles; .35–.60 s
+
+
+        Gate                            Ground contact only; no suspended dust or collision
+
+
+
+
+       Acceptance gate                                           Design boundary
+       No dust from airborne feet, grip, false stance            Source D01 FX distinct from ground grass D01
+       marker or duplicated seam event.                          mesh family.
+
+
+
+
+       JR-ANM-132 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                              132 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 132
+    heading: Foot-contact dust animation
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: e0ae90a3169931344ec45b78f9b32c6430b89e6a4849f6d758c3818492c5c847
+    mediaSha256: b9db6eb80ddf7e1d822601b9b8fead9d238d20ca56d3e6d46241ef61e0fcaed7
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-132
+    printedReference: Asset 71; Rig 102
+    relatedSourcePanels:
+    - asset-p071
+    - rig-p102

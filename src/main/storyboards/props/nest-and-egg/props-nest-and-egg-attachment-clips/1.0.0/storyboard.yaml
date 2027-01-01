@@ -1,0 +1,124 @@
+---
+schemaVersion: 3
+metadata:
+  id: props-nest-and-egg-attachment-clips
+  title: Nest And Egg — Egg attachment animation
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.props
+    id: nest-and-egg
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: attachment-clips
+  description: Jungle Rascal design reference for Nest And Egg — Egg attachment animation.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Nest And Egg — Egg attachment animation.
+  tags:
+  - jungle-rascal
+  - attachment-clips
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p123
+  title: Egg attachment animation
+  parent: null
+  description: Animation · page 123
+panels:
+- id: animation-p123
+  group: source-animation-p123
+  image: media/animation-p123.avif
+  caption: Egg attachment animation
+  notes:
+    action: Animation · page 123
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      ENCOUNTER ATTACHMENTS | JR-ANM-123                                                               Asset 63; Rig 97
+
+
+                                     Egg attachment animation
+
+      Preserve the rigid egg and transfer it from nest to hand to the staged satchel position.
+
+
+                Existing design reference                                   Timing & control intent
+
+                                                                  Confirm contact at each parent switch;
+                                                                  preserve world transform.
+
+
+
+
+                                                                  Author an individual Action with the source rig.
+                                                                  Preview contact targets, evaluated meshes and
+                                                                  envelope at the actual motor trajectory.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                 0%                              35%                       70%                       100%
+
+
+                   1                              2                          3                          4
+
+
+                Nest                            Hand                       Bag                        Hold
+
+               Free prop                         Grip                     Transfer                   Staged
+
+
+
+                                                      Animation contract
+
+        Egg                             Ø.105/L.145 m, Xrot−90° on nest
+
+
+        Nest                            Egg centre (−1.90,8,.272) m
+
+
+        Bag                             Local (.30,0,1.055); exact source staging
+
+
+        Transfer                        Maintain evaluated world transform; no squash
+
+
+
+
+       Acceptance gate                                           Design boundary
+       Exactly one egg; no pop or unapproved                     Attachment staging from source; ongoing carry,
+       break/consumption.                                        scoring or consumption is not inferred.
+
+
+
+
+       JR-ANM-123 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                 123 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 123
+    heading: Egg attachment animation
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: d6d7b252ebd54da47fa6407884f41afe9454ae609f10b929d7b61317122065bb
+    mediaSha256: 33d4fa9b1a6cfe63effd524536e4402fd1187b0f06dd78de68ffd21fcc990d62
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-123
+    printedReference: Asset 63; Rig 97
+    relatedSourcePanels:
+    - asset-p063
+    - rig-p097

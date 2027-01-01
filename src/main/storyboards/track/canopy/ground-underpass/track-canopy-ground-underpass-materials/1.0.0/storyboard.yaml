@@ -1,0 +1,125 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-canopy-ground-underpass-materials
+  title: Ground Underpass — Ground pursuit beneath canopy
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track.canopy
+    id: ground-underpass
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials
+  description: Jungle Rascal design reference for Ground Underpass — Ground pursuit beneath canopy.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Ground Underpass — Ground pursuit beneath canopy.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p119
+  title: Ground pursuit beneath canopy
+  parent: null
+  description: Materials and Texturing · page 119
+panels:
+- id: material-p119
+  group: source-material-p119
+  image: media/material-p119.avif
+  caption: Ground pursuit beneath canopy
+  notes:
+    action: Materials and Texturing · page 119
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                      JUNGLE RASCAL
+      TRACK MATERIAL ASSEMBLY | JR-TEX-119                                         SOURCE: PDF 1, P. 26; PDF 2, P. 111
+
+
+                              Ground pursuit beneath canopy
+
+      The same pursuing animal uses continuous connected ground routes below the canopy. Treat
+      ground links as real soil openings, not visual shortcuts.
+
+
+             Source appearance reference                                    Construction schematic
+
+                                                                                            Soil mask
+
+                                                                                            Plant zones
+
+
+
+
+                                                                                        Plan / +Y up
+                                                                                        Diagram only
+              Inherited illustration / model schematic
+                                                                              Diagram • proposed workflow
+
+
+
+                                                   Technical settings
+        Soil masks                 Union of p.26 actual ground main/link curves
+
+        Ground links               L→C 5–17; R→C 4–15; C→L/R 17–27
+
+        Support                    M01 radius≤.65 m; same exact pivots
+
+        Separation                 Hanging feet ≥3.65 m; nominal 1.25 m to 2.40 m pursuer
+
+        Animal                     Reuse same chasing animal material, no substitute
+
+
+
+                                          Blender construction workflow
+
+        01 Ground union                Derive soil from exact cubic-Hermite connectors and main paths. Blend
+                                       texture at real merges and keep 2.40 m corridor without duplicate faces.
+
+
+        02 Clear supports              Keep rooted tree materials outside all union corridors; maintain sampled
+                                       root gaps. Apply row 16 edge blend only beyond valid openings.
+
+
+        03 Pursuit look                Maintain original pursuer coat through ASC/CAN/DSC; no disappearance,
+                                       recolour or baked animal into ground. No tall moving hazards beneath occupied
+                                       canopy by default.
+
+
+       Source requirement                                         Acceptance
+       p.26 same pursuing animal; only real ground                Check all ground links and canopy separation;
+       links. G and C seam frames unchanged.                      no false painted path, shade-hidden grip or
+                                                                  texture seam.
+
+
+
+               JR-TEX-119 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                               119 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 119
+    heading: Ground pursuit beneath canopy
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: ab0cd64dc1a8d93d5156bc3340448bcbeb55f172f79bf80e9442b784077ad4b4
+    mediaSha256: feb249923cb68a88a8ed0f54d902703626e6b770578b65993a1cab99ab58afbe
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-119
+    printedReference: 'SOURCE: PDF 1, P. 26; PDF 2, P. 111'
+    relatedSourcePanels:
+    - asset-p026
+    - model-p111

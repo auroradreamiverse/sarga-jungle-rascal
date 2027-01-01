@@ -1,0 +1,86 @@
+---
+schemaVersion: 3
+metadata:
+  id: game-input-and-movement-switching-routes
+  title: Input And Movement — Choosing a Path While Moving Forward
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.game
+    id: input-and-movement
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: switching-routes
+  description: Jungle Rascal design reference for Input And Movement — Choosing a Path While Moving Forward.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Input And Movement — Choosing a Path While Moving Forward.
+  tags:
+  - jungle-rascal
+  - switching-routes
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-concept-p006
+  title: Choosing a Path While Moving Forward
+  parent: null
+  description: Game Requirements · page 6
+panels:
+- id: concept-p006
+  group: source-concept-p006
+  image: media/concept-p006.avif
+  caption: Choosing a Path While Moving Forward
+  notes:
+    action: Game Requirements · page 6
+    caption: |2
+                                                    GAME CONCEPT
+
+
+
+
+                       JUNGLE RASCAL
+                      Choosing a Path While Moving Forward
+
+      The runner keeps moving while choosing a clearer path or reaching a collectible. The
+          surrounding trees and vegetation help define the three natural route choices.
+
+
+
+
+                          A change of path follows a clear opening between natural vegetation.
+
+      CHANGE THROUGH AN OPENING                       READ THE OPENINGS. Look ahead through the trees
+                                                      and bushes. Natural gaps make neighbouring paths visible
+                                                      and help the player understand where movement can
+                                                      continue.
+                                                      AVOID A BLOCKED PATH. A trunk or approaching
+                                                      animal can obstruct one path. Move toward an available
+                                                      neighbouring route while watching the forest ahead.
+
+                                                      REACH A COLLECTIBLE. Fruit and herb clusters
+                                                      give another reason to change position. Choose a
+                                                      reachable pickup without losing sight of obstacles along
+       Left           Centre          Right
+                                                      the paths.
+
+
+                               Choose a path while the chase keeps moving.
+
+
+      Jungle Rascal                                  Game concept                                        06
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: concept
+    page: 6
+    heading: Choosing a Path While Moving Forward
+    pdfSha256: fa519b7929ebbaaab15caa4d2dbcde32bbf4ff1c4fe4e96477e42d85729ed15e
+    renderedRgbSha256: de5af301538213026060a543b5babacf41c8a96f5d58a9a5e2cbfe7fc5b6f240
+    mediaSha256: dc6cf71e0314c7447669a31d9f68678de418456bc6c220c994a9e85ec01340ab
+    avifQuality: 80
+    pixelWidth: 1018
+    pixelHeight: 1440

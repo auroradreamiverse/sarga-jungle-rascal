@@ -1,0 +1,535 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-ostrich-pursuit-clips
+  title: Ostrich — Pursuit Clips
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: ostrich
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: pursuit-clips
+  description: Jungle Rascal design reference for Ostrich — Pursuit Clips.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Ostrich — Pursuit Clips.
+  tags:
+  - jungle-rascal
+  - pursuit-clips
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p082
+  title: Ostrich running cycle
+  parent: null
+  description: Animation · page 82
+- id: source-animation-p083
+  title: Ostrich head and neck animation
+  parent: null
+  description: Animation · page 83
+- id: source-animation-p084
+  title: Ostrich turning and path changes
+  parent: null
+  description: Animation · page 84
+- id: source-animation-p085
+  title: Ostrich canopy-underpass pursuit
+  parent: null
+  description: Animation · page 85
+- id: source-animation-p086
+  title: Ostrich capture sequence
+  parent: null
+  description: Animation · page 86
+panels:
+- id: animation-p082
+  group: source-animation-p082
+  image: media/animation-p082.avif
+  caption: Ostrich running cycle
+  notes:
+    action: Animation · page 82
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      OSTRICH PURSUIT | JR-ANM-082                                                                    Asset 36; Rig 35–39
+
+
+                                          Ostrich running cycle
+
+      Run is alternating two-foot contact, with an airborne transfer. Keep folded wings and balanced
+      neck.
+
+                Existing design reference                                    Timing & control intent
+
+                                                                    Normalized cycle; fit preview period to
+                                                                    measured motor travel.
+
+
+
+
+                                                                    Author an individual Action with the source rig.
+                                                                    Preview contact targets, evaluated meshes and
+                                                                    envelope at the actual motor trajectory.
+                Source artwork • design identity only
+
+
+                           Key poses and event sequence | normalized phase
+
+               0%                     25%                     50%                    75%                  100%
+
+
+
+
+           Left toe                  Flight              Right toe                  Flight            Cycle repeat
+
+          Left planted            Feet released         Right planted            Return phase           Match pose
+
+
+
+                                                    Animation contract
+
+        Rig landmarks                  Hips/knee/hock/toe Z1.26/.98/.63/.06; foot spread .29
+
+
+        Support                        Foot L.23 m; two toes per foot
+
+
+        Body                           Neck .93 m in six .155 m links; folded wings
+
+
+        Sweep                          2.40/1.65/2.50; ground motor, no double displacement
+
+
+
+
+       Acceptance gate                                          Design boundary
+       Run at least three repeats; retain full OST              Proposed animation keys only; existing source
+       envelope, stable contact and continuous route.           actor, dimensions and gameplay roles remain
+                                                                unchanged.
+
+
+
+       JR-ANM-082 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                082 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 82
+    heading: Ostrich running cycle
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 28425f339544f8a49d12c0e9e17478b841b0eb150a6ef5db19918c020c3eef75
+    mediaSha256: e170ce2e78baf279583d8eb4f60fe168d4ad640f7c093bc4f9af46c207e29a6c
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-082
+    printedReference: Asset 36; Rig 35–39
+    relatedSourcePanels:
+    - asset-p036
+    - rig-p035
+    - rig-p036
+    - rig-p037
+    - rig-p038
+    - rig-p039
+- id: animation-p083
+  group: source-animation-p083
+  image: media/animation-p083.avif
+  caption: Ostrich head and neck animation
+  notes:
+    action: Animation · page 83
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      OSTRICH PURSUIT | JR-ANM-083                                                                    Asset 36; Rig 35–39
+
+
+                            Ostrich head and neck animation
+
+      Counterbalance the long neck against body oscillation and turn head toward the reachable chase
+      route without changing neck length.
+
+                Existing design reference                                    Timing & control intent
+
+                                                                    Key local controls relative to evaluated
+                                                                    support phases.
+
+
+
+
+                                                                    Author an individual Action with the source rig.
+                                                                    Preview contact targets, evaluated meshes and
+                                                                    envelope at the actual motor trajectory.
+                Source artwork • design identity only
+
+
+                           Key poses and event sequence | normalized phase
+
+                      0%                                      50%                                  100%
+
+
+
+
+                Left support                            Right support                             Repeat
+
+                Neck stabilizes                          Counter sway                            Same aim
+
+
+
+                                                    Animation contract
+
+        Neck                           Six links × .155 m = .93 m
+
+
+        Head                           Aim toward route tangent; distribute curvature across links
+
+
+        Body                           Neutral body Z.90–1.65; head stays within chase H2.50
+
+
+        Wings                          Folded during ground pursuit; no flight
+
+
+
+
+       Acceptance gate                                          Design boundary
+       No mesh stretch, joint flips, contact drift or           Proposed animation keys only; existing source
+       silhouette change.                                       actor, dimensions and gameplay roles remain
+                                                                unchanged.
+
+
+
+       JR-ANM-083 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                 083 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 83
+    heading: Ostrich head and neck animation
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 13e826f41b88786a1b08ed323045a038af6caca9f0d39162d81c1d9100d6ce87
+    mediaSha256: eb83c716b63027a47d424831dc0584bb9e8cb0fc2fcff9cbd7d685ca07379856
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-083
+    printedReference: Asset 36; Rig 35–39
+    relatedSourcePanels:
+    - asset-p036
+    - rig-p035
+    - rig-p036
+    - rig-p037
+    - rig-p038
+    - rig-p039
+- id: animation-p084
+  group: source-animation-p084
+  image: media/animation-p084.avif
+  caption: Ostrich turning and path changes
+  notes:
+    action: Animation · page 84
+    caption: |2
+                                          3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                          JUNGLE RASCAL
+      OSTRICH PURSUIT | JR-ANM-084                                                           Asset 36; Rig 35–39; Asset 10–13
+
+
+                               Ostrich turning and path changes
+
+      Ostrich follows the reachable ground route and existing connectors. Rotate continuously with the
+      tangent; preserve source anatomy and contact order.
+
+                   Existing design reference                                    Timing & control intent
+
+                                                                       Motor chooses valid ground link; keep
+                                                                       phase/history on merge.
+
+
+
+
+                                                                       Author an individual Action with the source rig.
+                                                                       Preview contact targets, evaluated meshes and
+                                                                       envelope at the actual motor trajectory.
+                   Source artwork • design identity only
+
+
+                               Key poses and event sequence | normalized phase
+
+                       Entry                                   Curve                                   Exit
+
+
+      L                                           L                                      L
+      C                                           C                                      C
+      R                                           R                                      R
+
+                   Current lane                             Connector                               New lane
+
+                      Approach                             Tangent follows                           Continue
+
+
+
+                                                       Animation contract
+
+           Sweep                          2.40/1.65/2.50; validate actual curved swept volume
+
+
+           Contact                        Foot L.23 m; two toes per foot
+
+
+           Body                           Neck .93 m in six .155 m links; folded wings
+
+
+           Route                          No jumping across paths or shortcuts; actual grade
+
+
+
+
+          Acceptance gate                                           Design boundary
+          OST negotiates left/right connectors without              Proposed animation keys only; existing source
+          teleport, foot slide or clipping.                         actor, dimensions and gameplay roles remain
+                                                                    unchanged.
+
+
+
+       JR-ANM-084 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+          Aurora Dreamiverse • Blender animation specification                                                  084 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 84
+    heading: Ostrich turning and path changes
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 310620b35cb609ddefe92781fff85815e229a0f291d672295ae95cce06a173a1
+    mediaSha256: 8ffe5357788c0376a21d86ae30b557074ff3a78d0a7512ddcd689d709b957878
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-084
+    printedReference: Asset 36; Rig 35–39; Asset 10–13
+    relatedSourcePanels:
+    - asset-p010
+    - asset-p011
+    - asset-p012
+    - asset-p013
+    - asset-p036
+    - rig-p035
+    - rig-p036
+    - rig-p037
+    - rig-p038
+    - rig-p039
+- id: animation-p085
+  group: source-animation-p085
+  image: media/animation-p085.avif
+  caption: Ostrich canopy-underpass pursuit
+  notes:
+    action: Animation · page 85
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      OSTRICH PURSUIT | JR-ANM-085                                                        Asset 36; Rig 35–39; Asset 26
+
+
+                            Ostrich canopy-underpass pursuit
+
+      While the hero traverses canopy grips, ostrich continues only on the connected ground graph
+      below. No climbing or chaser switching.
+
+                Existing design reference                                  Timing & control intent
+
+                                                                 Preserve same actor and route
+                                                                 progress across ASC/CAN/DSC.
+
+
+
+
+                                                                 Author an individual Action with the source rig.
+                                                                 Preview contact targets, evaluated meshes and
+                                                                 envelope at the actual motor trajectory.
+                Source artwork • design identity only
+
+
+                           Key poses and event sequence | normalized phase
+
+                 ASC                            CAN                       DSC                         GND
+
+
+
+
+           Ground chase                     Underpass                   Follow                     Continue
+
+             Hero climbs                    Ground route             Hero descends                 Same actor
+
+
+
+                                                    Animation contract
+
+        Chase sweep                    2.40/1.65/2.50
+
+
+        Canopy                         Main grip H5.90–6.15; nominal foot H≥3.65
+
+
+        Route                          Reachable ground projection; ground graph remains continuous
+
+
+        Collision                      No catch from distance or height projection
+
+
+
+
+       Acceptance gate                                          Design boundary
+       OST remains grounded; no foliage/branch                  Proposed animation keys only; existing source
+       penetration, false catch or actor switch.                actor, dimensions and gameplay roles remain
+                                                                unchanged.
+
+
+
+       JR-ANM-085 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                              085 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 85
+    heading: Ostrich canopy-underpass pursuit
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 83b7d8292d997807873d15ee10b06e13a6bf8136ee0bfc033c4d14b0890428a6
+    mediaSha256: 4f79b2e449050bcc2601f03771f1077507d18febbed132ea956c8403fc771f6d
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-085
+    printedReference: Asset 36; Rig 35–39; Asset 26
+    relatedSourcePanels:
+    - asset-p026
+    - asset-p036
+    - rig-p035
+    - rig-p036
+    - rig-p037
+    - rig-p038
+    - rig-p039
+- id: animation-p086
+  group: source-animation-p086
+  image: media/animation-p086.avif
+  caption: Ostrich capture sequence
+  notes:
+    action: Animation · page 86
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      OSTRICH PURSUIT | JR-ANM-086                                                       Concept 18; Asset 36; Rig 35–39
+
+
+                                      Ostrich capture sequence
+
+      Present a playful nonviolent terminal reaction by the same ostrich once actual collision between
+      the runner and pursuer is confirmed.
+
+                 Existing design reference                                   Timing & control intent
+
+                                                                  Confirmed terminal event → pose →
+                                                                  result. Duration not fixed.
+
+
+
+
+                                                                  Author an individual Action with the source rig.
+                                                                  Preview contact targets, evaluated meshes and
+                                                                  envelope at the actual motor trajectory.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+               Collision                        React                       Hold                      Result
+
+
+
+
+            Confirmed                           Settle                Capture pose                  Transition
+
+               Motor ends                      No harm                    One event                  Terminal
+
+
+
+                                                     Animation contract
+
+        Actor                           OST only; same selected pursuer
+
+
+        Contact                         Actual collision; no distance-based capture
+
+
+        Pose                            Stop locomotion, orient, hold expressive pose; no attacks
+
+
+        Result                          Freeze simulation; transition exactly once
+
+
+
+
+       Acceptance gate                                           Design boundary
+       No biting, striking, second collision, health rule        Capture outcome is confirmed; pose/staging is a
+       or change of pursuer.                                     nonviolent proposal, not an approved scripted
+                                                                 gesture.
+
+
+
+       JR-ANM-086 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                               086 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 86
+    heading: Ostrich capture sequence
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: fc2e0f3bb0a1a0219105040cee10a7ea1fda5b73e964611945ccea1704646c32
+    mediaSha256: e55d258bf6b0f4e8ed12897d79bacc90f342008ff7d386826cfb7da34775dfad
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-086
+    printedReference: Concept 18; Asset 36; Rig 35–39
+    relatedSourcePanels:
+    - asset-p036
+    - concept-p018
+    - rig-p035
+    - rig-p036
+    - rig-p037
+    - rig-p038
+    - rig-p039

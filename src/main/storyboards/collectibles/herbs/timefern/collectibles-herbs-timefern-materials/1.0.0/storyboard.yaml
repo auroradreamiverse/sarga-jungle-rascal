@@ -1,0 +1,121 @@
+---
+schemaVersion: 3
+metadata:
+  id: collectibles-herbs-timefern-materials
+  title: Timefern — Timefern H03 — candidate
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.collectibles.herbs
+    id: timefern
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: materials
+  description: Jungle Rascal design reference for Timefern — Timefern H03 — candidate.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Timefern — Timefern H03 — candidate.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p088
+  title: Timefern H03 — candidate
+  parent: null
+  description: Materials and Texturing · page 88
+panels:
+- id: material-p088
+  group: source-material-p088
+  image: media/material-p088.avif
+  caption: Timefern H03 — candidate
+  notes:
+    action: Materials and Texturing · page 88
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      COLLECTIBLE MATERIALS | JR-TEX-088                                                SOURCE: PDF 1, P. 60; PDF 2, P. 88
+
+
+                                    Timefern H03 — candidate
+
+      Proposed cool blue-green fern with silver tips. The material is a review prototype only; no
+      slow-motion effect or time-scale change is approved.
+
+
+               Original asset appearance                                    Proposed texture-map study
+
+
+
+                                                                          Leaf             Silver tip             Stem
+                                                                        #4C817A            #A7BDB1               #526E46
+
+
+
+
+                                                                       Base colour        Roughness              Normal
+                Source art • not final texture pixels
+                                                                       Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Prototype-only leaf, veins/tips, stem
+        Roughness / metallic        0.59 proposed / 0 proposed
+        UV / map size               Unique herb UV / 1024² (proposal)
+        Maps and channels           BC, R, N; isolated identity mask
+        Shader proposal             Principled nonmetallic; candidate only
+
+
+
+                                           Blender construction workflow
+
+         01 Palette / UV               Use cool #4C817A blade, #A7BDB1 silver tip pigment and #526E46
+                                       stem. Align leaflet UV along rachis; retain scalloped shapes.
+
+
+         02 Material mask              Separate restrained tip mask, no metallic sheen or emission. Keep cool
+                                       botanical palette unlike ordinary fern G01/G02.
+
+
+         03 Disabled asset             Store material with candidate-only asset. Test visual appearance on an isolated
+                                       prototype host; no active H01 anchors, spawn, effect or replacement.
+
+
+
+       Source requirement                                         Acceptance
+       p.60 H.34/Ø.38, 7–9 fronds; leaflet .035×.015              Confirm silver tips are plant pigment; no
+       m. Runtime spawn disabled.                                 altered timescale, active herb spawn or
+                                                                  unapproved shader effect.
+
+
+
+                JR-TEX-088 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                     088 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 88
+    heading: Timefern H03 — candidate
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: effa0c0d8cc58ff3169f5c2689b705bfd2f9946b39b08d48f8b74d7270107840
+    mediaSha256: ed2a92e5fb0d3d67629e35a6c9fd61ba09bd70d8a34f178a535180c447c0bb4c
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-088
+    printedReference: 'SOURCE: PDF 1, P. 60; PDF 2, P. 88'
+    relatedSourcePanels:
+    - asset-p060
+    - model-p088

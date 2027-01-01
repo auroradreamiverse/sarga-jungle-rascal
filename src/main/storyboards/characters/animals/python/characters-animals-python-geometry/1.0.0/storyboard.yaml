@@ -1,0 +1,293 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-python-geometry
+  title: Python — Geometry
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: python
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: geometry
+  description: Jungle Rascal design reference for Python — Geometry.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Python — Geometry.
+  tags:
+  - jungle-rascal
+  - geometry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p039
+  title: Python design
+  parent: null
+  description: Asset Design and Specification · page 39
+- id: source-model-p036
+  title: Python continuous tapered body
+  parent: null
+  description: 3D-Modeling · page 36
+- id: source-model-p037
+  title: Python head, eyes, jaw and scute detail
+  parent: null
+  description: 3D-Modeling · page 37
+panels:
+- id: asset-p039
+  group: source-asset-p039
+  image: media/asset-p039.avif
+  caption: Python design
+  notes:
+    action: Asset Design and Specification · page 39
+    caption: |2
+                                         3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                         JUNGLE RASCAL
+      ANIMALS | JR-ANI-PYT-01                                                       PROPOSED ANIMAL STANDARD
+
+
+                                               Python design
+
+      Monkey Rescue pursuer (Game Concept p. 3). Retain the original golden-brown patterned python,
+      thick tapered body, dark saddle blotches, amber eyes and pale golden belly.
+
+
+                     Dorsal and side silhouette • head and ventral scale details
+
+
+
+
+                        TOP: dorsal • MIDDLE: profile • BOTTOM: head and belly close-ups
+
+
+
+                   Proposed metric blockout • metres, s = centreline from nose
+                    Feature                     Target                 Feature                   Target
+            Nose-to-tip centreline L             4.00              Head L × W × H           0.26 × 0.19 × 0.12
+             Diameter at s = 0.27                0.14           Diameter at s = 0.75              0.22
+             Diameter at s = 1.50                0.28           Diameter at s = 2.50              0.26
+             Diameter at s = 3.35                0.12           Diameter at s = 4.00              0.015
+          Max lateral centreline shift          ±0.56          Chase envelope W × H            1.40 × 0.65
+          Proposed spine sample step             0.10        Path / canopy feet clearance    2.40 / 3.65 min.
+
+
+
+       Anatomy and appearance                                Pursuit asset contract
+       Continuous taper, scale rows and broad ventral        Ground-only slither; head, jaw, tongue and
+       scutes. Gold #B98438, blotches #4C3428,               flexible body. Follow path with full body,
+       belly #D8B36A. Retain stripe from eye to jaw.         preserve arc length and retire chunks only after
+                                                             tail passes.
+
+
+        JR-ANI-PYT-01 • 4.00 m centreline length • Generated visual reference; metric targets
+
+
+       Aurora Dreamiverse • Blender production reference                                                  39 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 39
+    heading: Python design
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: ac992cb3f7f57233b702953fd2a83539926cd5b445e750cffe9b5cfe9343cc52
+    mediaSha256: 5aaf8a5e9786aab9a170e16e4e1640772b05bbd4d2c1d3861ceb083be78e0b62
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANI-PYT-01
+    printedReference: PROPOSED ANIMAL STANDARD
+- id: model-p036
+  group: source-model-p036
+  image: media/model-p036.avif
+  caption: Python continuous tapered body
+  notes:
+    action: 3D-Modeling · page 36
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                         JUNGLE RASCAL
+      ANIMAL MODELING | JR-MDL-036                                                                     SOURCE: PDF 1, P. 39
+
+
+                               Python continuous tapered body
+
+      Construct the Monkey Rescue ground pursuer as one continuous 4.00 m nose-to-tip centreline
+      body. Preserve each exact diameter station, the thick mid-body and sharply tapered tail.
+
+
+                     Original python body • exact diameter stations and ring cage
+                                                                         Metric construction targets
+
+                                                                          Feature                           Source target
+
+                                                                          Nose-to-tip arc length                    4.00 m
+
+                                                                          Diameter s=0.27 m                        0.140 m
+
+                                                                          Diameter s=0.75 m                        0.220 m
+                     Original dorsal and side views
+                                                                          Diameter s=1.50 m                        0.280 m
+
+                                                                          Diameter s=2.50 m                        0.260 m
+
+                                                                          Diameter s=3.35 m                        0.120 m
+
+        4       3.35       2.5          1.5       0.75 0.27               Diameter s=4.00 m                        0.015 m
+                 s from nose (m) • diameter visually ×2
+                                                                          Spine sample step                         0.10 m
+                Taper cage • source station diameters govern
+                 Source p. 39; centreline dimensions govern.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+        01 Spine guides                Build straight 4.00 m neutral centreline from nose; +Y forward. Insert specified
+                                       stations and ≤0.10 m sampling; retain arc length when bending.
+
+        02 Ring topology               Create cross-section rings at the listed diameters, e.g. 32 vertices; interpolate
+                                       smooth taper, bridge longitudinal quads. Keep ventral seam aligned.
+
+        03 Ground contact              Set bottom of body at local Z0 in neutral gauge, form flattened ventral scutes
+                                       and continuous neck to head. Maintain 15 mm tail tip diameter.
+
+        04 Sweep checks                Max lateral centreline shift ±0.56 m; 0.28 m max diameter gives width 1.40 m.
+                                       Preserve chase H≤0.65; reserve full-body and tail lifecycle.
+
+
+
+
+       Modeling contract                                             Verification performed
+       Ground-only slither; use one coherent body,                   Blender prototype: 41 rings × 32 vertices,
+       not repeated rigid segments. Preserve                         1,280 quads; ≤0.10 m sampling at all six exact
+       continuous taper, 4.00 m arc length,                          diameter stations. Centreline guide 4.00 m.
+       1.40×0.65 m chase width/height and 3.65 m                     Max width 2×0.56+0.28=1.40 m. Straight-ring
+       min canopy feet clearance (3.00 m reserve).                   fixture only.
+
+       Retire track only after entire tail clears; no teleport.      Actual deformed body arc length/clearance tested
+                                                                     later.
+
+
+                                   JR-MDL-036 • JR-ANI-PYT-01 • Body geometry
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                    036 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 36
+    heading: Python continuous tapered body
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: e3dfdce824a110300f6bebd7b96da5358cf5f69e32e8187504e601f61fa70b20
+    mediaSha256: 2392866acb8b5be30582828337730330acc3fad31054ac322280b37ed81729a6
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-036
+    printedReference: 'SOURCE: PDF 1, P. 39'
+    relatedSourcePanels:
+    - asset-p039
+- id: model-p037
+  group: source-model-p037
+  image: media/model-p037.avif
+  caption: Python head, eyes, jaw and scute detail
+  notes:
+    action: 3D-Modeling · page 37
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                         JUNGLE RASCAL
+      ANIMAL MODELING | JR-MDL-037                                                                      SOURCE: PDF 1, P. 39
+
+
+                       Python head, eyes, jaw and scute detail
+
+      Create the original golden-brown python face, amber eyes, jaw opening, tongue and pale broad
+      ventral scutes. Retain the dark eye-to-jaw stripe as a material-zone reference.
+
+
+                   Original python close-ups • head and ventral scale construction
+                                                                            Metric construction targets
+
+                                                                             Feature                         Source target
+
+                                                                             Head L × W × H            0.26 × 0.19 × 0.12 m
+
+                                                                             Neck Ø at s=0.27                       0.14 m
+
+                                                                             Tail tip Ø                            0.015 m
+
+                                                                             Full centreline L                      4.00 m
+
+                                                                             Chase W × H                      1.40 × 0.65 m
+
+
+             Head / jaw / eyes               Broad belly scutes
+                           Source detail views
+        Continuous skin and ventral scutes; no separate spot geometry.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+         01 Head mesh                  Sculpt tapered head 0.26×0.19×0.12 m; bridge into neck Ø0.14 at s0.27. Keep
+                                       jaw seam with distinct upper/lower mouth parts and nostrils.
+
+         02 Eyes / tongue              Separate amber eye globes, lids/eye rims and jaw, build flexible forked tongue
+                                       and oral cavity. Keep eye-to-jaw stripe as texture region.
+
+         03 Scute topology             Create broad ventral scute strip aligned along body rings. Model limited relief at
+                                       silhouette; dorsal scale rows and saddle blotches mostly texture.
+
+         04 Fit checks                 Inspect closed jaw, head-neck transition and belly contact. Preserve original
+                                       gold/dark blotch/pale belly regions and 1.40×0.65 chase sweep.
+
+
+
+
+       Modeling contract                                                 Verification performed
+       Gold #B98438, blotches #4C3428, belly                             Blender head gauge 0.26×0.19×0.12 m; jaw,
+       #D8B36A; keep amber eyes and dark                                 tongue and eye guides; a curved ventral scute
+       eye-to-jaw stripe. Maintain flexible vertex flow;                 strip prototype of 10 quads. Source head
+       scale details must bend with the entire                           envelope verified; actual head connection and
+       continuous python body.                                           slither deformation remain untested.
+
+       Scale relief, texture and material work follow PDF 3.             Geometry sample, not a finished snake.
+
+
+
+                                   JR-MDL-037 • JR-ANI-PYT-01 • Detail geometry
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                     037 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 37
+    heading: Python head, eyes, jaw and scute detail
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 74d51b3e2c6ccebde9fc9d8a4c366b4915f646f12a9c85611306c2616e04d5be
+    mediaSha256: 98583d769ec10429f20136d79f0c715cabc06fa4787c9f34ff9c4f374db44c23
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-037
+    printedReference: 'SOURCE: PDF 1, P. 39'
+    relatedSourcePanels:
+    - asset-p039

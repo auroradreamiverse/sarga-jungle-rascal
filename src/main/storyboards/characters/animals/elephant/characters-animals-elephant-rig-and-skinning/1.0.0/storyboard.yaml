@@ -1,0 +1,490 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-elephant-rig-and-skinning
+  title: Elephant — Rig And Skinning
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: elephant
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: rig-and-skinning
+  description: Jungle Rascal design reference for Elephant — Rig And Skinning.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Elephant — Rig And Skinning.
+  tags:
+  - jungle-rascal
+  - rig-and-skinning
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p061
+  title: Complete elephant skeleton
+  parent: null
+  description: Rigging and Skinning · page 61
+- id: source-rig-p062
+  title: Body and leg rig
+  parent: null
+  description: Rigging and Skinning · page 62
+- id: source-rig-p063
+  title: Flexible trunk rig
+  parent: null
+  description: Rigging and Skinning · page 63
+- id: source-rig-p064
+  title: Head, ears, tusks and tail rig
+  parent: null
+  description: Rigging and Skinning · page 64
+- id: source-rig-p065
+  title: Skinning and deformation (Elephant)
+  parent: null
+  description: Rigging and Skinning · page 65
+panels:
+- id: rig-p061
+  group: source-rig-p061
+  image: media/rig-p061.avif
+  caption: Complete elephant skeleton
+  notes:
+    action: Rigging and Skinning · page 61
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      ELEPHANT | JR-RIG-061                                                         SOURCE: PDF 1, P. 41; PDF 2, PP. 40–41
+
+
+                                   Complete elephant skeleton
+
+      Rig the large elephant route obstacle with grounded heavy legs, flexible trunk and tail,
+      independent ears and rigid tusks.
+
+
+                    Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                              SIDE • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                       Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+         Neutral                         L4.65/W2.05; shoulder3.20; skull3.35
+
+         Core                            Barrel W1.75; six source leg joint heights
+
+         Appendages                      Trunk2.25; tail1.20; ears .95×.85; exposed tusks .65
+
+         Named blueprint                 46 DEF / 13 root + control/socket markers
+
+         Runtime L/W/H                   6.00 / 2.20 / 3.80 m
+
+
+
+                                           Blender construction workflow
+
+         01 Align                        Preserve source rest pose and pivot. Create ROOT-motion with applied
+                                         object transforms.
+
+         02 Build                        Create Edit Bones in parent order from next-page guides; mirror X.
+                                         Controls and solver bones never deform.
+
+         03 Bind                         Fit to source joint loops and rigid parts; record rest matrices. Validate
+                                         representative poses against the role envelope.
+
+
+       Source boundary                                             Acceptance gate
+       Source geometry and crossing obstacle role                  Exclude from occupied canopy; chase not an
+       locked. New guide coordinates and controls are              elephant role; crossing radius3.10.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-061 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                         061 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 61
+    heading: Complete elephant skeleton
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 74a6d75ff9279cf7d505d71cfa56b3064b4a3628260df670061b847f19f813d7
+    mediaSha256: f4f43a2ab4ab92c4d724a45826c3d589203c5e767945512af68f8f263f1171bb
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-061
+    printedReference: 'SOURCE: PDF 1, P. 41; PDF 2, PP. 40–41'
+    relatedSourcePanels:
+    - asset-p041
+    - model-p040
+    - model-p041
+- id: rig-p062
+  group: source-rig-p062
+  image: media/rig-p062.avif
+  caption: Body and leg rig
+  notes:
+    action: Rigging and Skinning · page 62
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      ELEPHANT | JR-RIG-062                                                        SOURCE: PDF 1, P. 41; PDF 2, PP. 40–41
+
+
+                                                Body and leg rig
+
+      Keep the heavy body and broad planted feet. Four limb chains preserve exact joint heights from
+      the modeling PDF.
+
+
+                   Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                             SIDE • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Fore R                           (.66,.79,2.65)→(.66,.68,1.60)→(.66,.75,.65)
+
+        Hind R                           (.65,−1.36,2.70)→(.65,−1.05,1.65)→(.65,−1.32,.75)
+
+        Feet                             Fore .53×.49; hind .52×.45; broad contact pads
+
+        Body                             Barrel W1.75; shoulder surface Z3.20
+
+        Route                            R3.10 crossing; L/W/H6/2.20/3.80 m
+
+
+
+                                           Blender construction workflow
+
+        01 Build                         Fit torso core, mirror source limb heights and actual axis planes; offset
+                                         scapula/hip parent.
+
+        02 Solve                         Ground-relative IK, no stretch; foot pad orientation and contact markers.
+
+
+        03 Test                          Four-foot stand, lifted foot and slow crossing fixture. Preserve heavy
+                                         volume and swept turn.
+
+
+       Source boundary                                            Acceptance gate
+       Source geometry and crossing obstacle role                 No foot slip or occupied-canopy intersection;
+       locked. New guide coordinates and controls are             route radius authoritative.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-062 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        062 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 62
+    heading: Body and leg rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 4fe2a909175eecbb51d6f3bb63a752307976a90221c09a3e6c8646f9e8bba70c
+    mediaSha256: 4cdfdabde0174958b3b825c6ec4f1cf4e576f65f6bf9dfebb6d68eef0ae8ff7d
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-062
+    printedReference: 'SOURCE: PDF 1, P. 41; PDF 2, PP. 40–41'
+    relatedSourcePanels:
+    - asset-p041
+    - model-p040
+    - model-p041
+- id: rig-p063
+  group: source-rig-p063
+  image: media/rig-p063.avif
+  caption: Flexible trunk rig
+  notes:
+    action: Rigging and Skinning · page 63
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      ELEPHANT | JR-RIG-063                                                         SOURCE: PDF 1, P. 41; PDF 2, PP. 40–41
+
+
+                                              Flexible trunk rig
+
+      Articulate the source 2.25 m trunk without changing its arc length or taper. Flexible root blend at
+      face; nostrils at distal tip.
+
+
+                    Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                              SIDE • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                       Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+         Length                          9 × .25 = 2.25 m centreline
+
+         Base                            (0,2.02,2.70) head parent; fit to actual face
+
+         Rest guide                      Angles 38,25,12,0,−12,−23,−35,−45,−55° from −Z
+
+         Controls                        FK segments and optional non-stretch spline IK
+
+         Tip                             Nostril mesh follows last DEF; no grip or extra mechanic
+
+
+
+                                           Blender construction workflow
+
+         01 Fit                          Build centreline guide inside trunk rings; verify measured arc 2.25.
+
+
+         02 Bind                         Normalize adjacent influences, especially soft base blend. Preserve
+                                         tapered ring volume.
+
+         03 Test                         Curl, relax and lateral sway pose; measure arc and full sweep, avoid tusk
+                                         contact.
+
+
+       Source boundary                                             Acceptance gate
+       Source geometry and crossing obstacle role                  Trunk arc 2.25 m, no self-penetration; actual fit
+       locked. New guide coordinates and controls are              guides proposed.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-063 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                         063 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 63
+    heading: Flexible trunk rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: e3326f914f0609966aaafc3ecfa0befc5e0611851cd546b8e0e6f61fb101af2b
+    mediaSha256: 0f67bfbff7942ddbc7cdaa19669bd85b59dd0751b6e7bec482dffd412bd6a19f
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-063
+    printedReference: 'SOURCE: PDF 1, P. 41; PDF 2, PP. 40–41'
+    relatedSourcePanels:
+    - asset-p041
+    - model-p040
+    - model-p041
+- id: rig-p064
+  group: source-rig-p064
+  image: media/rig-p064.avif
+  caption: Head, ears, tusks and tail rig
+  notes:
+    action: Rigging and Skinning · page 64
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      ELEPHANT | JR-RIG-064                                                        SOURCE: PDF 1, P. 41; PDF 2, PP. 40–41
+
+
+                                  Head, ears, tusks and tail rig
+
+      Keep ear roots and thin ear surfaces independently deformable; tusks rigidly attached to head,
+      long tail articulated.
+
+
+                   Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                             SIDE • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Head                             Crown Z3.35; head follows neck, independent eyes
+
+        Ears                             H .95/W .85; root + tip guides per side; mirror X
+
+        Tusks                            Exposed curved length .65 each; rigid head/tusk attach
+
+        Tail                             6×.20 m = 1.20; pitch down at 60° from rear −Y
+
+        Sweep                            Width ≤2.20; H≤3.80 including ears/trunk/tail
+
+
+
+                                           Blender construction workflow
+
+        01 Attach                        Fit skull and eye pivots, root ear guides at cartilage seam. Keep tusk
+                                         geometry rigid.
+
+        02 Rig                           Ear root/tip FK with normalized flex; tail FK 6 segments; no tusk bending.
+
+
+        03 Test                          Head turn, ear fold, tail swing and trunk curl; whole mesh must fit
+                                         reserved envelope.
+
+
+       Source boundary                                            Acceptance gate
+       Source geometry and crossing obstacle role                 Preserve ear and tusk dimensions; no head
+       locked. New guide coordinates and controls are             parts intersect during turn.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-064 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        064 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 64
+    heading: Head, ears, tusks and tail rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 7c56f9cf1c0f4a0d4f87e63eb6f45ab6dd5a8ce074045e846572cb9c7bd56a11
+    mediaSha256: 50c4356b83c0f5aa54a872c8c79434b76ae009ce65ec07ec82467b2237575d79
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-064
+    printedReference: 'SOURCE: PDF 1, P. 41; PDF 2, PP. 40–41'
+    relatedSourcePanels:
+    - asset-p041
+    - model-p040
+    - model-p041
+- id: rig-p065
+  group: source-rig-p065
+  image: media/rig-p065.avif
+  caption: Skinning and deformation (Elephant)
+  notes:
+    action: Rigging and Skinning · page 65
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      ELEPHANT | JR-RIG-065                                                            SOURCE: PDF 1, P. 41; PDF 2, PP. 40–41
+
+
+                        Skinning and deformation (Elephant)
+
+      Skin the elephant with thick leg and trunk volume and original skin wrinkles. Maintain rigid tusks
+      and broad nail/pad regions.
+
+
+                     Existing source design                                    Rig construction schematic
+                                                                                    A / B normalized blend
+
+
+
+
+                                                                   1.0 / 0.0                  0.5 / 0.5                    0.0 / 1.0
+
+                                                                               Illustrative weight ramp; fit actual mesh
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                        Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+         Body                            Pelvis/spine/chest blend; retain barrel W1.75
+
+         Legs                            Weight thick rings; pad rigid to paw, nails independent
+
+         Trunk                           Adjacent ring blend over 9 segments; volume corrective
+
+         Ears/tail                       Soft ear root/tip blend; six tail spans; tusks rigid
+
+         Gate                            6.00/2.20/3.80; canopy H3.65 deficit .15; keep out
+
+
+
+                                           Blender construction workflow
+
+         01 Bind                         Assign skin weights and transfer wrinkles through deformation,
+                                         preserving UV and separate materials.
+
+         02 Correct                      Inspect elbow, wrist, trunk curl and ear roots. Correct shape only against
+                                         actual geometry.
+
+         03 Validate                     Neutral and crossing turn at R3.10; measure whole actor bounds, no
+                                         canopy access.
+
+
+       Source boundary                                              Acceptance gate
+       Source geometry and crossing obstacle role                   No canopy conflict, no collapsed trunk or ear
+       locked. New guide coordinates and controls are               tear; source crossing role.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-065 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                             065 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 65
+    heading: Skinning and deformation (Elephant)
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 50a7ddfbc299fd673162c833d619649a156783669323533f69a1f7153391e4e6
+    mediaSha256: d740ec0248db263bfc8cc521afb7addba8835891debbd844519ec1564b8c866c
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-065
+    printedReference: 'SOURCE: PDF 1, P. 41; PDF 2, PP. 40–41'
+    relatedSourcePanels:
+    - asset-p041
+    - model-p040
+    - model-p041

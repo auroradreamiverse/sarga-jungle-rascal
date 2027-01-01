@@ -1,0 +1,309 @@
+---
+schemaVersion: 3
+metadata:
+  id: props-banana-pile-geometry
+  title: Banana Pile — Geometry
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.props
+    id: banana-pile
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: geometry
+  description: Jungle Rascal design reference for Banana Pile — Geometry.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Banana Pile — Geometry.
+  tags:
+  - jungle-rascal
+  - geometry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p065
+  title: Banana bunch and food pile
+  parent: null
+  description: Asset Design and Specification · page 65
+- id: source-model-p095
+  title: Banana bunch mesh
+  parent: null
+  description: 3D-Modeling · page 95
+- id: source-model-p096
+  title: Banana food pile mesh
+  parent: null
+  description: 3D-Modeling · page 96
+panels:
+- id: asset-p065
+  group: source-asset-p065
+  image: media/asset-p065.avif
+  caption: Banana bunch and food pile
+  notes:
+    action: Asset Design and Specification · page 65
+    caption: |2
+                                         3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                       JUNGLE RASCAL
+      ENCOUNTER PROPS | JR-ENC-PRP-BAN                                             PROPOSED OPENING PROP STANDARD
+
+
+                                      Banana bunch and food pile
+
+      Banana Grab begins when the runner takes a bunch from a gorilla’s pile (Game Concept p. 3). Match
+      the ripe yellow hanging bananas and natural leaf-lined stash shown in the original illustration.
+
+
+             Banana bunch turnaround and leaf-lined food pile • independent scale
+
+
+
+
+           B01 • FRONT                 B01 • SIDE                B01 • REAR                     P01 • FOOD PILE
+
+
+
+               Proposed metric blockout • metres; separate bunch and mat assets
+
+                    Feature                         Target                     Feature                      Target
+
+            B01 banana count target                   8                Banana curved length                0.19–0.22
+
+                 Banana max Ø                  0.035–0.045               Bunch W × D × H                0.26 × .16 × .29
+
+            Shared stalk length / Ø            0.060 / 0.035           Grip free stalk length                0.050
+
+                  Bunch pivot                Stalk grip centre           Hanging direction               −Z from grip
+
+              P01 leaf mat L × W               0.55 × 0.40                    Mat H max                      0.025
+
+            P01 stash arrangement             2 B01 instances           Movable grab prop                One B01 only
+
+               Carry grip X / Y / Z          −.27 / .24 / 1.20           Nominal outer X                     −0.40
+
+
+
+
+       Shape and material targets                                   Opening and attachment contract
+       Eight curved ripe bananas join a single                      Build B01 as one grabbable assembly, with
+       graspable cut stalk. Use a staggered natural                 banana meshes editable. In the opening hold
+       two-arc arrangement with dark tips and subtle                the common stalk in the hero’s left hand; use
+       green near each stem. Keep whole peels                       p. 30 hand dimensions and test wrist, fingers
+       intact. P01 is one broad green leaf laid flat on a           and body sweep. Remain separate from normal
+       scenic root ledge.                                           fruit count.
+
+       Peel #F2C13F; stalk #75823D; tip #63442C.                    Page 70 defines assembly; ongoing carry undecided.
+
+
+
+          JR-ENC-PRP-BAN-B01 / JR-ENC-PRP-BAN-P01 • Encounter props, not regular fruit
+
+
+       Aurora Dreamiverse • Blender production reference                                                             65 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 65
+    heading: Banana bunch and food pile
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 7decd1ced95b5da4628b5cb85d43f34eef260a00a0642fad21bdd8d4598eee9c
+    mediaSha256: 6339a0c732f75ef1cb6356f8d70a41edfc132785130befe63b7f47ba0f8a5f74
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ENC-PRP-BAN
+    printedReference: PROPOSED OPENING PROP STANDARD
+- id: model-p095
+  group: source-model-p095
+  image: media/model-p095.avif
+  caption: Banana bunch mesh
+  notes:
+    action: 3D-Modeling · page 95
+    caption: |2
+                                      3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                       JUNGLE RASCAL
+      ENCOUNTER PROPS | JR-MDL-095                                                                   SOURCE: PDF 1, P. 65
+
+
+                                           Banana bunch mesh
+
+      Build exactly eight curved ripe bananas joining one graspable stalk. Keep individual peel meshes
+      editable while the shared bunch has one grip-centred pivot.
+
+
+                                 Banana bunch • common grip and two arcs
+                                                                       Metric construction targets
+
+                                                                        Feature                             Source target
+
+                                                                        Bananas                                         8
+
+                                                                        Curved L                                .19–.22 m
+
+                                                                        Max Ø                                 .035–.045 m
+
+                                                                        Bunch W × D × H                 .26 × .16 × .29 m
+
+        Grip centre                                                     Stalk L / Ø                          .060 / .035 m
+
+                                                                        Free grip L                                .050 m
+
+                                                         Hang −Z
+                                                                        Pivot                            Stalk grip centre
+
+                 Eight intact bananas in one assembly                   Grip XYZ                         −.27 / .24 / 1.20
+                        Local −Z hanging direction.
+
+
+
+                        Blender modeling workflow • mesh construction and fit
+
+         01 Banana cages              Loft tapered 12–16-sided sections along curved centreline L.19–.22 m,
+                                      Ø.035–.045. Close tips; subtle longitudinal peel ridges.
+
+         02 Bunch cluster             Instance eight editable bananas in two staggered natural arcs; keep whole
+                                      cluster W.26/D.16/H.29 including shared .060/.035 stalk.
+
+         03 Grip marker               Leave .050 m free stalk length; set parent Empty at centre of free grip with fruit
+                                      hanging −Z. Preserve distinct stem and dark tip regions.
+
+         04 Opening fit               Proposed left hand grip (−.27,.24,1.20); nominal outer X−.40. Check actual
+                                      fingers, wrist, torso and strap during opening animation.
+
+
+
+
+       Modeling contract                                            Verification performed
+       Peel #F2C13F; stalk #75823D; tip #63442C.                    Blender eight curved centreline guides of
+       Eight bananas form one grab prop, not eight                  L.19–.22, Ø.035–.045 gauges, bunch envelope
+       regular fruit pickups. Carry beyond opening                  and grip/free length checked; outer X−.40.
+       remains undecided.
+
+
+       Separate bunch collection from costume.                      Sample arcs; actual hand fit pending.
+
+
+
+                      JR-MDL-095 • JR-ENC-PRP-BAN-B01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                  095 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 95
+    heading: Banana bunch mesh
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: e9709680d1cfa5120e51131a6595e0d44af9eaadfb227ca7c0000fe171ca26db
+    mediaSha256: 3d42ca944cc4b3ed6a2ce315a3d982599689b966620a128de24a658a07ffb2e5
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-095
+    printedReference: 'SOURCE: PDF 1, P. 65'
+    relatedSourcePanels:
+    - asset-p065
+- id: model-p096
+  group: source-model-p096
+  image: media/model-p096.avif
+  caption: Banana food pile mesh
+  notes:
+    action: 3D-Modeling · page 96
+    caption: |2
+                                      3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                        JUNGLE RASCAL
+      ENCOUNTER PROPS | JR-MDL-096                                                                     SOURCE: PDF 1, P. 65
+
+
+                                         Banana food pile mesh
+
+      Model the broad green leaf mat on a scenic root ledge. Instance two independently editable B01
+      bunches; only one is selected as the movable opening prop.
+
+
+                                Food pile • leaf mat and two bunch instances
+                                                                         Metric construction targets
+
+                                                                          Feature                           Source target
+
+                                                                          Leaf mat L × W                       .55 × .40 m
+
+                                                                          Mat H max                                 .025 m
+
+                                                                          Bunch count                      2 B01 instances
+
+                                                                          Grabbable                           One B01 only
+        2 linked B01                                    Grab 1 only
+                                                                          Bunch W × D                          .26 × .16 m
+
+                                                                          Two nominal widths                         .52 m
+
+                                                                          Nominal mat reserve                        .03 m
+                One bunch taken; other stays attached
+              Leaf mat remains independent and flush to ledge.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+         01 Leaf mat                  Create broad oval green leaf cage L.55/W.40; shape central midrib and slight
+                                      edge curls within H≤.025 m. Keep local surface fit.
+
+         02 Root support              Attach mat to existing scenic root ledge; place base pivot at mat centre on
+                                      surface (production convention). No new blocking root.
+
+         03 Two bunches               Use independent B01 instances. Nominal side-by-side width .52 leaves .03 m
+                                      before orientation/curvature; rotate and test full envelopes.
+
+         04 Opening grab              Mark one bunch movable, one stays. Preserve actual graspable stalk and
+                                      separate parent transform; no leaf or remaining bunch removal.
+
+
+
+
+       Modeling contract                                              Verification performed
+       Match illustrated green leaf-lined stash. Both                 Blender leaf-mat envelope .55×.40×.025, two
+       bunches reference row95; two instances in                      linked B01 envelope samples .26×.16×.29,
+       P01, one acquired in opening p.70. No regular                  width reserve .03, one movable tag verified.
+       fruit credit. No repetition in normal track.
+
+
+       Pivot convention proposed; exact final pose requires           Box-fit fixture; curved leaves and bunch mesh pending.
+       fit.
+
+
+                       JR-MDL-096 • JR-ENC-PRP-BAN-P01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                   096 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 96
+    heading: Banana food pile mesh
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 9a535a1ce12448eb9f8c500794fe6acb43aa3d3e0ec3cede5b4b8ca1ca091137
+    mediaSha256: 729ac1ecf00125ed30cf1957d9c397eb3fe906278805493e5cb3e000d9f7bb1d
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-096
+    printedReference: 'SOURCE: PDF 1, P. 65'
+    relatedSourcePanels:
+    - asset-p065

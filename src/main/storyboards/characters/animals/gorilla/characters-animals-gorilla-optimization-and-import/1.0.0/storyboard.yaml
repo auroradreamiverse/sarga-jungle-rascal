@@ -1,0 +1,455 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-gorilla-optimization-and-import
+  title: Gorilla — Optimization And Import
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: gorilla
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: optimization-and-import
+  description: Jungle Rascal design reference for Gorilla — Optimization And Import.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Gorilla — Optimization And Import.
+  tags:
+  - jungle-rascal
+  - optimization-and-import
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p032
+  title: Gorilla - geometry, materials and LODs
+  parent: null
+  description: Game Asset Optimization · page 32
+- id: source-optimization-p033
+  title: Gorilla - rig, animation and collision optimization
+  parent: null
+  description: Game Asset Optimization · page 33
+- id: source-integration-p036
+  title: Gorilla - skeletal mesh, materials and LOD import
+  parent: null
+  description: Game Asset Export and Integration · page 36
+- id: source-integration-p037
+  title: Gorilla - skeleton, animations and collision integration
+  parent: null
+  description: Game Asset Export and Integration · page 37
+panels:
+- id: optimization-p032
+  group: source-optimization-p032
+  image: media/optimization-p032.avif
+  caption: Gorilla - geometry, materials and LODs
+  notes:
+    action: Game Asset Optimization · page 32
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      GORILLA | JR-OPT-032                                                                      P1 40; P2–3 38–39; P4 55–60
+
+
+
+                       Gorilla - geometry, materials and LODs
+
+      Optimize the original gorilla (GOR) as a ground pursuer. Preserve its source profile, scale,
+      materials and role, especially silhouette at the actual opening/chase camera.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                              Proposed triangle ceilings
+                                                                     LOD0                                       20,000
+
+
+                                                                     LOD1                                       10,000
+
+
+                                                                     LOD2                                        5,000
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                      triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Identity / bounds             Upright H1.65; shoulder H1.36; outer arm W1.28; chase 2.00/1.55/1.75 m.
+
+
+        Mesh reduction                Preserve heavy shoulders, long forelimbs, face, hands/knuckles and five-digit
+                                      silhouette.
+
+        Texture / sections            2048² fur + 1024² skin → 1024² + 512² trial; ≤3 sections.
+
+
+        LOD gate                      Proposed triangle ceilings per rendered animal, not measured. Keep near
+                                      LOD if visibility, silhouette or critical markings degrade.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Measure                               02 Derive                           03 Compare
+        Record actual evaluated source           Create role-specific lower meshes   Inspect source views, all moving
+        triangles, sections and bound;           and mapped surface detail; keep     poses and full visible silhouette.
+        retain high-detail master.               material IDs.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       GOR: Knuckle-run, turning, ground chase and                 Proposed production budgets; actual meshes,
+       capture preserve same envelope; no climbing.                device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-032 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                               032 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 32
+    heading: Gorilla - geometry, materials and LODs
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 138aab09a62b77f21250fc1d0b518a275227222a9039ff4a01ac5506999d5c8d
+    mediaSha256: 50edfe98dc6c390c7f76096888b2822dc8902f3ecb617d87fb27f0937c5f1764
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-032
+    printedReference: P1 40; P2–3 38–39; P4 55–60
+    relatedSourcePanels:
+    - asset-p040
+    - rig-p055
+    - rig-p056
+    - rig-p057
+    - rig-p058
+    - rig-p059
+    - rig-p060
+- id: optimization-p033
+  group: source-optimization-p033
+  image: media/optimization-p033.avif
+  caption: Gorilla - rig, animation and collision optimization
+  notes:
+    action: Game Asset Optimization · page 33
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      GORILLA | JR-OPT-033                                                                    P1 40; P4 55–60; P5 102–106
+
+
+
+           Gorilla - rig, animation and collision optimization
+
+      Optimize the evaluated motion and separate collision/attachment representation for gorilla,
+      without changing the existing ground pursuer role, actual support, opening sequence or terminal
+      outcomes.
+
+                 Existing design reference                                Budget / measurement plan
+
+                                                                     PRESERVE
+                                                                     Bind, chain and source socket
+
+
+                                                                     DERIVE
+                                                                     Baked evaluated motion
+
+
+                                                                     COMPARE
+                                                                     Contact, envelope and phase
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source rig                    Shoulder/elbow/wrist Z1.36/.96/.52; arm nominal .43/.43 m vs .44 guide
+                                      mismatch unresolved; hand .25/.15.
+
+        Motion / support              Keep knuckle and feet contacts, original rig landmarks; do not resolve 10 mm
+                                      source mismatch silently.
+
+        Optimization                  Proposed max 4 normalized influences/vertex; remove redundant keys only
+                                      after actual fitted rig tests. Preserve required joints and evaluated bounds.
+
+        Collision / stage             Upright H1.65; shoulder H1.36; outer arm W1.28; chase 2.00/1.55/1.75 m.
+
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Fit                                   02 Reduce                          03 Sweep
+        Check skeleton lengths,                  Bake derived movement, test key    Compare real paths, actual
+        constraints, source pose/profile         reduction; keep necessary          contact frames, actor role and
+        and attachment anchors.                  support and query geometry.        collision outcome.
+
+
+
+
+       Acceptance gate                                            Design boundary
+       Knuckle-run, turning, ground chase and capture             No actual rig or clips available. Numerical bounds
+       preserve same envelope; no climbing.                       inherited; optimization targets await measured
+                                                                  validation.
+
+
+
+        JR-OPT-033 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                             033 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 33
+    heading: Gorilla - rig, animation and collision optimization
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 9ab341ab3f78d67aa6d222c6716d0f78d73503ea958ff18ff9d152001020aaa6
+    mediaSha256: 21bf16f54819a2f4c87b9a6f109f024758ea93ee536e8fe745e8b5d40f519e45
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-033
+    printedReference: P1 40; P4 55–60; P5 102–106
+    relatedSourcePanels:
+    - animation-p102
+    - animation-p103
+    - animation-p104
+    - animation-p105
+    - animation-p106
+    - asset-p040
+    - rig-p055
+    - rig-p056
+    - rig-p057
+    - rig-p058
+    - rig-p059
+    - rig-p060
+- id: integration-p036
+  group: source-integration-p036
+  image: media/integration-p036.avif
+  caption: Gorilla - skeletal mesh, materials and LOD import
+  notes:
+    action: Game Asset Export and Integration · page 36
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      GORILLA | JR-INT-036                                                                         P1 40; P2–3 38–39; P4 55–60; P6 32
+
+
+
+             Gorilla - skeletal mesh, materials and LOD import
+
+      Import the original gorilla as a species-specific canonical Skeletal Mesh. Its source role is ground
+      pursuer; keep its silhouette, anatomy, material identities and skeleton distinct.
+
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-ANI-GOR-01
+
+
+                                                                               EXPORT
+                                                                               JR_ANI_GOR_01.fbx
+
+
+                                                                               UE SKELETAL
+                                                                               SK_JR_ANI_GOR_01
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock                         Upright H1.65; shoulder H1.36; outer arm W1.28; chase 2.00/1.55/1.75 m.
+
+
+         Mesh and LOD                        SK_JR_ANI_GOR_01; explicit LOD0/1/2 proposed 20,000/10,000/5,000
+                                             triangles; exact bind, original UVs, no mirrored scale.
+
+         Material / maps                     2048² fur + 1024² skin → 1024² + 512² trial; ≤3 sections.
+
+
+         Import                              Create canonical species SKEL once; preserve source reference pose, slot
+                                             names and weight map. Arm source discrepancy remains unresolved.
+
+
+
+                                                    Build and integration workflow
+
+        01 Stage                                          02 Import                            03 Compare
+        Select species render + required                  Bind canonical SKEL, assign          Inspect source turnaround and
+        rig, verify source proportions.                   source MIs and exact LOD files.      deformed silhouettes at each
+                                                                                               LOD.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Knuckle-run, turning, ground chase and capture                      Proposed implementation; actual asset export,
+        preserve same envelope; no climbing.                                import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-036 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX skeletal mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               036 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 36
+    heading: Gorilla - skeletal mesh, materials and LOD import
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: f46ab98ea41335dec6e368074dd9be67e499809c69e040279861d26f77025ebb
+    mediaSha256: ee33d20183318c0ca154953680caa06866947aacdcc94905cc89cc30405668f3
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-036
+    printedReference: P1 40; P2–3 38–39; P4 55–60; P6 32
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-skeletal-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p040
+    - optimization-p032
+    - rig-p055
+    - rig-p056
+    - rig-p057
+    - rig-p058
+    - rig-p059
+    - rig-p060
+- id: integration-p037
+  group: source-integration-p037
+  image: media/integration-p037.avif
+  caption: Gorilla - skeleton, animations and collision integration
+  notes:
+    action: Game Asset Export and Integration · page 37
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      GORILLA | JR-INT-037                                                                         P1 40; P4 55–60; P5 102–106; P6 33
+
+
+
+        Gorilla - skeleton, animations and collision integration
+
+      Connect the existing gorilla deform skeleton and animation clips to a species-specific UE
+      animation and contact adapter. Import animation-only files on the canonical SKEL; preserve
+      actual gameplay support.
+
+                    Existing design reference                                                 Integration flow
+
+                                                                               SKELETON
+                                                                               SKEL_JR_ANI_GOR_01
+
+
+                                                                               CLIPS
+                                                                               Species actions and event map
+
+
+                                                                               RUNTIME
+                                                                               Actual contacts / proxy / role
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Rig lock                            Shoulder/elbow/wrist Z1.36/.96/.52; arm nominal .43/.43 m vs .44 guide
+                                             mismatch unresolved; hand .25/.15.
+
+         Clip package                        Knuckle-run, arms/hands/legs, turns, underpass, capture; one evaluated
+                                             clip/file; normalized phase, motor owns route displacement.
+
+         Runtime role                        Same pursuer; knuckle and feet contacts; source arm .43/.44 mismatch
+                                             open.
+
+         Physics / attachment                Keep knuckle and feet contacts, original rig landmarks; do not resolve 10 mm
+                                             source mismatch silently.
+
+
+
+                                                    Build and integration workflow
+
+        01 Import                                         02 Connect                           03 Replay
+        Use compatible species skeleton;                  Apply approved ABP states, fitted    Run source role and every
+        compare bind and clip frame                       proxy and required                   support/contact case, verify
+        range.                                            contact/attachment targets.          event and pose.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Knuckle-run, turning, ground chase and capture                      Proposed implementation; actual asset export,
+        preserve same envelope; no climbing.                                import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-037 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX animation pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               037 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 37
+    heading: Gorilla - skeleton, animations and collision integration
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: b40f57548ac84ce3389b1c6df811c48a6330188cfe6f37b7ed80d6e147fc57c8
+    mediaSha256: 1362dac359775e3563e365c971026d7408a3298f789220649f4ad08b2a4a62f5
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-037
+    printedReference: P1 40; P4 55–60; P5 102–106; P6 33
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-animation-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - animation-p102
+    - animation-p103
+    - animation-p104
+    - animation-p105
+    - animation-p106
+    - asset-p040
+    - optimization-p033
+    - rig-p055
+    - rig-p056
+    - rig-p057
+    - rig-p058
+    - rig-p059
+    - rig-p060

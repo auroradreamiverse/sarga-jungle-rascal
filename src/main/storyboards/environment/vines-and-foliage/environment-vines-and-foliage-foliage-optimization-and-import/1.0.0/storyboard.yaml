@@ -1,0 +1,637 @@
+---
+schemaVersion: 3
+metadata:
+  id: environment-vines-and-foliage-foliage-optimization-and-import
+  title: Vines And Foliage — Foliage Optimization And Import
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.environment
+    id: vines-and-foliage
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: foliage-optimization-and-import
+  description: Jungle Rascal design reference for Vines And Foliage — Foliage Optimization And Import.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Vines And Foliage — Foliage Optimization And Import.
+  tags:
+  - jungle-rascal
+  - foliage-optimization-and-import
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p050
+  title: Canopy crown foliage C01
+  parent: null
+  description: Game Asset Optimization · page 50
+- id: source-optimization-p051
+  title: Branch foliage sprays C02
+  parent: null
+  description: Game Asset Optimization · page 51
+- id: source-optimization-p052
+  title: Sapling tips and leaf details C03–C04
+  parent: null
+  description: Game Asset Optimization · page 52
+- id: source-integration-p054
+  title: Canopy crown foliage C01
+  parent: null
+  description: Game Asset Export and Integration · page 54
+- id: source-integration-p055
+  title: Branch foliage sprays C02
+  parent: null
+  description: Game Asset Export and Integration · page 55
+- id: source-integration-p056
+  title: Sapling tips and leaf details C03–C04
+  parent: null
+  description: Game Asset Export and Integration · page 56
+panels:
+- id: optimization-p050
+  group: source-optimization-p050
+  image: media/optimization-p050.avif
+  caption: Canopy crown foliage C01
+  notes:
+    action: Game Asset Optimization · page 50
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      ENVIRONMENT | JR-OPT-050                                                                            P1 55; P2 51; P3 53
+
+
+
+                                      Canopy crown foliage C01
+
+      Preserve the source geometry envelope and visual identity. Derive lower-cost render meshes
+      without changing the existing placement, path topology, contacts or collider.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                                Proposed triangle ceilings
+                                                                     LOD0                                          1,200
+
+
+                                                                     LOD1                                            600
+
+
+                                                                     LOD2                                            300
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                      triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source lock                   C01 2.40×1.80×1.25 m, branch base Ø.12. All dimensions include sway.
+
+
+        Render reduction              Group silhouette leaves on branches; lower LOD retains crown outline.
+                                      Included in complete tree budgets.
+
+        Material / draw cost          Shared leaf 512² and bark tile; test masked cards vs geometric leaves by
+                                      overdraw.
+
+        Clearance                     Crown within L/M tree envelopes. Above grip, all lower tips ≥ grip Z+.30.
+
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Measure                               02 Derive                            03 Validate
+        Record evaluated triangles,              Create reduced mesh, share           Test actual route and grip
+        sections, texture residency and          existing maps and compare            volume; record per-LOD count
+        full wind bounds.                        silhouettes. Preserve pivot.         and screen coverage.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       No visible canopy holes, added shade                        Proposed production budgets; actual meshes,
+       discontinuity or intrusion.                                 device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-050 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                 050 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 50
+    heading: Canopy crown foliage C01
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 66da97a5126f93ecfbf68efac07c1c4ebce7a357da8b4e24d838cf0880d4a534
+    mediaSha256: 3891fe1062ece840574910641133d48152a3e6babfd442ccbc97a175de7da82b
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-050
+    printedReference: P1 55; P2 51; P3 53
+    relatedSourcePanels:
+    - asset-p055
+    - material-p053
+    - model-p051
+- id: optimization-p051
+  group: source-optimization-p051
+  image: media/optimization-p051.avif
+  caption: Branch foliage sprays C02
+  notes:
+    action: Game Asset Optimization · page 51
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      ENVIRONMENT | JR-OPT-051                                                                            P1 55; P2 50; P3 52
+
+
+
+                                      Branch foliage sprays C02
+
+      Preserve the source geometry envelope and visual identity. Derive lower-cost render meshes
+      without changing the existing placement, path topology, contacts or collider.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                                Proposed triangle ceilings
+                                                                     LOD0                                            400
+
+
+                                                                     LOD1                                            200
+
+
+                                                                     LOD2                                            100
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                      triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source lock                   C02 .95×.65×.45 m; branch base Ø.035; branch attachment origin.
+
+
+        Render reduction              Retain spray outline; reduce interior leaf overlap, not outer silhouette.
+                                      Included in tree totals.
+
+        Material / draw cost          Reuse C04 leaf and bark; shared UVs; compare masked and geometric
+                                      version.
+
+        Clearance                     Entire wind pose inside authored crown; no path or grip intersections.
+
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Measure                               02 Derive                            03 Validate
+        Record evaluated triangles,              Create reduced mesh, share           Test actual route and grip
+        sections, texture residency and          existing maps and compare            volume; record per-LOD count
+        full wind bounds.                        silhouettes. Preserve pivot.         and screen coverage.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       Sprays remain natural and maintain grip Z+.30               Proposed production budgets; actual meshes,
+       lower-tip reserve.                                          device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-051 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                 051 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 51
+    heading: Branch foliage sprays C02
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: bf2c8b8574c538808a2a25e5670e92a189f973f3803c622fafa990f67a1b8894
+    mediaSha256: aac41d4d467838b1cc44369454b57d238709cf902cc95bc129e90fcd1ab2cc6f
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-051
+    printedReference: P1 55; P2 50; P3 52
+    relatedSourcePanels:
+    - asset-p055
+    - material-p052
+    - model-p050
+- id: optimization-p052
+  group: source-optimization-p052
+  image: media/optimization-p052.avif
+  caption: Sapling tips and leaf details C03–C04
+  notes:
+    action: Game Asset Optimization · page 52
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      ENVIRONMENT | JR-OPT-052                                                                    P1 55; P2 48–49; P3 50–51
+
+
+
+                         Sapling tips and leaf details C03–C04
+
+      Preserve the source geometry envelope and visual identity. Derive lower-cost render meshes
+      without changing the existing placement, path topology, contacts or collider.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                                Proposed triangle ceilings
+                                                                     LOD0                                           120
+
+
+                                                                     LOD1                                            60
+
+
+                                                                     LOD2                                            30
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                      triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source lock                   C03 .40×.28×.22, base Ø.012; C04 .18×.085, stalk .028, thickness .0015 m.
+
+
+        Render reduction              C03 per tip ≤120/60/30; C04 per leaf ≤12/6/2. Preserve petiole pivot and
+                                      tapered leaf profile.
+
+        Material / draw cost          512² shared C04 leaf map, front/back shading; atlas mip check.
+
+
+        Clearance                     No detached leaf at LOD switch; full foliage sway stays clear of grip and body.
+
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Measure                               02 Derive                            03 Validate
+        Record evaluated triangles,              Create reduced mesh, share           Test actual route and grip
+        sections, texture residency and          existing maps and compare            volume; record per-LOD count
+        full wind bounds.                        silhouettes. Preserve pivot.         and screen coverage.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       Leaf silhouette, central vein and attachment                Proposed production budgets; actual meshes,
+       remain intact.                                              device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-052 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                               052 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 52
+    heading: Sapling tips and leaf details C03–C04
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 4e2e6e30ef430cf434b5f4b2da2887d527bbc5e5064f2876acc1e57d25c6373b
+    mediaSha256: b4315b2b048d0ad9b26b3806044f24f81b37c90a0a28d648f27051d4d97b690e
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-052
+    printedReference: P1 55; P2 48–49; P3 50–51
+    relatedSourcePanels:
+    - asset-p055
+    - material-p050
+    - material-p051
+    - model-p048
+    - model-p049
+- id: integration-p054
+  group: source-integration-p054
+  image: media/integration-p054.avif
+  caption: Canopy crown foliage C01
+  notes:
+    action: Game Asset Export and Integration · page 54
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      ENVIRONMENT | JR-INT-054                                                                          P1 55; P2 51; P3 53; P6 50
+
+
+
+                                             Canopy crown foliage C01
+
+      Import the exact authored environment variant as reusable UE geometry, with its source pivot,
+      material map and route role. Keep static visuals separate from gameplay anchors and collision.
+
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-ENV-FOL-C01
+
+
+                                                                               IMPORT
+                                                                               SM_JR_ENV_FOL_C01
+
+
+                                                                               ASSEMBLE
+                                                                               Module-local placement / LOD
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source (m)                           C01 2.40×1.80×1.25 m, branch base Ø.12. All dimensions include sway.
+
+
+         Mesh / maps                          1200/600/300 per cluster included in tree total; shared 512² leaf and bark;
+                                              test masked cards overdraw.
+
+         Placement / role                     Branch socket at authored origin; static mesh instance on crown, wind visual
+                                              only; leaf lower tips at least grip Z+.30 m over active guide.
+
+         UE contract                          Use approved static FBX profile and explicit LOD import; registry maps source
+                                              variant to SM_JR_ENV_FOL_C01. Preserve origin, UV and exact material identity.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                          03 Place
+        Select each variant and its                       Assign canonical mesh, explicit    Convert exact local transforms;
+        intended collision proxy only;                    LODs and shared material           check source bounds and
+        retain local pivot.                               instances.                         clearance.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        No visible canopy holes, added shade                                Proposed implementation; actual asset export,
+        discontinuity or intrusion.                                         import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-054 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                            054 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 54
+    heading: Canopy crown foliage C01
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 31aad5406f7d042536c0b05eeb6e879eb89a1d7b8d426e04080dfb7a1b29eede
+    mediaSha256: d21dec86f05b39a4bc9c028c92c7a876d207bcbe3b1beefb488f86bde476fe25
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-054
+    printedReference: P1 55; P2 51; P3 53; P6 50
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p055
+    - material-p053
+    - model-p051
+    - optimization-p050
+- id: integration-p055
+  group: source-integration-p055
+  image: media/integration-p055.avif
+  caption: Branch foliage sprays C02
+  notes:
+    action: Game Asset Export and Integration · page 55
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      ENVIRONMENT | JR-INT-055                                                                          P1 55; P2 50; P3 52; P6 51
+
+
+
+                                             Branch foliage sprays C02
+
+      Import the exact authored environment variant as reusable UE geometry, with its source pivot,
+      material map and route role. Keep static visuals separate from gameplay anchors and collision.
+
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-ENV-FOL-C02
+
+
+                                                                               IMPORT
+                                                                               SM_JR_ENV_FOL_C02
+
+
+                                                                               ASSEMBLE
+                                                                               Module-local placement / LOD
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source (m)                           C02 .95×.65×.45 m; branch base Ø.035; branch attachment origin.
+
+
+         Mesh / maps                          400/200/100 per spray included in tree total; share C04/bark MIs;
+                                              masked/geometry comparison.
+
+         Placement / role                     Branch attachment local origin; place sprays as reusable child/instance.
+                                              Retain full wind bound and no grip sweep intersection.
+
+         UE contract                          Use approved static FBX profile and explicit LOD import; registry maps source
+                                              variant to SM_JR_ENV_FOL_C02. Preserve origin, UV and exact material identity.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                          03 Place
+        Select each variant and its                       Assign canonical mesh, explicit    Convert exact local transforms;
+        intended collision proxy only;                    LODs and shared material           check source bounds and
+        retain local pivot.                               instances.                         clearance.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Sprays remain natural and maintain grip Z+.30                       Proposed implementation; actual asset export,
+        lower-tip reserve.                                                  import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-055 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                            055 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 55
+    heading: Branch foliage sprays C02
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 9f7ff8c1c5afb99cdcc933cf5e4ec2d2e90da95978f87bb8b46df13289e452b2
+    mediaSha256: 3a2542cd779f8ece1ba8abd276679506613d65a85a76fe43f5b74d485ecef5f0
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-055
+    printedReference: P1 55; P2 50; P3 52; P6 51
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p055
+    - material-p052
+    - model-p050
+    - optimization-p051
+- id: integration-p056
+  group: source-integration-p056
+  image: media/integration-p056.avif
+  caption: Sapling tips and leaf details C03–C04
+  notes:
+    action: Game Asset Export and Integration · page 56
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      ENVIRONMENT | JR-INT-056                                                                      P1 55; P2 48–49; P3 50–51; P6 52
+
+
+
+                              Sapling tips and leaf details C03–C04
+
+      Import the exact authored environment variant as reusable UE geometry, with its source pivot,
+      material map and route role. Keep static visuals separate from gameplay anchors and collision.
+
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-ENV-FOL-C03/C04
+
+
+                                                                               IMPORT
+                                                                               SM_JR_ENV_FOL_C03/C04
+
+
+                                                                               ASSEMBLE
+                                                                               Module-local placement / LOD
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source (m)                           C03 .40×.28×.22, base Ø.012; C04 .18×.085, stalk .028, thickness .0015 m.
+
+
+         Mesh / maps                          C03 120/60/30; C04 12/6/2. Shared 512² leaf map, compare underside/face
+                                              and mip.
+
+         Placement / role                     Tip and leaf independent reusable meshes, preserve petiole pivot; no
+                                              detached leaves or grip/body obstruction.
+
+         UE contract                          Use approved static FBX profile and explicit LOD import; registry maps source
+                                              variant to SM_JR_ENV_FOL_C03/C04. Preserve origin, UV and exact material identity.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                           03 Place
+        Select each variant and its                       Assign canonical mesh, explicit     Convert exact local transforms;
+        intended collision proxy only;                    LODs and shared material            check source bounds and
+        retain local pivot.                               instances.                          clearance.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Leaf silhouette, central vein and attachment                        Proposed implementation; actual asset export,
+        remain intact.                                                      import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-056 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                              056 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 56
+    heading: Sapling tips and leaf details C03–C04
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: ad2aa8f2cb4bdf0d6bdcd8d1e57df86f1b8bb4f5edb4a87eb7875b286e4da404
+    mediaSha256: 3b03b07b73b288290de5c7945e6b9cff7aa16060e918bfb65604eb16a187cfcd
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-056
+    printedReference: P1 55; P2 48–49; P3 50–51; P6 52
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p055
+    - material-p050
+    - material-p051
+    - model-p048
+    - model-p049
+    - optimization-p052

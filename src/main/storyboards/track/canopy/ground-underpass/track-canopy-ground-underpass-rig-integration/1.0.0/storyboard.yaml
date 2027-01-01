@@ -1,0 +1,121 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-canopy-ground-underpass-rig-integration
+  title: Ground Underpass — Ground pursuit beneath canopy
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track.canopy
+    id: ground-underpass
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: rig-integration
+  description: Jungle Rascal design reference for Ground Underpass — Ground pursuit beneath canopy.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Ground Underpass — Ground pursuit beneath canopy.
+  tags:
+  - jungle-rascal
+  - rig-integration
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p096
+  title: Ground pursuit beneath canopy
+  parent: null
+  description: Rigging and Skinning · page 96
+panels:
+- id: rig-p096
+  group: source-rig-p096
+  image: media/rig-p096.avif
+  caption: Ground pursuit beneath canopy
+  notes:
+    action: Rigging and Skinning · page 96
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      TRACK RIG INTEGRATION | JR-RIG-096                                              SOURCE: PDF 1, P. 26; PDF 2 / PDF 3
+
+
+                               Ground pursuit beneath canopy
+
+      Preserve the same permanent ground pursuer throughout canopy ascent, travel and descent;
+      physically connected ground routing only.
+
+
+                   Existing source design                                 Rig construction schematic
+
+                                                                                   Same pursuer root
+
+                                                                             Ground graph directed links
+
+                                                                          Continuous evaluated locomotion
+
+                                                                         Tail / complete actor crosses seam
+
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Links                            L→C Y5–17; R→C Y4–15; C→L/R Y17–27
+
+        Path                             Hermite X from source pp.26 + grade; width2.40
+
+        Clearance                        Hanging feet min3.65; OST H2.50 largest chaser
+
+        Exclusion                        ELE H3.80 exceeds min by .15; no tall obstacle below
+
+        Continuity                       Same actor; PYT full arc retained; no distance catch rule
+
+
+
+                                           Blender construction workflow
+
+        01 Route                         Sample actual ground path; maintain root and gait continuity across CAN,
+                                         ASC and DSC.
+
+        02 Solve                         Use corresponding animal ground rig and terrain contact. For snake,
+                                         follow arclength and keep tail.
+
+        03 Check                         If late switch unresolved, source permits ground link after descent; never
+                                         teleport or replace animal.
+
+
+       Source boundary                                            Acceptance gate
+       Source route coordinates, dimensions and                   All five source pursuers remain independent
+       connectivity govern. Controls are rig integration          and ground-only; full swept volume tested.
+       proposals; no new gameplay or motion timing.
+
+
+
+           JR-RIG-096 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        096 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 96
+    heading: Ground pursuit beneath canopy
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 159bf5fc8825977a5fb635a39a7914f8b76001d314e2ba30f7d323ea93ce9429
+    mediaSha256: e776610f2a0dea11945ace6f4afa769085474bf66a2a9324abd11792bfd45efb
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-096
+    printedReference: 'SOURCE: PDF 1, P. 26; PDF 2 / PDF 3'
+    relatedSourcePanels:
+    - asset-p026

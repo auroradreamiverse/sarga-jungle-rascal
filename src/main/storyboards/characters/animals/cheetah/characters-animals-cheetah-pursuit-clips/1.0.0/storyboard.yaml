@@ -1,0 +1,535 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-cheetah-pursuit-clips
+  title: Cheetah — Pursuit Clips
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: cheetah
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: pursuit-clips
+  description: Jungle Rascal design reference for Cheetah — Pursuit Clips.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Cheetah — Pursuit Clips.
+  tags:
+  - jungle-rascal
+  - pursuit-clips
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p087
+  title: Cheetah galloping cycle
+  parent: null
+  description: Animation · page 87
+- id: source-animation-p088
+  title: Cheetah spine and tail movement
+  parent: null
+  description: Animation · page 88
+- id: source-animation-p089
+  title: Cheetah turning and path changes
+  parent: null
+  description: Animation · page 89
+- id: source-animation-p090
+  title: Cheetah canopy-underpass pursuit
+  parent: null
+  description: Animation · page 90
+- id: source-animation-p091
+  title: Cheetah capture sequence
+  parent: null
+  description: Animation · page 91
+panels:
+- id: animation-p087
+  group: source-animation-p087
+  image: media/animation-p087.avif
+  caption: Cheetah galloping cycle
+  notes:
+    action: Animation · page 87
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      CHEETAH PURSUIT | JR-ANM-087                                                                    Asset 37; Rig 40–44
+
+
+                                       Cheetah galloping cycle
+
+      Gallop uses spinal compression and extension coordinated with fore and hind paw contacts.
+
+
+                Existing design reference                                     Timing & control intent
+
+                                                                    Normalized cycle; fit preview period to
+                                                                    measured motor travel.
+
+
+
+
+                                                                    Author an individual Action with the source rig.
+                                                                    Preview contact targets, evaluated meshes and
+                                                                    envelope at the actual motor trajectory.
+                Source artwork • design identity only
+
+
+                           Key poses and event sequence | normalized phase
+
+               0%                     25%                     50%                      75%                100%
+
+
+
+
+            Gather                  Extend                Fore load                Recover            Cycle repeat
+
+           Hind load                  Flight               Paws land                   Gather           Match pose
+
+
+
+                                                    Animation contract
+
+        Rig landmarks                  Fore shoulder/elbow/carpus/paw Z.72/.45/.18/.07
+
+
+        Support                        Hind hip/stifle/hock Z.70/.47/.20; paws .145/.095
+
+
+        Body                           Tail .72 m in six .12 m links; flexible spine
+
+
+        Sweep                          2.70/.85/1.15; ground motor, no double displacement
+
+
+
+
+       Acceptance gate                                            Design boundary
+       Run at least three repeats; retain full CHE                Proposed animation keys only; existing source
+       envelope, stable contact and continuous route.             actor, dimensions and gameplay roles remain
+                                                                  unchanged.
+
+
+
+       JR-ANM-087 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                087 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 87
+    heading: Cheetah galloping cycle
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 97f99cac837d935e9c1ca43d8ea8a582110c6553b0f8a31fc05a35be03f6a19f
+    mediaSha256: 0fdf82873e612d8e1a8c21517b53b3336f57a759d11625d1880893fe6be1b0df
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-087
+    printedReference: Asset 37; Rig 40–44
+    relatedSourcePanels:
+    - asset-p037
+    - rig-p040
+    - rig-p041
+    - rig-p042
+    - rig-p043
+    - rig-p044
+- id: animation-p088
+  group: source-animation-p088
+  image: media/animation-p088.avif
+  caption: Cheetah spine and tail movement
+  notes:
+    action: Animation · page 88
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      CHEETAH PURSUIT | JR-ANM-088                                                                   Asset 37; Rig 40–44
+
+
+                             Cheetah spine and tail movement
+
+      Coordinate flexible spine flexion and scapula movement with the gallop. Tail follows turns as a
+      damped balance layer.
+
+                 Existing design reference                                   Timing & control intent
+
+                                                                   Key local controls relative to evaluated
+                                                                   support phases.
+
+
+
+
+                                                                   Author an individual Action with the source rig.
+                                                                   Preview contact targets, evaluated meshes and
+                                                                   envelope at the actual motor trajectory.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                  0%                             35%                        70%                       100%
+
+
+
+
+                Gather                         Extend                       Load                      Gather
+
+               Spine flex                    Tail counter                Fore support                 Repeat
+
+
+
+                                                     Animation contract
+
+        Spine                           Gather during hind recovery; extend during airborne travel
+
+
+        Tail                            Six links × .12 m; total .72 m
+
+
+        Scapula                         Translate/rotate with fore reach, no limb stretch
+
+
+        Bounds                          Full gallop L2.70/W.85/H1.15
+
+
+
+
+       Acceptance gate                                            Design boundary
+       No mesh stretch, joint flips, contact drift or             Proposed animation keys only; existing source
+       silhouette change.                                         actor, dimensions and gameplay roles remain
+                                                                  unchanged.
+
+
+
+       JR-ANM-088 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                               088 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 88
+    heading: Cheetah spine and tail movement
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 68dbf91fe7f23da03675ad77e3a7c52dc4dc7e268f91290d79b8089f18b9910e
+    mediaSha256: 76273fe5fab86f9e9e8fbe499f13cf7dbebd913d6bcd21e20ea952e5ecfb375f
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-088
+    printedReference: Asset 37; Rig 40–44
+    relatedSourcePanels:
+    - asset-p037
+    - rig-p040
+    - rig-p041
+    - rig-p042
+    - rig-p043
+    - rig-p044
+- id: animation-p089
+  group: source-animation-p089
+  image: media/animation-p089.avif
+  caption: Cheetah turning and path changes
+  notes:
+    action: Animation · page 89
+    caption: |2
+                                          3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                          JUNGLE RASCAL
+      CHEETAH PURSUIT | JR-ANM-089                                                            Asset 37; Rig 40–44; Asset 10–13
+
+
+                              Cheetah turning and path changes
+
+      Cheetah follows the reachable ground route and existing connectors. Rotate continuously with
+      the tangent; preserve source anatomy and contact order.
+
+                   Existing design reference                                     Timing & control intent
+
+                                                                        Motor chooses valid ground link; keep
+                                                                        phase/history on merge.
+
+
+
+
+                                                                        Author an individual Action with the source rig.
+                                                                        Preview contact targets, evaluated meshes and
+                                                                        envelope at the actual motor trajectory.
+                   Source artwork • design identity only
+
+
+                               Key poses and event sequence | normalized phase
+
+                       Entry                                    Curve                                   Exit
+
+
+      L                                           L                                       L
+      C                                           C                                       C
+      R                                           R                                       R
+
+                   Current lane                              Connector                               New lane
+
+                      Approach                             Tangent follows                            Continue
+
+
+
+                                                       Animation contract
+
+           Sweep                          2.70/.85/1.15; validate actual curved swept volume
+
+
+           Contact                        Hind hip/stifle/hock Z.70/.47/.20; paws .145/.095
+
+
+           Body                           Tail .72 m in six .12 m links; flexible spine
+
+
+           Route                          No jumping across paths or shortcuts; actual grade
+
+
+
+
+          Acceptance gate                                            Design boundary
+          CHE negotiates left/right connectors without               Proposed animation keys only; existing source
+          teleport, foot slide or clipping.                          actor, dimensions and gameplay roles remain
+                                                                     unchanged.
+
+
+
+       JR-ANM-089 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+          Aurora Dreamiverse • Blender animation specification                                                   089 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 89
+    heading: Cheetah turning and path changes
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: bcacfa23e969aece2f01f4fcb4d86332554e03497223629123fa158ee3790472
+    mediaSha256: 2b6c01a9cbe72f8cde6d17ed5f7eb048a8e808d5dd58435944f9f86f17246e72
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-089
+    printedReference: Asset 37; Rig 40–44; Asset 10–13
+    relatedSourcePanels:
+    - asset-p010
+    - asset-p011
+    - asset-p012
+    - asset-p013
+    - asset-p037
+    - rig-p040
+    - rig-p041
+    - rig-p042
+    - rig-p043
+    - rig-p044
+- id: animation-p090
+  group: source-animation-p090
+  image: media/animation-p090.avif
+  caption: Cheetah canopy-underpass pursuit
+  notes:
+    action: Animation · page 90
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      CHEETAH PURSUIT | JR-ANM-090                                                        Asset 37; Rig 40–44; Asset 26
+
+
+                           Cheetah canopy-underpass pursuit
+
+      While the hero traverses canopy grips, cheetah continues only on the connected ground graph
+      below. No climbing or chaser switching.
+
+                Existing design reference                                  Timing & control intent
+
+                                                                 Preserve same actor and route
+                                                                 progress across ASC/CAN/DSC.
+
+
+
+
+                                                                 Author an individual Action with the source rig.
+                                                                 Preview contact targets, evaluated meshes and
+                                                                 envelope at the actual motor trajectory.
+                Source artwork • design identity only
+
+
+                           Key poses and event sequence | normalized phase
+
+                 ASC                            CAN                       DSC                         GND
+
+
+
+
+           Ground chase                     Underpass                   Follow                     Continue
+
+             Hero climbs                    Ground route             Hero descends                 Same actor
+
+
+
+                                                    Animation contract
+
+        Chase sweep                    2.70/.85/1.15
+
+
+        Canopy                         Main grip H5.90–6.15; nominal foot H≥3.65
+
+
+        Route                          Reachable ground projection; ground graph remains continuous
+
+
+        Collision                      No catch from distance or height projection
+
+
+
+
+       Acceptance gate                                          Design boundary
+       CHE remains grounded; no foliage/branch                  Proposed animation keys only; existing source
+       penetration, false catch or actor switch.                actor, dimensions and gameplay roles remain
+                                                                unchanged.
+
+
+
+       JR-ANM-090 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                              090 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 90
+    heading: Cheetah canopy-underpass pursuit
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: f85903316a93834aeb9d66f57fc55d521ed30ae9df2e0f46d63bd5286b469754
+    mediaSha256: 275e02878102774ca0e6b95b200135365889648b954706fc93f91aad0986e97b
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-090
+    printedReference: Asset 37; Rig 40–44; Asset 26
+    relatedSourcePanels:
+    - asset-p026
+    - asset-p037
+    - rig-p040
+    - rig-p041
+    - rig-p042
+    - rig-p043
+    - rig-p044
+- id: animation-p091
+  group: source-animation-p091
+  image: media/animation-p091.avif
+  caption: Cheetah capture sequence
+  notes:
+    action: Animation · page 91
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      CHEETAH PURSUIT | JR-ANM-091                                                       Concept 18; Asset 37; Rig 40–44
+
+
+                                     Cheetah capture sequence
+
+      Present a playful nonviolent terminal reaction by the same cheetah once actual collision between
+      the runner and pursuer is confirmed.
+
+                 Existing design reference                                  Timing & control intent
+
+                                                                  Confirmed terminal event → pose →
+                                                                  result. Duration not fixed.
+
+
+
+
+                                                                  Author an individual Action with the source rig.
+                                                                  Preview contact targets, evaluated meshes and
+                                                                  envelope at the actual motor trajectory.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+               Collision                        React                      Hold                       Result
+
+
+
+
+            Confirmed                           Settle                Capture pose                  Transition
+
+               Motor ends                      No harm                   One event                   Terminal
+
+
+
+                                                     Animation contract
+
+        Actor                           CHE only; same selected pursuer
+
+
+        Contact                         Actual collision; no distance-based capture
+
+
+        Pose                            Stop locomotion, orient, hold expressive pose; no attacks
+
+
+        Result                          Freeze simulation; transition exactly once
+
+
+
+
+       Acceptance gate                                           Design boundary
+       No biting, striking, second collision, health rule        Capture outcome is confirmed; pose/staging is a
+       or change of pursuer.                                     nonviolent proposal, not an approved scripted
+                                                                 gesture.
+
+
+
+       JR-ANM-091 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                               091 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 91
+    heading: Cheetah capture sequence
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 64be26045cd95398ceb0387ff6a1d26ee69718ef9ab4dd20ef0a5b0c856b5b2c
+    mediaSha256: c30056458912f6fe7ac536a9f1e7b398d595b66c73ab1c2780300995e6a26a28
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-091
+    printedReference: Concept 18; Asset 37; Rig 40–44
+    relatedSourcePanels:
+    - asset-p037
+    - concept-p018
+    - rig-p040
+    - rig-p041
+    - rig-p042
+    - rig-p043
+    - rig-p044

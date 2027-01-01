@@ -1,0 +1,161 @@
+---
+schemaVersion: 3
+metadata:
+  id: game-run-lifecycle-result-retry-and-recovery
+  title: Run Lifecycle — Result Retry And Recovery
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.game
+    id: run-lifecycle
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: result-retry-and-recovery
+  description: Jungle Rascal design reference for Run Lifecycle — Result Retry And Recovery.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Run Lifecycle — Result Retry And Recovery.
+  tags:
+  - jungle-rascal
+  - result-retry-and-recovery
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1440
+      height: 1018
+    aspect_ratio: 1440:1018
+groups:
+- id: source-architecture-p017
+  title: Gameplay Runtime | Capture, result and Try Again
+  parent: null
+  description: System Architecture · page 17
+- id: source-architecture-p018
+  title: Gameplay Runtime | Lifecycle, performance and local recovery
+  parent: null
+  description: System Architecture · page 18
+panels:
+- id: architecture-p017
+  group: source-architecture-p017
+  image: media/architecture-p017.avif
+  caption: Gameplay Runtime | Capture, result and Try Again
+  notes:
+    action: System Architecture · page 17
+    caption: |2
+       JUNGLE
+       RASCAL
+                          Jungle Rascal
+                           System Architecture • Technical design proposal
+
+
+
+
+        Gameplay Runtime | Capture, result and Try Again
+
+      Finalize once on the collision tick, play capture, then permit a new run without waiting for any network acknowledgement.
+
+
+
+                  Simulation                                Coordinator                                   Local store                      Result screen
+
+                         Terminal collision (runId, tick, hazardId)
+
+
+                                                                      Atomic save: immutable summary +
+                                                                           pending sync if enabled
+
+                                                                       Durable save success / failure
+
+
+                                                                                              Capture finished → display result
+
+
+                                                                                           Try Again → new runId / fresh context
+
+
+
+
+        Result contract                                                                       Save error
+        RunSummary contains ID, manifest ID, pinned versions, encounter,                      Retain summary in memory and give retry; do not mark it synced. A
+        distance, elapsed simulation ticks, collected fruit/herbs and terminal                result accepted locally is not a trusted global score.
+        reason.
+
+
+
+       Presentation can complete even when a server call fails; pending sync belongs to the old run, not the next one.
+
+
+      JUNGLE RASCAL / TECHNICAL DESIGN                                Proposed architecture • 23 December 2026                                                    17 / 37
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: architecture
+    page: 17
+    heading: Gameplay Runtime | Capture, result and Try Again
+    pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
+    renderedRgbSha256: 9dc80ce8fd8023637c3cf6ef3987baa5b1e9e391baf908b22c9e33cb41aa7165
+    mediaSha256: d0fb31496e23b967f4d099b4ccdba4885446d3d1ca905bb5a8adce87922774f7
+    avifQuality: 60
+    pixelWidth: 1440
+    pixelHeight: 1018
+- id: architecture-p018
+  group: source-architecture-p018
+  image: media/architecture-p018.avif
+  caption: Gameplay Runtime | Lifecycle, performance and local recovery
+  notes:
+    action: System Architecture · page 18
+    caption: |2
+       JUNGLE
+       RASCAL
+                            Jungle Rascal
+                            System Architecture • Technical design proposal
+
+
+
+
+        Gameplay Runtime | Lifecycle, performance and local recovery
+
+      Bound CPU, memory and storage independently of accumulated run distance. Start with device profiling rather than a guessed capacity.
+
+
+
+        Frame workload                        Proposed 30 fps target gives 33.3 ms/frame; profile CPU/GPU and thermal stability on the chosen minimum device.
+
+
+        Streaming / pools                     Pool hazard actors and pickups; reuse chunk assets; release references after runner and chaser pass.
+
+
+        Rendering                             Use mesh LODs, instanced foliage, simplified collision and scalable shadows; preserve obstacle visibility.
+
+
+        App suspension                        Stop simulation clock and persist completed results/outbox. Do not fast-forward background wall time on resume.
+
+
+        Save recovery                         Use transactional local storage or atomic write/rename with checksum/schema version; recover last valid state on launch.
+
+
+
+
+        Memory safety                                                                          Policy decision
+        Measure peak chunk overlap, textures and animation buffers. Degrade                    Mid-run restore, memory thresholds and device target are open.
+        visual quality before reducing gameplay reachability or collision fidelity.            Default to explicit interrupted-run recovery, not fabricated successful
+                                                                                               results.
+
+
+
+       No network operation or synchronous asset load belongs on the per-tick critical path.
+
+
+      JUNGLE RASCAL / TECHNICAL DESIGN                                 Proposed architecture • 23 December 2026                                                          18 / 37
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: architecture
+    page: 18
+    heading: Gameplay Runtime | Lifecycle, performance and local recovery
+    pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
+    renderedRgbSha256: 41b7a48e1726276b143736148d6a43ff7dd62c03d422f3bb40a83df15c666b07
+    mediaSha256: 5d284321914ef498dc10ead2c228301fe80ef2ff2efa34a080f33577d4cba911
+    avifQuality: 60
+    pixelWidth: 1440
+    pixelHeight: 1018

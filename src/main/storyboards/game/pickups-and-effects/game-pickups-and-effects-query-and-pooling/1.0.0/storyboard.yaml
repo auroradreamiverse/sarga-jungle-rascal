@@ -1,0 +1,428 @@
+---
+schemaVersion: 3
+metadata:
+  id: game-pickups-and-effects-query-and-pooling
+  title: Pickups And Effects — Query And Pooling
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.game
+    id: pickups-and-effects
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: query-and-pooling
+  description: Jungle Rascal design reference for Pickups And Effects — Query And Pooling.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Pickups And Effects — Query And Pooling.
+  tags:
+  - jungle-rascal
+  - query-and-pooling
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p067
+  title: Pickup query and collision optimization
+  parent: null
+  description: Game Asset Optimization · page 67
+- id: source-optimization-p068
+  title: Collectible pooling and instance reuse
+  parent: null
+  description: Game Asset Optimization · page 68
+- id: source-integration-p071
+  title: Pickup queries, collision and gameplay integration
+  parent: null
+  description: Game Asset Export and Integration · page 71
+- id: source-integration-p072
+  title: Collectible pooling and instance management
+  parent: null
+  description: Game Asset Export and Integration · page 72
+panels:
+- id: optimization-p067
+  group: source-optimization-p067
+  image: media/optimization-p067.avif
+  caption: Pickup query and collision optimization
+  notes:
+    action: Game Asset Optimization · page 67
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      COLLECTIBLES | JR-OPT-067                                                                      P1 19,24,56–58; PA 10
+
+
+
+                      Pickup query and collision optimization
+
+      Maintain a deterministic, mesh-independent pickup query for the already defined nonblocking
+      collectible. Broad-phase acceleration must never change the collection test or remove the host.
+
+
+                 Existing design reference                                 Budget / measurement plan
+
+                                                                     BROAD PHASE
+                                                                     Nearby active anchors
+
+
+                                                                     EXACT CHECK
+                                                                     XY .85; Z ±.45
+
+
+                                                                     COMMIT
+                                                                     Collect once; retain host
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Exact query                   Radius .85 m XY, ±.45 m Z; runner ground reference +1.00 m; canopy
+                                      reference grip−.80 m. Use actual asset centre.
+
+        Index                         Per-module spatial cells or engine overlap candidates; include neighbor cells
+                                      at seam; exact query runs on all candidates.
+
+        Collision                     Nonblocking query only, not rendered mesh collision; LOD/camera/visibility
+                                      cannot disable eligible pickup.
+
+        Events                        Unique anchor-instance ID; atomically mark collected, emit existing FX,
+                                      remove only picked mesh; no extra score rules.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Build                                 02 Replay                            03 Profile
+        Store validated anchors and              Test exact radius                    Record candidates, exact tests
+        separate lightweight query data.         inclusions/exclusions, movement,     and duplicate-event count.
+                                                 seam and simultaneous
+                                                 candidates.
+
+
+
+       Acceptance gate                                            Design boundary
+       Zero missed legal pickups, false positives or              Proposed production budgets; actual meshes,
+       duplicate events versus reference query.                   device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-067 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                              067 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 67
+    heading: Pickup query and collision optimization
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: eece69a6a0ba402b4f049ab42e4b0d995f324e039e5ea053be9320dbcbb1c595
+    mediaSha256: 756733b10d2299a1cfa57d1fe7e13585686314f4d00afdce835a0f3bcbd507e5
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-067
+    printedReference: P1 19,24,56–58; PA 10
+    relatedSourcePanels:
+    - asset-p019
+    - asset-p024
+    - asset-p056
+    - asset-p057
+    - asset-p058
+- id: optimization-p068
+  group: source-optimization-p068
+  image: media/optimization-p068.avif
+  caption: Collectible pooling and instance reuse
+  notes:
+    action: Game Asset Optimization · page 68
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      COLLECTIBLES | JR-OPT-068                                                                       P1 19,24,56–58; PA 10
+
+
+
+                        Collectible pooling and instance reuse
+
+      Reuse collectible and host render instances across recycled modules. Keep collected-state
+      ownership tied to a unique active occurrence, never an old instance or mesh identity.
+
+
+                Existing design reference                                    Budget / measurement plan
+
+                                                                      ACQUIRE
+                                                                      Reset all pooled state
+
+
+                                                                      LIVE
+                                                                      Anchor + occurrence ID
+
+
+                                                                      RECYCLE
+                                                                      Release after safe retirement
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Pool key                      Asset ID + LOD/material revision; unique module occurrence and anchor ID
+                                      separate from pooled object.
+
+        Reset                         Transform, stem attachment, query enabled, collected flag, FX state,
+                                      visibility and event ownership reset at acquire.
+
+        Lifetime                      Retire only after hero and pursuer no longer depend on module; preserve
+                                      current occurrence collection state until retirement.
+
+        Budget                        Prewarm measured peak active count + 20% trial headroom; record real
+                                      allocation/peak and no unbounded growth.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Prewarm                               02 Recycle                          03 Stress
+        Populate pool by source asset            Detach safely, clear event          Repeat seams and module reuse;
+        family, not by authored                  bindings and old query state        compare event counts and
+        coordinates.                             before reuse.                       memory trend.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       Exact same pickups and host retention; no stale             Proposed production budgets; actual meshes,
+       collected flags or duplicate query events.                  device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-068 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                               068 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 68
+    heading: Collectible pooling and instance reuse
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 16b037f2530689d8a9b896d347fa5c4ade453847d79a2a0b39ecafc7814f6b65
+    mediaSha256: 30b1cce374056d3ff7a55e2eeb1de94bde8319652de31485685d4a4edc83945b
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-068
+    printedReference: P1 19,24,56–58; PA 10
+    relatedSourcePanels:
+    - asset-p019
+    - asset-p024
+    - asset-p056
+    - asset-p057
+    - asset-p058
+- id: integration-p071
+  group: source-integration-p071
+  image: media/integration-p071.avif
+  caption: Pickup queries, collision and gameplay integration
+  notes:
+    action: Game Asset Export and Integration · page 71
+    caption: |2
+                         3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                          JUNGLE RASCAL
+      COLLECTIBLES | JR-INT-071                                                               P1 19,24,56–58; PA 10–14; P6 67
+
+
+
+          Pickup queries, collision and gameplay integration
+
+      Create a mesh-independent pickup component or query adapter for the established regular fruits
+      and Leapleaf. Collection authority belongs to the validated occurrence and exact spatial test.
+
+
+                 Existing design reference                                            Integration flow
+
+                                                                       CANDIDATES
+                                                                       Active route-local anchors
+
+
+                                                                       EXACT CHECK
+                                                                       85 cm XY; ±45 cm Z
+
+
+                                                                       COMMIT
+                                                                       One ID + original FX
+          Existing source art / schematic; not an engine capture
+
+
+
+                       Export / import contract | implementation and source lock
+
+        Query                           In source coordinates .85 m horizontal radius, ±.45 m vertical; UE 85/45 cm.
+                                        Runner ref ground+100 cm, canopy grip−80 cm; evaluate horizontal plane in UE.
+
+        Role                            Nonblocking; actual source fruit or herb centre, route-filtered; never depend
+                                        on visual LOD/camera/host foliage.
+
+        Ownership                       Unique (moduleOccurrenceId, anchorId); validate once then atomically mark
+                                        collected, emit established effect and remove only target visual.
+
+        Integration                     Candidate overlap/spatial index only narrows search; same exact test for all
+                                        candidates incl. seam. No new score/power rule.
+
+
+
+                                              Build and integration workflow
+
+        01 Implement                               02 Connect                          03 Replay
+        Define source-ID query records             Use actual motor route/reference    Test exact boundary in/out,
+        and separate nonblocking                   and confirmed occurrence event.     seam, speed and duplicate event.
+        channel.
+
+
+
+
+       Acceptance gate                                               Design boundary
+       Exact same legal pickup and nonpickup; no                     Proposed implementation; actual asset export,
+       duplicate, blocker or host removal.                           import and engine-side validation pending.
+
+
+
+
+                              JR-INT-071 • Specification • Import / gameplay tests pending
+
+
+       Aurora Dreamiverse • Blender-to-Unreal integration specification                                        071 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 71
+    heading: Pickup queries, collision and gameplay integration
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 5362cd0470955d3f83feb247427d6fbb6d7d5edb6b66ceaee3b31e1bf94467cf
+    mediaSha256: 146572ef84201ba937fe4ce2ed433eda99f5413fff9cbd3942f69edbaa51012c
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-071
+    printedReference: P1 19,24,56–58; PA 10–14; P6 67
+    relatedSourcePanels:
+    - asset-p019
+    - asset-p024
+    - asset-p056
+    - asset-p057
+    - asset-p058
+    - optimization-p067
+- id: integration-p072
+  group: source-integration-p072
+  image: media/integration-p072.avif
+  caption: Collectible pooling and instance management
+  notes:
+    action: Game Asset Export and Integration · page 72
+    caption: |2
+                         3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                          JUNGLE RASCAL
+      COLLECTIBLES | JR-INT-072                                                                  P1 19,24,56–58; PA 10; P6 68
+
+
+
+                Collectible pooling and instance management
+
+      Pool instances rather than source assets. Keep immutable mesh/material identity separate from
+      the active occurrence collection state and placement transform.
+
+
+                 Existing design reference                                           Integration flow
+
+                                                                       ACQUIRE
+                                                                       Asset ID + reset state
+
+
+                                                                       ACTIVE
+                                                                       Unique occurrence + anchor
+
+
+                                                                       RECYCLE
+                                                                       Release after safe retirement
+          Existing source art / schematic; not an engine capture
+
+
+
+                       Export / import contract | implementation and source lock
+
+        Pool                            Proposed pool keyed by canonical asset ID/revision. Static source assets
+                                        shared; prewarm measured peak active count +20% trial.
+
+        Reset                           Clear collected flag, transform, host attachment, query state, visibility,
+                                        FX/event callbacks and previous occurrence identity.
+
+        Lifetime                        Keep current occurrence collection state until safe module retirement; retire
+                                        only when both hero and pursuer no longer depend on it.
+
+        Integration                     Module manages active pickup records and returns pooled render/query
+                                        representation; no duplicate collection on recycled actors.
+
+
+
+                                              Build and integration workflow
+
+        01 Prewarm                                 02 Spawn                            03 Recycle
+        Load relevant canonical asset              Bind unique occurrence, source      Clear event/attachment state and
+        and create pool slots.                     transform and exact query.          test repeated module reuse.
+
+
+
+
+       Acceptance gate                                              Design boundary
+       No stale pickup status, duplicate query, ghost               Proposed implementation; actual asset export,
+       actor or monotonic memory growth.                            import and engine-side validation pending.
+
+
+
+
+                              JR-INT-072 • Specification • Import / gameplay tests pending
+
+
+       Aurora Dreamiverse • Blender-to-Unreal integration specification                                        072 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 72
+    heading: Collectible pooling and instance management
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: f57a6b4a614dde4e1125f9c0de670e7551989835c26375d290d74ac057ba0739
+    mediaSha256: 100d8899f1ae846cff0b9b895730bcc7144c63e862a0644f32585a271aacb8c1
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-072
+    printedReference: P1 19,24,56–58; PA 10; P6 68
+    relatedSourcePanels:
+    - asset-p019
+    - asset-p024
+    - asset-p056
+    - asset-p057
+    - asset-p058
+    - optimization-p068

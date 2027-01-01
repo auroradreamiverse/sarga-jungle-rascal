@@ -1,0 +1,219 @@
+---
+schemaVersion: 3
+metadata:
+  id: game-input-and-movement-input-motor-and-traversal
+  title: Input And Movement — Input Motor And Traversal
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.game
+    id: input-and-movement
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: input-motor-and-traversal
+  description: Jungle Rascal design reference for Input And Movement — Input Motor And Traversal.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Input And Movement — Input Motor And Traversal.
+  tags:
+  - jungle-rascal
+  - input-motor-and-traversal
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1440
+      height: 1018
+    aspect_ratio: 1440:1018
+groups:
+- id: source-architecture-p011
+  title: Gameplay Runtime | Input mapping and runner motor
+  parent: null
+  description: System Architecture · page 11
+- id: source-architecture-p012
+  title: Gameplay Runtime | Ground-to-canopy transition
+  parent: null
+  description: System Architecture · page 12
+- id: source-architecture-p013
+  title: Gameplay Runtime | Connected vine mesh and pursuer projection
+  parent: null
+  description: System Architecture · page 13
+panels:
+- id: architecture-p011
+  group: source-architecture-p011
+  image: media/architecture-p011.avif
+  caption: Gameplay Runtime | Input mapping and runner motor
+  notes:
+    action: System Architecture · page 11
+    caption: |2
+       JUNGLE
+       RASCAL
+                           Jungle Rascal
+                           System Architecture • Technical design proposal
+
+
+
+
+        Gameplay Runtime | Input mapping and runner motor
+
+      Separate gesture recognition from movement execution. Commands work against the current traversal state and approved affordances.
+
+
+
+        Path switch                         Left/right intent requests an eligible neighbouring connector; movement follows its spline.
+
+
+        Jump                                Use a configured jump trajectory and collision sweep; apply active jump modifier when allowed.
+
+
+        Feet-first slide                    Brief downward swipe; lower collision envelope during the slide, restore only with clearance.
+
+
+        Forward roll                        Distinct forward-roll motor state and collision shape. Exact gesture remains open.
+
+
+        Canopy travel                       Use left/right route choices at connected vine junctions; ascent/descent are automatic.
+
+
+
+
+        State arbitration                                                                   Animation contract
+        Motor validates transitions against current action, ground support,                 Motor owns logical movement and hit volumes. Animator samples
+        clearances and entry window. Reject or queue only according to                      state; blend and IK cannot grant extra movement or collision immunity.
+        defined rules.
+
+
+
+       Exact gesture thresholds, action durations, chaining, roll input and balance values require playtesting.
+
+
+      JUNGLE RASCAL / TECHNICAL DESIGN                              Proposed architecture • 23 December 2026                                                    11 / 37
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: architecture
+    page: 11
+    heading: Gameplay Runtime | Input mapping and runner motor
+    pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
+    renderedRgbSha256: 6a27ce369332bce1a16eb3b85de3a2369cf3d5d6449e023a3374ad6b4ca6eea0
+    mediaSha256: 17ff108d92ceb4dcdf6dd7801931a85976a28420a7eaf70caf067280cae2ee07
+    avifQuality: 60
+    pixelWidth: 1440
+    pixelHeight: 1018
+- id: architecture-p012
+  group: source-architecture-p012
+  image: media/architecture-p012.avif
+  caption: Gameplay Runtime | Ground-to-canopy transition
+  notes:
+    action: System Architecture · page 12
+    caption: |2
+       JUNGLE
+       RASCAL
+                          Jungle Rascal
+                          System Architecture • Technical design proposal
+
+
+
+
+        Gameplay Runtime | Ground-to-canopy transition
+
+      A matched entry link hands movement from ground graph to vine graph; descent links return to an eligible ground path.
+
+
+
+
+              GROUND                          ASCEND                            CANOPY                          DESCEND                       GROUND
+
+        Approach climb trigger            Follow entry spline               Hand-over-hand                    Follow exit spline           Continue same run
+
+
+
+
+                                                     Single RunContext • continuous progress across graphs
+
+
+
+
+        Transition preconditions                                                           Transfer state
+        Entry must be reachable and its entire climb/exit route loaded. Lock               Pass edgeId, distance, speed and mode across linked sockets. Align
+        incompatible ground actions during the transition; preserve run clock              motor, camera and hands before enabling the next movement state.
+        and pursuer identity.
+
+
+
+       Concept confirms automatic climb and descent; transition movement tuning and canopy collision rules remain open.
+
+
+      JUNGLE RASCAL / TECHNICAL DESIGN                             Proposed architecture • 23 December 2026                                                 12 / 37
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: architecture
+    page: 12
+    heading: Gameplay Runtime | Ground-to-canopy transition
+    pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
+    renderedRgbSha256: 293fe0ddd2fe71e269b51afde50391de6499eb55498a6955d9d9c44e400a1838
+    mediaSha256: dd045fe646539ee319aecf179c82eff32a4e2e4f59611feb416f0e037ec0c6e5
+    avifQuality: 60
+    pixelWidth: 1440
+    pixelHeight: 1018
+- id: architecture-p013
+  group: source-architecture-p013
+  image: media/architecture-p013.avif
+  caption: Gameplay Runtime | Connected vine mesh and pursuer projection
+  notes:
+    action: System Architecture · page 13
+    caption: |2
+       JUNGLE
+       RASCAL
+                          Jungle Rascal
+                          System Architecture • Technical design proposal
+
+
+
+
+        Gameplay Runtime | Connected vine mesh and pursuer projection
+
+      Treat the logical traversal graph as separate from the natural vine mesh. The pursuer moves on the ground below.
+
+
+
+        CANOPY GRAPH
+                                                                                Runner on vine edge
+
+
+
+
+                                   Ascent                                                       progress projection                                       Descent
+        GROUND GRAPH
+
+
+                                                                       Pursuer stays below
+
+
+
+
+        Vine traversal                                                                     Chaser projection
+        Author cross-linked vine edges and handhold sockets with continuity at             Map canopy forward progress to a reachable ground point via authored
+        joins. Motor follows the selected edge; animation uses alternating grip            projection links. Keep ground pathfinding active; reconnect pursuit after
+        targets.                                                                           descent.
+
+
+
+       Natural vines may vary visually; only marked load-bearing gameplay links are traversable.
+
+
+      JUNGLE RASCAL / TECHNICAL DESIGN                             Proposed architecture • 23 December 2026                                                      13 / 37
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: architecture
+    page: 13
+    heading: Gameplay Runtime | Connected vine mesh and pursuer projection
+    pdfSha256: 2b23f563611d4e95ad9fbb9dcfdc9ce0010b218558f82cbf2d7e33c06630656f
+    renderedRgbSha256: 5b9b0460e75bf975b5bcc0b768a638c60e94480eb066685267cd19dfe99ea9a8
+    mediaSha256: e64cc0af4296ec1e08fb3a67678e3842ac8df897a550cfaa032f840824ef2203
+    avifQuality: 60
+    pixelWidth: 1440
+    pixelHeight: 1018

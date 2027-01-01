@@ -1,0 +1,127 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-obstacle-sections-materials-02
+  title: Obstacle Sections — Materials · Part 2
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track
+    id: obstacle-sections
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials/part-2
+  description: Jungle Rascal design reference for Obstacle Sections — Materials · Part 2.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Obstacle Sections — Materials · Part 2.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p111
+  title: Ground collectible module
+  parent: null
+  description: Materials and Texturing · page 111
+panels:
+- id: material-p111
+  group: source-material-p111
+  image: media/material-p111.avif
+  caption: Ground collectible module
+  notes:
+    action: Materials and Texturing · page 111
+    caption: |2
+                              3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      TRACK MATERIAL ASSEMBLY | JR-TEX-111                                         SOURCE: PDF 1, P. 19; PDF 2, P. 103
+
+
+                                    Ground collectible module
+
+      Attach fruit and Leapleaf to living hosts on the FWD-01 module. Assign existing materials to
+      independent collectible instances and preserve the route-filtered query.
+
+
+               Source appearance reference                                  Construction schematic
+
+                                                                                            Soil mask
+
+                                                                                            Plant zones
+
+                                                                                            Fruit
+
+                                                                                            Leapleaf
+
+
+                                                                                        Plan / +Y up
+                                                                                        Diagram only
+               Inherited illustration / model schematic
+                                                                              Diagram • proposed workflow
+
+
+
+                                                    Technical settings
+        Ground                      FWD-01; row 97
+
+        Host and fruit              G01 row 84; R01/Y01 rows 82–83
+
+        Herb                        H01 row 86; candidates H02–05 disabled
+
+        Anchors                     F01–F04 + H01 as exact p.19 coordinates
+
+        Query                       XY .85 m / Z±.45 m; fruit H1.10 m
+
+
+
+                                           Blender construction workflow
+
+        01 Attachment                   Assign the original host and fruit material. Ensure real stem connection,
+                                        whole fruit and readable silhouette; no floating icons.
+
+
+        02 Herb                         Use Leapleaf distinctive yellow-green veins and own separate shader; host
+                                        crown nonblocking. Keep candidate herbs out of active material pool.
+
+
+        03 Pickup removal               Retain host appearance when fruit/herb removed. No baked fruit shadow
+                                        or residual image. Keep roots outside clear corridor, reserve ≥.15 m.
+
+
+
+       Source requirement                                         Acceptance
+       p.19 example F01–04 + H01; normal fruits                   Check attached and collected states for each
+       identical pickup role; no material defines                 anchor and all routes; no hidden fruit or
+       query.                                                     changed scoring.
+
+
+
+                JR-TEX-111 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                               111 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 111
+    heading: Ground collectible module
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 0a3de95319ae71c88d8b46c2b4ef27a750b213e281b286488217af180e625c0a
+    mediaSha256: 885e1d15ca04d724c99f53f489a0fc90510651c9b122ac2ffe96819edd7ad043
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-111
+    printedReference: 'SOURCE: PDF 1, P. 19; PDF 2, P. 103'
+    relatedSourcePanels:
+    - asset-p019
+    - model-p103

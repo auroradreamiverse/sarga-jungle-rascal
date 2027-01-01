@@ -1,0 +1,608 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-movement-hand-over-hand-cycle
+  title: Hero Movement — Hand Over Hand Cycle
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: movement
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: hand-over-hand-cycle
+  description: Jungle Rascal design reference for Hero Movement — Hand Over Hand Cycle.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Movement — Hand Over Hand Cycle.
+  tags:
+  - jungle-rascal
+  - hand-over-hand-cycle
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p044
+  title: Left-hand canopy reach
+  parent: null
+  description: Animation · page 44
+- id: source-animation-p045
+  title: Right-hand canopy reach
+  parent: null
+  description: Animation · page 45
+- id: source-animation-p046
+  title: Hand-over-hand movement cycle
+  parent: null
+  description: Animation · page 46
+- id: source-animation-p047
+  title: Canopy torso and pelvis movement
+  parent: null
+  description: Animation · page 47
+- id: source-animation-p048
+  title: Canopy leg and foot movement
+  parent: null
+  description: Animation · page 48
+- id: source-animation-p049
+  title: Canopy curved-route movement
+  parent: null
+  description: Animation · page 49
+panels:
+- id: animation-p044
+  group: source-animation-p044
+  image: media/animation-p044.avif
+  caption: Left-hand canopy reach
+  notes:
+    action: Animation · page 44
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      CANOPY MOVEMENT | JR-ANM-044                                                                        Asset 21; Rig 93
+
+
+                                         Left-hand canopy reach
+
+      Move the left hand to the next valid handle while the right hand carries the body.
+
+
+                 Existing design reference                                     Timing & control intent
+
+                                                                    Next actual target within authored
+                                                                    contact spacing.
+
+
+
+
+                                                                    Create a dedicated Action or transition strip; key
+                                                                    evaluated contact IK and body pose. Preview
+                                                                    against the exact route and costume.
+                 Source artwork • design identity only
+
+
+                             Key poses and event sequence | normalized phase
+
+                  0%                             35%                         70%                        100%
+
+
+
+
+           Right support                     Left swing                  Left contact                 Transfer
+
+              Right locked                     Left free                   Both fixed                 Left loaded
+
+
+
+                                                     Animation contract
+
+        Spacing                         Arc step ≤.50 m; lateral Δ≤.20 m
+
+
+        Branch                          Contact step .45 m; lateral ±.15 m
+
+
+        Arm                             Left IK locks actual surface; right release later
+
+
+        Body                            Rotate chest to reach without arm stretching
+
+
+
+
+       Acceptance gate                                             Design boundary
+       Support never lost; left fingers avoid clipping or          Existing source route and rig dimensions govern;
+       floating.                                                   phase guides are proposed. Motor owns
+                                                                   progress, eligibility and collisions.
+
+
+
+       JR-ANM-044 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                 044 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 44
+    heading: Left-hand canopy reach
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 0f2a5c1ac893cfe9bb2990133db40e1377730b9c6ebee09723697fc3c86fe9ee
+    mediaSha256: 8de15d06d8858db52e5d355e0e71180d0140b4e4e834c2891403dc2a053ed3f9
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-044
+    printedReference: Asset 21; Rig 93
+    relatedSourcePanels:
+    - asset-p021
+    - rig-p093
+- id: animation-p045
+  group: source-animation-p045
+  image: media/animation-p045.avif
+  caption: Right-hand canopy reach
+  notes:
+    action: Animation · page 45
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      CANOPY MOVEMENT | JR-ANM-045                                                                         Asset 21; Rig 93
+
+
+                                       Right-hand canopy reach
+
+      Move the right hand to its next valid handle while left hand supports the hero.
+
+
+                 Existing design reference                                     Timing & control intent
+
+                                                                     Mirror support order, not asymmetric
+                                                                     costume geometry.
+
+
+
+
+                                                                     Create a dedicated Action or transition strip; key
+                                                                     evaluated contact IK and body pose. Preview
+                                                                     against the exact route and costume.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                  0%                             35%                         70%                         100%
+
+
+
+
+            Left support                    Right swing                 Right contact                   Transfer
+
+              Left locked                     Right free                   Both fixed                  Right loaded
+
+
+
+                                                     Animation contract
+
+        Spacing                         Main arc ≤.50 m; lateral Δ≤.20 m
+
+
+        Branch                          Step .45 m, lateral ±.15 m
+
+
+        Arm                             Right hand actual surface; left only releases after transfer
+
+
+        Costume                         Left sash and right satchel retain source sides
+
+
+
+
+       Acceptance gate                                            Design boundary
+       Right contact solved; strap stays over left                Existing source route and rig dimensions govern;
+       shoulder, no mirrored bag.                                 phase guides are proposed. Motor owns
+                                                                  progress, eligibility and collisions.
+
+
+
+       JR-ANM-045 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                   045 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 45
+    heading: Right-hand canopy reach
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 20cd0b5d54196abbd9d3f1030a65629bfe00e9c17f7cbf490985cd78c303ef7c
+    mediaSha256: f9ed239b429d3d8609ea46ccb4e7973177ed93d5a2e2697c35815411e50d66c1
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-045
+    printedReference: Asset 21; Rig 93
+    relatedSourcePanels:
+    - asset-p021
+    - rig-p093
+- id: animation-p046
+  group: source-animation-p046
+  image: media/animation-p046.avif
+  caption: Hand-over-hand movement cycle
+  notes:
+    action: Animation · page 46
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      CANOPY MOVEMENT | JR-ANM-046                                                                        Asset 21; Rig 93
+
+
+                              Hand-over-hand movement cycle
+
+      Traverse consecutive source handles by alternating fixed hand contacts and controlled body
+      swing.
+
+                 Existing design reference                                    Timing & control intent
+
+                                                                    Phase from handle progress; no fixed
+                                                                    hand cadence.
+
+
+
+
+                                                                    Create a dedicated Action or transition strip; key
+                                                                    evaluated contact IK and body pose. Preview
+                                                                    against the exact route and costume.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                0%                     25%                    50%                    75%                   100%
+
+
+
+
+         Left support            Right contact           Right support          Left contact           Left support
+
+           Right free                Two grips              Left free              Two grips              Next grip
+
+
+
+                                                     Animation contract
+
+        Hands                           Left/right GRIP_ON/OFF markers ordered
+
+
+        Root                            Motor route; match world grips, no double displacement
+
+
+        Body                            Small pendulum within r.625 m envelope
+
+
+        Cycle                           Close local phase; next handle advances in world
+
+
+
+
+       Acceptance gate                                            Design boundary
+       Three successive handles including branch and              Existing source route and rig dimensions govern;
+       seam pass without support loss.                            phase guides are proposed. Motor owns
+                                                                  progress, eligibility and collisions.
+
+
+
+       JR-ANM-046 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                 046 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 46
+    heading: Hand-over-hand movement cycle
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 60a2b16d01c11daebfd95584621fcf7a8fef75bb1b373e3bb315f4dfe6905e36
+    mediaSha256: 7d9919d482ec1d8683acff047cfc43e6385ff1a7d8efe43534f6c2c952b7aef7
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-046
+    printedReference: Asset 21; Rig 93
+    relatedSourcePanels:
+    - asset-p021
+    - rig-p093
+- id: animation-p047
+  group: source-animation-p047
+  image: media/animation-p047.avif
+  caption: Canopy torso and pelvis movement
+  notes:
+    action: Animation · page 47
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      CANOPY MOVEMENT | JR-ANM-047                                                                        Asset 21; Rig 93
+
+
+                            Canopy torso and pelvis movement
+
+      Follow the hand-load shift with chest counterrotation and a controlled pelvis swing.
+
+
+                 Existing design reference                                    Timing & control intent
+
+                                                                    Chest/pelvis keyed between contact
+                                                                    transfers.
+
+
+
+
+                                                                    Create a dedicated Action or transition strip; key
+                                                                    evaluated contact IK and body pose. Preview
+                                                                    against the exact route and costume.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                       0%                                     50%                                  100%
+
+
+
+
+                    Left load                             Dual grip                              Right load
+
+                 Pelvis under grip                       Centre swing                           Opposite load
+
+
+
+                                                     Animation contract
+
+        Spine                           Controlled FK arc; avoid excessive lumbar twist
+
+
+        Pelvis                          Root stays motor-driven; body offsets visual only
+
+
+        Envelope                        Sweep r.625 m; grip-to-feet ≤2.25 m
+
+
+        Satchel                         Damped follow-through; rigid contents retained
+
+
+
+
+       Acceptance gate                                           Design boundary
+       Mesh and costume clear grip, branch, and                  Existing source route and rig dimensions govern;
+       canopy tops throughout swing.                             phase guides are proposed. Motor owns
+                                                                 progress, eligibility and collisions.
+
+
+
+       JR-ANM-047 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                   047 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 47
+    heading: Canopy torso and pelvis movement
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 3942d1ee07d141b4a328dafff7bb08ce60ee1a47ee7a0947b7f3c37da682e59f
+    mediaSha256: 13457e8b88342b6ca8e4b32c1772c9e4c0e5bcd9ebb420df5947273ce828180f
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-047
+    printedReference: Asset 21; Rig 93
+    relatedSourcePanels:
+    - asset-p021
+    - rig-p093
+- id: animation-p048
+  group: source-animation-p048
+  image: media/animation-p048.avif
+  caption: Canopy leg and foot movement
+  notes:
+    action: Animation · page 48
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                       JUNGLE RASCAL
+      CANOPY MOVEMENT | JR-ANM-048                                                                        Asset 21; Rig 93
+
+
+                                Canopy leg and foot movement
+
+      Use modest knee flex and alternating leg swing in the suspended pose without contacting ground
+      or decorative vegetation.
+
+                Existing design reference                                     Timing & control intent
+
+                                                                    Leg motion subordinate to hand
+                                                                    support and route.
+
+
+
+
+                                                                    Create a dedicated Action or transition strip; key
+                                                                    evaluated contact IK and body pose. Preview
+                                                                    against the exact route and costume.
+                Source artwork • design identity only
+
+
+                           Key poses and event sequence | normalized phase
+
+                      0%                                      50%                                  100%
+
+
+
+
+                   Left load                              Centre                                 Right load
+
+                   Knees soft                            Feet align                             Counter swing
+
+
+
+                                                    Animation contract
+
+        Leg length                     Thigh .45 m; shank .43 m; no stretch
+
+
+        Feet                           FK when suspended; no ground IK until descent
+
+
+        Envelope                       Grip-to-feet maximum 2.25 m
+
+
+        Clearance                      Nominal feet H≥3.65 m at canopy main
+
+
+
+
+       Acceptance gate                                          Design boundary
+       No fictitious kick or leg-running pose; feet             Existing source route and rig dimensions govern;
+       remain clear of obstacle and foliage volumes.            phase guides are proposed. Motor owns
+                                                                progress, eligibility and collisions.
+
+
+
+       JR-ANM-048 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                   048 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 48
+    heading: Canopy leg and foot movement
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 45e3374b02ccaf8817dcacbfbfd442cbb9302fc1e01823b6256a43a81424e073
+    mediaSha256: 532858e1dc0d1f35a513f2420b5115d857b71ce3503d7dab361e3b278b119ee2
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-048
+    printedReference: Asset 21; Rig 93
+    relatedSourcePanels:
+    - asset-p021
+    - rig-p093
+- id: animation-p049
+  group: source-animation-p049
+  image: media/animation-p049.avif
+  caption: Canopy curved-route movement
+  notes:
+    action: Animation · page 49
+    caption: |2
+                                          3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                          JUNGLE RASCAL
+      CANOPY MOVEMENT | JR-ANM-049                                                                    Asset 21–23; Rig 93–94
+
+
+                                   Canopy curved-route movement
+
+      Follow the existing curved grip route continuously, rotating the body with spline tangent and
+      reachable hand targets.
+
+                   Existing design reference                                     Timing & control intent
+
+                                                                       Sample authored X/H curves plus
+                                                                       actual grade.
+
+
+
+
+                                                                       Create a dedicated Action or transition strip; key
+                                                                       evaluated contact IK and body pose. Preview
+                                                                       against the exact route and costume.
+                   Source artwork • design identity only
+
+
+                               Key poses and event sequence | normalized phase
+
+                       Entry                                   Curve                                   Exit
+
+
+      L                                           L                                     L
+      C                                           C                                     C
+      R                                           R                                     R
+
+                      Tangent                               Arc travel                                Merge
+
+                    Current lane                            Hand targets                            New tangent
+
+
+
+                                                       Animation contract
+
+           Route                          Cubic Hermite X/H profile; no positional teleport
+
+
+           Sampling                       World arc step ≤.50 m; lateral ≤.20 m
+
+
+           Hands                          Place actual next surface grip along route
+
+
+           Body                           Use continuous tangent yaw; bounded swing
+
+
+
+
+          Acceptance gate                                           Design boundary
+          No tangent flip, shortcut across empty canopy             Existing source route and rig dimensions govern;
+          or unsupported reach.                                     phase guides are proposed. Motor owns
+                                                                    progress, eligibility and collisions.
+
+
+
+       JR-ANM-049 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+          Aurora Dreamiverse • Blender animation specification                                                 049 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 49
+    heading: Canopy curved-route movement
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: dacb00346fd6a86ac5157295aee7e6f3ca9c3724a4fe0de1b9c14b6138639c35
+    mediaSha256: 53d9caebb88474be27f6ab1f83a5f0120f256ebdf8383224e900c3f823859c5a
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-049
+    printedReference: Asset 21–23; Rig 93–94
+    relatedSourcePanels:
+    - asset-p021
+    - asset-p022
+    - asset-p023
+    - rig-p093
+    - rig-p094

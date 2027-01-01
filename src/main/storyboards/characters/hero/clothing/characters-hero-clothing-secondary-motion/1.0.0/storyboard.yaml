@@ -1,0 +1,220 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-clothing-secondary-motion
+  title: Hero Clothing — Secondary Motion
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: clothing
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: secondary-motion
+  description: Jungle Rascal design reference for Hero Clothing — Secondary Motion.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Clothing — Secondary Motion.
+  tags:
+  - jungle-rascal
+  - secondary-motion
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p068
+  title: Olive shorts deformation
+  parent: null
+  description: Animation · page 68
+- id: source-animation-p069
+  title: Orange sash animation
+  parent: null
+  description: Animation · page 69
+panels:
+- id: animation-p068
+  group: source-animation-p068
+  image: media/animation-p068.avif
+  caption: Olive shorts deformation
+  notes:
+    action: Animation · page 68
+    caption: |2
+                                         3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                         JUNGLE RASCAL
+      FACE AND CLOTHING | JR-ANM-068                                                                     Asset 33; Rig 30
+
+
+                                        Olive shorts deformation
+
+      Deform the olive shorts with pelvis and thigh movement; preserve the exact wrap, cuffs and
+      silhouette.
+
+                 Existing design reference                                      Timing & control intent
+
+                                                                   Test running, crouch, slide, roll and
+                                                                   climb extremes.
+
+
+
+
+                                                                   Create a dedicated Action or transition strip; key
+                                                                   evaluated contact IK and body pose. Preview
+                                                                   against the exact route and costume.
+                  Source artwork • design identity only
+
+
+                             Key poses and event sequence | normalized phase
+
+                  0%                              33%                          67%                     100%
+
+
+
+
+                  Run                            Slide                         Roll                    Climb
+
+               Thigh swing                       Hip flex                 Deep tuck                   Knee lift
+
+
+
+                                                      Animation contract
+
+        Landmarks                        Waistband Z1.10, cuffs Z.72 in rest
+
+
+        Skin                             Pelvis/thigh weighted; corrective shapes at extremes
+
+
+        Surface                          No flipped normals or excessive olive pattern stretch
+
+
+        Contact                          Keep shorts outside skin and clear satchel
+
+
+
+
+       Acceptance gate                                            Design boundary
+       No exposed holes, intersection or changed                  Preserve source identity, dimensions, materials
+       design across all extreme poses.                           and accessories; secondary animation is
+                                                                  cosmetic.
+
+
+
+       JR-ANM-068 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                068 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 68
+    heading: Olive shorts deformation
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: cd5f171b294c928cc775223b47ed488e6082f6e113a61720396c22884278ed18
+    mediaSha256: 1d181dd6f254dbf0943cd67ce1daa663626185468f2b6b3fb98bfaae0f8cfe04
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-068
+    printedReference: Asset 33; Rig 30
+    relatedSourcePanels:
+    - asset-p033
+    - rig-p030
+- id: animation-p069
+  group: source-animation-p069
+  image: media/animation-p069.avif
+  caption: Orange sash animation
+  notes:
+    action: Animation · page 69
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      FACE AND CLOTHING | JR-ANM-069                                                                  Asset 33–34; Rig 31
+
+
+                                         Orange sash animation
+
+      Add damped directional follow-through to the original anatomical-left knot and two sash tails.
+
+
+                 Existing design reference                                   Timing & control intent
+
+                                                                   Secondary motion follows pelvis
+                                                                   acceleration; settle on stops.
+
+
+
+
+                                                                   Create a dedicated Action or transition strip; key
+                                                                   evaluated contact IK and body pose. Preview
+                                                                   against the exact route and costume.
+                 Source artwork • design identity only
+
+
+                             Key poses and event sequence | normalized phase
+
+                  0%                             40%                        70%                        100%
+
+
+
+
+                 Run                             Turn                       Stop                       Settle
+
+               Tails trail                        Lag                    Overshoot                      Rest
+
+
+
+                                                     Animation contract
+
+        Side                            Knot remains anatomical left
+
+
+        Tail lengths                    .18 m and .24 m; no scale stretch
+
+
+        Controls                        Constrained FK chain; preserve attachment
+
+
+        Clearance                       Avoid thigh, hand, strap, floor and vine
+
+
+
+
+       Acceptance gate                                            Design boundary
+       Both tail lengths and side preserved through all           Preserve source identity, dimensions, materials
+       motion; no gameplay collision effect.                      and accessories; secondary animation is
+                                                                  cosmetic.
+
+
+
+       JR-ANM-069 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                069 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 69
+    heading: Orange sash animation
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 52651f1e791ad9359a816853284fa12c0b68caaae222b85597c590dd0db731cb
+    mediaSha256: 59dcefa1a54885ddfbe59fdb39d052e4f742918fdc610e532fe7438d9a0f0d0e
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-069
+    printedReference: Asset 33–34; Rig 31
+    relatedSourcePanels:
+    - asset-p033
+    - asset-p034
+    - rig-p031

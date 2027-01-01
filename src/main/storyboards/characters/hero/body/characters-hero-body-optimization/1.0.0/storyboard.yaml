@@ -1,0 +1,144 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-body-optimization
+  title: Hero Body — Body mesh optimization
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: body
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: optimization
+  description: Jungle Rascal design reference for Hero Body — Body mesh optimization.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Body — Body mesh optimization.
+  tags:
+  - jungle-rascal
+  - optimization
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p014
+  title: Body mesh optimization
+  parent: null
+  description: Game Asset Optimization · page 14
+panels:
+- id: optimization-p014
+  group: source-optimization-p014
+  image: media/optimization-p014.avif
+  caption: Body mesh optimization
+  notes:
+    action: Game Asset Optimization · page 14
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      PLAYER | JR-OPT-014                                                              P1 30; P2 16–19; P3 18; P4 12–24, 29
+
+
+
+                                        Body mesh optimization
+
+      Keep measured torso, arm and leg anatomy, visible hands and bare feet. Reserve edge loops
+      around all bent/load-bearing joints rather than reducing their support surfaces.
+
+
+                 Existing design reference                                  Budget / measurement plan
+
+                                                                             Proposed triangle ceilings
+                                                                     LOD0                                      16,000
+
+
+                                                                     LOD1                                        8,000
+
+
+                                                                     LOD2                                        4,000
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                     triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source lock                   Upper/forearm .31/.28 m; thigh/shank .45/.43 m. Five fingers and foot
+                                      anatomy preserved.
+
+        Geometry                      Retopologize broad torso/back and limb interiors; retain shoulder, hip, elbow,
+                                      knee, ankle and wrist loops.
+
+        Texture / slots               Authoring body 2048²; proposed runtime 1024² with 2048 option; one body
+                                      skin section. Preserve asymmetric markings.
+
+        Deformation /                 Rig weights ≤4 as proposed; actual grip/sole surfaces and W.85 runtime
+        collision                     sweep independent of display LOD.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Fit                                   02 Reduce                          03 Pose
+        Mark joint bends and contact             Retopo regions away from           Check running, jump, crouch,
+        loops on the evaluated body.             deformation; transfer normalized   slide, roll and climb.
+                                                 weights.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       No changed proportions, joint collapse, skin                Proposed production budgets; actual meshes,
+       penetration or hand/foot drift.                             device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-014 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                               014 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 14
+    heading: Body mesh optimization
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 31e3ca59c064603d542ff3f5c4357f133a981805de250d498584080666bd6a88
+    mediaSha256: 0a289dc9e90b6bf4d105aee97c24afb60f3b8e76a708865e11ec4113b6c5e84b
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-014
+    printedReference: P1 30; P2 16–19; P3 18; P4 12–24, 29
+    relatedSourcePanels:
+    - asset-p030
+    - material-p018
+    - model-p016
+    - model-p017
+    - model-p018
+    - model-p019
+    - rig-p012
+    - rig-p013
+    - rig-p014
+    - rig-p015
+    - rig-p016
+    - rig-p017
+    - rig-p018
+    - rig-p019
+    - rig-p020
+    - rig-p021
+    - rig-p022
+    - rig-p023
+    - rig-p024
+    - rig-p029

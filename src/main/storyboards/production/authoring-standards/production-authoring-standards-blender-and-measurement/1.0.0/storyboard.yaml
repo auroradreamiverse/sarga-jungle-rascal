@@ -1,0 +1,519 @@
+---
+schemaVersion: 3
+metadata:
+  id: production-authoring-standards-blender-and-measurement
+  title: Authoring Standards — Blender And Measurement
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.production
+    id: authoring-standards
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: blender-and-measurement
+  description: Jungle Rascal design reference for Authoring Standards — Blender And Measurement.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Authoring Standards — Blender And Measurement.
+  tags:
+  - jungle-rascal
+  - blender-and-measurement
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-model-p001
+  title: Blender project template
+  parent: null
+  description: 3D-Modeling · page 1
+- id: source-model-p002
+  title: Asset organization and naming
+  parent: null
+  description: 3D-Modeling · page 2
+- id: source-model-p003
+  title: Reference setup and calibration
+  parent: null
+  description: 3D-Modeling · page 3
+- id: source-model-p004
+  title: Modeling and topology standards
+  parent: null
+  description: 3D-Modeling · page 4
+- id: source-model-p005
+  title: Measurement and clearance fixtures
+  parent: null
+  description: 3D-Modeling · page 5
+panels:
+- id: model-p001
+  group: source-model-p001
+  image: media/model-p001.avif
+  caption: Blender project template
+  notes:
+    action: 3D-Modeling · page 1
+    caption: |2
+                                          3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                           JUNGLE RASCAL
+      PRODUCTION STANDARDS | JR-MDL-001                                                           SOURCE: PDF 1, PP. 1–2, 4
+
+
+                                          Blender project template
+
+      Create one metric authoring template for every Jungle Rascal asset. Preserve the existing +Y
+      forward, +X runner-right, +Z up convention; asset-specific pivots follow their design sheets.
+
+
+                       Metric setup • calibration geometry and scene properties
+                                                                     Scene Properties → Units
+                                     +Z
+                                                                      Unit System                                 Metric
+
+                                                                      Unit Scale                                   1.000
+
+                                                                      Length                                      Meters
+             +Y                           1m
+                                                              +X      Rotation                                  Degrees
+
+
+                                                                     Transform calibration cube
+                                 O
+                                                                     Dimensions: 1 × 1 × 1 m
+                      Ground datum: Z = 0                            Scale: 1 / 1 / 1
+              Coordinate schematic; cube offset for clarity          Centre Z = 0.50 m; bottom Z = 0
+
+
+
+                                              Blender construction workflow
+
+         01 Initialise                    File > New > General; remove starter cube, camera and light for blank master.
+                                          Set scene units shown above.
+
+         02 Check scale                   Add a mesh cube; set dimensions 1/1/1 m in Item panel; apply Rotation & Scale;
+                                          locate at Z=0.50.
+
+         03 Set origin                    Set 3D Cursor to world origin. For module templates create G_IN_C Empty at
+                                          (0,0,0), not at mesh centre.
+
+         04 Save template                 Remove test cube; save a working copy as JR_Model_Template.blend. Keep the
+                                          master clean; asset files use copies.
+
+
+
+
+       Origin and transforms                                          Verification performed
+       Author the asset in its local frame. Apply                     Blender 4.3.2 headless check: Metric, scale 1,
+       rotation/scale to master geometry where safe,                  length Meters; cube dimensions and scale all
+       before assembly; keep intentional module                       1; bottom Z=0; G_IN_C=(0,0,0). This verifies
+       instance transforms. Ground reference Z=0.                     authoring units, not game performance.
+       The entry centre is the track origin.
+
+       Canonical axes and dimensions: PDF 1 pp. 2, 4.                 Working version is a test environment, not a version
+                                                                      mandate.
+
+
+          JR-MDL-001 • Repeatable metric template • No gameplay or mesh design change
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                    001 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 1
+    heading: Blender project template
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 7e12b21396459b41ca413b8be46c0034cbbe3d580b75c1be96326639fb674713
+    mediaSha256: 6c05348eb7271315ab1c5c78c7ba36118957d2bc3e00acf3f0d9295ce6b52874
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-001
+    printedReference: 'SOURCE: PDF 1, PP. 1–2, 4'
+    relatedSourcePanels:
+    - asset-p001
+    - asset-p002
+    - asset-p004
+- id: model-p002
+  group: source-model-p002
+  image: media/model-p002.avif
+  caption: Asset organization and naming
+  notes:
+    action: 3D-Modeling · page 2
+    caption: |2
+                                      3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                       JUNGLE RASCAL
+      PRODUCTION STANDARDS | JR-MDL-002                                                       SOURCE: PDF 1, PP. 3, 27, 73
+
+
+                               Asset organization and naming
+
+      Keep one editable source per asset ID; never bake actors, pickups or guides into terrain. Use
+      these proposed folder and collection conventions for repeatable assembly.
+
+
+                         Source file structure and reusable collection hierarchy
+       Project folders • proposed                               One reusable source collection
+        Blender/
+          Templates/                                                             JR-TRK-GND-FWD-01
+
+          References/
+          Assets/                                                           ...__ROOT • identity transform
+             Track/ • Characters/ • Animals/
+             Environment/ • Collectibles/                        ...__GEO                               terrain mesh objects
+             EncounterProps/ • FX/
+          Assemblies/                                            ...__GUIDES                           route and grip curves
+
+             Track/ • Encounters/
+                                                                 ...__ANCHORS                      typed placement Empties
+          QA/
+
+
+        Example: Assets/Track/JR-TRK-GND-FWD-01.blend           Keep references and QA outside the source collection. Link or
+                                                                instance the source in assemblies.
+
+
+
+                        Blender workflow • asset ID remains the stable identity
+
+         01 Source file              Save As the exact ID plus .blend. Create same-named source collection in
+                                     Outliner and a ROOT Empty at local origin.
+
+         02 Component names          Prefix collection/object names with full ID + __ROLE. Place editable geometry
+                                     under GEO; guide curves and anchors stay separate.
+
+         03 Anchor metadata          Keep A_<TYPE>_<ROUTE>_<NN>[_ROLE] from PDF 1 p. 27. Set custom
+                                     properties anchor_id, asset_id, route, yaw_deg; scale 1.
+
+         04 Assembly reuse           File > Link > Collection (or local collection instance). Place each instance by
+                                     seam frame; do not make duplicated meshes single-user.
+
+
+
+
+       Identity and ownership                                      Verification performed
+       Example A_OBS_C_01 is local                                 Blender test: two instances reference the same
+       (+0.650,15,+0.100); tree/log are alternatives,              source collection at Y=0 and 30. A_OBS_C_01
+       each independent. Keep logical anchor IDs in                resolves to world Y=15 and 45, respectively,
+       metadata even if Blender adds instance suffixes.            with source anchor unchanged. No production
+       Runtime instance ID = chunk + anchor.                       meshes created.
+
+       No active collision mesh, material or rig work yet.         Tested local transform and shared collection
+                                                                   ownership.
+
+
+       JR-MDL-002 • Reusable asset libraries • Separate mesh, guides and anchor metadata
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                    002 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 2
+    heading: Asset organization and naming
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: c106dce9c30b7507ade31216ec247c5ffba5a7ab7ed29e3a9b29e5cbc734abf9
+    mediaSha256: 5a440af593a256a81fd147e8834f2987469aba8c3c498694109eafe04b03f3a5
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-002
+    printedReference: 'SOURCE: PDF 1, PP. 3, 27, 73'
+    relatedSourcePanels:
+    - asset-p003
+    - asset-p027
+    - asset-p073
+- id: model-p003
+  group: source-model-p003
+  image: media/model-p003.avif
+  caption: Reference setup and calibration
+  notes:
+    action: 3D-Modeling · page 3
+    caption: |2
+                                      3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                       JUNGLE RASCAL
+      PRODUCTION STANDARDS | JR-MDL-003                                                    SOURCE: PDF 1, PP. 1–2, 29–30
+
+
+                              Reference setup and calibration
+
+      Use the original design sheets as visual references, not dimension drawings. Place orthogonal
+      image Empties and construct independent numerical guides for every asset family.
+
+
+                            Source artwork and precise coordinate calibration
+       Original hero anatomy reference • PDF 1 p. 30                Numerical Z guides (hero)
+                                                                                       1.80 skull crown
+                                                                                       1.56 chin
+
+                                                                                       1.45 shoulder joint
+
+
+
+
+                                                                    1.80 m
+                                                                                       0.97 hip joint
+
+
+
+                                                                                       0.52 knee joint
+
+
+                                                                                       0.09 ankle joint
+
+                                                                                       0.00 floor
+
+            FRONT                RIGHT                REAR          Hair excluded from anatomical stature. Use this guide
+                                                                    even when the picture differs.
+
+
+
+                       Blender workflow • independent reference image Empties
+
+         01 Prepare views            Extract or crop each existing view separately, unchanged in aspect ratio. Store
+                                     with asset ID and source page in References/.
+
+         02 Orientation              Use Add > Image > Reference in orthographic view: front from +Y, right from
+                                     +X, rear from −Y. Top plan from +Z.
+
+         03 Calibrate                Align image floor and centreline. Uniformly set displayed size to target landmark
+                                     distance; do not stretch or infer hidden skull from hair.
+
+         04 Lock references          Set depth/opacity for readability; lock transforms and selection in REF_QA.
+                                     Compare actual mesh against independent XYZ guides.
+
+
+
+
+       Calibrate each family                                      Verification performed
+       Use the exact measured feature on its page:                Blender test: source image loaded;
+       head/shoulder height for animals,                          front/right/rear image planes face +Y/+X/−Y
+       trunk/crown/footprint for trees, centreline                with image-up +Z. Front screen-right is −X;
+       length for python, and 30 × 18 m track frame.              right view screen-right is +Y. No modeled
+       Retain source orientation.                                 mesh created.
+
+       No pixel tracing overrides the metric specification.       Tested plane orientation in Blender 4.3.2.
+
+
+
+       JR-MDL-003 • Orthographic references + measured guides • Reference art is not a mesh
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                  003 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 3
+    heading: Reference setup and calibration
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: d088373a66f5bb0827c9f8d9492449a49c5610ed40e0d98c086f40ff14702758
+    mediaSha256: 4060f2e1a9132513d3fb646f20c8175d9fb6d8912d5dc288409238107e1a693a
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-003
+    printedReference: 'SOURCE: PDF 1, PP. 1–2, 29–30'
+    relatedSourcePanels:
+    - asset-p001
+    - asset-p002
+    - asset-p029
+    - asset-p030
+- id: model-p004
+  group: source-model-p004
+  image: media/model-p004.avif
+  caption: Modeling and topology standards
+  notes:
+    action: 3D-Modeling · page 4
+    caption: |2
+                                      3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                       JUNGLE RASCAL
+      PRODUCTION STANDARDS | JR-MDL-004                                                           SOURCE: PDF 1, PP. 2, 4, 73
+
+
+                             Modeling and topology standards
+
+      Build measured geometry first, preserve the editable sculpt or curve source, and produce clean
+      final modeling topology. Detailed materials, rigs, LODs and export rules remain later stages.
+
+
+                      Geometry workflow • measured blockout to clean topology
+
+              MEASURED BLOCKOUT                      SCULPT / CURVE SOURCE                    RETOPOLOGY / CLEANUP
+
+
+
+
+                        X=0
+                    Mirror seam                      Preserve high-detail source               Regular longitudinal loops
+
+                                  Construction diagrams, not actual asset meshes or polygon budgets
+
+
+
+                    Blender workflow • separate source and production geometry
+
+         01 Blockout                  Add primitive or curve, set exact dimensions. Mirror on X for symmetric
+                                      anatomy; enable merge/clipping at X=0.
+
+         02 Detail                    Keep a named source copy; sculpt with subdivision or build curves. Apply
+                                      remesh only on a sculpt copy; retain measured envelope.
+
+         03 Retopology                Create clean mesh over sculpt with face snapping / Shrinkwrap as needed. Place
+                                      edge loops around joints, eyelids and mouth.
+
+         04 Cleanup                   Inspect wireframe; merge unintended duplicates only, recalculate outward
+                                      normals on closed meshes, remove loose geometry.
+
+
+
+
+       Geometry acceptance                                           Verification performed
+       Closed solids: no unintended boundary, inverted               Blender test: X-mirror of open half-box creates
+       normals or non-manifold edges. Leaves/cloth                   a closed 10-quad mesh (12 vertices); all edges
+       sheets may have intentional borders. Keep quad                manifold. Evaluated bounds 0.50 × 0.40 ×
+       loops where deforming; inspect static joins;                  0.60 m. Modifier remains editable. Test fixture
+       preserve exact module seam vertices.                          only.
+
+       Inspect evaluated dimensions; no final polygon limits         Test dimensions are not any Jungle Rascal asset.
+       yet.
+
+
+         JR-MDL-004 • Clean, measured, editable geometry • Optimization follows in PDF 6
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                      004 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 4
+    heading: Modeling and topology standards
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 9c70bb10659311892f6a0cdc2313d7b908b31ed71088186e7e106566005a67c7
+    mediaSha256: c819f92062b77ad88bf30fa6eab4a4a0d0620b91f402f9e9b75a8aa649eef8e5
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-004
+    printedReference: 'SOURCE: PDF 1, PP. 2, 4, 73'
+    relatedSourcePanels:
+    - asset-p002
+    - asset-p004
+    - asset-p073
+- id: model-p005
+  group: source-model-p005
+  image: media/model-p005.avif
+  caption: Measurement and clearance fixtures
+  notes:
+    action: 3D-Modeling · page 5
+    caption: |2
+                                     3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                      JUNGLE RASCAL
+      PRODUCTION STANDARDS | JR-MDL-005                                                  SOURCE: PDF 1, PP. 2, 4, 36, 73
+
+
+                          Measurement and clearance fixtures
+
+      Create non-rendering measurement fixtures in REF_QA. Use the existing metric movement and
+      seam targets to review blockouts; these gauges do not replace animated collision or engine tests.
+
+
+                     Static clearance gauges • ground and overhead cross-sections
+       Ground movement • metres                                      Canopy clearance • minimum H
+                                                                                           5.90 grip
+            2.20 clear
+
+
+
+
+                                                                                           3.65 feet
+
+                                                                         1.15 m
+                                                   1.20 clear
+
+
+              1.80             0.80 clear                                                  2.50 ostrich
+
+                                                        1.05
+                                  0.65
+
+
+             STAND               SLIDE                  ROLL
+
+               Width 0.85 m • separate corridor W 2.40 m                          1.25 m hanging sweep width
+
+
+
+
+                         Blender workflow • REF_QA geometry and seam markers
+
+         01 Ground gauges            Create 2D wire rectangles in XZ: W 0.85; heights 1.80, 0.65, 1.05. Add corridor
+                                     rectangle 2.40 × 2.20. No colliders.
+
+         02 Jump / canopy            Mark jump foot-rise 0.90 m; log max 0.65 m. Hang gauge H 2.25, W 1.25 at min
+                                     grip 5.90; feet Z=3.65 above grade.
+
+         03 Seam markers             Add QA G/C IN and OUT Empties at X −5/0/+5, Y 0/30, Z 0/6. Compare actual
+                                     mode-specific sockets with these markers.
+
+         04 Inspect                  Wire display, disable render, keep outside source collection. Use Measure tool
+                                     and evaluated dimensions in local grade/frame.
+
+
+
+
+       Conservative checks                                        Verification performed
+       Slide and roll nominal reserve 0.15 m; branch              Blender test: five wire rectangles measured
+       A/B undersides 0.85/1.25 m give 0.20 m. Min                against target X/Z dimensions; twelve G/C
+       canopy feet 3.65 m−animated ostrich 2.50                   gauge Empties placed at exact XYZ. Static
+       m=1.15 m. Elephant H 3.80 m not under                      reserves checked arithmetically. Fixtures are
+       occupied canopy.                                           not production collision geometry.
+
+       PDF 1 p. 73 overrides p. 26 nominal ostrich H.             Fixture measurements only; no animation test.
+
+
+
+       JR-MDL-005 • Measured checks before detail • Animation and collision validation follow
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                  005 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 5
+    heading: Measurement and clearance fixtures
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: e3d2f82eaf4e9c10d80fe1f9bdfc043b1f16db98bd929cfb6985a991a62f9ee9
+    mediaSha256: 2dc44cddd5ece9023f8d281690c358143f2baaac90726463f24fe48bf3edad76
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-005
+    printedReference: 'SOURCE: PDF 1, PP. 2, 4, 36, 73'
+    relatedSourcePanels:
+    - asset-p002
+    - asset-p004
+    - asset-p036
+    - asset-p073

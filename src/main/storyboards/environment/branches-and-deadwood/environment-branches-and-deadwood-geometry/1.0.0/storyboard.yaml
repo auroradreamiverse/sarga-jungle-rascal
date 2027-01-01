@@ -1,0 +1,501 @@
+---
+schemaVersion: 3
+metadata:
+  id: environment-branches-and-deadwood-geometry
+  title: Branches And Deadwood — Geometry
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.environment
+    id: branches-and-deadwood
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: geometry
+  description: Jungle Rascal design reference for Branches And Deadwood — Geometry.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Branches And Deadwood — Geometry.
+  tags:
+  - jungle-rascal
+  - geometry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p048
+  title: Fallen trunks and branches
+  parent: null
+  description: Asset Design and Specification · page 48
+- id: source-model-p062
+  title: Fallen log obstacle mesh
+  parent: null
+  description: 3D-Modeling · page 62
+- id: source-model-p063
+  title: Low living branch A — slide
+  parent: null
+  description: 3D-Modeling · page 63
+- id: source-model-p064
+  title: Low living branch B — roll / slide
+  parent: null
+  description: 3D-Modeling · page 64
+- id: source-model-p065
+  title: Decorative broken deadwood
+  parent: null
+  description: 3D-Modeling · page 65
+panels:
+- id: asset-p048
+  group: source-asset-p048
+  image: media/asset-p048.avif
+  caption: Fallen trunks and branches
+  notes:
+    action: Asset Design and Specification · page 48
+    caption: |2
+                                       3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                      JUNGLE RASCAL
+      ENVIRONMENT | JR-ENV-WOD                                                                PROPOSED WOOD ASSETS
+
+
+                                  Fallen trunks and branches
+
+      Use the mossy, naturally broken wood of the original forest. Build independent obstacle meshes for
+      the jump log (p. 15) and low living branch (p. 16); keep decorative deadwood outside the trails.
+
+
+                    Fallen log, living cross-trail branch and decorative deadwood
+
+
+
+
+                 W01 • LOG                                W02 • LIVING BRANCH                   W03 • DEADWOOD
+
+
+
+                              Metric blockout • metres relative to local grade
+
+                    Feature                      Target                    Feature                    Target
+
+            W01 length / nominal Ø             3.20 / 0.60           W01 max depth / H               0.65 / 0.65
+
+            W01 centre above grade                0.30             Jump foot rise / reserve          0.90 / 0.25
+
+             W02 span / nominal Ø              4.60 / 0.40            W02 max Y-depth                   0.40
+
+            W02A underside / centre            0.85 / 1.05        W02B underside / centre            1.25 / 1.45
+
+              W02 support trunk Ø                 1.10             Support root radius max              0.80
+
+                 W03 L × W × H               1.20 × .45 × .18       W03 nominal base Ø                  0.12
+
+             W01 axis / base pivot           +X / log centre             W02 pivot                Support tree base
+
+
+
+
+       Mesh and materials                                        Obstacle assembly
+       W01 broken ends natural pale wood; bark                   W01 pivot C (+0.650,15,+0.100). W02 support
+       #603A2A, moss #456548, end grain                          (-2.200,15,+0.100), limb to X=+2.400. Fit one
+       #A77D52. W02 uses living bark, no downward                branch height per anchor: A slide only; B roll or
+       twigs or leaves in clearance envelope. Make               slide. Validate full underside, swept actor and
+       support trunk, branch and convex colliders                log clearance. L/R remain open.
+       separately editable.
+
+       W03 decorative only, not a jump or slide hazard.          Pages 15–16 control placement and movement.
+
+
+
+           JR-ENV-WOD-W01/W02A/W02B/W03 • Match authored obstacle bounds exactly
+
+
+       Aurora Dreamiverse • Blender production reference                                                       48 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 48
+    heading: Fallen trunks and branches
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 4b7a9bf3c6952d116e5e9eeae06050ed69af13ad83b54e4d5a63c4a52f2b33f9
+    mediaSha256: b61c6d3e7fef81eb79c837b7568d1e1eb6d4124175561a5e331a8f4a189a729b
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ENV-WOD
+    printedReference: PROPOSED WOOD ASSETS
+- id: model-p062
+  group: source-model-p062
+  image: media/model-p062.avif
+  caption: Fallen log obstacle mesh
+  notes:
+    action: 3D-Modeling · page 62
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                        JUNGLE RASCAL
+      ENVIRONMENT MODELING | JR-MDL-062                                                                 SOURCE: PDF 1, P. 48
+
+
+                                       Fallen log obstacle mesh
+
+      Create the original broken moss-covered log as a cross-trail jump obstacle. Keep bark ridges, split
+      ends and every protrusion inside the measured obstruction envelope.
+
+
+                             Original fallen log • cross-trail profile and height
+                                                                            Metric construction targets
+
+                                                                             Feature                         Source target
+
+                                                                             Length / nominal Ø               3.20 / 0.60 m
+
+                                                                             Max Y-depth / H                  0.65 / 0.65 m
+
+                                                                             Centre above grade                      0.30 m
+
+                                                                             Jump foot rise                          0.90 m
+                                                      Foot rise 0.90 m
+        H max 0.65                                                           Nominal reserve                         0.25 m
+
+                             L 3.20 along +X                                 Module pivot                     (.650,15,.100)
+
+                                                                             Axis                                        +X
+                Independent mesh and convex proxy
+                     Local pivot at ground; log axis +X.
+
+
+
+                        Blender modeling workflow • mesh construction and fit
+
+         01 Ring cage                  Sweep ring sections along X from −1.60 to +1.60 m; nominal Ø0.60 and local
+                                       centre Z0.30. Add modest asymmetric bark relief.
+
+         02 Broken ends                Inset end rings and extrude splinter wedges inward; keep end grain distinct.
+                                       Limit final evaluated length 3.20, Y-depth≤0.65 and peak H≤0.65 m.
+
+         03 Ground pivot               Set asset pivot on grade below log centre; separate convex collision proxy from
+                                       bark mesh. Match local terrain, no floating proxy or stubs outside bounds.
+
+         04 Jump fit                   Reserve 0.90 m ordinary jump foot rise, 0.25 m nominal reserve above peak.
+                                       Keep L/R trails open when placed (+0.650,15,+0.100).
+
+
+
+
+       Modeling contract                                                 Verification performed
+       Bark #603A2A, moss #456548, end grain                             Blender cylinder prototype length3.20/Ø0.60,
+       #A77D52. Only W01 is jump obstacle. Source                        centre Z0.30 and nominal bottom Z0; max
+       p. 15 defines sweep over log, visible approach                    envelope 3.20×0.65×0.65. 0.90−0.65=0.25 m
+       and same-path landing; actual motion test                         nominal jump reserve.
+       later.
+
+       Do not invent new jump height or timing.                          Static geometry; animated clearance pending.
+
+
+
+                       JR-MDL-062 • JR-ENV-WOD-W01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                    062 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 62
+    heading: Fallen log obstacle mesh
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: a3799ef39e595a4e0ffa484c87c53eb9ac8982da5412cd90e702e10faa6c505b
+    mediaSha256: 25836244f2a212a33a7a95a28fccf52fc27bc533609de9aaac0a8cbdfb5c1d2e
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-062
+    printedReference: 'SOURCE: PDF 1, P. 48'
+    relatedSourcePanels:
+    - asset-p048
+- id: model-p063
+  group: source-model-p063
+  image: media/model-p063.avif
+  caption: Low living branch A — slide
+  notes:
+    action: 3D-Modeling · page 63
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                        JUNGLE RASCAL
+      ENVIRONMENT MODELING | JR-MDL-063                                                                SOURCE: PDF 1, P. 48
+
+
+                                    Low living branch A — slide
+
+      Build the separately editable W02A cross-trail branch variant. Preserve the minimum underside
+      0.85 m across the full usable corridor and swept branch depth.
+
+
+                                   Original living branch • clearance section
+                                                                         Metric construction targets
+
+                                                                          Feature                           Source target
+
+                                                                          Span / nominal Ø                    4.60 / 0.40 m
+
+                                                                          Max Y-depth                               0.40 m
+
+                                                                          Underside / centre                  0.85 / 1.05 m
+
+                                                                          Body H / reserve                    0.65 / 0.20 m
+                                                      Under 0.85 m        Support trunk Ø                           1.10 m
+
+                                                                          Support root r max                        0.80 m
+                                Body H 0.65
+                                                                          Support pivot                    (−2.200,15,.100)
+        Support                                      0.20 m reserve
+                     Variant A only at this anchor                        Tip X                                   +2.400 m
+            Elevation schematic; exact underside height governs.
+
+
+
+                        Blender modeling workflow • mesh construction and fit
+
+         01 Branch tube               From support local X0 to +4.60 m, sweep Ø0.40 m nominal woody branch with
+                                      centre Z1.05. Keep Y-depth≤0.40 m; no low twig.
+
+         02 Support base              Build independent Ø1.10 trunk and root cage radius≤0.80 m. Trunk origin at
+                                      grade; branch root attaches to support, not to terrain.
+
+         03 Height guard              Check underside over full 2.40 m usable C width and 0.40 m obstacle depth
+                                      against actual grade. All bark and moss must stay ≥0.85 m.
+
+         04 Collider and fit          Use separate convex branch sections matching minimum underside. Install one
+                                      variant at support (−2.200,15,+0.100), L/R open. Slide contract only.
+
+
+
+
+       Modeling contract                                              Verification performed
+       Variant A accepts slide only. H0.65 slide leaves               Blender straight branch gauge
+       0.20 m; 1.05 roll does not fit. Normal run                     span4.60/Ø0.40, centre Z1.05, underside
+       blocked; no assumption that herb jump clears                   Z0.85, support Ø1.10 and root radius0.80.
+       branch.                                                        Nominal 0.65 m body reserve =0.20 m.
+
+
+       Source p. 16 controls full swept clearance.                    Straight sample only; actual full-sweep fit pending.
+
+
+
+                      JR-MDL-063 • JR-ENV-WOD-W02A • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                    063 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 63
+    heading: Low living branch A — slide
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 4aabdb7933c39435b209c7c3f2efa3a6ab7d1eb9f7810b8718ebd9cc400847cb
+    mediaSha256: 9f6d05ea8dac64cd1bd581a203eb3abc1f31a7c6c5bedfda7abf6a4acb34eb38
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-063
+    printedReference: 'SOURCE: PDF 1, P. 48'
+    relatedSourcePanels:
+    - asset-p048
+- id: model-p064
+  group: source-model-p064
+  image: media/model-p064.avif
+  caption: Low living branch B — roll / slide
+  notes:
+    action: 3D-Modeling · page 64
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                        JUNGLE RASCAL
+      ENVIRONMENT MODELING | JR-MDL-064                                                                SOURCE: PDF 1, P. 48
+
+
+                             Low living branch B — roll / slide
+
+      Build the separately editable W02B cross-trail branch variant. Preserve the minimum underside
+      1.25 m across the full usable corridor and swept branch depth.
+
+
+                                   Original living branch • clearance section
+                                                                         Metric construction targets
+
+                                                                          Feature                           Source target
+
+                                                                          Span / nominal Ø                    4.60 / 0.40 m
+
+                                                                          Max Y-depth                               0.40 m
+
+                                                                          Underside / centre                  1.25 / 1.45 m
+
+                                                                          Body H / reserve                    1.05 / 0.20 m
+                                                      Under 1.25 m        Support trunk Ø                           1.10 m
+
+                                                                          Support root r max                        0.80 m
+                                Body H 1.05
+                                                                          Support pivot                    (−2.200,15,.100)
+        Support                                      0.20 m reserve
+                     Variant B only at this anchor                        Tip X                                   +2.400 m
+            Elevation schematic; exact underside height governs.
+
+
+
+                        Blender modeling workflow • mesh construction and fit
+
+         01 Branch tube               From support local X0 to +4.60 m, sweep Ø0.40 m nominal woody branch with
+                                      centre Z1.45. Keep Y-depth≤0.40 m; no low twig.
+
+         02 Support base              Build independent Ø1.10 trunk and root cage radius≤0.80 m. Trunk origin at
+                                      grade; branch root attaches to support, not to terrain.
+
+         03 Height guard              Check underside over full 2.40 m usable C width and 0.40 m obstacle depth
+                                      against actual grade. All bark and moss must stay ≥1.25 m.
+
+         04 Collider and fit          Use separate convex branch sections matching minimum underside. Install one
+                                      variant at support (−2.200,15,+0.100), L/R open. Roll / slide contract only.
+
+
+
+
+       Modeling contract                                              Verification performed
+       Variant B allows slide or forward roll. H1.05 roll             Blender straight branch gauge
+       leaves 0.20 m; H0.65 slide leaves 0.60 m.                      span4.60/Ø0.40, centre Z1.45, underside
+       Normal run blocked; herb jump requires                         Z1.25, support Ø1.10 and root radius0.80.
+       testing.                                                       Nominal 1.05 m body reserve =0.20 m.
+
+
+       Source p. 16 controls full swept clearance.                    Straight sample only; actual full-sweep fit pending.
+
+
+
+                      JR-MDL-064 • JR-ENV-WOD-W02B • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                    064 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 64
+    heading: Low living branch B — roll / slide
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 7f4c7c9675d7b27d9569499dd376ddf678ae001391e67e37e939dd22a59e0e7f
+    mediaSha256: d413e6c4e71b061681a67b1f6efd149b6ad164c64a960312ae5d16d0b700b4c5
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-064
+    printedReference: 'SOURCE: PDF 1, P. 48'
+    relatedSourcePanels:
+    - asset-p048
+- id: model-p065
+  group: source-model-p065
+  image: media/model-p065.avif
+  caption: Decorative broken deadwood
+  notes:
+    action: 3D-Modeling · page 65
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                        JUNGLE RASCAL
+      ENVIRONMENT MODELING | JR-MDL-065                                                                SOURCE: PDF 1, P. 48
+
+
+                                  Decorative broken deadwood
+
+      Model the small mossy broken branch as natural forest dressing. Retain the low silhouette and
+      exact extent without reclassifying it as a jump or slide hazard.
+
+
+                                Original deadwood • branch fork construction
+                                                                          Metric construction targets
+
+                                                                           Feature                             Source target
+
+                                                                           Envelope L × W × H                 1.20 × .45 × .18
+
+                                                                           Nominal base Ø                              0.12 m
+
+                                                                           Role                               Decorative only
+
+                                                                           Pivot (proposal)           Base centre on grade
+                                                        Tapered fork
+        Broken end
+                                                                           Collision                           No new hazard
+
+
+                                L ≤ 1.20 m
+               Tapered short branch with broken ends
+                 Scenic only; no playable obstacle envelope.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+         01 Swept cage                 Start at grounded local base; sweep irregular rings from Ø0.12 m thick end
+                                       along a 1.20 m maximum length. Add one or more organic fork guides.
+
+         02 Broken shape               Terminate ends in inset splinter faces and end grain. Keep W≤0.45 and H≤0.18
+                                       m including bark/raised moss. Do not copy log scale.
+
+         03 Surface zones              Assign bark, pale end-grain and moss region slots; avoid full geometry bark
+                                       cracks. Apply scale and align base to local grade.
+
+         04 Placement fit              Use tested nontravel vegetation pockets; reject if any spur enters running,
+                                       pursuit, connector or grip volume. Never install as gameplay hazard.
+
+
+
+
+       Modeling contract                                               Verification performed
+       Bark #603A2A, moss #456548, end grain                           Blender envelope gauge 1.20×0.45×0.18 m
+       #A77D52. Source p. 48 does not define W03                       and Ø0.12 m base ring; tapered fork guide
+       pivot; base-centre on grade is a proposed                       within sample envelope.
+       authoring convention.
+
+
+       No additional gameplay or collider.                             Prototype guide, not final deadwood.
+
+
+
+                       JR-MDL-065 • JR-ENV-WOD-W03 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                      065 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 65
+    heading: Decorative broken deadwood
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: f2d7e404ccc445303ed42438e5d04952c1ab42a8283e2378389bf4eea369752c
+    mediaSha256: 760a933e911f8ddb7f8360ff5c3d16b3cfb4420f927fe1a18ccc3f8ee8a78f0d
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-065
+    printedReference: 'SOURCE: PDF 1, P. 48'
+    relatedSourcePanels:
+    - asset-p048

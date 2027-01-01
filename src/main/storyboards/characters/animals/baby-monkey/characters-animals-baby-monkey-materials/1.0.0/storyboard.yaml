@@ -1,0 +1,215 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-baby-monkey-materials
+  title: Baby Monkey — Materials
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: baby-monkey
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: materials
+  description: Jungle Rascal design reference for Baby Monkey — Materials.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Baby Monkey — Materials.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p046
+  title: Baby monkey body fur
+  parent: null
+  description: Materials and Texturing · page 46
+- id: source-material-p047
+  title: Baby monkey exposed skin
+  parent: null
+  description: Materials and Texturing · page 47
+panels:
+- id: material-p046
+  group: source-material-p046
+  image: media/material-p046.avif
+  caption: Baby monkey body fur
+  notes:
+    action: Materials and Texturing · page 46
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ANIMAL MATERIALS | JR-TEX-046                                                       SOURCE: PDF 1, P. 44; PDF 2, P. 46
+
+
+                                         Baby monkey body fur
+
+      JR-ANI-MON-01 retains the juvenile warm-brown macaque-inspired silhouette, short crown tuft
+      and long curling tail. Fur follows the existing mesh topology.
+
+
+               Original asset appearance                                   Proposed texture-map study
+
+
+
+                                                                                 Fur                      Face / skin
+                                                                                #81502F                    #C68B60
+
+
+
+
+                                                                      Base colour          Roughness             Normal
+                Source art • not final texture pixels
+                                                                       Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Body fur, limbs, crown tuft, curling tail
+        Roughness / metallic        0.72 proposed / 0 proposed
+        UV / map size               Unique body/tail UV / 1024² (proposal)
+        Maps and channels           BC, R, N; directional fur and exposed skin mask
+        Shader proposal             Principled short fur; directional normal
+
+
+
+                                           Blender construction workflow
+
+        01 Colour                      Match #81502F warm brown fur with soft tone variation. Face/skin mask
+                                       #C68B60 remains distinct; no new patches or altered species.
+
+
+        02 Tail flow                   Use longitudinal UV along 0.52 m tail curve, seam underside; strand
+                                       direction follows body toward taper. Keep tail separate and flex-ready.
+
+
+        03 Body UV                     Use underside and inner-limb seams. Maintain material continuity through
+                                       seated and perch poses; do not bake hero materials into monkey.
+
+
+
+       Source requirement                                          Acceptance
+       p.44 seated H0.45 m, tail arc length .52 m,                 Compare all source views and shoulder-perch
+       original warm fur. Encounter character, not                 pose later; reject abrupt neck or tail texture
+       route hazard.                                               seam.
+
+
+
+                JR-TEX-046 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                     046 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 46
+    heading: Baby monkey body fur
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: db2aab6f401fc5a310f83c7025326c8f6b096c7f054eb9608b5e67a512b382a2
+    mediaSha256: 6d8ad63769445d737a83822907b4274eb9588c1f2150d1d79e2dc66d10970363
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-046
+    printedReference: 'SOURCE: PDF 1, P. 44; PDF 2, P. 46'
+    relatedSourcePanels:
+    - asset-p044
+    - model-p046
+- id: material-p047
+  group: source-material-p047
+  image: media/material-p047.avif
+  caption: Baby monkey exposed skin
+  notes:
+    action: Materials and Texturing · page 47
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ANIMAL MATERIALS | JR-TEX-047                                                     SOURCE: PDF 1, P. 44; PDF 2, P. 47
+
+
+                                    Baby monkey exposed skin
+
+      The peach face, round ears, small palms/soles and expressive dark eyes remain separate
+      material regions from the warm brown fur.
+
+
+               Original asset appearance                                   Proposed texture-map study
+
+
+
+                                                                           Skin                Iris                Fur
+                                                                       #C68B60              #493120              #81502F
+
+
+
+
+                                                                      Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                       Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Face, ears, palms, soles, eyes and nails
+        Roughness / metallic        0.53 proposed / 0 proposed
+        UV / map size               Unique head/hands/feet UV / 512² (proposal)
+        Maps and channels           BC, R, N; fur/skin region mask, iris
+        Shader proposal             Principled skin; clear eyes; separate nail slots
+
+
+
+                                           Blender construction workflow
+
+        01 Face palette                Use #C68B60 peach skin and #493120 iris, blend fur boundary with
+                                       #81502F. Keep young, rounded face from source.
+
+
+        02 Hand/foot zones             Separate palms, soles and five digits; use source skin tone with restrained
+                                       tonal variation. Add fine crease detail via normal, not geometry.
+
+
+        03 UV fit                      Hide seams behind ears and between digits. Keep eyes and brow readable;
+                                       inspect perch pose and material transitions at shoulder contact.
+
+
+
+       Source requirement                                          Acceptance
+       p.44 five digits, original exposed                          Verify face/ear/palm separation and eye
+       face/ear/palm/sole separation; baby monkey                  colour; no additional accessories or altered
+       seated H0.45 m.                                             grip geometry.
+
+
+
+                JR-TEX-047 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                     047 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 47
+    heading: Baby monkey exposed skin
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: a2b26c2b7d7d9fb3268947c3532614d1eae064f05ca6fd4f83d92a528d147889
+    mediaSha256: bb230ff99bc7e677bb24ba231568e5e9d668e2ae106926a72d46d0383e371833
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-047
+    printedReference: 'SOURCE: PDF 1, P. 44; PDF 2, P. 47'
+    relatedSourcePanels:
+    - asset-p044
+    - model-p047

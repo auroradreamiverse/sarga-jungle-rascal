@@ -1,0 +1,219 @@
+---
+schemaVersion: 3
+metadata:
+  id: encounters-egg-snatch-hero-and-response-clips
+  title: Egg Snatch — Hero And Response Clips
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.encounters
+    id: egg-snatch
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: hero-and-response-clips
+  description: Jungle Rascal design reference for Egg Snatch — Hero And Response Clips.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Egg Snatch — Hero And Response Clips.
+  tags:
+  - jungle-rascal
+  - hero-and-response-clips
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p072
+  title: Egg Snatch — hero sequence
+  parent: null
+  description: Animation · page 72
+- id: source-animation-p073
+  title: Egg Snatch — ostrich reaction
+  parent: null
+  description: Animation · page 73
+panels:
+- id: animation-p072
+  group: source-animation-p072
+  image: media/animation-p072.avif
+  caption: Egg Snatch — hero sequence
+  notes:
+    action: Animation · page 72
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      OPENING ENCOUNTERS | JR-ANM-072                                                                  Asset 66; Rig 97
+
+
+                                  Egg Snatch — hero sequence
+
+      Reach the nest, transfer one egg to the right bag and enter the run on the authored escape path.
+
+
+                 Existing design reference                                  Timing & control intent
+
+                                                                  Approach → grasp → bag transfer →
+                                                                  run; actual attachment gate.
+
+
+
+
+                                                                  Author an individual Action with the source rig.
+                                                                  Preview contact targets, evaluated meshes and
+                                                                  envelope at the actual motor trajectory.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                  0%                             35%                       65%                       100%
+
+
+
+
+               Approach                         Grasp                      Bag                        Run
+
+               Nest ahead                    Egg contact                 Transfer                    Escape
+
+
+
+                                                     Animation contract
+
+        Hero                            (-1.15,8,.204) m; yaw +90°
+
+
+        Egg                             (-1.90,8,.272) m; Xrot −90°; Ø.105/L.145
+
+
+        Bag                             Local egg pose (.30,0,1.055); preserve world at attach
+
+
+        Exit                            RUN staging (.20,25,.05), yaw0; continuous path
+
+
+
+
+       Acceptance gate                                           Design boundary
+       Only one egg transferred; no nest motion or               Opening staging and transfer are source-defined.
+       teleport into bag.                                        Exact animation duration and carry beyond the
+                                                                 shown staging remain unapproved.
+
+
+
+       JR-ANM-072 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                              072 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 72
+    heading: Egg Snatch — hero sequence
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 49bda3227378e4548bc672f831c55c189b65aaffabe88a3a6ea2d8357dcff1bb
+    mediaSha256: 1b81ae4e69b42793750af2a9eaea7cb949f47d258380a49cbe1b7b403a7c60cb
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-072
+    printedReference: Asset 66; Rig 97
+    relatedSourcePanels:
+    - asset-p066
+    - rig-p097
+- id: animation-p073
+  group: source-animation-p073
+  image: media/animation-p073.avif
+  caption: Egg Snatch — ostrich reaction
+  notes:
+    action: Animation · page 73
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      OPENING ENCOUNTERS | JR-ANM-073                                                                   Asset 66; Rig 97
+
+
+                                 Egg Snatch — ostrich reaction
+
+      React to the egg removal with an alert head and transition into the existing ground pursuit.
+
+
+                 Existing design reference                                   Timing & control intent
+
+                                                                   Reaction follows confirmed egg
+                                                                   transfer; begin chase at accepted
+                                                                   stage.
+
+
+
+                                                                   Author an individual Action with the source rig.
+                                                                   Preview contact targets, evaluated meshes and
+                                                                   envelope at the actual motor trajectory.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                  0%                             35%                       70%                        100%
+
+
+
+
+                Stand                           Alert                   First step                    Chase
+
+               Nest watch                     Head turns                Feet engage                 Gait match
+
+
+
+                                                     Animation contract
+
+        Actor                           OST (.4,5,.12), ground; source identity retained
+
+
+        Neck                            .93 m, six .155 m sections; smooth aim
+
+
+        Feet                            Two toes per foot; contacts on actual grade
+
+
+        Exit                            CHASE (−.55,20,−.10), yaw0; no teleport
+
+
+
+
+       Acceptance gate                                           Design boundary
+       Alert cannot create early collision; running              Opening staging and transfer are source-defined.
+       begins once on existing ground graph.                     Exact animation duration and carry beyond the
+                                                                 shown staging remain unapproved.
+
+
+
+       JR-ANM-073 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                               073 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 73
+    heading: Egg Snatch — ostrich reaction
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 2a8e4a997aecbea79dd34883a0112211deaf92ee8b59a040b67dc3768c06a2af
+    mediaSha256: c202f8f56c56b99f92502b6bbc91cc60d2c4fd6da51246fce328adc6b6a4ce02
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-073
+    printedReference: Asset 66; Rig 97
+    relatedSourcePanels:
+    - asset-p066
+    - rig-p097

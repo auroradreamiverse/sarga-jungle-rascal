@@ -1,0 +1,245 @@
+---
+schemaVersion: 3
+metadata:
+  id: production-authoring-standards-action-and-timing-standards-02
+  title: Authoring Standards — Action And Timing Standards · Part 2
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.production
+    id: authoring-standards
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: action-and-timing-standards/part-2
+  description: Jungle Rascal design reference for Authoring Standards — Action And Timing Standards · Part 2.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Authoring Standards — Action And Timing Standards · Part 2.
+  tags:
+  - jungle-rascal
+  - action-and-timing-standards
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-animation-p007
+  title: IK and FK animation standards
+  parent: null
+  description: Animation · page 7
+- id: source-animation-p008
+  title: Animation event markers
+  parent: null
+  description: Animation · page 8
+panels:
+- id: animation-p007
+  group: source-animation-p007
+  image: media/animation-p007.avif
+  caption: IK and FK animation standards
+  notes:
+    action: Animation · page 7
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      ANIMATION STANDARDS | JR-ANM-007                                                    Concept 1–3; Arch 3, 11; Rig 1–9
+
+
+                                IK and FK animation standards
+
+      Use FK for unconstrained motion and IK for actual ground, grip or prop contacts. Blend without
+      stretching source limb lengths.
+
+                 Existing design reference                                   Timing & control intent
+
+                                                                   Contact windows drive IK weight; snap
+                                                                   inactive chain before switching
+
+
+
+
+                                                                   Key control transforms and influence; inspect
+                                                                   evaluated DEF chains, not just controller handles.
+
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+                  0%                             35%                        60%                         100%
+
+
+                  1                               2                          3                            4
+
+
+               FK free                        Match IK                  IK support                    Release
+
+                 Swing                      Target aligned              Contact fixed                 Match FK
+
+
+
+                                                      Animation contract
+
+        Arms                            CTRL-hand_ik.L/R, elbow poles; chain length 2
+
+
+        Legs                            CTRL-foot_ik.L/R and knee poles; thigh .45 / shank .43 m
+
+
+        Switch                          arm_ik / leg_ik 0 FK, 1 IK; match before switch
+
+
+        No stretch                      Source upper/forearm .31/.28 m; fitted joint limits
+
+
+
+
+       Acceptance gate                                            Design boundary
+       Endpoint error and contact slip within fitted              Exact source limb dimensions from Rig pp.20,24;
+       mesh tolerance; no scale stretch, popping or               pose angles/weight transitions require actual rig
+       crossed poles.                                             fitting.
+
+
+
+       JR-ANM-007 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                   007 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 7
+    heading: IK and FK animation standards
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 3a4670e1609bfd2cb35a2f01cf670e60168f90453b9e49c1e46dd60ed9a8594c
+    mediaSha256: 3882430897f9dd320b496eed96a0062e07880c1d93f0e31dce1ed475c11c77ec
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-007
+    printedReference: Concept 1–3; Arch 3, 11; Rig 1–9
+    relatedSourcePanels:
+    - architecture-p003
+    - architecture-p011
+    - concept-p001
+    - concept-p002
+    - concept-p003
+    - rig-p001
+    - rig-p002
+    - rig-p003
+    - rig-p004
+    - rig-p005
+    - rig-p006
+    - rig-p007
+    - rig-p008
+    - rig-p009
+- id: animation-p008
+  group: source-animation-p008
+  image: media/animation-p008.avif
+  caption: Animation event markers
+  notes:
+    action: Animation · page 8
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | ANIMATION
+
+
+
+                                        JUNGLE RASCAL
+      ANIMATION STANDARDS | JR-ANM-008                                                    Concept 1–3; Arch 3, 11; Rig 1–9
+
+
+                                      Animation event markers
+
+      Event markers identify actual evaluated contact and transfer moments. Gameplay confirmation
+      must precede any pickup, enhanced-jump or terminal feedback.
+
+                 Existing design reference                                   Timing & control intent
+
+                                                                   Event names are proposed; bind to
+                                                                   source simulation events, not arbitrary
+                                                                   frame ticks
+
+
+
+                                                                   Add timeline markers to Actions or event
+                                                                   manifest; log clip ID, phase, actor ID and source
+                                                                   event.
+                 Source artwork • design identity only
+
+
+                            Key poses and event sequence | normalized phase
+
+              Sample                             Gate                       Emit                      Consume
+
+
+                  1                               2                           3                           4
+
+
+          Pose evaluated                  Motor confirms                One event                   Presentation
+
+              Foot/hand                   Contact or pickup             Correct origin          No gameplay mutation
+
+
+
+                                                      Animation contract
+
+        Contact                         FOOT_L/R_DOWN, FOOT_L/R_UP; GRIP_L/R_ON/OFF
+
+
+        Attachment                      PROP_ATTACH, PROP_TRANSFER; parent matrix preserved
+
+
+        Pickup                          Confirmed fruit/H01 event; FX origin captured before removal
+
+
+        Terminal                        Terminal collision once; capture finished → result; Try Again resets
+
+
+
+
+       Acceptance gate                                            Design boundary
+       No duplicate at loop end; no dust in air, no J01           Event labels are proposed authoring schema;
+       on ordinary jump or reserved herbs.                        precise engine dispatch rules belong to
+                                                                  implementation.
+
+
+
+       JR-ANM-008 • Animation specification • Proposed keyframes, actual Blender validation pending
+
+
+       Aurora Dreamiverse • Blender animation specification                                                    008 / 144
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: animation
+    page: 8
+    heading: Animation event markers
+    pdfSha256: 679aa2d6901bb5c387f47d8349fc7858cc28550c5f08fe7fdcbcc5386cb1ddcf
+    renderedRgbSha256: 43e4b6448267cc09f049797aefaf4c7b3081ed294737f317cd13edbeef56e6c8
+    mediaSha256: 04b2e4e9652615e54370a1e8e835059e82b3b47493022a386032000501c1b42f
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANM-008
+    printedReference: Concept 1–3; Arch 3, 11; Rig 1–9
+    relatedSourcePanels:
+    - architecture-p003
+    - architecture-p011
+    - concept-p001
+    - concept-p002
+    - concept-p003
+    - rig-p001
+    - rig-p002
+    - rig-p003
+    - rig-p004
+    - rig-p005
+    - rig-p006
+    - rig-p007
+    - rig-p008
+    - rig-p009

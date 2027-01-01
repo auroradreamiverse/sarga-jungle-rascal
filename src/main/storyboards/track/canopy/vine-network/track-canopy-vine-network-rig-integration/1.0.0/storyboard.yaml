@@ -1,0 +1,121 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-canopy-vine-network-rig-integration
+  title: Vine Network — Overhead canopy traversal
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track.canopy
+    id: vine-network
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: rig-integration
+  description: Jungle Rascal design reference for Vine Network — Overhead canopy traversal.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Vine Network — Overhead canopy traversal.
+  tags:
+  - jungle-rascal
+  - rig-integration
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p093
+  title: Overhead canopy traversal
+  parent: null
+  description: Rigging and Skinning · page 93
+panels:
+- id: rig-p093
+  group: source-rig-p093
+  image: media/rig-p093.avif
+  caption: Overhead canopy traversal
+  notes:
+    action: Rigging and Skinning · page 93
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      TRACK RIG INTEGRATION | JR-RIG-093                                              SOURCE: PDF 1, P. 21; PDF 2 / PDF 3
+
+
+                                    Overhead canopy traversal
+
+      Traverse the irregular connected grip network hand-over-hand. Rigs follow actual V01 contact
+      samples, with ground pursuer still separate.
+
+
+                   Existing source design                                 Rig construction schematic
+
+                                                                                 Grip path arc samples
+
+                                                                              Alternating hand contacts
+
+                                                                                  Body support / sway
+
+                                                                                      Next real grip
+
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Main H                           5.90–6.15; seam Z6.00; H measured above grade
+
+        Handholds                        Arc step≤.50, lateral≤.20; Ø .06–.10
+
+        Hanging                          Grip-to-feet envelope2.25; min foot H3.65
+
+        Controls                         Left/right hand IK switched only after actual next contact
+
+        Safety                           Root/hips below grip; reserve full hanging sweep r.625
+
+
+
+                                           Blender construction workflow
+
+        01 Sample                        Evaluate source X/H station interpolation and grade; align targets to
+                                         contact surface tangent.
+
+        02 Solve                         Plan alternate support hands; blend pelvis and feet as contact changes;
+                                         no hand stretch.
+
+        03 Test                          Continuous seam at Z6, branches and body sway; keep pursuer below
+                                         measured feet clearance.
+
+
+       Source boundary                                            Acceptance gate
+       PDF 1 pp.21,49–50; no new route or grip                    No floating hands, impossible reach or grip
+       simulation.                                                gaps; exact source network.
+
+
+
+
+           JR-RIG-093 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        093 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 93
+    heading: Overhead canopy traversal
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: e202e7f096bd976bf016bd6b8afffd915ddc6616db7244f2462fa2eb8114c35d
+    mediaSha256: 9f7dc6c2b29b5a6c8c451504ef8b76f2068531ac1365c9fe69caea8c09a77c70
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-093
+    printedReference: 'SOURCE: PDF 1, P. 21; PDF 2 / PDF 3'
+    relatedSourcePanels:
+    - asset-p021

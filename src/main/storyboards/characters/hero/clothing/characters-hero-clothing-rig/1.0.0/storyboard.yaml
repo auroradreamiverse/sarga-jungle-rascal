@@ -1,0 +1,211 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-clothing-rig
+  title: Hero Clothing — Rig
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: clothing
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: rig
+  description: Jungle Rascal design reference for Hero Clothing — Rig.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Clothing — Rig.
+  tags:
+  - jungle-rascal
+  - rig
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p030
+  title: Olive wrapped shorts
+  parent: null
+  description: Rigging and Skinning · page 30
+- id: source-rig-p031
+  title: Orange sash rig
+  parent: null
+  description: Rigging and Skinning · page 31
+panels:
+- id: rig-p030
+  group: source-rig-p030
+  image: media/rig-p030.avif
+  caption: Olive wrapped shorts
+  notes:
+    action: Rigging and Skinning · page 30
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      PLAYER CLOTHING | JR-RIG-030                                                    SOURCE: PDF 1, P. 33; PDF 2, PP. 25
+
+
+                                           Olive wrapped shorts
+
+      Transfer body weights to the separate wrapped garment, keeping waistband fixed around torso
+      and distinct left/right leg sections. Preserve folded cuffs and overlap.
+
+
+                   Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                            FRONT • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Waistband                        Z1.10 top; .035 m band; primarily pelvis/spine base
+
+        Crotch / cuffs                   Z.86 / .72; separate thigh weights; cuff H .05
+
+        Neutral clearance                .005–.015 m; cloth .002–.003 m; cuff .008–.012
+
+        Weight proposal                  Band pelvis .9–1; cuff corresponding thigh 1; blend groin
+
+        Corrective                       Pose-based cloth corrective if clipping; keep rolled hems
+
+
+
+                                           Blender construction workflow
+
+        01 Transfer                      From fitted body, Data Transfer nearest-surface weights then manually
+                                         separate left/right cuffs. Preserve topology and material.
+
+        02 Edit                          Hold waist band at pelvis/spine; use normalized transition to thighs. Avoid
+                                         cross-leg weight bleed and opening overlap.
+
+        03 Test                          Pose run, jump, slide, roll and hang. Keep crotch closed; check sash and
+                                         bag contact. Correct measured intersections.
+
+
+       Source boundary                                            Acceptance gate
+       Existing olive shorts and fit dimensions govern;           Band stays fitted, cuffs retain shape, no
+       no new garments or cloth simulation                        exposed underlying skin at crotch.
+       requirement.
+
+
+
+           JR-RIG-030 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        030 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 30
+    heading: Olive wrapped shorts
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 643e4ad601ab63631cfc2f1ffb5393a7871351f4ee9c9cd7d55ac09df18386ab
+    mediaSha256: ce844765e6e63259490b8da50aa28401d313a9310e39ee399e3c62004514609a
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-030
+    printedReference: 'SOURCE: PDF 1, P. 33; PDF 2, PP. 25'
+    relatedSourcePanels:
+    - asset-p033
+    - model-p025
+- id: rig-p031
+  group: source-rig-p031
+  image: media/rig-p031.avif
+  caption: Orange sash rig
+  notes:
+    action: Rigging and Skinning · page 31
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      PLAYER CLOTHING | JR-RIG-031                                                  SOURCE: PDF 1, P. 34; PDF 2, PP. 26–28
+
+
+                                                Orange sash rig
+
+      Keep the orange sash knot at anatomical left hip. Two independently flexible tails retain the
+      original asymmetric lengths and shape.
+
+
+                    Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                             FRONT • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                       Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+         Wrap/knot                       DEF-sash_wrap: (−.245,.03,1.03) → (−.245,.03,1.075)
+
+         Tail 1                          3 × .060 m segments from knot; Z 1.03→.85
+
+         Tail 2                          3 × .080 m from (−.245,.055,1.03); Z→.79
+
+         Weight proposal                 Wrap rigid/near pelvis; each tail blend local adjacent joints
+
+         Limits                          Tail swing test ±30° per chain; width within ±.425 m runtime
+
+
+
+                                           Blender construction workflow
+
+         01 Build                        Parent wrap to pelvis; tails start at knot, named DEF-sash1/2.01–03. Rest
+                                         routing fits actual source folded cloth.
+
+         02 Bind                         Weight knot to wrap; distribute tail along normalized arclength, optional
+                                         damped secondary controls. No mesh scaling.
+
+         03 Test                         Check running, roll and hang, tail collision with thigh, fingers and satchel.
+                                         Validate animated envelope before release.
+
+
+       Source boundary                                             Acceptance gate
+       Source sash 0.18/0.24 m tails, knot left; straight          No tail crosses torso or interferes with grips;
+       bind guides are proposals for fit.                          preserve length and material.
+
+
+
+
+           JR-RIG-031 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                         031 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 31
+    heading: Orange sash rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 6537469f8f45a07a5fb92b0fb197858f4eab02fc1d1d8a090b3354473eed4115
+    mediaSha256: af0692fc7a682c04ed93939069acdc7ffde407b76d4dd2f3dd4f826ea3626cf2
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-031
+    printedReference: 'SOURCE: PDF 1, P. 34; PDF 2, PP. 26–28'
+    relatedSourcePanels:
+    - asset-p034
+    - model-p026
+    - model-p027
+    - model-p028

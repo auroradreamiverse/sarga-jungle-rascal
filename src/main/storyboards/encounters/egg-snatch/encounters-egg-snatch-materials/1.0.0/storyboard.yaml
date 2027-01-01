@@ -1,0 +1,128 @@
+---
+schemaVersion: 3
+metadata:
+  id: encounters-egg-snatch-materials
+  title: Egg Snatch — Egg Snatch — Ostrich
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.encounters
+    id: egg-snatch
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: materials
+  description: Jungle Rascal design reference for Egg Snatch — Egg Snatch — Ostrich.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Egg Snatch — Egg Snatch — Ostrich.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p122
+  title: Egg Snatch — Ostrich
+  parent: null
+  description: Materials and Texturing · page 122
+panels:
+- id: material-p122
+  group: source-material-p122
+  image: media/material-p122.avif
+  caption: Egg Snatch — Ostrich
+  notes:
+    action: Materials and Texturing · page 122
+    caption: |2
+                               3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                        JUNGLE RASCAL
+      OPENING ENCOUNTER MATERIALS | JR-TEX-122                                        SOURCE: PDF 1, P. 66; PDF 2, P. 114
+
+
+                                           Egg Snatch — Ostrich
+
+      Reuse the unchanged hero, ostrich and reserved unpopulated FWD-01. The ivory speckled egg
+      moves from the earth-scrape nest to the staged satchel pose; its material stays identical.
+
+
+             Source appearance reference                                    Construction schematic
+
+                                                                               MATERIAL INSTANCE FLOW
+
+
+                                                                                        Nest + egg
+
+
+                                                                                     Same E01 in bag
+
+
+                                                                                 Same OST-01 continues
+
+                                                                               World light + FWD-01 unchanged
+                Inherited illustration / model schematic
+                                                                                Diagram • proposed workflow
+
+
+
+                                                     Technical settings
+        Hero slots                   Rows 18–29; unchanged strap and satchel
+
+        Ostrich slots                Rows 30–31; plumage, neck/beak and feet
+
+        Props                        E01 row 91; N01 row 92; same egg in both poses
+
+        Material context             Soil/moss/substrate 10–17; FWD-01 row 97
+
+        Stage anchors                Nest (−1.90,8,.204); egg (−1.90,8,.272)
+
+
+
+                                            Blender construction workflow
+
+        01 Stage surfaces                Instance nest, egg and actors; keep E01 shell speckles #76513D on ivory
+                                         #E3CEA4. Lay egg at X rotation −90° with original nest fit.
+
+
+        02 Snatch and carry              Keep egg as a separate material/mesh instance when it lifts to the staged
+                                         bag pose. No egg baked into satchel or nest; retain open bag edge.
+
+
+        03 Handoff                       Use shared world light L01, consistent shading on crouch, turn and run.
+                                         Same ostrich continues; blend to source R/P with no material switch.
+
+
+
+       Source requirement                                         Acceptance
+       JR-ENC-01; opening only. Same ostrich                      Check nest after removal, egg pattern at bag
+       throughout run; carry duration not established.            pose, strap fit, actor silhouette and unchanged
+       No regular fruit credit.                                   soil continuity to G_OUT_C.
+
+
+
+                JR-TEX-122 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                               122 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 122
+    heading: Egg Snatch — Ostrich
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: eff7c9674a5d0e6a89873b6b3242007fc27e27db8a68c9db65afcba45362f572
+    mediaSha256: e21183a23c9ca177465a95e6e9698d106a8d59e1ff69ce7706c5bfb030d8f6a1
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-122
+    printedReference: 'SOURCE: PDF 1, P. 66; PDF 2, P. 114'
+    relatedSourcePanels:
+    - asset-p066
+    - model-p114

@@ -1,0 +1,346 @@
+---
+schemaVersion: 3
+metadata:
+  id: environment-understory-and-ground-cover-vegetation-instancing
+  title: Understory And Ground Cover — Vegetation Instancing
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.environment
+    id: understory-and-ground-cover
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: vegetation-instancing
+  description: Jungle Rascal design reference for Understory And Ground Cover — Vegetation Instancing.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Understory And Ground Cover — Vegetation Instancing.
+  tags:
+  - jungle-rascal
+  - vegetation-instancing
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p061
+  title: Vegetation instancing, visibility and foliage budgets
+  parent: null
+  description: Game Asset Optimization · page 61
+- id: source-integration-p065
+  title: Vegetation instancing and foliage configuration
+  parent: null
+  description: Game Asset Export and Integration · page 65
+panels:
+- id: optimization-p061
+  group: source-optimization-p061
+  image: media/optimization-p061.avif
+  caption: Vegetation instancing, visibility and foliage budgets
+  notes:
+    action: Game Asset Optimization · page 61
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      ENVIRONMENT | JR-OPT-061                                                                  P1 45–55; P2 48–81; P3 48–81
+
+
+
+         Vegetation instancing, visibility and foliage budgets
+
+      Reuse validated vegetation meshes and atlases per visibility cell. Balance visible triangle count,
+      sections and foliage overdraw at maximum active-module overlap rather than multiplying every
+      asset ceiling.
+
+                Existing design reference                                  Budget / measurement plan
+
+                                                                     INSTANCE
+                                                                     Shared asset revisions
+
+
+                                                                     PROFILE
+                                                                     Visible cells + overdraw
+
+
+                                                                     LIMIT
+                                                                     Scene budgets, not fixed count
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Scene trial                   Allocate ≤100k visible foliage/wood triangles within proposed 250k
+                                      whole-scene trial. Count tree assemblies once; include ST01 ≤300/150/75.
+
+        Instances                     Share LOD/material revisions, cluster per module/visibility cell; per-instance
+                                      transforms and wind phase retained.
+
+        Visibility                    Measure masked-pixel overdraw and shadow passes separately; cull only
+                                      scenic items beyond tested visibility.
+
+        Placement                     No culling of required support, gameplay prop or query. All swaying bounds
+                                      and pockets comply with source.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Inventory                             02 Profile                         03 Adjust
+        Tag foliage, roots, wood, stone          Compare individual vs instanced    Thin only decorative plants within
+        and terrain by module and                batches, count submissions and     approved visual density; retain
+        shared asset.                            GPU cost.                          blockers and grip contacts.
+
+
+
+
+       Acceptance gate                                            Design boundary
+       No lost gameplay geometry; actual measured                 Proposed production budgets; actual meshes,
+       scene budgets and visual continuity required.              device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-061 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                061 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 61
+    heading: Vegetation instancing, visibility and foliage budgets
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 9ce73ae5414b3f00914243833edb8f1e13b9f34eb76acdf39aaf56b3b20a977b
+    mediaSha256: 316e006ee8853d24510662a6dbeca9435ed2385a9c15b4bd43d5b150c2db59e3
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-061
+    printedReference: P1 45–55; P2 48–81; P3 48–81
+    relatedSourcePanels:
+    - asset-p045
+    - asset-p046
+    - asset-p047
+    - asset-p048
+    - asset-p049
+    - asset-p050
+    - asset-p051
+    - asset-p052
+    - asset-p053
+    - asset-p054
+    - asset-p055
+    - material-p048
+    - material-p049
+    - material-p050
+    - material-p051
+    - material-p052
+    - material-p053
+    - material-p054
+    - material-p055
+    - material-p056
+    - material-p057
+    - material-p058
+    - material-p059
+    - material-p060
+    - material-p061
+    - material-p062
+    - material-p063
+    - material-p064
+    - material-p065
+    - material-p066
+    - material-p067
+    - material-p068
+    - material-p069
+    - material-p070
+    - material-p071
+    - material-p072
+    - material-p073
+    - material-p074
+    - material-p075
+    - material-p076
+    - material-p077
+    - material-p078
+    - material-p079
+    - material-p080
+    - material-p081
+    - model-p048
+    - model-p049
+    - model-p050
+    - model-p051
+    - model-p052
+    - model-p053
+    - model-p054
+    - model-p055
+    - model-p056
+    - model-p057
+    - model-p058
+    - model-p059
+    - model-p060
+    - model-p061
+    - model-p062
+    - model-p063
+    - model-p064
+    - model-p065
+    - model-p066
+    - model-p067
+    - model-p068
+    - model-p069
+    - model-p070
+    - model-p071
+    - model-p072
+    - model-p073
+    - model-p074
+    - model-p075
+    - model-p076
+    - model-p077
+    - model-p078
+    - model-p079
+    - model-p080
+    - model-p081
+- id: integration-p065
+  group: source-integration-p065
+  image: media/integration-p065.avif
+  caption: Vegetation instancing and foliage configuration
+  notes:
+    action: Game Asset Export and Integration · page 65
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                               JUNGLE RASCAL
+      ENVIRONMENT | JR-INT-065                                                                       P1 45–55; P2 48–81; P6 61,119
+
+
+
+               Vegetation instancing and foliage configuration
+
+      Use Unreal instanced static mesh components or an equivalent verified foliage system for
+      repeated decorative assets. Keep required trunk blockers, canopy supports and route/query
+      metadata independently addressable.
+
+                   Existing design reference                                               Integration flow
+
+                                                                              REGISTRY
+                                                                              Canonical mesh + MI / LOD
+
+
+                                                                              INSTANCE
+                                                                              Module-local transforms / bounds
+
+
+                                                                              RUNTIME
+                                                                              Cull visuals, keep gameplay
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Grouping                           Group only identical mesh/material/collision settings within module/visibility
+                                            cell. Source L/M, shrubs, plants and litter variants retain identities.
+
+         Collision                          Dedicated blockers and required support anchors remain independent; do
+                                            not make foliage component collision authoritative for all vegetation.
+
+         Wind/culling                       Preserve source sway envelope, origin and placement pocket. Use custom
+                                            instance data only for validated tint/phase, not pickup state.
+
+         Budget                             P6 trial ≤100k visible foliage/wood within 250k whole-scene, 350 draw
+                                            submissions overall; measure with active overlap and actual device.
+
+
+
+                                                   Build and integration workflow
+
+        01 Assign                                       02 Configure                         03 Profile
+        Resolve per-family instance keys                Build component per shared           Measure
+        and placement records.                          settings; source gameplay actors     draws/triangles/overdraw and
+                                                        retained.                            camera edge; test all clearances.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        No changed route, missing support, new blocking                     Proposed implementation; actual asset export,
+        volume or visible seam reset.                                       import and engine-side validation pending.
+
+
+
+
+                                  JR-INT-065 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • Instanced static mesh component (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                            065 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 65
+    heading: Vegetation instancing and foliage configuration
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 2994ad14409dc31582de9ec2583253c8f9f011b7e5b9b2adae00e4a805e87b0e
+    mediaSha256: da7c0a6f5ecb6eec65fe83076e0ad28802c0ee8b970c98b46a50fd66cb0a2c1a
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-065
+    printedReference: P1 45–55; P2 48–81; P6 61,119
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/instanced-static-mesh-component-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p045
+    - asset-p046
+    - asset-p047
+    - asset-p048
+    - asset-p049
+    - asset-p050
+    - asset-p051
+    - asset-p052
+    - asset-p053
+    - asset-p054
+    - asset-p055
+    - model-p048
+    - model-p049
+    - model-p050
+    - model-p051
+    - model-p052
+    - model-p053
+    - model-p054
+    - model-p055
+    - model-p056
+    - model-p057
+    - model-p058
+    - model-p059
+    - model-p060
+    - model-p061
+    - model-p062
+    - model-p063
+    - model-p064
+    - model-p065
+    - model-p066
+    - model-p067
+    - model-p068
+    - model-p069
+    - model-p070
+    - model-p071
+    - model-p072
+    - model-p073
+    - model-p074
+    - model-p075
+    - model-p076
+    - model-p077
+    - model-p078
+    - model-p079
+    - model-p080
+    - model-p081
+    - optimization-p061
+    - optimization-p119

@@ -1,0 +1,215 @@
+---
+schemaVersion: 3
+metadata:
+  id: collectibles-fruit-materials
+  title: Fruit — Materials
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.collectibles
+    id: fruit
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: materials
+  description: Jungle Rascal design reference for Fruit — Materials.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Fruit — Materials.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p082
+  title: Red fruit R01
+  parent: null
+  description: Materials and Texturing · page 82
+- id: source-material-p083
+  title: Golden fruit Y01
+  parent: null
+  description: Materials and Texturing · page 83
+panels:
+- id: material-p082
+  group: source-material-p082
+  image: media/material-p082.avif
+  caption: Red fruit R01
+  notes:
+    action: Materials and Texturing · page 82
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      COLLECTIBLE MATERIALS | JR-TEX-082                                                 SOURCE: PDF 1, P. 56; PDF 2, P. 82
+
+
+                                                   Red fruit R01
+
+      R01 is the rounded red whole fruit with shallow stem dimple and short stalk. It shares the regular
+      collectible role with Y01; no permanent emission.
+
+
+               Original asset appearance                                  Proposed texture-map study
+
+
+
+                                                                              Red skin                       Stem
+                                                                              #BE342C                      #58613A
+
+
+
+
+                                                                      Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                       Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              JR-MAT-FRT-R01; stalk
+        Roughness / metallic        0.40 proposed / 0 proposed
+        UV / map size               Unique fruit/stalk UV / 512² (proposal)
+        Maps and channels           BC, R, N; skin pore and stalk mask
+        Shader proposal             Principled dielectric skin; restrained gloss
+
+
+
+                                           Blender construction workflow
+
+        01 Skin                        Use #BE342C red base with subtle natural pore detail in normal/roughness.
+                                       Keep skin intact and no painted highlights, cut sections or glow.
+
+
+        02 Stalk                       Use #58613A stalk; unwrap axial length and retain stem dimple from
+                                       modeled fruit. UV seam at rear or stem; preserve body centre pivot.
+
+
+        03 Attachment                  Assign body and stalk materials only to independent fruit. Retain host
+                                       socket at stalk tip, nonblocking query and shared pickup behaviour.
+
+
+
+       Source requirement                                          Acceptance
+       p.56 R01 body H.110/Ø.120, stem .035×.012,                  Compare source front/side and both hosts at
+       total H.145 m. Same role as Y01.                            camera distance. Reject emissive skin, altered
+                                                                   size or score marking.
+
+
+
+                JR-TEX-082 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                     082 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 82
+    heading: Red fruit R01
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: de06db8e037f88bd35414d9d63306cd0f7646c49af5d43a9dbf6a472bea32ab3
+    mediaSha256: 0d4560d79f13fe9c08728dcfa7c06f8d7d5ceb8bc0a31c62d05831e9d1b39131
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-082
+    printedReference: 'SOURCE: PDF 1, P. 56; PDF 2, P. 82'
+    relatedSourcePanels:
+    - asset-p056
+    - model-p082
+- id: material-p083
+  group: source-material-p083
+  image: media/material-p083.avif
+  caption: Golden fruit Y01
+  notes:
+    action: Materials and Texturing · page 83
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      COLLECTIBLE MATERIALS | JR-TEX-083                                                SOURCE: PDF 1, P. 56; PDF 2, P. 83
+
+
+                                               Golden fruit Y01
+
+      Y01 is the slightly oval golden-yellow whole fruit with gently amber underside. It has the same
+      collection behaviour as red fruit, not a higher-value currency.
+
+
+               Original asset appearance                                  Proposed texture-map study
+
+
+
+                                                                          Golden skin                       Stem
+                                                                           #E5AA28                        #58613A
+
+
+
+
+                                                                     Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                      Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              JR-MAT-FRT-Y01; stalk
+        Roughness / metallic        0.42 proposed / 0 proposed
+        UV / map size               Unique fruit/stalk UV / 512² (proposal)
+        Maps and channels           BC, R, N; underside tint and pores
+        Shader proposal             Principled dielectric skin; no metallic/emission
+
+
+
+                                           Blender construction workflow
+
+        01 Skin                        Use #E5AA28 golden yellow with restrained warm underside gradient,
+                                       fine fruit pores and soft natural gloss. Do not make it metallic.
+
+
+        02 Stalk                       Match #58613A stalk color and axial grain, separate stalk slot. Preserve
+                                       oval body, upper dimple and socket at stem tip.
+
+
+        03 Attachment                  Use body centre as collection query, attach stem to either G01 or C01
+                                       host. Remove fruit only on pickup; host stays visible.
+
+
+
+       Source requirement                                         Acceptance
+       p.56 Y01 body H.140/Ø.120, stem .030×.010,                 Compare with red fruit in same light. No
+       total H.170 m.                                             coin-like metallic look, active emission or
+                                                                  altered pickup score.
+
+
+
+                JR-TEX-083 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                    083 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 83
+    heading: Golden fruit Y01
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 56643b2f1d03161871adef214453da0f9fe80ee5939892e445f13ed3ecc06906
+    mediaSha256: ec70b800b8436b7c6dcaa768206153a5c79b8806fbb4053ea17fa5e8bc71fc17
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-083
+    printedReference: 'SOURCE: PDF 1, P. 56; PDF 2, P. 83'
+    relatedSourcePanels:
+    - asset-p056
+    - model-p083

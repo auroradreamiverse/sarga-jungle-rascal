@@ -1,0 +1,148 @@
+---
+schemaVersion: 3
+metadata:
+  id: game-pursuit-and-collisions-pursuit-capture-and-results
+  title: Pursuit And Collisions — Pursuit Capture And Results
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.game
+    id: pursuit-and-collisions
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: pursuit-capture-and-results
+  description: Jungle Rascal design reference for Pursuit And Collisions — Pursuit Capture And Results.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Pursuit And Collisions — Pursuit Capture And Results.
+  tags:
+  - jungle-rascal
+  - pursuit-capture-and-results
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-concept-p017
+  title: The Pursuer Remains a Threat
+  parent: null
+  description: Game Requirements · page 17
+- id: source-concept-p018
+  title: Collisions, Capture, and What Happens Next
+  parent: null
+  description: Game Requirements · page 18
+panels:
+- id: concept-p017
+  group: source-concept-p017
+  image: media/concept-p017.avif
+  caption: The Pursuer Remains a Threat
+  notes:
+    action: Game Requirements · page 17
+    caption: |2
+                                                        GAME CONCEPT
+
+
+
+
+                          JUNGLE RASCAL
+                                  The Pursuer Remains a Threat
+
+       The animal involved in the randomly selected opening keeps following the runner. During
+          canopy travel, the pursuer continues on the ground through the forest beneath him.
+
+
+
+
+                         Side view: both move right; the pursuer follows on the ground below and behind.
+
+
+         GROUND PURSUIT                        FOLLOWING BENEATH                             CONTINUE AFTER
+                                                                                                DESCENT
+      The pursuing animal follows              When the runner moves into
+      behind along the forest paths.           a canopy section, the animal              As the runner automatically
+      Trees and undergrowth                    continues along the ground                returns to the ground, the
+      surround both characters as              beneath the connected vines.              same pursuer follows behind.
+      the chase continues.                                                               The chase carries on through
+                                                                                         the wild forest.
+
+
+
+
+                        Ground and canopy movement remain part of the same chase.
+
+
+        Jungle Rascal                                     Game concept                                          17
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: concept
+    page: 17
+    heading: The Pursuer Remains a Threat
+    pdfSha256: fa519b7929ebbaaab15caa4d2dbcde32bbf4ff1c4fe4e96477e42d85729ed15e
+    renderedRgbSha256: 194cdf6993d45bd0b0fa577d225231aee982d34b259412656537875a32f51c64
+    mediaSha256: bdadfaecb27799719657a51f14252d816fde1e8dc7bb624c3f4e28a0929ad0f0
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+- id: concept-p018
+  group: source-concept-p018
+  image: media/concept-p018.avif
+  caption: Collisions, Capture, and What Happens Next
+  notes:
+    action: Game Requirements · page 18
+    caption: |2
+                                                   GAME CONCEPT
+
+
+
+
+                         JUNGLE RASCAL
+                   Collisions, Capture, and What Happens Next
+
+         A collision ends the run with a playful capture. The result screen makes the outcome
+                              clear and offers a simple Try Again action.
+
+
+
+
+                                                                                     Caught!
+
+
+
+                                                                                        Try Again
+
+
+
+
+      COLLISION ENDS THE RUN
+      Contact with an obstacle ends the current run. The chasing animal catches the character in a clear,
+      playful moment.
+
+      SHOW THE CAPTURE
+      The capture presentation keeps the established stylized tone. The player can immediately understand
+      that the chase has ended.
+
+      TRY AGAIN
+      Try Again starts a new run with a randomly selected opening. The result view keeps this next step easy
+      to see and select.
+
+
+                        A collision leads to capture, then a clear chance to try again.
+
+
+        Jungle Rascal                               Game concept                                            18
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: concept
+    page: 18
+    heading: Collisions, Capture, and What Happens Next
+    pdfSha256: fa519b7929ebbaaab15caa4d2dbcde32bbf4ff1c4fe4e96477e42d85729ed15e
+    renderedRgbSha256: a732f9bc233ed8f37f056f508a1bc6edf4059aa07d995c2e4d351d2a64853967
+    mediaSha256: 99433b17b06286d411cecafd0bf1b790345d86aa2ac6413f1318f4f43bd916fe
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440

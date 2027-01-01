@@ -1,0 +1,219 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-ground-forward-geometry-and-seams
+  title: Forward — Geometry And Seams
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track.ground
+    id: forward
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: geometry-and-seams
+  description: Jungle Rascal design reference for Forward — Geometry And Seams.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Forward — Geometry And Seams.
+  tags:
+  - jungle-rascal
+  - geometry-and-seams
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p006
+  title: Standard forward ground section
+  parent: null
+  description: Asset Design and Specification · page 6
+- id: source-model-p007
+  title: Forward track • independent paths
+  parent: null
+  description: 3D-Modeling · page 7
+panels:
+- id: asset-p006
+  group: source-asset-p006
+  image: media/asset-p006.avif
+  caption: Standard forward ground section
+  notes:
+    action: Asset Design and Specification · page 6
+    caption: |2
+                                            3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                            JUNGLE RASCAL
+      TRACK | JR-TRK-GND-FWD-01                                                                    PROPOSED ASSET DESIGN
+
+
+                                   Standard forward ground section
+
+      A 30.00 m reusable forward section with three independently curved footpaths. Both seams use
+      the standard ground socket frame; add vegetation and gameplay props as separate assets.
+
+
+                              Geometry reference • plan and assembled substrate
+                                                                    ISOMETRIC • unpopulated ground module
+                         L     C        R
+
+
+                                                                                                     OUT
+
+
+
+
+       30.00 m
+
+
+                                                                  L
+
+                                                             IN             C
+                                                                                  R
+                                                            Packed-earth trail                           Vegetation zone
+                                                            2.40 m usable width                          Separate assets
+
+                             18.00 m                                   No permanent obstacle or pickup mesh
+
+
+
+                                        Side elevation • longitudinal Z profile
+
+
+                                                 +0.25
+                                +0.12                               +0.10
+                                                                                                 +0.05
+                 +0.00                                                                                          +0.00
+                                                                                 -0.10
+
+                   0               5               10               15               20             25            30 Y (m)
+                                       Z (m) • vertical scale exaggerated; bottom plane Z = -0.60 m
+
+
+
+       Surface / material reference                                     Build component contract
+                   JR-MAT-SOIL-01                   Packed earth        One continuous ground shell with 3 soil
+                                                                        masks and vegetation zones; use row-5 path
+                   JR-MAT-MOSS-01              Moss / plant zones
+                                                                        curves. Add six G sockets and separate
+                                                                        placements. Flat Z=0 seam tangent; no
+                   JR-MAT-EARTH-01             Exposed substrate
+                                                                        visible gap or duplicated top faces.
+       Proposed swatches; detailed shaders in PDF 3.
+
+
+
+                       JR-TRK-GND-FWD-01 • G → G • 30.00 m centreline • 18.00 m footprint
+
+
+       Aurora Dreamiverse • Blender production reference                                                          06 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 6
+    heading: Standard forward ground section
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 3fb84993834ad8091e0f6baf2cf663a6ae51d854885f87286110880686ff973b
+    mediaSha256: 4371ddfd53d76163ff8c2a1b940dc94e984071adb891ec3f6d5ad6056f3a32d6
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TRK-GND-FWD-01
+    printedReference: PROPOSED ASSET DESIGN
+- id: model-p007
+  group: source-model-p007
+  image: media/model-p007.avif
+  caption: Forward track • independent paths
+  notes:
+    action: 3D-Modeling · page 7
+    caption: |2
+                                    3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                     JUNGLE RASCAL
+      BASE TRACK MODELING | JR-MDL-007                                                             SOURCE: PDF 1, PP. 4–6
+
+
+                           Forward track • independent paths
+
+      Construct JR-TRK-GND-FWD-01 with three separate natural trails. Rebuild the row-6 top lattice
+      around exact path rails; retain one terrain surface, the grade profile and six ground sockets.
+
+
+                    Forward module • exact path geometry and transverse lattice
+                     L     C    R                     Spline stations (X by longitudinal Y)
+                                                              Y                L               C                R
+                                                              0              -5.00           +0.00            +5.00
+                                                              5              -5.40           +0.40            +5.80
+                                                              10             -4.50            -0.20           +4.40
+                                                              15             -5.80           +0.65            +5.30
+
+             30 m
+                                                              20             -4.60            -0.55           +5.80
+                                                              25             -5.50           +0.20            +4.60
+                                                              30             -5.00           +0.00            +5.00
+
+                                                      11 exact seam rails • metres
+
+                                                      −9 | −6.2 | −5 | −3.8 | −1.2 | 0 | 1.2 | 3.8 | 5 | 6.2 | 9. Use
+                                                      6/3/3/6/3/3/6/3/3/6 subdivisions per band (43 vertices per row).
+                     L     C    R
+              PLAN • 2.40 m width per trail
+
+
+
+                      Blender workflow • integrated path rails and terrain shell
+
+         01 Centre curves           Use row-5 source X(Y) cubic smoothstep through listed stations. Set Z=grade(Y).
+                                    Keep three independent guide curves in GUIDES.
+
+         02 Offset rails            For derivative dX/dY=d, offset plan point by ±1.2(1,−d)/√(1+d²). Project each
+                                    edge to grade at its actual Y.
+
+         03 Quad bands              At each sampled Y invert the edge Y mapping to find edge X; interpolate
+                                    between ordered rails with listed counts. Rebuild shell, not overlay.
+
+         04 Sockets                 Add G_IN/OUT_L/C/R at X=−5/0/5, Y=0/30, Z=0, yaw 0°. Check same 43 vertices
+                                    at every seam and assign soil zones.
+
+
+
+
+       Fabrication check                                           Verification performed
+       Path mask uses the rail-bounded top faces; no               Blender prototype: 43 × 65 lattice, 5,504
+       extra stacked skin. Preserve 2.40 m normal                  quads; exact 18 × 30 m plan and open seam
+       width, 2.20 m headroom and ≥0.80 m                          ends only. Sampled normal width 2.400 m,
+       separator. Canonical transverse lattice is                  minimum same-Y edge gap 1.650 m. Seam
+       proposed for all G seams.                                   rails identical at IN/OUT.
+
+       Source dimensions unchanged; material work in PDF 3.        Static geometry check; no runtime or final scenery.
+
+
+
+            JR-MDL-007 • JR-TRK-GND-FWD-01 • G → G • Three separate traversable trails
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                 007 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 7
+    heading: Forward track • independent paths
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: cc56b9bc10228faa7d4236a03be2dfcdd0bcc485778e484bbef6e835cb666e2f
+    mediaSha256: aafc515baca183fda37963de6afa6cb7f5c607d0ce8cad586103de21134e2ea4
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-007
+    printedReference: 'SOURCE: PDF 1, PP. 4–6'
+    relatedSourcePanels:
+    - asset-p004
+    - asset-p005
+    - asset-p006

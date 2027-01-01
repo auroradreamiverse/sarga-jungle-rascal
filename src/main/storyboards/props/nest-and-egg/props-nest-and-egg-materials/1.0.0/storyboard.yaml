@@ -1,0 +1,215 @@
+---
+schemaVersion: 3
+metadata:
+  id: props-nest-and-egg-materials
+  title: Nest And Egg — Materials
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.props
+    id: nest-and-egg
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: materials
+  description: Jungle Rascal design reference for Nest And Egg — Materials.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Nest And Egg — Materials.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p091
+  title: Ostrich egg E01
+  parent: null
+  description: Materials and Texturing · page 91
+- id: source-material-p092
+  title: Ostrich nest N01
+  parent: null
+  description: Materials and Texturing · page 92
+panels:
+- id: material-p091
+  group: source-material-p091
+  image: media/material-p091.avif
+  caption: Ostrich egg E01
+  notes:
+    action: Materials and Texturing · page 91
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENCOUNTER PROP MATERIALS | JR-TEX-091                                             SOURCE: PDF 1, P. 63; PDF 2, P. 91
+
+
+                                                Ostrich egg E01
+
+      E01 is one intact, gently tapered ivory egg with irregular brown speckles. It is an opening prop,
+      not regular fruit and not permanently baked into the costume.
+
+
+               Original asset appearance                                   Proposed texture-map study
+
+
+
+                                                                              Shell                         Specks
+                                                                            #E3CEA4                        #76513D
+
+
+
+
+                                                                       Base colour        Roughness              Normal
+                Source art • not final texture pixels
+                                                                       Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              JR-MAT-EGG-E01 shell
+        Roughness / metallic        0.59 proposed / 0 proposed
+        UV / map size               Unique egg UV / 512² (proposal)
+        Maps and channels           BC, R, N; irregular speckle mask
+        Shader proposal             Principled eggshell; matte micro-pores
+
+
+
+                                           Blender construction workflow
+
+         01 Palette                    Use #E3CEA4 warm cream shell and #76513D irregular brown speckles at
+                                       diameter 1–4 mm. Keep subtle natural variation rather than uniform dots.
+
+
+         02 UV plan                    Unwrap elongated egg with seam at less visible rear. Keep pole texture
+                                       distortion low; speckles retain physical diameter on entire shell.
+
+
+         03 Intact prop                Use one closed shell; retain separate egg mesh and its pivot. Assign same
+                                       shader in nest and proposed upright bag carry; no crack or pickup glow.
+
+
+
+       Source requirement                                        Acceptance
+       p.63 E01 L.145/Ø.105 m; speckle Ø.001–.004                Check irregular speckles at true scale and no
+       m; intact shell.                                          distortion at tips. Confirm nest and bag pose
+                                                                 share identical material.
+
+
+
+                JR-TEX-091 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                     091 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 91
+    heading: Ostrich egg E01
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: c2113a2e91352de9ffcba9b105c3aa76761526f753592554169d7ed02e7f5785
+    mediaSha256: faee54208edbee59169f3bede3772655ddda23e201bef87a4018a1fba0a659b7
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-091
+    printedReference: 'SOURCE: PDF 1, P. 63; PDF 2, P. 91'
+    relatedSourcePanels:
+    - asset-p063
+    - model-p091
+- id: material-p092
+  group: source-material-p092
+  image: media/material-p092.avif
+  caption: Ostrich nest N01
+  notes:
+    action: Materials and Texturing · page 92
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENCOUNTER PROP MATERIALS | JR-TEX-092                                             SOURCE: PDF 1, P. 63; PDF 2, P. 92
+
+
+                                               Ostrich nest N01
+
+      N01 is a shallow oval earth scrape with dry grass, twigs and leaf rim. Keep egg independent and
+      retain the exact nest geometry and seat.
+
+
+               Original asset appearance                                  Proposed texture-map study
+
+
+
+                                                                         Nest                Earth             Dry leaves
+                                                                        #96734B             #8B6645             #A56E39
+
+
+
+
+                                                                      Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                       Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Nest fibres; earth bowl; twig and leaves
+        Roughness / metallic        0.90 proposed / 0 proposed
+        UV / map size               Shared earth/litter; unique rim UV (proposal)
+        Maps and channels           BC, R, N; fibre and contact masks
+        Shader proposal             Principled dry fibre and soil
+
+
+
+                                           Blender construction workflow
+
+        01 Rim                         Use #96734B dry nest fibre, align grain along each strand and twig, use
+                                       muted leaves from D03. Preserve natural separate rim geometry.
+
+
+        02 Bowl                        Use packed earth tone on shallow inner seat, no extra displacement. Avoid
+                                       baking egg contact shadow into base colour or painting an egg shape.
+
+
+        03 Assembly                    Keep nest and E01 materials independent; after egg removal empty seat
+                                       remains natural. Place outside active travel/pursuit zones.
+
+
+
+       Source requirement                                           Acceptance
+       p.63 N01 outer .84×.72, inner .60×.48, rim                   Review nest empty and occupied; check fibre
+       H≤.12, seat Z.015 m.                                         grain and no painted egg residue or raised
+                                                                    material at seat.
+
+
+
+                 JR-TEX-092 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                     092 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 92
+    heading: Ostrich nest N01
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: e98223face34e82fde0fafcbd3099997be3d3191b188ed82fa732d55c710ec9c
+    mediaSha256: 8915090648f3c7d95f219660a84c4feeb099e1a3c7a45da99024bba31b97302e
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-092
+    printedReference: 'SOURCE: PDF 1, P. 63; PDF 2, P. 92'
+    relatedSourcePanels:
+    - asset-p063
+    - model-p092

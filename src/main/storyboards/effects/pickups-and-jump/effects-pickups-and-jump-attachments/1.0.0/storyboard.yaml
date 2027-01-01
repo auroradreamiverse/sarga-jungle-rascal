@@ -1,0 +1,215 @@
+---
+schemaVersion: 3
+metadata:
+  id: effects-pickups-and-jump-attachments
+  title: Pickups And Jump — Attachments
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.effects
+    id: pickups-and-jump
+    version: 1.0.0
+  type: sarga.storyboard.visual-effects-design
+  aspect: attachments
+  description: Jungle Rascal design reference for Pickups And Jump — Attachments.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Pickups And Jump — Attachments.
+  tags:
+  - jungle-rascal
+  - attachments
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p103
+  title: Enhanced-jump sockets
+  parent: null
+  description: Rigging and Skinning · page 103
+- id: source-rig-p104
+  title: Collectible effect origins
+  parent: null
+  description: Rigging and Skinning · page 104
+panels:
+- id: rig-p103
+  group: source-rig-p103
+  image: media/rig-p103.avif
+  caption: Enhanced-jump sockets
+  notes:
+    action: Rigging and Skinning · page 103
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      EFFECT ATTACHMENTS | JR-RIG-103                                                 SOURCE: PDF 1, P. 72; PDF 3, effects
+
+
+                                        Enhanced-jump sockets
+
+      J01 follows the original foot-socket accent only for a confirmed enhanced jump; ordinary jump uses
+      no J01.
+
+
+                   Existing source design                                 Rig construction schematic
+
+                                                                                 Confirmed H01 pickup
+
+                                                                             Actual enhanced jump event
+
+                                                                                     Foot L/R origins
+
+                                                                                J01 short visual accent
+
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Origin                           Evaluated SOCKET-foot.L/R from row102
+
+        J01                              Arc max .50 m; visual life .30 s; tint #D6E34B
+
+        Gate                             Actual enhanced jump event; H01 only confirmed herb
+
+        Root                             Convert local foot pose to world; no skeleton scaling
+
+        Exclusions                       No boost magnitude, duration or stacking from FX lifetime
+
+
+
+                                           Blender construction workflow
+
+        01 Attach                        Resolve both foot sockets from final rig pose; use stable left/right naming.
+
+
+        02 Trigger                       Receive confirmed enhanced jump event; emit brief visual accent once,
+                                         no collision.
+
+        03 Test                          Ordinary jump, failed pickup and H02–H05 must not trigger J01; feet
+                                         unchanged.
+
+
+       Source boundary                                            Acceptance gate
+       Source visual effect triggers only. Cosmetic               FX strictly cosmetic, no unexplained gameplay
+       timing does not define gameplay durations,                 effect.
+       collision, strength or stacking.
+
+
+
+           JR-RIG-103 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        103 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 103
+    heading: Enhanced-jump sockets
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 654427bfa1791157485b9a2c514561f4df1f71aa685d737a7fbc456770dc7e0f
+    mediaSha256: 159a943749450f84fcccbfb5f9b0a23d9559c1e284a5c12cbc0cc9aa40a1901d
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-103
+    printedReference: 'SOURCE: PDF 1, P. 72; PDF 3, effects'
+    relatedSourcePanels:
+    - asset-p072
+- id: rig-p104
+  group: source-rig-p104
+  image: media/rig-p104.avif
+  caption: Collectible effect origins
+  notes:
+    action: Rigging and Skinning · page 104
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      EFFECT ATTACHMENTS | JR-RIG-104                                                 SOURCE: PDF 1, P. 72; PDF 3, effects
+
+
+                                       Collectible effect origins
+
+      Emit F01 at the removed fruit centre and H01 pulse at collected plant base. Original pickup
+      remains physical until success.
+
+
+                    Existing source design                                Rig construction schematic
+
+                                                                                Fruit centre / herb base
+
+                                                                                 Capture before detach
+
+                                                                                Confirm selected pickup
+
+                                                                                 F01 or H01 visual only
+
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        F01                              Radius .30; life .25 s; 6 dots Ø.020; #F5CE6B
+
+        H01                              Base origin; radius .45; life .40 s; #D6E34B
+
+        Fruit                            Query centre = R01/Y01 body centre; same effect
+
+        Herb                             Root/base ≠ query +.18 m; use base transform
+
+        Collision                        None; no H02–05 effect; once per successful pickup
+
+
+
+                                           Blender construction workflow
+
+        01 Resolve                       Read selected instance and capture evaluated fruit centre or herb base
+                                         world matrix before removal.
+
+        02 Emit                          Spawn once after success; do not move host; keep pulse at
+                                         ground/canopy attachment.
+
+        03 Test                          Failed query spawns nothing; source route filtering and one-instance
+                                         removal unchanged.
+
+
+       Source boundary                                            Acceptance gate
+       Source visual effect triggers only. Cosmetic               Effects originate at correct physical point, no
+       timing does not define gameplay durations,                 permanent floating icon.
+       collision, strength or stacking.
+
+
+
+           JR-RIG-104 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        104 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 104
+    heading: Collectible effect origins
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: d7038a3b3a9af89fd0e1d2eaacdb5f84e1d8e525b5a2eb51dcb4385da32750fe
+    mediaSha256: 6b70950bf23c30d534d8ec53df160069e97baff869861f4702a2aa439c4b2312
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-104
+    printedReference: 'SOURCE: PDF 1, P. 72; PDF 3, effects'
+    relatedSourcePanels:
+    - asset-p072

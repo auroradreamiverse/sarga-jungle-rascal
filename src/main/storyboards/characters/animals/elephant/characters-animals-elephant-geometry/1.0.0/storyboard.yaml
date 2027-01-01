@@ -1,0 +1,290 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-elephant-geometry
+  title: Elephant — Geometry
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: elephant
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: geometry
+  description: Jungle Rascal design reference for Elephant — Geometry.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Elephant — Geometry.
+  tags:
+  - jungle-rascal
+  - geometry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p041
+  title: Elephant design
+  parent: null
+  description: Asset Design and Specification · page 41
+- id: source-model-p040
+  title: Elephant body and limb blockout
+  parent: null
+  description: 3D-Modeling · page 40
+- id: source-model-p041
+  title: Elephant trunk, ears, tusks, feet and tail
+  parent: null
+  description: 3D-Modeling · page 41
+panels:
+- id: asset-p041
+  group: source-asset-p041
+  image: media/asset-p041.avif
+  caption: Elephant design
+  notes:
+    action: Asset Design and Specification · page 41
+    caption: |2
+                                           3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                      JUNGLE RASCAL
+      ANIMALS | JR-ANI-ELE-01                                                               PROPOSED ANIMAL STANDARD
+
+
+                                                Elephant design
+
+      Ground-route obstacle (Game Concept p. 10), not a pursuer. Match the warm-grey elephant, twin
+      tusks, drooping trunk and compact ears. Retain the page 17–18 hazard envelopes.
+
+
+                       Neutral standing turnaround • front, right side and rear
+
+
+
+
+                 FRONT                                       RIGHT PROFILE                             REAR
+
+
+                              Proposed metric blockout • metres, +Y forward
+                    Feature                         Target                    Feature                    Target
+             Shoulder / skull-top Z               3.20 / 3.35          Neutral overall L × W          4.65 × 2.05
+             Body width excl. ears                   1.75             Trunk / tail centreline L        2.25 / 1.20
+         Fore shoulder / elbow / wrist Z       2.65 / 1.60 / 0.65       Hip / stifle / hock Z       2.70 / 1.65 / 0.75
+               Ear H × W (each)                  0.95 × 0.85            Exposed tusk length               0.65
+                Forefoot L × W                   0.53 × 0.49              Hindfoot L × W              0.52 × 0.45
+           Reserved animated L/W/H             6.00 / 2.20 / 3.80   Crossing turn radius (p. 18)          3.10
+
+
+
+       Anatomy and appearance                                       Track obstacle contract
+       Heavy barrel body, thick legs, compact ears,                 Articulate gait, trunk, ears and tail inside page
+       flexible trunk and tail. Skin #80705F, ear                   17 bounds. Validate page 18 turns. Do not spawn
+       #8E7761, ivory #DFD1AF; subtle wrinkles and                  under occupied canopy: 3.80 m exceeds 3.65 m.
+       dust.
+
+
+          JR-ANI-ELE-01 • 3.20 m shoulder height • 6.00 × 2.20 × 3.80 m hazard envelope
+
+
+       Aurora Dreamiverse • Blender production reference                                                         41 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 41
+    heading: Elephant design
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 0752d7105ca51f97fc5bb7ebba07e3bd32d29d414b405b24a3833ccad2278d3e
+    mediaSha256: c9d01f2d5c920666edef1d90d35bdefce57e3e68329f38cdc7b5614d5647512c
+    avifQuality: 80
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANI-ELE-01
+    printedReference: PROPOSED ANIMAL STANDARD
+- id: model-p040
+  group: source-model-p040
+  image: media/model-p040.avif
+  caption: Elephant body and limb blockout
+  notes:
+    action: 3D-Modeling · page 40
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                         JUNGLE RASCAL
+      ANIMAL MODELING | JR-MDL-040                                                                    SOURCE: PDF 1, P. 41
+
+
+                              Elephant body and limb blockout
+
+      Construct the warm-grey ground obstacle as a heavy barrel body with thick limbs. Preserve the
+      three-view original and the reserved moving obstacle dimensions.
+
+
+                          Original elephant turnaround • neutral standing pose
+                                                                         Metric construction targets
+
+                                                                          Feature                          Source target
+
+                                                                          Shoulder / skull Z                 3.20 / 3.35 m
+
+                                                                          Neutral L × W                     4.65 × 2.05 m
+
+                                                                          Body W excl. ears                        1.75 m
+
+                                                                          Fore joints Z                  2.65/1.60/0.65 m
+
+                                                                          Hind joints Z                  2.70/1.65/0.75 m
+
+                                                                          Animated L/W/H                 6.00/2.20/3.80 m
+
+                                                                          Crossing turn R                          3.10 m
+                       Front / right profile / rear
+           Neutral width includes ears; barrel width excludes ears.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+         01 Torso cage                 Block the barrel chest and abdomen with 1.75 m max width excluding ears; set
+                                       shoulder at Z3.20 and skull top at Z3.35. Shape dorsal and belly contours.
+
+         02 Fore limbs                 Use shoulder, elbow and wrist markers at Z2.65, 1.60 and 0.65. Model thick
+                                       cylindrical legs with gradual taper and circumferential flexion loops.
+
+         03 Hind limbs                 Place hip, stifle and hock at Z2.70, 1.65 and 0.75. Blend thigh into rump; leave
+                                       dense loops at knee and hock. Ground all four foot pads at Z0.
+
+         04 Check envelope             Fit complete neutral body, trunk and ears in L4.65/W2.05 m. Reserve animated
+                                       L6.00/W2.20/H3.80; use 3.10 m crossing-turn radius.
+
+
+
+
+       Modeling contract                                              Verification performed
+       Ground route obstacle, not pursuer. Do not                     Blender neutral gauge L4.65/W2.05/H3.35 and
+       place under occupied canopy: animated H3.80                    barrel W1.75; six joint heights and
+       exceeds 3.65 m canopy feet clearance by 0.15                   shoulder/skull markers checked. Animated
+       m. Do not shrink animal to force fit.                          width leaves 0.20 m on 2.40 m path; canopy
+                                                                      deficit 0.15 m.
+
+       Source pp. 17–18 define hazard placement.                      Static metric fixtures; movement remains untested.
+
+
+
+                                    JR-MDL-040 • JR-ANI-ELE-01 • Body geometry
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                  040 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 40
+    heading: Elephant body and limb blockout
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 455ab00b460457954169f9989cb66b42d2f7e6e5c85f70774940d03845dca188
+    mediaSha256: e96f120e9cbd001c967cf1d7040bfaafa1234861b9c4ba749ea9e9eac7b86c8c
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-040
+    printedReference: 'SOURCE: PDF 1, P. 41'
+    relatedSourcePanels:
+    - asset-p041
+- id: model-p041
+  group: source-model-p041
+  image: media/model-p041.avif
+  caption: Elephant trunk, ears, tusks, feet and tail
+  notes:
+    action: 3D-Modeling · page 41
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                         JUNGLE RASCAL
+      ANIMAL MODELING | JR-MDL-041                                                                     SOURCE: PDF 1, P. 41
+
+
+                     Elephant trunk, ears, tusks, feet and tail
+
+      Create the original compact ears, flexible drooping trunk and twin ivory tusks. Preserve arc
+      lengths, foot sizes and the complete moving obstacle envelope.
+
+
+                                Original elephant details • trunk, ears and feet
+                                                                         Metric construction targets
+
+                                                                          Feature                           Source target
+
+                                                                          Trunk / tail L                      2.25 / 1.20 m
+
+                                                                          Ear H × W each                     0.95 × 0.85 m
+
+                                                                          Exposed tusk L                       0.65 m each
+
+                                                                          Forefoot L × W                     0.53 × 0.49 m
+
+                                                                          Hindfoot L × W                     0.52 × 0.45 m
+
+                                                                          Animated L/W/H                   6.00/2.20/3.80 m
+       Ear / tusks / trunk        Forefoot                 Tail
+                       Source silhouette reference
+             Trunk and tail dimensions are centreline arc lengths.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+         01 Trunk cage                  Build continuous ring topology along a 2.25 m centreline, taper to tip, add nostril
+                                        openings and flexion loops. Preserve curved neutral arc length.
+
+         02 Ears and tusks              Model two thin rounded ear surfaces H0.95/W0.85 m and blend ear roots. Create
+                                        two ivory tusks with exposed curved L0.65 m; keep root concealed.
+
+         03 Feet and tail               Shape forefeet 0.53×0.49 and hindfeet 0.52×0.45 m, broad pads and nail
+                                        regions. Build flexible tail on a 1.20 m centreline with tapered tip.
+
+         04 Fit checks                  Inspect trunk-to-face seam, ear roots, tusk fit and all toes. Keep H3.80 m
+                                        envelope for trunk lift/ear movement; no occupied canopy placement.
+
+
+
+
+       Modeling contract                                              Verification performed
+       Skin #80705F, ear #8E7761, ivory #DFD1AF.                      Blender guide curves: trunk L2.25, tail L1.20,
+       Restrict wrinkles to broad modeled relief and                  two tusks L0.65. Verified ear H/W0.95/0.85 and
+       later texture. Separate tusks, trunk, ears and                 both foot gauges. Reserved path width margin
+       tail articulation regions.                                     0.20 m.
+
+
+       Actual wrinkle textures and materials in PDF 3.                Deformation and animated bounds not yet tested.
+
+
+
+                                   JR-MDL-041 • JR-ANI-ELE-01 • Detail geometry
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                    041 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 41
+    heading: Elephant trunk, ears, tusks, feet and tail
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: cefbad329acd72af4a10b66dd79684c79f7fc9921388f671ed8385b39572e6f2
+    mediaSha256: cbf5659737795f32bb2c15deae9a706c582211997b425be0bcc0979fa84fc43d
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-041
+    printedReference: 'SOURCE: PDF 1, P. 41'
+    relatedSourcePanels:
+    - asset-p041

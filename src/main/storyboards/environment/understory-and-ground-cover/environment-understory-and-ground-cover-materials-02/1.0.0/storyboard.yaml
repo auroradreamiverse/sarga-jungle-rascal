@@ -1,0 +1,497 @@
+---
+schemaVersion: 3
+metadata:
+  id: environment-understory-and-ground-cover-materials-02
+  title: Understory And Ground Cover — Materials · Part 2
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.environment
+    id: understory-and-ground-cover
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials/part-2
+  description: Jungle Rascal design reference for Understory And Ground Cover — Materials · Part 2.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Understory And Ground Cover — Materials · Part 2.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p076
+  title: Ground broadleaf G03
+  parent: null
+  description: Materials and Texturing · page 76
+- id: source-material-p077
+  title: Creeping groundcover G04
+  parent: null
+  description: Materials and Texturing · page 77
+- id: source-material-p078
+  title: Grass D01
+  parent: null
+  description: Materials and Texturing · page 78
+- id: source-material-p079
+  title: Moss cushion D02
+  parent: null
+  description: Materials and Texturing · page 79
+- id: source-material-p080
+  title: Dry leaf litter D03
+  parent: null
+  description: Materials and Texturing · page 80
+panels:
+- id: material-p076
+  group: source-material-p076
+  image: media/material-p076.avif
+  caption: Ground broadleaf G03
+  notes:
+    action: Materials and Texturing · page 76
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT MATERIALS | JR-TEX-076                                                 SOURCE: PDF 1, P. 52; PDF 2, P. 75
+
+
+                                         Ground broadleaf G03
+
+      G03 is the small glossy broadleaf ground plant with simple leaves. Use ordinary green, not bright
+      vein accents from Leapleaf.
+
+
+               Original asset appearance                                    Proposed texture-map study
+
+
+
+                                                                        Leaf upper          Leaf tips              Fern
+                                                                         #355B28            #7E984A              #5C7835
+
+
+
+
+                                                                        Base colour        Roughness              Normal
+                Source art • not final texture pixels
+                                                                        Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Foliage leaf; stem; optional underside
+        Roughness / metallic        0.49 proposed / 0 proposed
+        UV / map size               Unique leaf UV / 512²; shared stem (proposal)
+        Maps and channels           BC, R, N; vein / tip / tint masks
+        Shader proposal             Principled dielectric foliage; no emission
+
+
+
+                                           Blender construction workflow
+
+        01 Leaf UV                     Use #355B28 leaf base with subdued #7E984A tips; modest glossy
+                                       roughness. Keep normal vein detail within modeled simple leaf shape.
+
+
+        02 Material reuse              Use coherent leaf/stem UVs at measured leaf size. Keep normal and
+                                       roughness subtle; use source colour variation, no baked scene light.
+
+
+        03 Placement                   Keep entire leaf crown in tested plant pocket outside travel and grip
+                                       sweep, with .10 m edge reserve.
+
+
+
+       Source requirement                                           Acceptance
+       p.52 G03 H.22/Ø.40, leaf .16×.085, 5–7 leaves,               Check glossy response in jungle light without
+       root r.05 m.                                                 emission or collectible silhouette.
+
+
+
+
+                JR-TEX-076 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                      076 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 76
+    heading: Ground broadleaf G03
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 1a9f68c7736248d883ac009cf0c0ef63fe44af693c82fe34ae4d9ab5737a4f5c
+    mediaSha256: bd11d2c73fa31d9686e8eae6123779ea75040c91da9cf1f035fa2d010e5b015f
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-076
+    printedReference: 'SOURCE: PDF 1, P. 52; PDF 2, P. 75'
+    relatedSourcePanels:
+    - asset-p052
+    - model-p075
+- id: material-p077
+  group: source-material-p077
+  image: media/material-p077.avif
+  caption: Creeping groundcover G04
+  notes:
+    action: Materials and Texturing · page 77
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT MATERIALS | JR-TEX-077                                                 SOURCE: PDF 1, P. 52; PDF 2, P. 76
+
+
+                                    Creeping groundcover G04
+
+      G04 is low creeping foliage that follows the forest grade outside paths. Avoid a painted extension
+      into the usable trail.
+
+
+               Original asset appearance                                    Proposed texture-map study
+
+
+
+                                                                        Leaf upper             Fern              Leaf tips
+                                                                         #355B28             #5C7835             #7E984A
+
+
+
+
+                                                                        Base colour        Roughness              Normal
+                Source art • not final texture pixels
+                                                                        Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Foliage leaf; stem; optional underside
+        Roughness / metallic        0.63 proposed / 0 proposed
+        UV / map size               Unique leaf UV / 512²; shared stem (proposal)
+        Maps and channels           BC, R, N; vein / tip / tint masks
+        Shader proposal             Principled dielectric foliage; no emission
+
+
+
+                                           Blender construction workflow
+
+        01 Leaf UV                     Use small leaf UV oriented from petiole to tip, low-amplitude tint variation
+                                       and subtle veins. Keep stems visually continuous.
+
+
+        02 Material reuse              Use coherent leaf/stem UVs at measured leaf size. Keep normal and
+                                       roughness subtle; use source colour variation, no baked scene light.
+
+
+        03 Placement                   Conform grade on existing modeled leaves and stems; edge must remain
+                                       outside usable paths and pursuit volumes incl. sway.
+
+
+
+       Source requirement                                           Acceptance
+       p.52 G04 .60×.45×.10 m, leaf .035×.020 m,                    Verify surface contact and true leaf size at
+       grade-conforming.                                            camera distance; no glow, extra hazard or
+                                                                    route alteration.
+
+
+
+                JR-TEX-077 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                      077 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 77
+    heading: Creeping groundcover G04
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 14abbbe49745a94d1dba90b656ed9132664419da8d3b917247063f4c51b13a3c
+    mediaSha256: 41dc93800f7367f8169beb6f5bcfbf432a485d9e03c7d0aacb9fdc14454d6db1
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-077
+    printedReference: 'SOURCE: PDF 1, P. 52; PDF 2, P. 76'
+    relatedSourcePanels:
+    - asset-p052
+    - model-p076
+- id: material-p078
+  group: source-material-p078
+  image: media/material-p078.avif
+  caption: Grass D01
+  notes:
+    action: Materials and Texturing · page 78
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT MATERIALS | JR-TEX-078                                                SOURCE: PDF 1, P. 53; PDF 2, P. 77
+
+
+                                                        Grass D01
+
+      D01 is a clump of tapered scenic grass blades outside all usable paths. Use ordinary olive grass
+      with lengthwise detail and no ability marker.
+
+
+               Original asset appearance                                   Proposed texture-map study
+
+
+
+                                                                                             Grass
+                                                                                            #65763D
+
+
+
+
+                                                                       Base colour        Roughness              Normal
+                Source art • not final texture pixels
+                                                                       Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              JR-MAT-GRASS-D01; blade and root
+        Roughness / metallic        0.65 proposed / 0 proposed
+        UV / map size               Blade strip UV / 512² (proposal)
+        Maps and channels           BC, R, N; lengthwise tint
+        Shader proposal             Principled matte plant; no displacement
+
+
+
+                                           Blender construction workflow
+
+        01 Blade UV                    Orient UV V along each 0.28 m blade, finer grain across its 0.012 m
+                                       width. Match #65763D natural grass; no artificial flower tips.
+
+
+        02 Clump                       Use stable variation across 12–18 modeled blades, with ordinary darker
+                                       bases. No extra alpha fringe beyond full sway.
+
+
+        03 Clearance                   Keep whole clump and wind movement outside ground, connector and
+                                       pursuit envelopes; .10 m edge reserve.
+
+
+
+       Source requirement                                         Acceptance
+       p.53 D01 H.25/Ø.30, root radius .08, blade                 Check fine grass under grazing light; no
+       .28×.012, 12–18 blades.                                    shimmer, masked new growth or usable-trail
+                                                                  intrusion.
+
+
+
+                JR-TEX-078 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                     078 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 78
+    heading: Grass D01
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 7482ee5eca0f653d135445fa5f505e3f4d6fd6a61a8db3a313d3b2a6deaa47f7
+    mediaSha256: 694d2fa42ff52b48cd2a87075e1895c8ae0b94c7263ad12dcbbabbebbeb9a056
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-078
+    printedReference: 'SOURCE: PDF 1, P. 53; PDF 2, P. 77'
+    relatedSourcePanels:
+    - asset-p053
+    - model-p077
+- id: material-p079
+  group: source-material-p079
+  image: media/material-p079.avif
+  caption: Moss cushion D02
+  notes:
+    action: Materials and Texturing · page 79
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT MATERIALS | JR-TEX-079                                              SOURCE: PDF 1, P. 53; PDF 2, P. 78
+
+
+                                             Moss cushion D02
+
+      D02 is a geometric scenic moss cushion. Reuse the established moss palette and keep separate
+      from the flush moss layer used in playable trails.
+
+
+               Original asset appearance                                 Proposed texture-map study
+
+
+
+                                                                                            Moss
+                                                                                          #456548
+
+
+
+
+                                                                     Base colour        Roughness              Normal
+                Source art • not final texture pixels
+                                                                     Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              JR-MAT-MOSS-01; root/bark contact
+        Roughness / metallic        0.91 proposed / 0 proposed
+        UV / map size               Reuse moss row 11 / metric patch (proposal)
+        Maps and channels           BC, R, N; contact density mask
+        Shader proposal             Principled rough moss; normal only
+
+
+
+                                           Blender construction workflow
+
+        01 Fine surface                Use #456548 moss and fine irregular cushion texture, aligned to physical
+                                       patch. No additional thickness from procedural height.
+
+
+        02 Contact blend               Mix with root/bark or terrain at existing contact using muted colour and
+                                       roughness. Do not bake light or add shadow mesh.
+
+
+        03 Bounds                      D02 geometry outside all usable envelopes; where touching roots or bark
+                                       preserve their authored bounds. Use flush layer in trail.
+
+
+
+       Source requirement                                        Acceptance
+       p.53 D02 .60×.45×.035 m; tip thickness ≤.005              Check fine detail at edge and actual H; no
+       m; no new hazards.                                        visible discontinuity from shared moss or
+                                                                 physical intrusion.
+
+
+
+                JR-TEX-079 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                   079 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 79
+    heading: Moss cushion D02
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: a976e4bcc94bb114dc4f78c2064e1ea1bf328517f049bab5edb4af3ee4042245
+    mediaSha256: 595e18964fddea304e1959a09c25467cfebf740e94916017a2ac41211c6d59e5
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-079
+    printedReference: 'SOURCE: PDF 1, P. 53; PDF 2, P. 78'
+    relatedSourcePanels:
+    - asset-p053
+    - model-p078
+- id: material-p080
+  group: source-material-p080
+  image: media/material-p080.avif
+  caption: Dry leaf litter D03
+  notes:
+    action: Materials and Texturing · page 80
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT MATERIALS | JR-TEX-080                                                SOURCE: PDF 1, P. 53; PDF 2, P. 79
+
+
+                                             Dry leaf litter D03
+
+      D03 dry curled leaves are independent geometric scenery. Use muted ochre/russet leaf colour;
+      flush D04 remains a separate material detail inside trails.
+
+
+               Original asset appearance                                   Proposed texture-map study
+
+
+
+                                                                              Litter                         Earth
+                                                                            #A56E39                        #8B6645
+
+
+
+
+                                                                      Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                       Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              JR-MAT-LITTER-D03; curled leaves
+        Roughness / metallic        0.88 proposed / 0 proposed
+        UV / map size               Leaf atlas / 1024² (proposal)
+        Maps and channels           BC, R, N; vein and dry-edge masks
+        Shader proposal             Principled dry matte leaf
+
+
+
+                                           Blender construction workflow
+
+        01 Individual leaves           Paint #A56E39 dry leaf with subtle brown vein/edge variation; UV along
+                                       each taper. Maintain modeled curls, no artificial shadow in albedo.
+
+
+        02 Scatter                     Reuse leaf atlas across 18–28 modeled elements; stable muted tint,
+                                       rotated UVs only with the leaf. Actual silhouettes stay unchanged.
+
+
+        03 Contrast D04                Keep geometric litter outside playable paths, including pursuit sweep.
+                                       D04 row 14 uses zero-relief colour and normal on the ground shell.
+
+
+
+       Source requirement                                           Acceptance
+       p.53 D03 .70×.55×.025 m, leaf                                Check curls and soil contact; no overlapping
+       L.08–.15/W.035–.070, 18–28 leaves.                           raised detail in trails, no artificial pickup glow.
+
+
+
+
+                JR-TEX-080 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                     080 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 80
+    heading: Dry leaf litter D03
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 791a2eb08a4995c7f6aa32f09ae113ff870aa3c5fb12ff72c8c30461e267d280
+    mediaSha256: eb9d508a946443f7e2c2c4e2bb6db39d36b64c288121cb9ff4f11105dc2ba748
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-080
+    printedReference: 'SOURCE: PDF 1, P. 53; PDF 2, P. 79'
+    relatedSourcePanels:
+    - asset-p053
+    - model-p079

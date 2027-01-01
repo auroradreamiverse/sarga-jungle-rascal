@@ -1,0 +1,128 @@
+---
+schemaVersion: 3
+metadata:
+  id: encounters-rabbit-rescue-materials
+  title: Rabbit Rescue — Rabbit Rescue — Cheetah
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.encounters
+    id: rabbit-rescue
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: materials
+  description: Jungle Rascal design reference for Rabbit Rescue — Rabbit Rescue — Cheetah.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Rabbit Rescue — Rabbit Rescue — Cheetah.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p123
+  title: Rabbit Rescue — Cheetah
+  parent: null
+  description: Materials and Texturing · page 123
+panels:
+- id: material-p123
+  group: source-material-p123
+  image: media/material-p123.avif
+  caption: Rabbit Rescue — Cheetah
+  notes:
+    action: Materials and Texturing · page 123
+    caption: |2
+                               3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                        JUNGLE RASCAL
+      OPENING ENCOUNTER MATERIALS | JR-TEX-123                                          SOURCE: PDF 1, P. 67; PDF 2, P. 115
+
+
+                                      Rabbit Rescue — Cheetah
+
+      Preserve the pale rabbit and spotted cheetah identities in the original rescue. Rabbit moves into
+      the staged left-forearm pose; all skin, fur and costume slots remain independent.
+
+
+             Source appearance reference                                        Construction schematic
+
+                                                                                 MATERIAL INSTANCE FLOW
+
+
+                                                                                      Rabbit on ground
+
+
+                                                                                  Same rabbit at 04_CARRY
+
+
+                                                                                   Same CHE-01 continues
+
+                                                                                World light + FWD-01 unchanged
+                Inherited illustration / model schematic
+                                                                                 Diagram • proposed workflow
+
+
+
+                                                     Technical settings
+        Hero slots                   Rows 18–29; original clothes/satchel
+
+        Cheetah slots                Rows 32–33; coat pattern, eyes/paws
+
+        Rabbit slots                 Rows 44–45; coat, inner ear and face
+
+        Stage                        Reserved FWD-01, row 97
+
+        04_CARRY hero-local          (−.20,.24,1.14) m; yaw +30°
+
+
+
+                                            Blender construction workflow
+
+        01 Separate animals              Assign own rabbit and cheetah UVs, no shared body pattern. Maintain cheetah
+                                         spots through material transitions; no patterned soil or artificial threat tint.
+
+
+        02 Scoop pose                    Same rabbit material in ground and carry poses. Check fur against
+                                         forearm, costume and chest. No rabbit silhouette baked onto clothing.
+
+
+        03 Running look                  Keep same cheetah and source R/P; shadows move with actors. Use
+                                         terrain and global daylight unchanged; no material-driven carry effect.
+
+
+
+       Source requirement                                            Acceptance
+       JR-ENC-02; cheetah identity fixed across run.                 Check rabbit face/ear, cheetah pattern and
+       Ongoing rabbit carry undecided; no new                        contact readability in staged pickup; ensure
+       costume or ability.                                           independent shadows and no texture clipping.
+
+
+
+                JR-TEX-123 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                                   123 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 123
+    heading: Rabbit Rescue — Cheetah
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 0389bbd71607a2929f64b33e79b3344e5714c291ac278ed612f1e352213e49d7
+    mediaSha256: cc462f597953f82ae35f935a60cd425d4e5b9b4d8ed927fe8d3844fe1e2ac9ce
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-123
+    printedReference: 'SOURCE: PDF 1, P. 67; PDF 2, P. 115'
+    relatedSourcePanels:
+    - asset-p067
+    - model-p115

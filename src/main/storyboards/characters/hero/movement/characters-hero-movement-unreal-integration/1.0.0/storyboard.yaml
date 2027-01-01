@@ -1,0 +1,144 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-movement-unreal-integration
+  title: Hero Movement — Hero collision and movement system integration
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: movement
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: unreal-integration
+  description: Jungle Rascal design reference for Hero Movement — Hero collision and movement system integration.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Movement — Hero collision and movement system integration.
+  tags:
+  - jungle-rascal
+  - unreal-integration
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-integration-p027
+  title: Hero collision and movement system integration
+  parent: null
+  description: Game Asset Export and Integration · page 27
+panels:
+- id: integration-p027
+  group: source-integration-p027
+  image: media/integration-p027.avif
+  caption: Hero collision and movement system integration
+  notes:
+    action: Game Asset Export and Integration · page 27
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      PLAYER | JR-INT-027                                                                       P1 2,14–16,20–25; P4 90–96; P6 23,120
+
+
+
+              Hero collision and movement system integration
+
+      Integrate independent motor collision envelopes and actual support targets. Do not equate
+      render mesh boundaries or Physics Asset auto bodies with the gameplay clearance contract.
+
+
+                    Existing design reference                                                 Integration flow
+
+                                                                               MOTOR
+                                                                               Accepted state + route progress
+
+
+                                                                               COLLISION
+                                                                               Ground / slide / roll / hang
+
+
+                                                                               ANIMATION
+                                                                               Presentation; exact contacts
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Ground                              Width85 cm; normal headroom220; ordinary jump foot-rise90 trial; log65.
+                                             Source collision pivots floor-based.
+
+         Actions                             Slide H65, passage≥80; roll H105, passage≥120; branch A underside85,
+                                             B125. Restore standing only when swept clear.
+
+         Canopy                              Grip-to-feet225 cm, sweep r62.5; actual vine surface hand IK; nominal grip
+                                             min590; release on real foot support.
+
+         Ownership                           Motor drives route and accepted state; animation informs pose/visuals, not
+                                             extra root motion. Test queries/collision at all LODs.
+
+
+
+                                                    Build and integration workflow
+
+        01 Fit                                            02 Connect                           03 Replay
+        Configure exact source action                     Adapter sends accepted motor         Test valid/invalid paths, action
+        envelopes and collision/query                     state and contact targets to ABP.    transitions and all seams.
+        channels.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        No false collision, blocked valid path, unsupported                 Proposed implementation; actual asset export,
+        release or LOD-dependent outcome.                                   import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-027 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX skeletal mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               027 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 27
+    heading: Hero collision and movement system integration
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: f1e59cf81615b57e1253d921ca25248c4135c1ce001daf8fa4cc17419914000b
+    mediaSha256: 75f403a3d2f7e318260a8bb18efe8f33272a2cb36fdba3c52e09ccad757c2ff9
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-027
+    printedReference: P1 2,14–16,20–25; P4 90–96; P6 23,120
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-skeletal-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p002
+    - asset-p014
+    - asset-p015
+    - asset-p016
+    - asset-p020
+    - asset-p021
+    - asset-p022
+    - asset-p023
+    - asset-p024
+    - asset-p025
+    - optimization-p023
+    - optimization-p120
+    - rig-p090
+    - rig-p091
+    - rig-p092
+    - rig-p093
+    - rig-p094
+    - rig-p095
+    - rig-p096

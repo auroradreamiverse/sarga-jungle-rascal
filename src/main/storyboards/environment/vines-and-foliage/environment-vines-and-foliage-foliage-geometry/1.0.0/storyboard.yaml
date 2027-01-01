@@ -1,0 +1,497 @@
+---
+schemaVersion: 3
+metadata:
+  id: environment-vines-and-foliage-foliage-geometry
+  title: Vines And Foliage — Foliage Geometry
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.environment
+    id: vines-and-foliage
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: foliage-geometry
+  description: Jungle Rascal design reference for Vines And Foliage — Foliage Geometry.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Vines And Foliage — Foliage Geometry.
+  tags:
+  - jungle-rascal
+  - foliage-geometry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p055
+  title: Forest canopy and foliage
+  parent: null
+  description: Asset Design and Specification · page 55
+- id: source-model-p048
+  title: Single broadleaf modeling
+  parent: null
+  description: 3D-Modeling · page 48
+- id: source-model-p049
+  title: Sapling branch tip assembly
+  parent: null
+  description: 3D-Modeling · page 49
+- id: source-model-p050
+  title: Intermediate branch spray assembly
+  parent: null
+  description: 3D-Modeling · page 50
+- id: source-model-p051
+  title: Large crown cluster assembly
+  parent: null
+  description: 3D-Modeling · page 51
+panels:
+- id: asset-p055
+  group: source-asset-p055
+  image: media/asset-p055.avif
+  caption: Forest canopy and foliage
+  notes:
+    action: Asset Design and Specification · page 55
+    caption: |2
+                                      3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                      JUNGLE RASCAL
+      ENVIRONMENT | JR-ENV-FOL                                                           PROPOSED FOLIAGE STANDARD
+
+
+                                     Forest canopy and foliage
+
+      Create the broadleaf crowns and branching foliage that form the changing canopy in Game Concept
+      pp. 4, 13–16. Use reusable foliage clusters while retaining the exact tree and vine envelopes.
+
+
+                  Crown cluster, branch spray, sapling tip and leaf surface detail
+
+
+
+
+                        C01 • CROWN                            C02 • SPRAY               C03 • TIP      C04 • LEAF
+
+
+
+                   Proposed metric envelope • metres; include full foliage sway
+
+                    Feature                    Target                     Feature                         Target
+
+             C01 cluster L × W × H        2.40 × 1.80 × 1.25         C01 branch base Ø                     0.12
+
+             C02 spray L × W × H           0.95 × .65 × .45          C02 branch base Ø                     0.035
+
+               C03 tip L × W × H           0.40 × .28 × .22          C03 branch base Ø                     0.012
+
+                C04 leaf L × W               0.18 × 0.085             C04 leaf stalk L                     0.028
+
+              C04 sheet thickness              0.0015                    C04 origin                  Petiole attachment
+
+           M01 lowest major limb H              7.00                 M01 max crown Ø                       4.20
+
+           Canopy foliage reserve H         Grip Z + 0.30              Cluster origin                Branch attachment
+
+
+
+
+       Shape and material targets                               Placement and clearance
+       Build asymmetric low-poly leaf groups around             Keep all tree crown diameters and heights
+       branching stems, with recognizable tapered               within pp. 45–46. Above active guide sweep,
+       shapes and central veins. C01 combines                   leaf lower tips stay ≥0.30 m above contact Z;
+       clusters for the large crown; C02 fills middle           otherwise keep foliage outside total grip and
+       branches; C03 adds tips. Keep surface                    body envelope. Include wind, camera view and
+       variation natural, no fruit or herb markers.             track seam openings in checks.
+
+       Upper #355B28; underside #65763D; tip #7E984A.           Foliage does not alter routes or hand contacts.
+
+
+
+          JR-ENV-FOL-C01/C02/C03/C04 • Environment asset family specification complete
+
+
+       Aurora Dreamiverse • Blender production reference                                                           55 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 55
+    heading: Forest canopy and foliage
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 5d5451640df0052cc694354fff648623c1022d3aed746b403e9810dac804a38e
+    mediaSha256: f77f127974bf62d028c67008aa2e3310bb793729e748fc9b8f50b660c73b2323
+    avifQuality: 80
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ENV-FOL
+    printedReference: PROPOSED FOLIAGE STANDARD
+- id: model-p048
+  group: source-model-p048
+  image: media/model-p048.avif
+  caption: Single broadleaf modeling
+  notes:
+    action: 3D-Modeling · page 48
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                         JUNGLE RASCAL
+      ENVIRONMENT MODELING | JR-MDL-048                                                                  SOURCE: PDF 1, P. 55
+
+
+                                      Single broadleaf modeling
+
+      Start the canopy asset hierarchy with one reusable asymmetric leaf blade, raised midrib and
+      petiole. Preserve source shape and millimetre-scale thickness.
+
+
+                                          Original leaf faces • topology plan
+                                                                            Metric construction targets
+
+                                                                             Feature                          Source target
+
+                                                                             Blade L × W                      0.18 × 0.085 m
+
+                                                                             Petiole length                          0.028 m
+
+                                                                             Sheet thickness                       0.0015 m
+
+                                                                             Pivot                         Petiole attachment
+        Midrib                                                     Tip
+                                                                             Upper / underside                 Distinct zones
+
+        Petiole origin                                     Quad rows
+
+               Blade centreline and staggered quad rows
+              Diagram is illustrative; source dimensions govern.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+         01 Blade cage                 In Edit Mode build a tapered 0.18×0.085 m blade in XY with a central vein and
+                                       paired quad rows. Add slight camber and unequal outline lobes.
+
+         02 Thickness                  Use Solidify 0.0015 m; inspect outer dimensions and normals. Preserve blade
+                                       dimensions rather than scaling the whole leaf after adding thickness.
+
+         03 Petiole                    Sweep a short taper from the attachment origin along +Y for 0.028 m to the
+                                       blade root. Keep stalk and blade united visibly, with material zones.
+
+         04 Instances                  Apply transforms; place origin at stalk base. Keep a linked C04 master for
+                                       C03/C02/C01 assemblies. No fruit or herb features.
+
+
+
+
+       Modeling contract                                                 Verification performed
+       Upper #355B28, underside #65763D, tip                             Blender prototype: folded blade grid with 12
+       #7E984A. Model midrib and silhouette; fine                        quads, Solidify thickness 1.5 mm; exact
+       veins belong in material detail. Final foliage                    0.18×0.085 m blade extent and 0.028 m
+       above grip sweep must remain ≥0.30 m above                        petiole guide checked.
+       contact Z.
+
+       Blender master origin at petiole attachment.                      Geometry sample, not the finished leaf.
+
+
+
+                         JR-MDL-048 • JR-ENV-FOL-C04 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                      048 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 48
+    heading: Single broadleaf modeling
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: cdcefda1973282d681cd949c16794c49a51c3d1661691978dae409b108e979e6
+    mediaSha256: f1f6bb509714a890d4df4ed1b3a6fb258d6a56b252f64466991fbf975a7ac983
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-048
+    printedReference: 'SOURCE: PDF 1, P. 55'
+    relatedSourcePanels:
+    - asset-p055
+- id: model-p049
+  group: source-model-p049
+  image: media/model-p049.avif
+  caption: Sapling branch tip assembly
+  notes:
+    action: 3D-Modeling · page 49
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                        JUNGLE RASCAL
+      ENVIRONMENT MODELING | JR-MDL-049                                                                  SOURCE: PDF 1, P. 55
+
+
+                                   Sapling branch tip assembly
+
+      Build a reusable small terminal twig using C04 leaves. Keep the tapering branch and sparse
+      asymmetrical leaves inside the exact tip envelope including sway.
+
+
+                            Original sapling tip • twig and leaf instance layout
+                                                                           Metric construction targets
+
+                                                                            Feature                           Source target
+
+                                                                            Tip L × W × H                   .40 × .28 × .22 m
+
+                                                                            Branch base Ø                               0.012 m
+
+                                                                            Leaf length / width                0.18 / 0.085 m
+
+                                                                            Origin                         Branch attachment
+
+                                                                            Grip foliage reserve           ≥ contact Z + 0.30
+
+        Base attachment                       Linked leaf / tip units
+
+                      Twig with linked C04 leaves
+             Proposed branch angles; envelope is authoritative.
+
+
+
+                        Blender modeling workflow • mesh construction and fit
+
+         01 Stem curve                Add a Bezier curve from the branch attachment; use tapered radius and sweep
+                                      Ø0.012 m at base. Convert duplicate to mesh; keep source curve editable.
+
+         02 C04 leaves                Link C04 at petiole origin along nodes. Stagger rotation and alternate sides;
+                                      preserve leaf shape while using instance transforms for variation.
+
+         03 Fit tip cage              Limit complete tip to 0.40×0.28×0.22 m including planned sway. Adjust twig
+                                      station and leaf orientation; no global rescaling of the branch diameter.
+
+         04 Verify contact            Check base origin, leaf normal orientation and space above canopy grip: tips ≥
+                                      contact Z+0.30 m or entirely outside body/grip sweep.
+
+
+
+
+       Modeling contract                                                Verification performed
+       C03 is a reusable tip, not a grip, pickup or                     Blender envelope gauge 0.40×0.28×0.22 m;
+       route. Natural upper/underside/tip colour                        Ø0.012 m branch-base ring and linked instance
+       regions inherit C04. Retain the branch as a                      prototype with separate petiole anchors.
+       separate editable mesh from the linked leaf
+       instances.
+
+       Use on larger sprays and on saplings.                            Final foliage sway and route fit are pending.
+
+
+
+                        JR-MDL-049 • JR-ENV-FOL-C03 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                      049 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 49
+    heading: Sapling branch tip assembly
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: d234e8b8fd44659a0902ef663a2f6d416df94002d511e631d1ad32a56e8a102b
+    mediaSha256: 3f9af4c7acea09c9cd93815e5fdb8714be5f5ead1559d53978778b0cc69b4a73
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-049
+    printedReference: 'SOURCE: PDF 1, P. 55'
+    relatedSourcePanels:
+    - asset-p055
+- id: model-p050
+  group: source-model-p050
+  image: media/model-p050.avif
+  caption: Intermediate branch spray assembly
+  notes:
+    action: 3D-Modeling · page 50
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                        JUNGLE RASCAL
+      ENVIRONMENT MODELING | JR-MDL-050                                                                   SOURCE: PDF 1, P. 55
+
+
+                          Intermediate branch spray assembly
+
+      Build the middle-level foliage spray from tapered wood, C03 tips and C04 leaf units. Preserve the
+      spreading, naturally asymmetrical source branch silhouette.
+
+
+                        Original branch spray • primary and secondary branches
+                                                                            Metric construction targets
+
+                                                                             Feature                           Source target
+
+                                                                             Spray L × W × H                 .95 × .65 × .45 m
+
+                                                                             Branch base Ø                               0.035 m
+
+                                                                             C03 tip L/W/H                       .40/.28/.22 m
+
+                                                                             Origin                        Branch attachment
+
+                                                                             Grip foliage reserve           ≥ contact Z + 0.30
+
+        Base attachment                        Linked leaf / tip units
+
+                 C03 tip units linked to a woody spray
+                   Orient branches to fit the 3D envelope.
+
+
+
+                        Blender modeling workflow • mesh construction and fit
+
+         01 Woody skeleton             Start at branch attachment; use primary curved tapered tube Ø0.035 m at base
+                                       and secondary forks. Make continuous junction loops at thick branches.
+
+         02 Link tips                  Instance C03 tip collections at terminal branch sockets, rotate and vary leaf
+                                       directions. Add C04 leaf groups to interior gaps without making uniform fans.
+
+         03 Envelope check             Set whole spray cage 0.95×0.65×0.45 m incl. sway. Measure evaluated
+                                       world-space instances; prune protruding tips, not playable grip geometry.
+
+         04 Reuse                      Keep stems and foliage in distinct collections. Test attachment orientation on
+                                       parent branch; avoid seams and remain ≥0.30 m above active grip contact.
+
+
+
+
+       Modeling contract                                                 Verification performed
+       C02 fills middle branches of C01 crowns.                          Blender sample: Ø0.035 m base ring,
+       Maintain C04 colour regions and natural                           0.95×0.65×0.45 m bounding gauge with two
+       canopy variation; no emissive or collectible                      linked tip fixtures and separate primary
+       markers. Do not invade the running or hanging                     branch.
+       envelope.
+
+       Use linked geometry, not duplicated editable masters.             Assembly fixture only; complete spray not yet
+                                                                         modeled.
+
+
+                        JR-MDL-050 • JR-ENV-FOL-C02 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                      050 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 50
+    heading: Intermediate branch spray assembly
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 164b3de58f1e093780c3fffdede76fa001c985d7fba95f71cb5144c8f1056d4d
+    mediaSha256: 4505e8b41680aae225805b4f72d5886d9129e97f2b479c293201ed60d6ea2906
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-050
+    printedReference: 'SOURCE: PDF 1, P. 55'
+    relatedSourcePanels:
+    - asset-p055
+- id: model-p051
+  group: source-model-p051
+  image: media/model-p051.avif
+  caption: Large crown cluster assembly
+  notes:
+    action: 3D-Modeling · page 51
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                        JUNGLE RASCAL
+      ENVIRONMENT MODELING | JR-MDL-051                                                                SOURCE: PDF 1, P. 55
+
+
+                                 Large crown cluster assembly
+
+      Build the reusable broadleaf crown cluster from the smaller foliage hierarchy. Preserve broad
+      organic spreading branches and the source cluster envelope.
+
+
+                             Original crown cluster • layered branch structure
+                                                                           Metric construction targets
+
+                                                                            Feature                        Source target
+
+                                                                            Cluster L × W × H           2.40 × 1.80 × 1.25
+
+                                                                            Branch base Ø                          0.12 m
+
+                                                                            Spray L/W/H                      .95/.65/.45 m
+
+                                                                            M01 crown Ø max                        4.20 m
+
+                                                                            M01 major limb H                       7.00 m
+
+        Base attachment                       Linked leaf / tip units       Grip foliage reserve        ≥ contact Z + 0.30
+
+                C02 sprays around primary crown limb
+                Crown clusters are reusable tree sub-assets.
+
+
+
+                        Blender modeling workflow • mesh construction and fit
+
+         01 Main branch               Sweep irregular woody branch from attachment with base Ø0.12 m; branch into
+                                      multiple tapering supports for sprays, with closed major junctions.
+
+         02 Populate crown            Instance C02 sprays and C03 tips at branch ends; stagger orientation and use
+                                      C04 leaves where silhouette gaps need fill. Avoid spherical uniform crowns.
+
+         03 Fit whole cluster         Measure all nested evaluated instances in local cage L2.40/W1.80/H1.25 m,
+                                      including wind allowance. Keep attachment at branch root.
+
+         04 Tree clearance            Fit crowns to each tree-specific diameter and height. For M01 keep Ø≤4.20 m
+                                      and lowest major limb H7.00; foliage ≥ grip contact Z+0.30 m.
+
+
+
+
+       Modeling contract                                                Verification performed
+       C01 supplies scenic and support tree crowns.                     Blender gauge 2.40×1.80×1.25 m; Ø0.12 m
+       Keep the original dark green broadleaf                           branch-base ring and linked spray fixtures.
+       appearance. Reserve grip, camera and seam                        M01 separate Ø4.20 m crown guide and H7.00
+       view; foliage cannot alter hand contacts or                      major-limb marker.
+       spawn routes.
+
+       Source pp. 45–46 govern parent tree size.                        Sample subassembly; final crowns remain untested.
+
+
+
+                        JR-MDL-051 • JR-ENV-FOL-C01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                  051 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 51
+    heading: Large crown cluster assembly
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: e834ac82626e704a4eeea08dca8e17743ff1e07af550bc3a07fa95e5c3f13120
+    mediaSha256: 439008a1d2c6710dd67fe6daf2146b6faf288e10ef2cef8412a3cd030e10db0d
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-051
+    printedReference: 'SOURCE: PDF 1, P. 55'
+    relatedSourcePanels:
+    - asset-p055

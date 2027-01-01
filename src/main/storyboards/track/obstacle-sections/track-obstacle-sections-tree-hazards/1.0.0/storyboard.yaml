@@ -1,0 +1,96 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-obstacle-sections-tree-hazards
+  title: Obstacle Sections — Trees, Trunks, and Branches
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track
+    id: obstacle-sections
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: tree-hazards
+  description: Jungle Rascal design reference for Obstacle Sections — Trees, Trunks, and Branches.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Obstacle Sections — Trees, Trunks, and Branches.
+  tags:
+  - jungle-rascal
+  - tree-hazards
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-concept-p009
+  title: Trees, Trunks, and Branches
+  parent: null
+  description: Game Requirements · page 9
+panels:
+- id: concept-p009
+  group: source-concept-p009
+  image: media/concept-p009.avif
+  caption: Trees, Trunks, and Branches
+  notes:
+    action: Game Requirements · page 9
+    caption: |2
+                                                            GAME CONCEPT
+
+
+
+
+                            JUNGLE RASCAL
+                                    Trees, Trunks, and Branches
+
+         Trees, fallen trunks and low branches create natural obstacles along the forest paths.
+          Their position changes the available space and the movement needed to continue.
+
+
+
+
+                  Front view: approaching a trunk                               Front view: feet-first slide
+
+                      FIND THE OPEN PATH                                    SLIDE OR ROLL BENEATH
+
+
+
+
+                                                                                            Clearance
+
+
+           Left               Centre                Right
+
+
+
+      TRUNKS ON THE PATH                             LOW BRANCHES                     READ THE OPEN SPACE
+
+
+      A fallen trunk occupies part            Read the available clearance.           Read the paths through the
+      of a path. Read its position            Use a brief slide or forward            surrounding vegetation.
+      and choose an open                      roll where the opening fits the         Obstacle position and
+      neighbouring path or a                  action, and continue directly           clearance determine which
+      suitable jump.                          into running.                           movement keeps the
+                                                                                      continuous chase going.
+
+
+
+
+                  Read the obstacle, choose your movement, and keep the chase continuous.
+
+
+        Jungle Rascal                                       Game concept                                       09
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: concept
+    page: 9
+    heading: Trees, Trunks, and Branches
+    pdfSha256: fa519b7929ebbaaab15caa4d2dbcde32bbf4ff1c4fe4e96477e42d85729ed15e
+    renderedRgbSha256: fe8506f2f06c0d5953b358ebe06103e5619ef82afd05c3936a41d330102084a1
+    mediaSha256: 7010e47f939cf4b2177a578e2c9a5b9e938988f0c302d9ce33ba0c153f7af3b2
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440

@@ -1,0 +1,308 @@
+---
+schemaVersion: 3
+metadata:
+  id: props-nest-and-egg-geometry
+  title: Nest And Egg — Geometry
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.props
+    id: nest-and-egg
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: geometry
+  description: Jungle Rascal design reference for Nest And Egg — Geometry.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Nest And Egg — Geometry.
+  tags:
+  - jungle-rascal
+  - geometry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p063
+  title: Ostrich nest and egg
+  parent: null
+  description: Asset Design and Specification · page 63
+- id: source-model-p091
+  title: Ostrich egg mesh
+  parent: null
+  description: 3D-Modeling · page 91
+- id: source-model-p092
+  title: Ostrich nest mesh
+  parent: null
+  description: 3D-Modeling · page 92
+panels:
+- id: asset-p063
+  group: source-asset-p063
+  image: media/asset-p063.avif
+  caption: Ostrich nest and egg
+  notes:
+    action: Asset Design and Specification · page 63
+    caption: |2
+                                      3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                     JUNGLE RASCAL
+      ENCOUNTER PROPS | JR-ENC-PRP-EGG                                           PROPOSED OPENING PROP STANDARD
+
+
+                                        Ostrich nest and egg
+
+      Egg Snatch begins when the runner takes an egg from an ostrich nest (Game Concept p. 3).
+      Match the cream, speckled egg in the concept art and build a separate low ground nest.
+
+
+                        Ostrich egg and nest • independent views, not to scale
+
+
+
+
+          E01 • FRONT          E01 • SIDE                   N01 • EMPTY                       N01 + E01
+
+
+
+                Proposed metric blockout • metres; separate egg and nest meshes
+
+                    Feature                     Target                       Feature                      Target
+
+            E01 egg length / max Ø           0.145 / 0.105                Egg long axis               Local +Z
+
+                   Egg pivot                Geometric centre        Speckle diameter target          0.001–0.004
+
+               N01 outer L × W                0.84 × 0.72                 Nest rim H max                   0.12
+
+                N01 inner L × W               0.60 × 0.48           Nest seat Z above grade               0.015
+
+               Laid egg centre Z                0.0675                      Nest pivot           Bowl centre on grade
+
+              Bag nominal inner X                0.132              Egg Ø / nominal reserve         0.105 / 0.027
+
+               Bag top Z (p. 34)                 1.06                Egg bag pose centre Z                1.055
+
+
+
+
+       Shape and material targets                                 Opening and attachment contract
+       E01 has a gently tapered rounded tip, warm                 Seat E01 horizontally in nest. For proposed
+       ivory shell and small irregular brown speckles;            visible bag pose rotate upright at
+       make one closed intact shell mesh. N01 is a                (X,Y,Z)=(0.30,0,1.055), positive tip up. Use p.
+       shallow oval earth scrape with loose dry grass,            34 satchel bounds and test support, opening
+       twig and leaf rim. Nest and egg remain                     and clipping; nominal X reserve is before
+       independent.                                               curvature. No permanent egg on costume.
+
+       Shell #E3CEA4; specks #76513D; nest #96734B.               Page 66 defines the opening assembly.
+
+
+
+          JR-ENC-PRP-EGG-E01 / JR-ENC-PRP-EGG-N01 • Encounter props, not regular fruit
+
+
+       Aurora Dreamiverse • Blender production reference                                                          63 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 63
+    heading: Ostrich nest and egg
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 7117092718cd132383552404bcc6332797759b63e83f9057a539ec74aaa98d80
+    mediaSha256: 09e056cdeaa28e0fa676eaf53b2e8429b8079ddac8a2b68a6ae73d58f8327a7f
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ENC-PRP-EGG
+    printedReference: PROPOSED OPENING PROP STANDARD
+- id: model-p091
+  group: source-model-p091
+  image: media/model-p091.avif
+  caption: Ostrich egg mesh
+  notes:
+    action: 3D-Modeling · page 91
+    caption: |2
+                                         3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                          JUNGLE RASCAL
+      ENCOUNTER PROPS | JR-MDL-091                                                                              SOURCE: PDF 1, P. 63
+
+
+                                                   Ostrich egg mesh
+
+      Build the intact ivory-speckled egg as an independent closed mesh. Preserve its tapered rounded
+      upper tip, geometric centre and actual nest-to-satchel fit.
+
+
+                                           Egg • closed shell and centre pivot
+                                                                                  Metric construction targets
+
+                                                                                   Feature                           Source target
+
+                                                                                   Length / max Ø                      .145 / .105 m
+
+                                                                                   Long axis                               Local +Z
+
+                                                                                   Pivot                           Geometric centre
+
+                                                                                   Speckle diameter                         1–4 mm
+                                                                      +Z tip
+                                                                                   Horizontal seat Z                       .0675 m
+
+                                                                                   Bag nominal inner X                       .132 m
+        Centre pivot
+
+                                                                                   Nominal width reserve                     .027 m
+               Egg stays detachable from nest and bag
+              Actual shell is intact; speckles are material detail.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+         01 Shell cage                   Loft circular rings with widest section below centre and narrow rounded tip +Z.
+                                         Fit exact H.145/Ø.105 m; close both poles.
+
+         02 Shell surface                Smooth continuous intact mesh with natural uneven ivory surface. Brown
+                                         speckle sizes 1–4 mm via texture, not raised geometry.
+
+         03 Nest pose                    Rotate 90° to horizontal; centre Z.0675 with lower shell at nest seat Z.015. Use
+                                         separate prop and independent transform.
+
+         04 Carry reference              Proposed upright bag centre (.30,0,1.055); tip +Z. Bag inner X.132 vs Ø.105
+                                         gives .027 nominal reserve; test curvature and opening.
+
+
+
+
+       Modeling contract                                                       Verification performed
+       Shell #E3CEA4; specks #76513D. Egg Snatch                               Blender closed ring-loft fixture H.145/Ø.105,
+       opening prop only, not regular fruit. Never                             manifold edges, horizontal seat height .0675
+       bake into hero costume; preserve separate                               and .027 nominal bag width reserve verified.
+       mesh and pivot.
+
+
+       Bag fit is a later complete-mesh pose validation.                       Shell fixture only; bag deformation not simulated.
+
+
+
+                       JR-MDL-091 • JR-ENC-PRP-EGG-E01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                            091 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 91
+    heading: Ostrich egg mesh
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: a6b7b4e9cfa7917640a842e5c5624d5f10cff7b419e53b2c0ce169b3a2d822ba
+    mediaSha256: e7dacd776df9164d9105e79cffe84ccec46ea962e7bac12e5f88175f2170e0c3
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-091
+    printedReference: 'SOURCE: PDF 1, P. 63'
+    relatedSourcePanels:
+    - asset-p063
+- id: model-p092
+  group: source-model-p092
+  image: media/model-p092.avif
+  caption: Ostrich nest mesh
+  notes:
+    action: 3D-Modeling · page 92
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                        JUNGLE RASCAL
+      ENCOUNTER PROPS | JR-MDL-092                                                                         SOURCE: PDF 1, P. 63
+
+
+                                               Ostrich nest mesh
+
+      Model a shallow oval earth scrape with woven dry twig, grass and leaf rim. Keep the egg separate
+      and seat it horizontally without changing the grade.
+
+
+                                      Nest • shallow bowl and horizontal egg
+                                                                             Metric construction targets
+
+                                                                              Feature                           Source target
+
+                                                                              Outer L × W                           .84 × .72 m
+
+                                                                              Inner L × W                           .60 × .48 m
+
+                                                                              Rim H max                                     .12 m
+
+                                                                              Seat Z                                       .015 m
+        Seat +.015 m                                     Egg horizontal
+                                                                              Egg centre Z                             .0675 m
+
+                                                                              Origin                       Bowl centre on grade
+
+                                                                              Egg instance                             One E01
+                   Empty nest remains in the world
+                       Place in scenic opening pocket.
+
+
+
+                        Blender modeling workflow • mesh construction and fit
+
+         01 Bowl profile               Loft concentric oval loops to outer .84×.72 and inner .60×.48. Establish broad
+                                       shallow bowl and seat Z.015 above grade.
+
+         02 Rim assembly               Make layered short tapered twig/grass strips and dry leaves along rim; constrain
+                                       evaluated rim H≤.12 and footprint to outer ellipse.
+
+         03 Egg seat                   Fit independent E01 rotated horizontally, seat contact lower shell Z.015, centre
+                                       Z.0675. Preserve empty model independent of egg.
+
+         04 Place opening              Set bowl pivot on local grade; fit outside all normal route/pursuit zones. Model
+                                       opening set only; do not make nest a recurring obstacle.
+
+
+
+
+       Modeling contract                                                  Verification performed
+       Nest #96734B; rim dry grasses and twigs                            Blender oval ring fixture .84×.72 outer and
+       reference p.63. Egg attaches only for opening                      .60×.48 inner, rim H.12, seat .015 and egg
+       assembly p.66; do not merge. No egg or nest                        centre .0675 checked.
+       fruit-score role.
+
+
+       Nest remains after egg taken.                                      Static bowl fixture; dry rim dressing pending.
+
+
+
+                    JR-MDL-092 • JR-ENC-PRP-EGG-N01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                        092 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 92
+    heading: Ostrich nest mesh
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 3550e2ff47b5733668945b6b0325dcad9fcd2a9afb811b122720a74c388b6d5a
+    mediaSha256: 4b7c4e01ed11efa51a85c74990e7a8b85c724f1c2770eb748d7464acd654180b
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-092
+    printedReference: 'SOURCE: PDF 1, P. 63'
+    relatedSourcePanels:
+    - asset-p063

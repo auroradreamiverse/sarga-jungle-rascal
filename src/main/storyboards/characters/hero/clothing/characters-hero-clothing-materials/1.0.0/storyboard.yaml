@@ -1,0 +1,320 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-clothing-materials
+  title: Hero Clothing — Materials
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: clothing
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: materials
+  description: Jungle Rascal design reference for Hero Clothing — Materials.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Clothing — Materials.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p023
+  title: Olive wrapped shorts
+  parent: null
+  description: Materials and Texturing · page 23
+- id: source-material-p024
+  title: Orange sash
+  parent: null
+  description: Materials and Texturing · page 24
+- id: source-material-p028
+  title: Garment UV and stitching
+  parent: null
+  description: Materials and Texturing · page 28
+panels:
+- id: material-p023
+  group: source-material-p023
+  image: media/material-p023.avif
+  caption: Olive wrapped shorts
+  notes:
+    action: Materials and Texturing · page 23
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      PLAYER MATERIALS | JR-TEX-023                                               SOURCE: PDF 1, PP. 33, 35; PDF 2, P. 25
+
+
+                                          Olive wrapped shorts
+
+      Define the matte olive woven shorts with diagonal front overlap, distinct closed legs and rolled
+      cuffs. Surface details follow the modeled folds and seams.
+
+
+               Original asset appearance                                 Proposed texture-map study
+
+
+
+                                                                                        Olive cloth
+                                                                                         #687132
+
+
+
+
+                                                                    Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                     Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Shorts outer cloth and inner/cuff surfaces
+        Roughness / metallic        0.78 source / 0 source
+        UV / map size               Unique garment UV / 2048²; 1–2 mm weave
+        Maps and channels           BC, R, N; seam and wear masks
+        Shader proposal             Principled; proposed cloth sheen 0.10; woven normal
+
+
+
+                                           Blender construction workflow
+
+        01 Fabric                      Use #687132 and restrained variations. At real scale, weave repeat 1–2
+                                       mm; bake small weave normal, leave modeled folds to geometry.
+
+
+        02 UV islands                  Separate waistband, leg panels, inner surfaces and rolled cuffs at
+                                       modeled stitch lines. Align fabric warp/weft direction with garment.
+
+
+        03 Fold appearance             Keep overlap from anatomical left hip toward right-front leg. Use
+                                       roughness/normal at seams; no fake open holes or new fabric geometry.
+
+
+
+       Source requirement                                         Acceptance
+       p.33 garment thickness 2–3 mm and fit                      Compare all views; confirm weave scale and
+       unchanged. p.35 matte olive cloth roughness                cuff inside/out orientation. Rig-stage fit retains
+       0.78, metal 0.                                             row 25 PDF 2 proposal.
+
+
+
+                JR-TEX-023 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                   023 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 23
+    heading: Olive wrapped shorts
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: e0ffc6289a6f381b8b18912f39b01f835c8c8d6199fafafa62050366e92d6462
+    mediaSha256: c14a56489f6ee5be0a33c9f5fa5bb9e560498a733ca0eb55ed5393e1ae6fc943
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-023
+    printedReference: 'SOURCE: PDF 1, PP. 33, 35; PDF 2, P. 25'
+    relatedSourcePanels:
+    - asset-p033
+    - asset-p035
+    - model-p025
+- id: material-p024
+  group: source-material-p024
+  image: media/material-p024.avif
+  caption: Orange sash
+  notes:
+    action: Materials and Texturing · page 24
+    caption: |2
+                              3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                        JUNGLE RASCAL
+      PLAYER MATERIALS | JR-TEX-024                                               SOURCE: PDF 1, PP. 34–35; PDF 2, P. 26
+
+
+                                                     Orange sash
+
+      The orange cloth sash wraps around the waist and ties at the anatomical left hip. Keep knot/tails
+      independent, with soft woven material and coherent grain direction.
+
+
+                 Original asset appearance                                Proposed texture-map study
+
+
+
+                                                                                       Orange cloth
+                                                                                         #C97722
+
+
+
+
+                                                                    Base colour         Roughness              Normal
+                 Source art • not final texture pixels
+                                                                     Procedural study only; author final maps separately.
+
+
+
+                                          Surface construction parameters
+        Material slots               Wrap, knot and tails share orange cloth
+        Roughness / metallic         0.78 source / 0 source
+        UV / map size                Unique sash UV / 1024²; 1–2 mm weave
+        Maps and channels            BC, R, N; seam/fold variation mask
+        Shader proposal              Principled; proposed cloth sheen 0.10
+
+
+
+                                            Blender construction workflow
+
+        01 Palette                      Set #C97722, roughness 0.78 and metallic 0. Use gentle colour variation
+                                        only; folds generate visible shading from lights.
+
+
+        02 UV orientation               Straighten long tails and wrapped band UVs along their strip lengths;
+                                        unwrap knot along natural fold boundaries. Same 1–2 mm weave as shorts.
+
+
+        03 Fit                          Ensure material seams do not look like detached strips or a right-side
+                                        knot. Keep sash knot centre (−.245,.03,1.03) and tail lengths unchanged.
+
+
+
+       Source requirement                                         Acceptance
+       p.34 left-hip knot and wrap; p.35 orange fabric            Check front and rear views. Weave and knot
+       #C97722, roughness 0.78, metal 0.                          shading must remain consistent under
+                                                                  dynamic tail poses.
+
+
+
+                 JR-TEX-024 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                   024 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 24
+    heading: Orange sash
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: a7519056ebaaf413f14a4646845c30fb381973bc2b0a3b47f2698c0c3058de47
+    mediaSha256: 9c5e8896efa56df230eeb67e31e327cdf23cfe155d1179da00d97c41c3afc053
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-024
+    printedReference: 'SOURCE: PDF 1, PP. 34–35; PDF 2, P. 26'
+    relatedSourcePanels:
+    - asset-p034
+    - asset-p035
+    - model-p026
+- id: material-p028
+  group: source-material-p028
+  image: media/material-p028.avif
+  caption: Garment UV and stitching
+  notes:
+    action: Materials and Texturing · page 28
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                      JUNGLE RASCAL
+      PLAYER MATERIALS | JR-TEX-028                                          SOURCE: PDF 1, PP. 33–35; PDF 2, PP. 25–28
+
+
+                                    Garment UV and stitching
+
+      Coordinate unique garment and accessory UVs, weave direction and stitch detail while preserving
+      the original cloth overlap, knot and satchel assembly.
+
+
+             Source appearance reference                                     Construction schematic
+
+
+
+
+                                                                               4 mm leather stitch pitch
+
+
+
+
+                                                                             Long strip aligned along grain
+              Inherited illustration / model schematic
+                                                                               Diagram • proposed workflow
+
+
+
+                                                   Technical settings
+        Olive shorts               #687132 / R 0.78 / M 0
+
+        Orange sash                #C97722 / R 0.78 / M 0
+
+        Leather                    #B17B42 / R 0.56 / M 0
+
+        Weave / stitch             1–2 mm cloth weave; 4 mm leather stitch pitch
+
+        Map size proposal          2048² shorts; 1024² sash, strap, bag
+
+
+
+                                          Blender construction workflow
+
+        01 Island plan                 Align UV grain along leg panels, waistband, rolled cuffs, tails and strap.
+                                       Do not mirror the asymmetric overlap, knot or bag painting.
+
+
+        02 Baked seams                 Use material/normal stitching and existing geometric seam edges; measure
+                                       leather 4 mm pitch. Keep cloth seam thread in tonal palette (no extra design).
+
+
+        03 QA                          Apply checker on assembled hero; inspect seam joins, folded cuffs and
+                                       accessory contact. Retain all independent slots and source anatomical
+                                       orientation.
+
+
+       Source requirement                                         Acceptance
+       PDF 1 pp.33–35 govern cloth, strap, sash and               Same weave scale across both cloths, leather
+       stitching. New UV layout/map size is a                     grain matches strap/bag and no stitch bleed
+       proposal, not new geometry.                                over fasteners or skin.
+
+
+
+               JR-TEX-028 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                                028 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 28
+    heading: Garment UV and stitching
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 36bb906641bfea79859a1bcb72ed11a6e77e690c02e757c166c02595840114c7
+    mediaSha256: abad9dffbc78b3e6c828b04657befc812a4f03d93837648e709e95bc51c62ca5
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-028
+    printedReference: 'SOURCE: PDF 1, PP. 33–35; PDF 2, PP. 25–28'
+    relatedSourcePanels:
+    - asset-p033
+    - asset-p034
+    - asset-p035
+    - model-p025
+    - model-p026
+    - model-p027
+    - model-p028

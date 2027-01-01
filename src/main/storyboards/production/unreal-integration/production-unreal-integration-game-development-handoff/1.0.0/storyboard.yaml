@@ -1,0 +1,133 @@
+---
+schemaVersion: 3
+metadata:
+  id: production-unreal-integration-game-development-handoff
+  title: Unreal Integration — Final integration verification and game development handoff
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.production
+    id: unreal-integration
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: game-development-handoff
+  description: Jungle Rascal design reference for Unreal Integration — Final integration verification and game development
+    handoff.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Unreal Integration — Final integration verification and game development handoff.
+  tags:
+  - jungle-rascal
+  - game-development-handoff
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-integration-p134
+  title: Final integration verification and game development handoff
+  parent: null
+  description: Game Asset Export and Integration · page 134
+panels:
+- id: integration-p134
+  group: source-integration-p134
+  image: media/integration-p134.avif
+  caption: Final integration verification and game development handoff
+  notes:
+    action: Game Asset Export and Integration · page 134
+    caption: |2
+                            3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                              JUNGLE RASCAL
+      HANDOFF | JR-INT-134                                                      P1 73; P2 122; P3 135; P4 108; P5 144; P6 125; PA 10
+
+
+       Final integration verification and game development handoff
+
+      Complete the seven-document Blender production specification and carry its exact asset
+      contracts into actual Unreal development. Separate documented production requirements from
+      completed execution evidence.
+
+                   Existing design reference                                               Integration flow
+
+                                                                             SOURCE
+                                                                             Versioned Blender masters
+
+
+                                                                             DELIVERY
+                                                                             FBX / maps / metadata + UE assets
+
+
+                                                                             HANDOFF
+                                                                             Actual tests / ready status
+           Existing source art / schematic; not an engine capture
+
+
+
+                         Export / import contract | implementation and source lock
+
+         Package                            Reviewed .blend masters, export manifests and hashes, FBX meshes/LODs/clip files,
+                                            texture maps, asset registry, Unreal project references, authored Blueprint/data
+                                            integration.
+
+         Verification                       All 134 specification pages ordered; actual import, appearance, rig, attachments,
+                                            seams, collision, gameplay, device and packaging tests must be executed later.
+
+         Open items                         Blender/UE pinned versions/import path and minimum device; measured budgets,
+                                            gameplay timings and ongoing carry unresolved; gorilla .43/.44 arm mismatch open.
+
+
+         Next phase                         Build original assets in Blender, execute reviewed export/import, integrate running
+                                            playable project, validate and produce game builds. Do not invent missing tests.
+
+
+
+                                                  Build and integration workflow
+
+        01 Audit                                        02 Execute                           03 Handoff
+        Approve exact source revisions                  Generate real deliverable            Promote only tested UE assets to
+        and complete specification                      packages and record import           game development; keep source
+        tracker.                                        results.                             traceability.
+
+
+
+
+        Acceptance gate                                                   Design boundary
+        Document complete after 134-page verification.                    Pipeline specification complete; no actual
+        Actual asset creation, engine import and runtime                  .blend/.uasset files or engine/device tests claimed.
+        verification remain pending.
+
+
+
+                                  JR-INT-134 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • Automation Test Framework (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                              134 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 134
+    heading: Final integration verification and game development handoff
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: f2a0ce996ae1a71f24876dce1c7483fb8f062810ef061632abf64039afec0952
+    mediaSha256: 302bc7093e7616f2ef5648a9d259d257492b5d0c850fa969e423be85c9e75614
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-134
+    printedReference: P1 73; P2 122; P3 135; P4 108; P5 144; P6 125; PA 10
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/automation-test-framework-in-unreal-engine
+    relatedSourcePanels:
+    - animation-p144
+    - asset-p073
+    - material-p135
+    - model-p122
+    - optimization-p125
+    - rig-p108

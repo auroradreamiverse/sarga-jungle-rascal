@@ -1,0 +1,121 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-obstacle-sections-rig-and-clearance
+  title: Obstacle Sections — Obstacle clearance controls
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track
+    id: obstacle-sections
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: rig-and-clearance
+  description: Jungle Rascal design reference for Obstacle Sections — Obstacle clearance controls.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Obstacle Sections — Obstacle clearance controls.
+  tags:
+  - jungle-rascal
+  - rig-and-clearance
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p091
+  title: Obstacle clearance controls
+  parent: null
+  description: Rigging and Skinning · page 91
+panels:
+- id: rig-p091
+  group: source-rig-p091
+  image: media/rig-p091.avif
+  caption: Obstacle clearance controls
+  notes:
+    action: Rigging and Skinning · page 91
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      TRACK RIG INTEGRATION | JR-RIG-091                                               SOURCE: PDF 1, P. 16; PDF 2 / PDF 3
+
+
+                                   Obstacle clearance controls
+
+      Use existing pose controls to clear only the approved obstacle type. Static tree remains blocked;
+      branch variants remain distinct.
+
+
+                   Existing source design                                  Rig construction schematic
+
+                                                                                    Obstacle envelope
+
+                                                                                  Select approved pose
+
+                                                                                       IK/pose limits
+
+                                                                                     Sweep validation
+
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                       Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Blocked tree                     Trunk Ø1.50; side gap .45 vs hero .85; use alternative route
+
+        Log                              Peak .65; ordinary foot rise .90 target; reserve .25
+
+        Branch A                         Underside .85; slide H.65; reserve .20
+
+        Branch B                         Underside1.25; roll H1.05; reserve .20
+
+        Controls                         Slide/roll crouch, feet and hands posed; no frame teleport
+
+
+
+                                           Blender construction workflow
+
+        01 Pose                          Provide slide, roll and jump fixture controls from existing hero rig.
+                                         Compare full costume bounds.
+
+        02 Sweep                         Measure continuous motion including toes, bag and sash. Use route
+                                         source collider, not visible mesh alone.
+
+        03 Gate                          Standing cannot clear branch. Log must clear full depth; do not infer
+                                         enhanced-jump amplitude.
+
+
+       Source boundary                                             Acceptance gate
+       PDF 1 pp.14–16 exact obstacle forms and                     No clipping at approach, apex or exit; collision
+       clearance; animation timing is deferred.                    logic from existing design.
+
+
+
+
+           JR-RIG-091 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                         091 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 91
+    heading: Obstacle clearance controls
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 14df268c9ff938c613fdba63683a4af3a58677f9deff166426a579b6b035db0e
+    mediaSha256: ebd5b1f12443e3587356704cce9618a27c1f78d612613d806537ae70a9c75591
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-091
+    printedReference: 'SOURCE: PDF 1, P. 16; PDF 2 / PDF 3'
+    relatedSourcePanels:
+    - asset-p016

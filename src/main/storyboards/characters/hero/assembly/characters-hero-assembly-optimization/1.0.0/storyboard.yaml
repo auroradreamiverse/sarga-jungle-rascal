@@ -1,0 +1,467 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-assembly-optimization
+  title: Hero Assembly — Optimization
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: assembly
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: optimization
+  description: Jungle Rascal design reference for Hero Assembly — Optimization.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Assembly — Optimization.
+  tags:
+  - jungle-rascal
+  - optimization
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p013
+  title: Complete hero geometry budget
+  parent: null
+  description: Game Asset Optimization · page 13
+- id: source-optimization-p021
+  title: Complete hero LODs, skeleton and skin weights
+  parent: null
+  description: Game Asset Optimization · page 21
+- id: source-optimization-p022
+  title: Hero texture and material optimization
+  parent: null
+  description: Game Asset Optimization · page 22
+panels:
+- id: optimization-p013
+  group: source-optimization-p013
+  image: media/optimization-p013.avif
+  caption: Complete hero geometry budget
+  notes:
+    action: Game Asset Optimization · page 13
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      PLAYER | JR-OPT-013                                                            P1 29–35; P2 16–29; P4 10–34; P5 9–71
+
+
+
+                               Complete hero geometry budget
+
+      Allocate a starting geometry ceiling across every original hero component. Preserve the 1.80 m
+      skull height, 1.865 m hair crown, original asymmetric outfit, bare feet and all grip and prop
+      contact surfaces.
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                              Proposed triangle ceilings
+                                                                     LOD0                                         31,000
+
+
+                                                                     LOD1                                         15,500
+
+
+                                                                     LOD2                                          7,750
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                            combined render triangles; proposed
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        LOD0 split                    Body 16k; head/eyes 6k; hair/beard 4k; shorts 3k; sash .6k; strap .4k; satchel
+                                      1k = 31k total.
+
+        LOD1 / LOD2                   15,500 / 7,750 triangle caps using the per-part allocations on pp.14–20; keep
+                                      near hero tier if critical detail would be lost.
+
+        Sections                      Proposed ≤10 near render sections, ≤8 mid only if compatible. Actual section
+                                      count measured after materials.
+
+        Lock                          Source A-pose 20°, skull 1.80 m; source left sash/strap and right bag;
+                                      runtime action clearance and exact sockets.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Inventory                             02 Derive                          03 Test
+        Separate hero body, head, hair           Create part LODs, retain the       View all ground and canopy
+        and outfit by stable source parts.       master, inspect combined totals.   poses, facial and encounter
+                                                                                    states.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       Sum actual triangulated evaluated parts; no                 Proposed production budgets; actual meshes,
+       hidden duplicate mesh or outfit change.                     device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-013 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                              013 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 13
+    heading: Complete hero geometry budget
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: ea9db54026525acd249cda93f4d197f8abebb2d2a6215fe14b2af9b46442f974
+    mediaSha256: 39590a20b2365e657c065cd39b1170fee78a2a083d1bda937636350e6a22da0d
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-013
+    printedReference: P1 29–35; P2 16–29; P4 10–34; P5 9–71
+    relatedSourcePanels:
+    - animation-p009
+    - animation-p010
+    - animation-p011
+    - animation-p012
+    - animation-p013
+    - animation-p014
+    - animation-p015
+    - animation-p016
+    - animation-p017
+    - animation-p018
+    - animation-p019
+    - animation-p020
+    - animation-p021
+    - animation-p022
+    - animation-p023
+    - animation-p024
+    - animation-p025
+    - animation-p026
+    - animation-p027
+    - animation-p028
+    - animation-p029
+    - animation-p030
+    - animation-p031
+    - animation-p032
+    - animation-p033
+    - animation-p034
+    - animation-p035
+    - animation-p036
+    - animation-p037
+    - animation-p038
+    - animation-p039
+    - animation-p040
+    - animation-p041
+    - animation-p042
+    - animation-p043
+    - animation-p044
+    - animation-p045
+    - animation-p046
+    - animation-p047
+    - animation-p048
+    - animation-p049
+    - animation-p050
+    - animation-p051
+    - animation-p052
+    - animation-p053
+    - animation-p054
+    - animation-p055
+    - animation-p056
+    - animation-p057
+    - animation-p058
+    - animation-p059
+    - animation-p060
+    - animation-p061
+    - animation-p062
+    - animation-p063
+    - animation-p064
+    - animation-p065
+    - animation-p066
+    - animation-p067
+    - animation-p068
+    - animation-p069
+    - animation-p070
+    - animation-p071
+    - asset-p029
+    - asset-p030
+    - asset-p031
+    - asset-p032
+    - asset-p033
+    - asset-p034
+    - asset-p035
+    - model-p016
+    - model-p017
+    - model-p018
+    - model-p019
+    - model-p020
+    - model-p021
+    - model-p022
+    - model-p023
+    - model-p024
+    - model-p025
+    - model-p026
+    - model-p027
+    - model-p028
+    - model-p029
+    - rig-p010
+    - rig-p011
+    - rig-p012
+    - rig-p013
+    - rig-p014
+    - rig-p015
+    - rig-p016
+    - rig-p017
+    - rig-p018
+    - rig-p019
+    - rig-p020
+    - rig-p021
+    - rig-p022
+    - rig-p023
+    - rig-p024
+    - rig-p025
+    - rig-p026
+    - rig-p027
+    - rig-p028
+    - rig-p029
+    - rig-p030
+    - rig-p031
+    - rig-p032
+    - rig-p033
+    - rig-p034
+- id: optimization-p021
+  group: source-optimization-p021
+  image: media/optimization-p021.avif
+  caption: Complete hero LODs, skeleton and skin weights
+  notes:
+    action: Game Asset Optimization · page 21
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      PLAYER | JR-OPT-021                                                                      P2 29; P4 10–34; P5 7, 139–140
+
+
+
+             Complete hero LODs, skeleton and skin weights
+
+      Assemble identical source-bound hero LODs with matched rest axes and support chains. A
+      reduced vertex count does not grant permission to remove bones, contacts or socket identities.
+
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                                  Proposed triangle ceilings
+                                                                     LOD0                                         31,000
+
+
+                                                                     LOD1                                         15,500
+
+
+                                                                     LOD2                                          7,750
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                              combined hero triangles; proposed
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Rest lock                     1 BU=1 m; +Y forward, +X right, +Z up; original bind matrices and named
+                                      ROOT/DEF/CTRL/SOCKET structure.
+
+        Weight policy                 Proposed max 4 influences/vertex, normalize to 1; compare both IK and FK
+                                      and corrective shapes.
+
+        Bone policy                   Keep source deform/support/socket chains for all actions; reduce only proven
+                                      unused visual controls in evaluated runtime copy after bake.
+
+        Pose test                     RUN, JUMP, SLIDE, ROLL, ASC/CAN/DSC, face and clothing, five staged
+                                      openings. No LOD contact shift.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Assemble                              02 Evaluate                            03 Compare
+        Match all part origins and total         Check joints, shapes, controls         Test same pose before/after LOD
+        triangles; transfer LOD weights          and bag/hand/foot sockets.             change and scope all motion.
+        from source.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       No rest transform or socket mismatch; actual                Proposed production budgets; actual meshes,
+       weighted mesh checks and performance pending.               device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-021 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                 021 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 21
+    heading: Complete hero LODs, skeleton and skin weights
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 3535d874e0226155af30ff027d6efaff5227c6c906173c683350cf8efded89f4
+    mediaSha256: b0e293f1b95687a27edf0a6267c8fe561c0b2f4b066c2527506791f615c8945d
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-021
+    printedReference: P2 29; P4 10–34; P5 7, 139–140
+    relatedSourcePanels:
+    - animation-p007
+    - animation-p139
+    - animation-p140
+    - model-p029
+    - rig-p010
+    - rig-p011
+    - rig-p012
+    - rig-p013
+    - rig-p014
+    - rig-p015
+    - rig-p016
+    - rig-p017
+    - rig-p018
+    - rig-p019
+    - rig-p020
+    - rig-p021
+    - rig-p022
+    - rig-p023
+    - rig-p024
+    - rig-p025
+    - rig-p026
+    - rig-p027
+    - rig-p028
+    - rig-p029
+    - rig-p030
+    - rig-p031
+    - rig-p032
+    - rig-p033
+    - rig-p034
+- id: optimization-p022
+  group: source-optimization-p022
+  image: media/optimization-p022.avif
+  caption: Hero texture and material optimization
+  notes:
+    action: Game Asset Optimization · page 22
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      PLAYER | JR-OPT-022                                                                                  P3 18–29; P1 35
+
+
+
+                       Hero texture and material optimization
+
+      Retain the source palette, bare skin and clothing grain with compatible derived surface maps.
+      Preserve the asymmetric design and use source unique UVs rather than mirroring
+      identity-defining detail.
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                      SOURCE
+                                                                      2048 / 1024 / 512²
+
+
+                                                                      RUNTIME
+                                                                      1024 / 512 / 256² trials
+
+
+                                                                      VERIFY
+                                                                      Palette, weave and stitch
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Body/head                     Authoring body/head 2048²; runtime trial 1024² each, iris 512² source /
+                                      256–512² runtime.
+
+        Hair/beard                    Hair 2048² → 1024², beard 1024² → 512² candidate; retain original silhouettes
+                                      and colors.
+
+        Costume                       Shorts 2048² → 1024²; sash, strap, bag 1024² → 512² candidates; weave 1–2
+                                      mm, stitch 4 mm.
+
+        Budget                        Proposed ≤10 near sections, unique resident hero textures ≤24 MiB working
+                                      cap (compressed/mips measured); retain 2048 if close review fails.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Inventory                             02 Derive                            03 Compare
+        Map source UVs, colors, normal           Create runtime copies with mips;     Check actual camera face,
+        orientation and sharing.                 pack compatible data channels.       clothing and leather, record
+                                                                                      bytes and sections.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       No UV mirror, visible blur or color change; actual          Proposed production budgets; actual meshes,
+       residency not asserted.                                     device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-022 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                               022 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 22
+    heading: Hero texture and material optimization
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 3828be855f3950c4c53a9e2b4e627b2a070df1a3b97913ac6509606b8d7553ed
+    mediaSha256: 311dc143633d15102282b40c2f2df499666314c2b1d43da4a0fb902ba576d1bf
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-022
+    printedReference: P3 18–29; P1 35
+    relatedSourcePanels:
+    - asset-p035
+    - material-p018
+    - material-p019
+    - material-p020
+    - material-p021
+    - material-p022
+    - material-p023
+    - material-p024
+    - material-p025
+    - material-p026
+    - material-p027
+    - material-p028
+    - material-p029

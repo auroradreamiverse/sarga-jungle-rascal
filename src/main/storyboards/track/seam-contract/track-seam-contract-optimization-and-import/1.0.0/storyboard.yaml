@@ -1,0 +1,437 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-seam-contract-optimization-and-import
+  title: Seam Contract — Optimization And Import
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track
+    id: seam-contract
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import
+  description: Jungle Rascal design reference for Seam Contract — Optimization And Import.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Seam Contract — Optimization And Import.
+  tags:
+  - jungle-rascal
+  - optimization-and-import
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p069
+  title: Standard 30 × 18 m modular track geometry
+  parent: null
+  description: Game Asset Optimization · page 69
+- id: source-optimization-p070
+  title: Three independent natural trail surfaces
+  parent: null
+  description: Game Asset Optimization · page 70
+- id: source-integration-p073
+  title: Standard 30 × 18 m modular track geometry
+  parent: null
+  description: Game Asset Export and Integration · page 73
+- id: source-integration-p074
+  title: Three independent natural trail surfaces
+  parent: null
+  description: Game Asset Export and Integration · page 74
+panels:
+- id: optimization-p069
+  group: source-optimization-p069
+  image: media/optimization-p069.avif
+  caption: Standard 30 × 18 m modular track geometry
+  notes:
+    action: Game Asset Optimization · page 69
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      TRACK MODULES | JR-OPT-069                                                                      P1 4,6; P2 6,15; PA 10
+
+
+
+                Standard 30 × 18 m modular track geometry
+
+      Optimize the referenced reusable module rather than altering its authored design. Base terrain is
+      one continuous shell; independent hazards, supports and query instances retain their own
+      budgets.
+
+                Existing design reference                                  Budget / measurement plan
+
+                                                                            Proposed triangle ceilings
+                                                                    LOD0                                         12,000
+
+
+                                                                    LOD1                                           6,000
+
+
+                                                                    LOD2                                           3,000
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                triangles / base render shell
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Geometry lock                 Local +Y forward, +X right, +Z up; L/C/R seam X−5/0/+5, Y0/30, G Z0, C Z6;
+                                      2.40 m width.
+
+        Render budget                 12k/6k/3k base shell ceilings; adaptive subdivision; preserve shared
+                                      boundary vertices/tangents.
+
+        Physics / routes              GND G→G; ASC G→G+C; CAN G+C→G+C; DSC G+C→G. Join ≤.01 m,
+                                      angle≤.1°; zero deliberate gap.
+
+        Assembly                      Keep typed local sockets, anchors and per-occurrence state. Count separately
+                                      instanced geometry once in scene metrics; no fused gameplay objects.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Preserve                              02 Derive                           03 Test
+        Lock source local frame, exact           Create render LODs and share        Sweep each permitted route and
+        guide splines, grade, sockets and        material batches; retain            motion; compare seams, bounds
+        anchor transforms.                       independent gameplay                and full camera sequence.
+                                                 geometry.
+
+
+
+       Acceptance gate                                            Design boundary
+       Every legal seam joins without visible/physical            Proposed production budgets; actual meshes,
+       discontinuity or changed socket metadata.                  device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-069 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                  069 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 69
+    heading: Standard 30 × 18 m modular track geometry
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 5d29b398e647d44c45f319a992625c3a46427c4134b14723a6c44dad4f014c9a
+    mediaSha256: 4dcb880c89fe1f6dd3ed7a6011107352e079f86bcda0fd89deb44f71afed2e95
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-069
+    printedReference: P1 4,6; P2 6,15; PA 10
+    relatedSourcePanels:
+    - asset-p004
+    - asset-p006
+    - model-p006
+    - model-p015
+- id: optimization-p070
+  group: source-optimization-p070
+  image: media/optimization-p070.avif
+  caption: Three independent natural trail surfaces
+  notes:
+    action: Game Asset Optimization · page 70
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      TRACK MODULES | JR-OPT-070                                                                       P1 5–6; P2 6–7; P3 97
+
+
+
+                     Three independent natural trail surfaces
+
+      Optimize the referenced reusable module rather than altering its authored design. Base terrain is
+      one continuous shell; independent hazards, supports and query instances retain their own
+      budgets.
+
+                Existing design reference                                  Budget / measurement plan
+
+                                                                            Proposed triangle ceilings
+                                                                    LOD0                                         12,000
+
+
+                                                                    LOD1                                           6,000
+
+
+                                                                    LOD2                                           3,000
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                triangles / base render shell
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Geometry lock                 Y0/5/10/15/20/25/30: L X−5/−5.4/−4.5/−5.8/−4.6/−5.5/−5; C
+                                      0/.4/−.2/.65/−.55/.2/0; R 5/5.8/4.4/5.3/5.8/4.6/5.
+
+        Render budget                 Share one shell/material mask; keep source smoothstep and 2.40 m
+                                      perpendicular corridor across LOD.
+
+        Physics / routes              Normal headroom 2.20 m; separator≥.80; sampled centreline≥4.05; no
+                                      lateral shortcut except authored connector.
+
+        Assembly                      Keep typed local sockets, anchors and per-occurrence state. Count separately
+                                      instanced geometry once in scene metrics; no fused gameplay objects.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Preserve                              02 Derive                           03 Test
+        Lock source local frame, exact           Create render LODs and share        Sweep each permitted route and
+        guide splines, grade, sockets and        material batches; retain            motion; compare seams, bounds
+        anchor transforms.                       independent gameplay                and full camera sequence.
+                                                 geometry.
+
+
+
+       Acceptance gate                                            Design boundary
+       Same route centres and usable widths; no new               Proposed production budgets; actual meshes,
+       cross-route movement.                                      device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-070 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                  070 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 70
+    heading: Three independent natural trail surfaces
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: f66f1985483716cfda21d64b16f0f34fa05f464728e9a944552a94f77d84004a
+    mediaSha256: 455a7695e440ce2d3d9992818a5131b916ab73d0546935a4fef6069a8795c99d
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-070
+    printedReference: P1 5–6; P2 6–7; P3 97
+    relatedSourcePanels:
+    - asset-p005
+    - asset-p006
+    - material-p097
+    - model-p006
+    - model-p007
+- id: integration-p073
+  group: source-integration-p073
+  image: media/integration-p073.avif
+  caption: Standard 30 × 18 m modular track geometry
+  notes:
+    action: Game Asset Export and Integration · page 73
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      TRACK | JR-INT-073                                                                                  P1 4,6; P2 6,15; PA 10; P6 69
+
+
+
+                    Standard 30 × 18 m modular track geometry
+
+      Import the authored module shell and its independent assets. Assemble a reusable Unreal
+      actor/data definition with exact route, seam, placement and contact transforms; preserve the
+      original module topology.
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-TRK-004
+
+
+                                                                               UE PACKAGE
+                                                                               Shell + asset references
+
+
+                                                                               ROUTES
+                                                                               Typed graph + local anchors
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock (m)                      Local +Y forward, +X right, +Z up; L/C/R seam X−5/0/+5, Y0/30, G Z0, C Z6;
+                                              2.40 m width.
+
+         Definition                           Proposed BP_TrackModule + DA module template; base shell 12k/6k/3k trial;
+                                              store exact G/C seam frame and stable collision.
+
+         UE local conversion                  UE local (X,Y,Z) =100(Y,X,Z). G_IN X0,Y−500/0/+500,Z0; G_OUT X3000; C
+                                              sockets Z600. Width240 cm.
+
+         Runtime binding                      Match G→G, G→G+C, G+C→G+C, G+C→G. Seam transform full frame; ≤1 cm
+                                              / .1°; zero deliberate gap.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                           03 Test
+        Stage shell, approved proxy and                   Assign shell LOD and material       Sweep each route, compare
+        typed local metadata;                             slots; construct module from        exact source seams, anchors and
+        independent assets remain refs.                   data.                               collision.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Every legal seam joins without visible/physical                     Proposed implementation; actual asset export,
+        discontinuity or changed socket metadata.                           import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-073 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                                 073 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 73
+    heading: Standard 30 × 18 m modular track geometry
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 36f93c6530a3818ccd97c9bf9d5d5efd37a27de93756f1c49bfe108a8d5d3250
+    mediaSha256: 8ce8d57603950b45cdc47253a0c072c018b9c483cc8e732e7d9b18d6c2979a73
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-073
+    printedReference: P1 4,6; P2 6,15; PA 10; P6 69
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p004
+    - asset-p006
+    - model-p006
+    - model-p015
+    - optimization-p069
+- id: integration-p074
+  group: source-integration-p074
+  image: media/integration-p074.avif
+  caption: Three independent natural trail surfaces
+  notes:
+    action: Game Asset Export and Integration · page 74
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      TRACK | JR-INT-074                                                                                  P1 5–6; P2 6–7; P3 97; P6 70
+
+
+
+                         Three independent natural trail surfaces
+
+      Import the authored module shell and its independent assets. Assemble a reusable Unreal
+      actor/data definition with exact route, seam, placement and contact transforms; preserve the
+      original module topology.
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-TRK-005
+
+
+                                                                               UE PACKAGE
+                                                                               Shell + asset references
+
+
+                                                                               ROUTES
+                                                                               Typed graph + local anchors
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source lock (m)                      Y0/5/10/15/20/25/30: L X−5/−5.4/−4.5/−5.8/−4.6/−5.5/−5; C
+                                              0/.4/−.2/.65/−.55/.2/0; R 5/5.8/4.4/5.3/5.8/4.6/5.
+
+         Definition                           Three named L/C/R spline or sampled guide components stored as immutable
+                                              graph in module definition; single natural ground shell.
+
+         UE local conversion                  Source Y station maps UE X; route lateral X maps UE Y. Recreate exact
+                                              smoothstep + grade, source station tables in JSON.
+
+         Runtime binding                      240 cm per perpendicular corridor, 220 headroom, separator≥80; no lateral
+                                              shortcut except directed connector. Stable collision/grade.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                           03 Test
+        Stage shell, approved proxy and                   Assign shell LOD and material       Sweep each route, compare
+        typed local metadata;                             slots; construct module from        exact source seams, anchors and
+        independent assets remain refs.                   data.                               collision.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Same route centres and usable widths; no new                        Proposed implementation; actual asset export,
+        cross-route movement.                                               import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-074 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                                074 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 74
+    heading: Three independent natural trail surfaces
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 19402089af4ec5b419cda354c44b2a6ada3dd2325e788680d9dcd4d7123b7063
+    mediaSha256: ab32bc1a28551f8c535f71742aff9c220f867b3b05bf1dc5869bb79974829ada
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-074
+    printedReference: P1 5–6; P2 6–7; P3 97; P6 70
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p005
+    - asset-p006
+    - material-p097
+    - model-p006
+    - model-p007
+    - optimization-p070

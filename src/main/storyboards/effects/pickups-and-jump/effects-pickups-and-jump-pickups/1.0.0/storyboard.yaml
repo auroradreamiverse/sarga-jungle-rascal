@@ -1,0 +1,114 @@
+---
+schemaVersion: 3
+metadata:
+  id: effects-pickups-and-jump-pickups
+  title: Pickups And Jump — Fruit and herb pickup effects
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.effects
+    id: pickups-and-jump
+    version: 1.0.0
+  type: sarga.storyboard.visual-effects-design
+  aspect: pickups
+  description: Jungle Rascal design reference for Pickups And Jump — Fruit and herb pickup effects.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Pickups And Jump — Fruit and herb pickup effects.
+  tags:
+  - jungle-rascal
+  - pickups
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p072
+  title: Fruit and herb pickup effects
+  parent: null
+  description: Asset Design and Specification · page 72
+panels:
+- id: asset-p072
+  group: source-asset-p072
+  image: media/asset-p072.avif
+  caption: Fruit and herb pickup effects
+  notes:
+    action: Asset Design and Specification · page 72
+    caption: |2
+                                        3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                      JUNGLE RASCAL
+      VISUAL EFFECTS | JR-FX-COL                                                             PROPOSED VISUAL STANDARD
+
+
+                                Fruit and herb pickup effects
+
+      Differentiate ordinary fruit pickups and the established higher-jump herb (Game Concept pp. 11–12).
+      Use brief feedback only after a successful pickup or enhanced jump, not permanent floating icons.
+
+
+                    Fruit pickup burst, Leapleaf pulse and enhanced-jump accent
+
+
+
+
+               F01 • FRUIT BURST                     H01 • PICKUP PULSE                      J01 • JUMP ACCENT
+
+
+
+                  Proposed effect assets • sizes and animation times are cosmetic
+
+                    Feature                      Target                     Feature                      Target
+
+              F01 burst radius (m)                 .30                  F01 lifetime (s)                   .25
+
+            F01 dots / diameter (m)              6 / .020                   F01 tint                    #F5CE6B
+
+              H01 pulse radius (m)                 .45                 H01 pulse life (s)                  .40
+
+                H01 pulse origin                Herb base                 H01 / J01 tint                #D6E34B
+
+             J01 arc length max (m)                .50                 J01 visual life (s)                 .30
+
+                   F01 origin               Former fruit centre            J01 origin                  Foot sockets
+
+                H02–H05 effects                Not enabled            FX query / collision                None
+
+
+
+
+       Pickup feedback                                            Trigger and separation
+       Keep R01/Y01 naturally attached until                      Spawn once from the confirmed pickup event;
+       collected. F01 emits a short six-dot fade at the           remove only target instance. J01 is a short foot
+       removed fruit centre; same effect for both                 accent on an actual enhanced jump. Do not
+       variants. H01 pulse is rooted at the collected             infer boost amount, active duration or stacking
+       plant base. Use p. 58 plant, not a floating icon.          from these cosmetic times.
+
+
+
+       Art shows feedback instant, not physical scale.            H02–H05 remain reserved proposals (pp. 59–62).
+
+
+
+          JR-FX-COL-F01 / H01 / J01 • Shared ground/canopy effects; no gameplay changes
+
+
+       Aurora Dreamiverse • Blender production reference                                                         72 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 72
+    heading: Fruit and herb pickup effects
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 61146d49f62a9dcdacdbdff55080d8ed02ce1c5309f87324b3f527bdd3d057ef
+    mediaSha256: 2d58c1cabe5450121cc701b27fdac5a22688beaa73c33141a653a28d0eda901e
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-FX-COL
+    printedReference: PROPOSED VISUAL STANDARD

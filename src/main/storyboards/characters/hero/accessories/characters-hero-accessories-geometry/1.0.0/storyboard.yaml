@@ -1,0 +1,286 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-accessories-geometry
+  title: Hero Accessories — Geometry
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: accessories
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: geometry
+  description: Jungle Rascal design reference for Hero Accessories — Geometry.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Accessories — Geometry.
+  tags:
+  - jungle-rascal
+  - geometry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p034
+  title: Belt, satchel and accessories
+  parent: null
+  description: Asset Design and Specification · page 34
+- id: source-model-p027
+  title: Hero tan leather shoulder strap
+  parent: null
+  description: 3D-Modeling · page 27
+- id: source-model-p028
+  title: Hero right-hip leather satchel
+  parent: null
+  description: 3D-Modeling · page 28
+panels:
+- id: asset-p034
+  group: source-asset-p034
+  image: media/asset-p034.avif
+  caption: Belt, satchel and accessories
+  notes:
+    action: Asset Design and Specification · page 34
+    caption: |2
+                                      3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                      JUNGLE RASCAL
+      PLAYER | JR-CHR-HERO-ACC-01                                                    PROPOSED ACCESSORY STANDARD
+
+
+                                 Belt, satchel and accessories
+
+      Retain the master costume: orange fabric sash at the anatomical left hip, and one tan leather
+      strap from left shoulder to right-hip satchel. No egg or other permanent prop in the bag.
+
+
+               Accessory reference • consistent anatomical placement in all views
+
+
+
+
+                    FRONT                            RIGHT PROFILE                             REAR
+
+
+                   Proposed assembly dimensions • metres, +X anatomical right
+                    Feature                     Target                     Feature                    Target
+             Sash Z range / width          0.99–1.08 / 0.09         Bag X × Y × Z extent        0.14 × 0.26 × 0.26
+             Sash wrap thickness             0.008–0.014             Bag centre X / Y / Z       0.30 / 0.00 / 0.93
+              Knot centre X / Y / Z       −0.245 / 0.03 / 1.03     Bag side inner / outer X        0.23 / 0.37
+                Knot X × Y × Z            0.09 × 0.08 × 0.07     Leather strap W / thickness       0.04 / 0.004
+              Tail lengths / width        0.18 / 0.24 / 0.055       Shoulder strap X / Z           −0.19 / 1.48
+            Two round fasteners Ø             0.014 each            Bag leather thickness          0.003–0.004
+
+
+
+       Accessory construction                                    Fit and movement validation
+       Sash and knot/tails, shoulder strap, rounded              Bag neutral outer X=0.37; maintain ±0.425 m
+       satchel shell, flap and two brass fasteners. Strap        runtime width with motion. Test tail, bag, arm
+       ends at bag top Z=1.06; follow torso front/back           and torso intersections in all runner poses.
+       contours.
+
+
+             JR-CHR-HERO-ACC-01 • Left shoulder → right hip • Sash knot on left (p. 29)
+
+
+       Aurora Dreamiverse • Blender production reference                                                    34 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 34
+    heading: Belt, satchel and accessories
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: a499560141213984a20e2a72c25b979641a8d2eeddb3929b24afe3b552c160b6
+    mediaSha256: 8c434d468a35fc922d72f0e48bcc72009671fa0c8cacab43436b7f07c37187c6
+    avifQuality: 80
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-CHR-HERO-ACC-01
+    printedReference: PROPOSED ACCESSORY STANDARD
+- id: model-p027
+  group: source-model-p027
+  image: media/model-p027.avif
+  caption: Hero tan leather shoulder strap
+  notes:
+    action: 3D-Modeling · page 27
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                        JUNGLE RASCAL
+      PLAYER MODELING | JR-MDL-027                                                               SOURCE: PDF 1, PP. 29, 34
+
+
+                                Hero tan leather shoulder strap
+
+      Create one continuous tan leather strap from the anatomical left shoulder to the right-hip satchel.
+      Preserve the 40 mm width, 4 mm thickness and exact shoulder and bag attachment levels.
+
+
+                     Original strap routing • front, back and construction section
+
+
+                                                                             Shoulder X=−0.19, Z=1.48 m
+
+
+
+
+                                                                          FRONT                   REAR
+                 Front                        Rear                           Bag attachments Z=1.06 m
+
+       Anatomical left shoulder → right-hip bag. Front and back                                          4 mm
+       are one continuous strap, not two separate accessories.                           40 mm
+
+
+
+                            Blender workflow • continuous fitted leather ribbon
+
+         01 Strap curve                Place left shoulder guide X−0.19 / Z1.48; fit front and rear centerline paths down
+                                       to right-side satchel top Z1.06. Match torso contour.
+
+         02 Mesh ribbon                Generate 40 mm width along local transverse direction; bridge quads through
+                                       shoulder, chest and back with even topology. No duplicate shoulder segment.
+
+         03 Leather shell              Solidify 4 mm thickness with outward offset. Bevel edges subtly within envelope.
+                                       Reserve separate leather material and 4 mm stitch pitch for PDF 3.
+
+         04 Fit checks                 Inspect front, side and back. Route over chest/back, avoid penetration, align
+                                       both ends with bag fittings. Preserve sash and arm clearance.
+
+
+
+
+       Modeling contract                                            Verification performed
+       One strap, left shoulder to right hip; front/back            Blender prototype: continuous 10-quad ribbon,
+       segments connect over shoulder. Keep 40×4                    40 mm width at guide stations; Solidify 4 mm.
+       mm leather section and exact attachment                      Shoulder X=−0.19, Z=1.48; both bag ends
+       levels. Fit Y contour to actual hero; do not                 Z=1.06 m. No final torso surface fit or motion
+       make a rigid straight chest line.                            check.
+
+       Detailed route and anchor depth are modeling fit             No cloth or strap rig/texture created in this guide.
+       decisions.
+
+
+                       JR-MDL-027 • JR-CHR-HERO-ACC-01 • Left shoulder to right hip
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                   027 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 27
+    heading: Hero tan leather shoulder strap
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: fcc78a6172e5de43ff964937abf17f8d6235d04b98bf351e5910753ebbd76ec7
+    mediaSha256: 5c6e3651683620e18741b56767938698c7d1875879f5364feba08cb888b547c7
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-027
+    printedReference: 'SOURCE: PDF 1, PP. 29, 34'
+    relatedSourcePanels:
+    - asset-p029
+    - asset-p034
+- id: model-p028
+  group: source-model-p028
+  image: media/model-p028.avif
+  caption: Hero right-hip leather satchel
+  notes:
+    action: 3D-Modeling · page 28
+    caption: |2
+                                      3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                       JUNGLE RASCAL
+      PLAYER MODELING | JR-MDL-028                                                                    SOURCE: PDF 1, PP. 29, 34
+
+
+                                 Hero right-hip leather satchel
+
+      Model the rounded right-hip satchel as a hollow tan leather shell, overlapping flap, strap fittings
+      and two brass fasteners. The master bag is empty: no egg or permanent prop.
+
+
+                  Original bag reference • outer envelope and hollow construction
+
+                                                                                                         X 0.23   0.37
+                                                                             Top Z=1.06
+
+
+
+
+                                                             0.26 m Z
+                                                                                                            Empty
+
+
+
+
+                                                                                                           0.14 m X
+               Original right-side satchel detail                             0.26 m Y               TOP • hollow cavity
+
+        Bag center (0.30, 0.00, 0.93) m; X side limits                  RIGHT-SIDE (+X) VIEW
+        0.23–0.37 m. Strap ends at Z=1.06 m. Leather shell
+        thickness 3–4 mm; two Ø14 mm brass fasteners.                    Z bottom 0.80 m; fasteners fit within outer envelope
+
+
+
+                           Blender workflow • rounded shell, flap and hardware
+
+         01 Bag shell                 Model rounded rectangular body around center X0.30/Y0/Z0.93. Combined
+                                      W/D/H X/Y/Z=0.14/0.26/0.26 m. Leave open top cavity.
+
+         02 Leather thickness         Bridge outer to inner rim and bottom, 3–4 mm leather. Round silhouette and add
+                                      flap facing outer right (+X); separate flap mesh and hinge edge.
+
+         03 Hardware                  Place two brass round fasteners Ø14 mm on flap/fitting; keep all hardware inside
+                                      X≤0.37. Fit strap attachments at top Z1.06.
+
+         04 Fit checks                Inspect hollow cavity and right hip placement. Neutral outer X0.37 leaves 55
+                                      mm to +0.425 runtime limit. Keep bag empty and avoid arm/leg overlap.
+
+
+
+
+       Modeling contract                                                Verification performed
+       Bag on anatomical right, knot on left. Rounded                   Blender prototype: manifold hollow shell with
+       shell, separate flap, two brass fasteners, strap                 3.5 mm wall and empty open top; two Ø14 mm
+       fittings and empty cavity. Keep all parts inside                 cylinders. Combined X/Y/Z 0.14/0.26/0.26,
+       measured exterior envelope. Corner radii and                     center 0.30/0/0.93 m. Flap and finished surface
+       fitting positions are fit decisions.                             still to build.
+
+       No egg, honey, banana or other permanent bag                     Static fixture; not a finished accessory or motion check.
+       contents.
+
+
+                        JR-MDL-028 • JR-CHR-HERO-ACC-01 • Empty right-hip satchel
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                            028 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 28
+    heading: Hero right-hip leather satchel
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 2301780f7113c2933385d9a9046e0c38a989f56229e1a297a650edbf556cc8a5
+    mediaSha256: 9cc064d2109751c766f0ff78b9d797cfdd2640f99ce9e2f5674e5999413d8e9e
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-028
+    printedReference: 'SOURCE: PDF 1, PP. 29, 34'
+    relatedSourcePanels:
+    - asset-p029
+    - asset-p034

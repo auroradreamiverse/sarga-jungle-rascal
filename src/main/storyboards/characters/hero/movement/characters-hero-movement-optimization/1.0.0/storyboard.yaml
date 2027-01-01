@@ -1,0 +1,134 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-movement-optimization
+  title: Hero Movement — Hero collision envelopes for all movements
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: movement
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: optimization
+  description: Jungle Rascal design reference for Hero Movement — Hero collision envelopes for all movements.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Movement — Hero collision envelopes for all movements.
+  tags:
+  - jungle-rascal
+  - optimization
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p023
+  title: Hero collision envelopes for all movements
+  parent: null
+  description: Game Asset Optimization · page 23
+panels:
+- id: optimization-p023
+  group: source-optimization-p023
+  image: media/optimization-p023.avif
+  caption: Hero collision envelopes for all movements
+  notes:
+    action: Game Asset Optimization · page 23
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      PLAYER | JR-OPT-023                                                                    P1 2, 14–16, 20–25; P2 5; P5 139
+
+
+
+                  Hero collision envelopes for all movements
+
+      Retain separate motor-owned collision envelopes and actual support targets. A visual LOD switch
+      cannot change action clearance or move a pickup/grip contact.
+
+
+                Existing design reference                                  Budget / measurement plan
+
+                                                                     GROUND
+                                                                     W .85; standing / slide / roll
+
+
+                                                                     CANOPY
+                                                                     2.25 m hang; r .625 sweep
+
+
+                                                                     VERIFY
+                                                                     Jump, supports, all poses
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Standing                      W .85 m; standing clearance 2.20 m; hero 1.80 skull. Jump foot-rise target
+                                      .90; log peak .65 m.
+
+        Slide / roll                  Slide H.65 min .80; roll H1.05 min 1.20; branch undersides .85 / 1.25 m; safe
+                                      restoration only once clear.
+
+        Canopy                        Grip-to-feet 2.25 m, r.625 m whole-body sweep; actual surface grip and
+                                      ground contact; min grip 5.90.
+
+        Physics                       Prefer simple fitted volumes where continuous swept validation passes. No
+                                      LOD-dependent collider size or event authority.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Fixture                               02 Sweep                             03 Compare
+        Set exact source gauges and              Run every motion and transition      Check collision outcomes at each
+        query/contact anchors.                   on actual grades/obstacles.          render LOD, preserve motor
+                                                                                      state.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       Exactly same pass/block outcome; no false                   Proposed production budgets; actual meshes,
+       collision or missed contact due to optimization.            device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-023 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                 023 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 23
+    heading: Hero collision envelopes for all movements
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 82ae27c8105b8444c2cc6f37af02b69c2435ff52aaef2be38bb4811794a9e579
+    mediaSha256: af2c4e1629d3695e8ac00c18554ea424252c10f4c5c30ff3d496b0bfb4fd4123
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-023
+    printedReference: P1 2, 14–16, 20–25; P2 5; P5 139
+    relatedSourcePanels:
+    - animation-p139
+    - asset-p002
+    - asset-p014
+    - asset-p015
+    - asset-p016
+    - asset-p020
+    - asset-p021
+    - asset-p022
+    - asset-p023
+    - asset-p024
+    - asset-p025
+    - model-p005

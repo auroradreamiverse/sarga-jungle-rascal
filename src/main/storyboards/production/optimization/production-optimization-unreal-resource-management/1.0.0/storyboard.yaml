@@ -1,0 +1,131 @@
+---
+schemaVersion: 3
+metadata:
+  id: production-optimization-unreal-resource-management
+  title: Optimization — Asset loading, memory and resource management
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.production
+    id: optimization
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: unreal-resource-management
+  description: Jungle Rascal design reference for Optimization — Asset loading, memory and resource management.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Optimization — Asset loading, memory and resource management.
+  tags:
+  - jungle-rascal
+  - unreal-resource-management
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-integration-p127
+  title: Asset loading, memory and resource management
+  parent: null
+  description: Game Asset Export and Integration · page 127
+panels:
+- id: integration-p127
+  group: source-integration-p127
+  image: media/integration-p127.avif
+  caption: Asset loading, memory and resource management
+  notes:
+    action: Game Asset Export and Integration · page 127
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                               JUNGLE RASCAL
+      GAME INTEGRATION | JR-INT-127                                                                  PA 10,18; P6 117–119,121–123
+
+
+
+            Asset loading, memory and resource management
+
+      Load only needed assets through validated dependency references, reuse shared resources
+      across active modules, and prove memory remains bounded independently of endless run length.
+
+
+                    Existing design reference                                             Integration flow
+
+                                                                            LOAD
+                                                                            Soft references / dependency set
+
+
+                                                                            HOLD
+                                                                            Active actor + support references
+
+
+                                                                            RELEASE
+                                                                            Safe retirement / memory evidence
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         References                          Canonical SM/SK, skeletons, MIs, textures, clips/FX; soft references for
+                                             optional assets and modules. Keep required refs through active gameplay.
+
+         Memory trial                        P6 unique active texture residency≤96 MiB, hero≤24 MiB; measure actual
+                                             cooked mip chains, mesh/clip/physics/pool bytes and OS pressure.
+
+         Performance                         30 fps initial proposal, 33.33 ms frame interval; visual quality changes only
+                                             after regression check. No gameplay collision degradation.
+
+         Lifecycle                           Load before active use; release after all references clear, prewarm measured
+                                             peak; reset on Try Again, suspend as architecture p18, no wall-time fast-forward.
+
+
+
+                                                   Build and integration workflow
+
+        01 Inventory                                     02 Instrument                      03 Stress
+        Build actual                                     Record loaded assets,              Test long-run, retry and
+        dependency/ref-count audit and                   memory/GC and ready distances;     suspend/resume with no invalid
+        import/cook measurements.                        compare peak overlap.              support.
+
+
+
+
+        Acceptance gate                                                  Design boundary
+        No missing resident dependency, invalid unload or                Proposed implementation; actual asset export,
+        monotonic memory growth; benchmarks pending.                     import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-127 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • Asynchronous asset loading (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                            127 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 127
+    heading: Asset loading, memory and resource management
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 07d98a44336d840fe8f6001d50995278f13556da1ed907df88f34119b31598c4
+    mediaSha256: 584fc1cd18385bcb0dcc549a448269c2704562e96a176a6f9c09ca0282bb73d4
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-127
+    printedReference: PA 10,18; P6 117–119,121–123
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/asynchronous-asset-loading-in-unreal-engine
+    relatedSourcePanels:
+    - optimization-p117
+    - optimization-p118
+    - optimization-p119
+    - optimization-p121
+    - optimization-p122
+    - optimization-p123

@@ -1,0 +1,588 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-obstacle-sections-authored-sections
+  title: Obstacle Sections — Authored Sections · Part 1
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track
+    id: obstacle-sections
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: authored-sections
+  description: Jungle Rascal design reference for Obstacle Sections — Authored Sections · Part 1.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Obstacle Sections — Authored Sections · Part 1.
+  tags:
+  - jungle-rascal
+  - authored-sections
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p014
+  title: Standing tree obstacle section
+  parent: null
+  description: Asset Design and Specification · page 14
+- id: source-asset-p015
+  title: Fallen trunk obstacle section
+  parent: null
+  description: Asset Design and Specification · page 15
+- id: source-asset-p016
+  title: Low branch obstacle section
+  parent: null
+  description: Asset Design and Specification · page 16
+- id: source-asset-p017
+  title: Animal head-on approach section
+  parent: null
+  description: Asset Design and Specification · page 17
+- id: source-asset-p018
+  title: Animal sideways crossing section
+  parent: null
+  description: Asset Design and Specification · page 18
+- id: source-asset-p019
+  title: Ground fruit and herb collection section
+  parent: null
+  description: Asset Design and Specification · page 19
+panels:
+- id: asset-p014
+  group: source-asset-p014
+  image: media/asset-p014.avif
+  caption: Standing tree obstacle section
+  notes:
+    action: Asset Design and Specification · page 14
+    caption: |2
+                                          3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                       JUNGLE RASCAL
+      TRACK | JR-TRK-GND-OBS-TR-01                                                              PROPOSED ASSET DESIGN
+
+
+                                   Standing tree obstacle section
+
+      A solid living trunk deliberately blocks one trail. The runner must choose an open, reachable
+      neighbouring path through a real connector before reaching the tree.
+
+
+                           Placement plan and standing-tree construction envelope
+
+                       L       C      R                                FRONT ELEVATION • base + trunk
+                                                                              Upper trunk continues
+
+
+
+
+          30.00 m
+                                               BLOCK
+                                                                                       1.50 m
+
+                                                                                                         2.20 m
+
+
+
+                                               L/R open
+                                                             1.80 m runner
+
+                                                                               2.40 m root footprint
+                       L       C      R
+                            18.00 m
+
+
+                        Proposed placement and collision specification • metres
+
+         Module                       FWD-01 (page 6) • G → G
+         Root pivot                   X = +0.650, Y = 15.000, Z = +0.100
+         Trunk                        Ø 1.50 at 1.30 m above grade; taper upward
+         Root flare                   2.40 m maximum footprint; adapt base to Z(Y)
+         Blocking proxy               Ø 1.50 trunk cylinder + root colliders; min. 3.40 m trunk height
+
+        Side gap = (2.40 − 1.50)/2 = 0.45 m; less than 0.85 m runner width. C is blocked.
+
+
+       Mandatory route access                                       Build and collision checks
+       Precede this module with a visible,                          Independent tree/root mesh; align pivot to
+       reachable C→L or C→R connector (page 11                      ground. Reserve clear sightline, retain G
+       or 12). Reject placement if the runner has                   sockets, and keep roots off L/R. Test swept
+       no timely alternate route. Leave L and R                     collision, pursuit continuity and terminal
+       unobstructed.                                                capture.
+
+
+                       JR-TRK-GND-OBS-TR-01 • C blocked at Y=15 m • L and R open
+
+
+       Aurora Dreamiverse • Blender production reference                                                          14 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 14
+    heading: Standing tree obstacle section
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 167caef8d05fe8a020d41c6db903c28c827850f93ef1059a3928329adb61f3b7
+    mediaSha256: 7b0725b453c5a14f39147d5e5f6ff0c091fb50b30859678501043cd15dafa42a
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TRK-GND-OBS-TR-01
+    printedReference: PROPOSED ASSET DESIGN
+- id: asset-p015
+  group: source-asset-p015
+  image: media/asset-p015.avif
+  caption: Fallen trunk obstacle section
+  notes:
+    action: Asset Design and Specification · page 15
+    caption: |2
+                                          3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                       JUNGLE RASCAL
+      TRACK | JR-TRK-GND-OBS-LOG-01                                                                PROPOSED ASSET DESIGN
+
+
+                                  Fallen trunk obstacle section
+
+      A fallen tree spans the centre trail at ground level. The ordinary jump must clear its full collision
+      envelope and land back on the same path; alternate routes remain open.
+
+
+                                  Placement plan and jump clearance envelope
+
+                       L      C       R                             LOG PLAN • local cross-path axis +X
+
+
+
+
+                                                                                          3.20 m
+
+                                                                    SIDE SECTION • proposed jump trace
+
+
+          30.00 m
+                                               LOG
+
+
+
+                                                                                 0.90 m
+
+                                                               Takeoff                      0.65 m max              Landing
+                                              L/R open
+
+
+                                                            Blue = illustrative foot trajectory; red dashed = collision
+                                                            envelope. Validate full body, takeoff/landing and actual speed.
+                       L      C       R
+                           18.00 m
+
+
+                           Proposed placement and build specification • metres
+
+         Module                      FWD-01 (page 6) • G → G
+         Root/pivot                  X = +0.650, Y = 15.000, Z = +0.100 (ground)
+         Log axis                    Parallel to +X; centre at local Z = +0.30; length 3.20
+         Trunk                       Nominal Ø 0.60 m; max Y-depth 0.65, peak 0.65 above local grade
+         Collider                    Low convex log proxy; bark/branch stubs stay inside envelope
+
+        Ordinary jump target: 0.90 m feet rise − 0.65 m obstacle = 0.25 m nominal reserve.
+
+
+       Playable approach                                           Blender assembly
+       Reserve the centre corridor before and after                Separate mesh and collision proxy. Place log
+       the log. Initial test stations Y=12.5 to 17.5 m             ends in vegetation, not L/R trails. Align
+       are not locked animation timing. Check                      underside to terrain; no floating or buried
+       whole swept body against log at every                       collision. Preserve G sockets and readable
+       supported speed.                                            approach.
+
+
+                    JR-TRK-GND-OBS-LOG-01 • C jump obstacle at Y=15 m • L and R open
+
+
+       Aurora Dreamiverse • Blender production reference                                                          15 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 15
+    heading: Fallen trunk obstacle section
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 7475997f6c43ece7cdef3432289b7ac9e7a2a35264d517921fd2726f3e72f3f8
+    mediaSha256: 8917dc0746c7321d1bf37917a4c3903ba4295197bc8e11d324654af9fd570cef
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TRK-GND-OBS-LOG-01
+    printedReference: PROPOSED ASSET DESIGN
+- id: asset-p016
+  group: source-asset-p016
+  image: media/asset-p016.avif
+  caption: Low branch obstacle section
+  notes:
+    action: Asset Design and Specification · page 16
+    caption: |2
+                                           3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                        JUNGLE RASCAL
+      TRACK | JR-TRK-GND-OBS-BR-01                                                                   PROPOSED ASSET DESIGN
+
+
+                                   Low branch obstacle section
+
+      A low living branch crosses the centre trail. Two interchangeable branch heights are proposed for
+      the slide and forward-roll movement envelopes; never install both at the same anchor.
+
+
+                           Placement plan and two alternative branch clearances
+
+                       L       C       R                               A • SLIDE VARIANT — front elevation
+
+
+
+
+                                                                                                                    0.85 m
+
+           30.00 m
+                                                                                             SLIDE
+                                                BRANCH
+                                                                 0.65 m envelope                             0.20 m reserve
+                                                                       B • ROLL VARIANT — front elevation
+
+
+
+
+                                                L/R open
+
+                                                                                             ROLL                   1.25 m
+
+                       L      C        R
+                                                                 1.05 m envelope                             0.20 m reserve
+                           18.00 m
+
+
+                           Proposed placement and build specification • metres
+
+         Module                        FWD-01 (page 6) • G → G
+         Support tree                  Pivot X = −2.200, Y = 15.000, Z = +0.100; trunk Ø 1.10
+         Branch span                   X = −2.200 to +2.400; nominal Ø 0.40 across C; Y = 15
+         Clearance A / B               Min underside above local grade: 0.85 / 1.25; max depth 0.40
+         Clear ground                  Root radius ≤ 0.80; no intrusion into L/R or centre floor
+
+        Height measured across the full usable trail and swept obstacle depth, not just at the centreline.
+
+
+       Movement contract                                              Assembly and validation
+       A accepts slide only at nominal clearances;                    Keep branch, support tree and collider
+       B allows slide or forward roll. Both block                     separately editable. Use convex branch
+       normal running. Higher-jump herb                               sections matching underside. Verify full
+       interactions require testing; do not assume                    swept body, visibility and available
+       jumping clears the branch.                                     approach at supported speeds.
+
+
+                     JR-TRK-GND-OBS-BR-01 • A = slide • B = roll / slide • L and R open
+
+
+       Aurora Dreamiverse • Blender production reference                                                               16 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 16
+    heading: Low branch obstacle section
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 130f0b53b796766b02b099f5bd260108bbe15bf597bbf7916c4c62ecbfe68177
+    mediaSha256: a99d81d8801acc83a39482397d6e6532e943731a85b222f0242ad0f5fe8b2ca1
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TRK-GND-OBS-BR-01
+    printedReference: PROPOSED ASSET DESIGN
+- id: asset-p017
+  group: source-asset-p017
+  image: media/asset-p017.avif
+  caption: Animal head-on approach section
+  notes:
+    action: Asset Design and Specification · page 17
+    caption: |2
+                                         3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                      JUNGLE RASCAL
+      TRACK | JR-TRK-GND-ANI-HO-01                                                             PROPOSED ASSET DESIGN
+
+
+                            Animal head-on approach section
+
+      An elephant or deer approaches against the runner’s travel on one trail. This moving obstacle is
+      separate from the chasing animal; leave reachable alternative paths open.
+
+
+                          Head-on traversal route and existing visual reference
+
+                      L      C       R                            CONCEPT ART • approaching elephant
+
+
+
+
+                                 A           A→B
+                                             Animal
+                                             −Y
+
+
+
+
+          30.00 m
+
+
+
+
+                                 B
+                                             L/R open
+                                                            Existing game-concept reference (p. 10). The elephant
+                                                            faces the runner; the deer shown to the side illustrates the
+                                                            separate crossing hazard.
+                      L      C       R
+                          18.00 m
+
+
+                     Centre-path travel anchors and envelope proposals • metres
+
+         Module                      FWD-01 (page 6) • G → G; hazard independent of mesh
+         A • start                   X = +0.122, Y = 24.000, Z = +0.034; initial heading −Y along spline
+         B • stop bound              X = +0.338, Y = 6.000, Z = +0.134; no seam crossing
+         Elephant proxy              6.00 L × 2.20 W × 3.80 H; provisional animated bounds
+         Deer proxy                  2.00 L × 1.00 W × 1.80 H; provisional animated bounds
+
+        Sampled elephant rectangle clearance from L/R path edges ≥ 1.24 m; swept Y bounds ≈ 2.89–27.13 m.
+
+
+       Playable encounter                                          Placement and lifecycle
+       Use the exact C spline in reverse from A to                 Reserve the whole swept envelope,
+       B. Precede with a reachable C→L/R                           including feet, head and trunk. Only activate
+       connector; validate animal visibility before                offscreen; retire only when not visible or
+       the input cutoff and time-to-contact at                     interacting. Keep pursuer route valid. Reject
+       actual speeds.                                              unsafe layouts.
+
+
+                          JR-TRK-GND-ANI-HO-01 • C approaches −Y • L and R open
+
+
+       Aurora Dreamiverse • Blender production reference                                                        17 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 17
+    heading: Animal head-on approach section
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: a7a8dfb5de66aee4809e45433362e4a811cdf351cdcc03bb3e36a475f76ba543
+    mediaSha256: abeb7c86bc82c1abed8cfea8a167920ef34f81219c24c6cf311b249f29ce8954
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TRK-GND-ANI-HO-01
+    printedReference: PROPOSED ASSET DESIGN
+- id: asset-p018
+  group: source-asset-p018
+  image: media/asset-p018.avif
+  caption: Animal sideways crossing section
+  notes:
+    action: Asset Design and Specification · page 18
+    caption: |2
+                                            3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                            JUNGLE RASCAL
+      TRACK | JR-TRK-GND-ANI-X-01                                                               PROPOSED ASSET DESIGN
+
+
+                                Animal sideways crossing section
+
+      An elephant or deer emerges from vegetation, crosses the centre trail and returns to vegetation.
+      Wider interior separators accommodate the animal; module sockets remain unchanged.
+
+
+                               Sideways crossing • wide-interior ground variation
+                                                                         ENLARGED PLAN • Y=8–22 m
+                          L        C    R
+
+
+
+                                                    L/R open
+                                                    Animal
+                                                    uses
+                                                                                                    B
+                                                    A→P→B
+
+
+
+
+            30.00 m
+                                                                                           P
+
+
+
+                                                                                   A
+
+
+
+
+                          L      C      R                           6.00 × 2.20 m envelope shown at A, P, B.
+                              18.00 m                                Animal follows +Y → +X → +Y; mirror via −X.
+
+
+
+                          Exact blockout coordinates and route geometry • metres
+
+                      Y        0             5                 10     15            20             25               30
+
+           X left             -5.00         -5.80          -6.80     -6.65         -6.80         -5.70             -5.00
+
+          X centre            +0.00         +0.40          -0.15    +0.30          -0.25         +0.20         +0.00
+
+           X right            +5.00         +5.80         +6.80     +6.65          +6.80         +5.70         +5.00
+
+        Use page-5 smoothstep and page-6 Z(Y). Animal A=(−3.10,11.90), P=(0,15), B=(+3.10,18.10). For q∈[0,π/2],
+        R=3.10: A→P=(−R cos q,15−R+R sin q); P→B=(R sin q,15+R−R cos q). Tangents continuous.
+
+
+        Sampled minimum elephant-envelope clearance to either outer path edge: 0.38 m. No seam crossing (Y=8.90–21.10).
+
+
+
+       Playable movement                                            Forest placement
+       Apply page-17 elephant/deer envelope as a                    Clear the swept turning/crossing area of
+       separate moving hazard. Centre route may                     solid vegetation. Use foliage outside it to
+       be temporarily occupied; preserve L/R, prior                 suggest emergence. A/B are staging bays,
+       connector access and tested reaction                         not player connectors. Validate timing, gait
+       window. Mirror motion if validated.                          radius and hidden lifecycle.
+
+
+                          JR-TRK-GND-ANI-X-01 • G → G • 30 × 18 m seams unchanged
+
+
+       Aurora Dreamiverse • Blender production reference                                                            18 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 18
+    heading: Animal sideways crossing section
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 7bfe59493128e3f4f711cfa15017be572677a0e44e770710afa8efc6be76075a
+    mediaSha256: 15ac0abaeb801a720e41bed8112a77d13fededba15311fe0b797e548db8ad0cd
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TRK-GND-ANI-X-01
+    printedReference: PROPOSED ASSET DESIGN
+- id: asset-p019
+  group: source-asset-p019
+  image: media/asset-p019.avif
+  caption: Ground fruit and herb collection section
+  notes:
+    action: Asset Design and Specification · page 19
+    caption: |2
+                                                     3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                                 JUNGLE RASCAL
+      TRACK | JR-TRK-GND-COL-01                                                                           PROPOSED ASSET DESIGN
+
+
+                            Ground fruit and herb collection section
+
+      Place collectible fruit on growing plants and distinctive herbs beside usable paths. Each pickup
+      must remain visibly attached to vegetation until collected, without blocking the runner.
+
+
+                                       Ground collection route and plant attachment
+                                                                        CONCEPT REF. • fruit attached to plants
+                             L        C     R
+
+                                                        Amber:
+                             H01                        fruit
+                                                        Jade: herb
+                                                        Green: root
+                                     F04
+
+
+
+
+            30.00 m
+                                                      F03
+
+
+                                           F02
+                                                                       FRONT SECTION • proposed collection height
+
+                      F01
+
+
+                                                                          Path centre   1.10 m
+                                                                                                               Root pivot
+
+                             L      C       R
+                                 18.00 m                                             Fruit offset 0.75 m
+
+
+
+                            Example placement anchors on FWD-01 • metric coordinates
+
+                ID            Path               Y            Root X        Root Z               Pickup X         Pickup Z
+
+             F01                 L          5.00               -7.25         +0.12                -6.15             +1.22
+
+             F02                 C          10.00             +1.65          +0.25                +0.55             +1.35
+
+             F03                 R          15.00             +7.15          +0.10                +6.05             +1.20
+
+             F04                 L          20.00              -2.75         -0.10                -3.85             +1.00
+
+             H01                 C          25.00              -1.65         +0.05                -0.55             +0.85
+
+        Root radius ≤ 0.50 m; path clearance ≥ 0.15 m. H01 = higher-jump herb; plant design/name proposed.
+
+
+
+       Pickup interaction                                                Plant and asset assembly
+       Keep fruit/herb meshes attached until                             Solid root/stem outside the corridor; only
+       pickup. Proposed route-filtered query: 0.85                       soft nonblocking shoot/leaves/fruit extend
+       m horizontal radius, ±0.45 m vertical from                        inward. Use independent pickup instances,
+       pickup; runner reference Z=ground+1.0 m.                          unique IDs and visual removal on collection.
+       Test at all speeds.                                               No hazard overlap.
+
+
+                            JR-TRK-GND-COL-01 • G → G • Fruit anchors F01–04 + herb H01
+
+
+       Aurora Dreamiverse • Blender production reference                                                               19 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 19
+    heading: Ground fruit and herb collection section
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: b2c81d6f0f0d7e1fbe5c62f8f34c5b0475fe8602d0be36a19388b1e807446abc
+    mediaSha256: 92b8050d726f57965fbd18e9f0d714283b43f54870303d42fbe807613cd588a6
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TRK-GND-COL-01
+    printedReference: PROPOSED ASSET DESIGN

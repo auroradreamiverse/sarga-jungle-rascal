@@ -1,0 +1,118 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-assembly-rig-and-deformation
+  title: Hero Assembly — Complete hero deformation validation
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: assembly
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: rig-and-deformation
+  description: Jungle Rascal design reference for Hero Assembly — Complete hero deformation validation.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Assembly — Complete hero deformation validation.
+  tags:
+  - jungle-rascal
+  - rig-and-deformation
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p034
+  title: Complete hero deformation validation
+  parent: null
+  description: Rigging and Skinning · page 34
+panels:
+- id: rig-p034
+  group: source-rig-p034
+  image: media/rig-p034.avif
+  caption: Complete hero deformation validation
+  notes:
+    action: Rigging and Skinning · page 34
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      PLAYER | JR-RIG-034                                                             SOURCE: PDF 1, P. 29; PDF 2, PP. 29
+
+
+                        Complete hero deformation validation
+
+      Validate the integrated proposed hero rig against the existing source movement envelopes. Check
+      the actual rig and skin later rather than mislabeling guide values as tested animation.
+
+
+                   Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                            FRONT • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Neutral                          1.80 skull / 1.865 hair; 20° A pose; ±.425 width only runtime
+
+        Ground                           Standing clearance 2.20; slide .65/.80; roll 1.05/1.20
+
+        Jump                             Ordinary foot rise target .90; maximum test obstacle .75
+
+        Hanging                          Reach 2.25 m; canopy feet ≥3.65 m nominal route minimum
+
+        Attachment                       Sash left, strap left→right bag, empty master; separate props
+
+
+
+                                           Blender construction workflow
+
+        01 Audit                         Verify hierarchy, bone lengths, left/right controls and named sockets,
+                                         normalized weights and source material slots.
+
+        02 Pose gates                    Check standing, run, jump, slide, roll, reach/hang at representative
+                                         extremes with full costume and all parts.
+
+        03 Handoff                       Log measured mesh bounds, corrective requirements and failed fit gates;
+                                         no final animation timing or engine claims.
+
+
+       Source boundary                                            Acceptance gate
+       Source envelopes are proposed dimensions for               Only pass actual production rig when all
+       later actual animation validation. No geometry             mesh/costume/clearance gates verified. Current
+       or gameplay change.                                        page is specification.
+
+
+
+           JR-RIG-034 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        034 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 34
+    heading: Complete hero deformation validation
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 4b26725bc6afa436682b58872c50dcf74a2d80c98b85fd4862ec64f08994852d
+    mediaSha256: 9121135ef36380f397de3244baeffb479aa07a158455fa33ede5ea9970b63b11
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-034
+    printedReference: 'SOURCE: PDF 1, P. 29; PDF 2, PP. 29'
+    relatedSourcePanels:
+    - asset-p029
+    - model-p029

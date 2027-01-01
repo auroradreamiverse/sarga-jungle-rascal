@@ -1,0 +1,490 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-bear-rig-and-skinning
+  title: Bear — Rig And Skinning
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: bear
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: rig-and-skinning
+  description: Jungle Rascal design reference for Bear — Rig And Skinning.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Bear — Rig And Skinning.
+  tags:
+  - jungle-rascal
+  - rig-and-skinning
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p045
+  title: Complete bear skeleton
+  parent: null
+  description: Rigging and Skinning · page 45
+- id: source-rig-p046
+  title: Spine, shoulders and pelvis rig
+  parent: null
+  description: Rigging and Skinning · page 46
+- id: source-rig-p047
+  title: Legs, paws and digits rig
+  parent: null
+  description: Rigging and Skinning · page 47
+- id: source-rig-p048
+  title: Head, ears, jaw and tail rig
+  parent: null
+  description: Rigging and Skinning · page 48
+- id: source-rig-p049
+  title: Skinning and deformation (Bear)
+  parent: null
+  description: Rigging and Skinning · page 49
+panels:
+- id: rig-p045
+  group: source-rig-p045
+  image: media/rig-p045.avif
+  caption: Complete bear skeleton
+  notes:
+    action: Rigging and Skinning · page 45
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      BEAR | JR-RIG-045                                                             SOURCE: PDF 1, P. 38; PDF 2, PP. 34–35
+
+
+                                        Complete bear skeleton
+
+      Rig the original stocky bear with heavy shoulder hump, broad chest, articulated five-digit paws
+      and stub tail.
+
+
+                   Existing source design                                  Rig construction schematic
+
+
+
+
+                                                                              SIDE • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                       Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Neutral                          L1.75/W.83; shoulder1.10; ear top1.00
+
+        Core                             Torso1.25; chest .68×.65; stub tail .12
+
+        Hierarchy                        Pelvis→spine→chest→neck/head; four limbs, ears, jaw
+
+        Named blueprint                  49 DEF / 13 root + control/socket markers
+
+        Runtime L/W/H                    2.45 / 1.35 / 1.45 m
+
+
+
+                                           Blender construction workflow
+
+        01 Align                         Preserve source rest pose and pivot. Create ROOT-motion with applied
+                                         object transforms.
+
+        02 Build                         Create Edit Bones in parent order from next-page guides; mirror X.
+                                         Controls and solver bones never deform.
+
+        03 Bind                          Fit to source joint loops and rigid parts; record rest matrices. Validate
+                                         representative poses against the role envelope.
+
+
+       Source boundary                                             Acceptance gate
+       Source geometry and ground pursuer role                     Ground pursuit only; no rearing under occupied
+       locked. New guide coordinates and controls are              canopy.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-045 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                         045 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 45
+    heading: Complete bear skeleton
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: fd0b4d865e03f119bd7484784ce74fab9b7b6ceb8744e3b834cd1bd891373021
+    mediaSha256: af11bc026d2da1441e5d44c6512e6c5fa5338fba32f92567d106a717ada60910
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-045
+    printedReference: 'SOURCE: PDF 1, P. 38; PDF 2, PP. 34–35'
+    relatedSourcePanels:
+    - asset-p038
+    - model-p034
+    - model-p035
+- id: rig-p046
+  group: source-rig-p046
+  image: media/rig-p046.avif
+  caption: Spine, shoulders and pelvis rig
+  notes:
+    action: Rigging and Skinning · page 46
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      BEAR | JR-RIG-046                                                            SOURCE: PDF 1, P. 38; PDF 2, PP. 34–35
+
+
+                                Spine, shoulders and pelvis rig
+
+      Place a stable pelvis, flexible trunk and broad shoulder guides that retain the raised hump.
+
+
+
+                    Existing source design                                Rig construction schematic
+
+
+
+
+                                                                             SIDE • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+         DEF-pelvis                      ROOT-motion | (0,-0.55,0.88) → (0,-0.3,0.8)
+
+         DEF-spine.01                    DEF-pelvis | (0,-0.3,0.8) → (0,-0.025,0.85)
+
+         DEF-spine.02                    DEF-spine.01 | (0,-0.025,0.85) → (0,0.25,0.9)
+
+         DEF-chest                       DEF-spine.02 | (0,0.25,0.9) → (0,0.47,0.91)
+
+         Chest/hump                      Chest .68×.65; hump Z1.10; ear top1.00
+
+
+
+                                           Blender construction workflow
+
+         01 Fit                          Align guides inside barrel and heavy hump; mirror shoulder blade
+                                         mounts.
+
+         02 Drive                        Pelvis and chest FK; spine bend distributed, scapula offsets small and
+                                         independent.
+
+         03 Test                         Ground stride and crouch, no upright rear-up. Preserve broad silhouette.
+
+
+
+       Source boundary                                             Acceptance gate
+       Source geometry and ground pursuer role                     Chest and hump stay full; no deformation
+       locked. New guide coordinates and controls are              beyond chase reserve.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-046 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        046 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 46
+    heading: Spine, shoulders and pelvis rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 0d29fd176f840f749685fba2659683c6d76199e002f4dbd2dbe2bcc54508b239
+    mediaSha256: e0359c06b97eae21f0c6e265fec65c265da1b8842bb57a6144cbf49462fca7ea
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-046
+    printedReference: 'SOURCE: PDF 1, P. 38; PDF 2, PP. 34–35'
+    relatedSourcePanels:
+    - asset-p038
+    - model-p034
+    - model-p035
+- id: rig-p047
+  group: source-rig-p047
+  image: media/rig-p047.avif
+  caption: Legs, paws and digits rig
+  notes:
+    action: Rigging and Skinning · page 47
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      BEAR | JR-RIG-047                                                            SOURCE: PDF 1, P. 38; PDF 2, PP. 34–35
+
+
+                                      Legs, paws and digits rig
+
+      Use heavy limb guides with five digits per paw, preserving broad pads and claws.
+
+
+
+                   Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                             SIDE • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Fore R                           (.29,.26,.89)→(.29,.20,.50)→(.29,.28,.17)
+
+        Hind R                           (.28,−.48,.88)→(.28,−.25,.55)→(.28,−.48,.21)
+
+        Paws                             Fore .26×.18; hind .28×.17; 5 digits each
+
+        Controls                         Independent IK target and pole for each paw; toes FK
+
+        Foot contact                     Four ground markers; pad sole Z0 in rest
+
+
+
+                                           Blender construction workflow
+
+        01 Create                        Use source hinge heights and proposed Y offsets; mirror guide X.
+
+
+        02 Skin                          Blend broad wrist/hock rings and pads; isolate digit weights, claw tips
+                                         rigid.
+
+        03 Test                          Plant stance and lifted paw with curled digits; ensure pad and sole
+                                         contact.
+
+
+       Source boundary                                            Acceptance gate
+       Source geometry and ground pursuer role                    Exactly 20 digit guides; no cross-paw weights or
+       locked. New guide coordinates and controls are             floor penetration.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-047 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        047 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 47
+    heading: Legs, paws and digits rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: d7ce7cf930cdc4554a52e8eae4b28e3df31139f93ec7cbbb7cfdd28be4317ea1
+    mediaSha256: acf08231dc6529a578babed16d045e0a4c2ca15cc7c3a513b60f98f14c3ac649
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-047
+    printedReference: 'SOURCE: PDF 1, P. 38; PDF 2, PP. 34–35'
+    relatedSourcePanels:
+    - asset-p038
+    - model-p034
+    - model-p035
+- id: rig-p048
+  group: source-rig-p048
+  image: media/rig-p048.avif
+  caption: Head, ears, jaw and tail rig
+  notes:
+    action: Rigging and Skinning · page 48
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      BEAR | JR-RIG-048                                                            SOURCE: PDF 1, P. 38; PDF 2, PP. 34–35
+
+
+                                    Head, ears, jaw and tail rig
+
+      Preserve rounded muzzle, expressive brow, rounded ears and short stub tail.
+
+
+
+                   Existing source design                                 Rig construction schematic
+
+
+
+
+                                                                             SIDE • green deform / gold control
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Head                             W/L .35/.38 m; neck follows chest
+
+        Ears                             Ø .10 m; rigid base plus small FK
+
+        Jaw                              Hinge lower muzzle; upper teeth to head, lower to jaw
+
+        Tail                             2 × .060 m; parent pelvis; length .12
+
+        Face                             Lids and brow same-topology shape keys; eye globe rigid
+
+
+
+                                           Blender construction workflow
+
+        01 Attach                        Fit head and muzzle joint; separate ear roots, eyelids and globe pivots.
+
+
+        02 Drive                         Jaw open and eye tracking; independent ear FK; tail two-segment subtle
+                                         bend.
+
+        03 Check                         Neutral expression, gaze and jaw open; tail cannot distort rump or exceed
+                                         sweep.
+
+
+       Source boundary                                            Acceptance gate
+       Source geometry and ground pursuer role                    Head proportions and short tail unchanged;
+       locked. New guide coordinates and controls are             preserve original fur zones.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-048 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        048 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 48
+    heading: Head, ears, jaw and tail rig
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 91b08f119abace9fac789f5dd13042ebea9488d31faebd12f9dc3263da55c257
+    mediaSha256: 7de04f09f84b73dcce9ab75adf5886a9603ae4379a9aad26d063171dcde29cf2
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-048
+    printedReference: 'SOURCE: PDF 1, P. 38; PDF 2, PP. 34–35'
+    relatedSourcePanels:
+    - asset-p038
+    - model-p034
+    - model-p035
+- id: rig-p049
+  group: source-rig-p049
+  image: media/rig-p049.avif
+  caption: Skinning and deformation (Bear)
+  notes:
+    action: Rigging and Skinning · page 49
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      BEAR | JR-RIG-049                                                              SOURCE: PDF 1, P. 38; PDF 2, PP. 34–35
+
+
+                             Skinning and deformation (Bear)
+
+      Keep the stocky bear volume and fur silhouettes through four-limb chase poses.
+
+
+
+                   Existing source design                                    Rig construction schematic
+                                                                                  A / B normalized blend
+
+
+
+
+                                                                 1.0 / 0.0                  0.5 / 0.5                    0.0 / 1.0
+
+                                                                             Illustrative weight ramp; fit actual mesh
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        Hump                             Predominant chest weights; localized scapula blend
+
+        Limbs                            Normalized shoulder/hip, elbow/stifle and wrist/hock
+
+        Paws                             Pad core; 5 isolated digit weights per paw
+
+        Fur                              Clumps follow underlying weighted skin; no new fur dynamics
+
+        Chase                            L/W/H ≤2.45/1.35/1.45; canopy gap2.20
+
+
+
+                                           Blender construction workflow
+
+        01 Bind                          Use body weight transfer for overlapping fur clumps. Protect broad paw
+                                         and shoulder form.
+
+        02 Correct                       Shoulder compress and hindfold tests; add pose corrections only if visible
+                                         collapse.
+
+        03 Validate                      Ground contact, run stride, head turn and crouch. No rearing; measure
+                                         bounds.
+
+
+       Source boundary                                            Acceptance gate
+       Source geometry and ground pursuer role                    Preserved source silhouette and all four contact
+       locked. New guide coordinates and controls are             pads; no fur seam gaps.
+       proposed. Fit to measured model.
+
+
+
+           JR-RIG-049 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                           049 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 49
+    heading: Skinning and deformation (Bear)
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 5f986f88b15a4f5e888202c1391c5f975797a2e0f49c7c4acdbeaa76d158c06b
+    mediaSha256: bc72721c5356a561620e2f45f2b86fca737102778fe5d345ded4ee55b3a36dd1
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-049
+    printedReference: 'SOURCE: PDF 1, P. 38; PDF 2, PP. 34–35'
+    relatedSourcePanels:
+    - asset-p038
+    - model-p034
+    - model-p035

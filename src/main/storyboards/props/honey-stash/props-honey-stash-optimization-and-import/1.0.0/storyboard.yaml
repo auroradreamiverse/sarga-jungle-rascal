@@ -1,0 +1,235 @@
+---
+schemaVersion: 3
+metadata:
+  id: props-honey-stash-optimization-and-import
+  title: Honey Stash — Optimization And Import
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.props
+    id: honey-stash
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: optimization-and-import
+  description: Jungle Rascal design reference for Honey Stash — Optimization And Import.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Honey Stash — Optimization And Import.
+  tags:
+  - jungle-rascal
+  - optimization-and-import
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p098
+  title: Honeycomb and honey stash
+  parent: null
+  description: Game Asset Optimization · page 98
+- id: source-integration-p102
+  title: Honeycomb and honey stash
+  parent: null
+  description: Game Asset Export and Integration · page 102
+panels:
+- id: optimization-p098
+  group: source-optimization-p098
+  image: media/optimization-p098.avif
+  caption: Honeycomb and honey stash
+  notes:
+    action: Game Asset Optimization · page 98
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      ENCOUNTER PROPS | JR-OPT-098                                                            P1 64,68; P2 93–94; P3 93–94
+
+
+
+                                   Honeycomb and honey stash
+
+      Preserve the exact original independent opening prop meshes and attachment surfaces. Optimize
+      close-up detail and runtime derivatives without merging the prop into the costume or converting
+      it into a regular collectible.
+
+                Existing design reference                                  Budget / measurement plan
+
+                                                                             Proposed triangle ceilings
+                                                                    LOD0                                        1,600
+
+
+                                                                    LOD1                                           800
+
+
+                                                                    LOD2                                           400
+
+
+
+           Source illustration / schematic; not measured mesh
+                                                                                    triangles / asset
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Source shape                  Comb W.25/H.30/D.055; cell width .024–.030, wax wall .0015–.0025, cavity
+                                      .014–.020, drips≤.060.
+
+        Render budget                 HNY-H01 ≤1600/800/400; stash S01 ≤1200/600/300. Preserve silhouette and
+                                      outer cells; bake internal cavities only after camera check.
+
+        Material budget               1024² comb atlas→512² trial, wax/honey contrast; stash shared
+                                      bark/moss/leaf; ≤2 comb sections.
+
+        Attachment                    Stash .65×.45×.55, opening .40×.38, depth .28, seat .07; carry
+                                      centre(−.18,.20,1.25).
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Measure                               02 Derive                          03 Test
+        Record actual dimensions,                Create render LODs, bake minute    Inspect opening camera, held
+        centre, mesh count, material             surface detail, preserve contact   pose, hand contacts and prop
+        sections and sockets.                    surfaces.                          detach/reset.
+
+
+
+
+       Acceptance gate                                            Design boundary
+       Comb visible cells and actual left forearm/chest           Proposed production budgets; actual meshes,
+       support; no fruit credit.                                  device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-098 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                              098 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 98
+    heading: Honeycomb and honey stash
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 4217c45c969cbb15739d1cc30580e1d06f0ec1cd182d21f88d317bbf6523e79d
+    mediaSha256: 1a0b332678ad8db6590c56b3d1de28c987fc08eae89f4b4bef782971c0aea355
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-098
+    printedReference: P1 64,68; P2 93–94; P3 93–94
+    relatedSourcePanels:
+    - asset-p064
+    - asset-p068
+    - material-p093
+    - material-p094
+    - model-p093
+    - model-p094
+- id: integration-p102
+  group: source-integration-p102
+  image: media/integration-p102.avif
+  caption: Honeycomb and honey stash
+  notes:
+    action: Game Asset Export and Integration · page 102
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      ENCOUNTER PROPS | JR-INT-102                                                               P1 64,68; P2 93–94; P3 93–94; P6 98
+
+
+
+                                          Honeycomb and honey stash
+
+      Export independent original encounter prop assets. Import each mesh with its exact source pivot
+      and material IDs, and bind it during the staged opening only at the validated support or grab
+      event.
+
+                    Existing design reference                                               Integration flow
+
+                                                                               SOURCE
+                                                                               JR-ENC-PRP-HNY-H01/S01
+
+
+                                                                               UE IMPORT
+                                                                               SM_JR_ENC_PRP_HNY_H01/S01
+
+
+                                                                               ATTACH
+                                                                               Original prop / host transforms
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Source (m)                           Comb .25×.30×.055; cell width .024–.030, wax wall .0015–.0025, cavity
+                                              .014–.020; stash .65×.45×.55.
+
+         Mesh / maps                          Comb 1600/800/400, stash1200/600/300; wax/honey1024²→512² trial,
+                                              shared bark/moss; keep visible cells.
+
+         Attachment                           Comb pivot centre, source plane XZ; stash base and +Y opening. Hero-local
+                                              carry UE(20,−18,125) cm; actual forearm/chest support.
+
+         Runtime role                         Keep prop and scenery independent, no permanent costume prop or ordinary
+                                              fruit count. Exact event ownership; no unapproved ongoing carry.
+
+
+
+                                                     Build and integration workflow
+
+        01 Export                                         02 Import                           03 Test
+        Stage source mesh, pivot,                         Assign canonical static mesh,       Inspect opening, actual
+        material slots and attachment                     explicit LOD and reviewed           grab/support, reset and host
+        marker.                                           material.                           retention.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Actual supported comb, visible cells and correct                    Proposed implementation; actual asset export,
+        stash; no fruit credit.                                             import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-102 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • FBX static mesh pipeline (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                              102 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 102
+    heading: Honeycomb and honey stash
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: dedb04d2a29a92acfe1bae32c3f80baa8ff22255324019d6321b1f3b520634db
+    mediaSha256: 104f9f875b88c53a7cdc7b26156eb224c2e3c5a82a74dc4ae365b2f8aa4380e1
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-102
+    printedReference: P1 64,68; P2 93–94; P3 93–94; P6 98
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine
+    relatedSourcePanels:
+    - asset-p064
+    - asset-p068
+    - material-p093
+    - material-p094
+    - model-p093
+    - model-p094
+    - optimization-p098

@@ -1,0 +1,127 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-canopy-connectors-left-to-centre-materials
+  title: Canopy Connector Left To Centre — Left–centre canopy connections
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track.canopy.connectors
+    id: left-to-centre
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials
+  description: Jungle Rascal design reference for Canopy Connector Left To Centre — Left–centre canopy connections.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Canopy Connector Left To Centre — Left–centre canopy connections.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p114
+  title: Left–centre canopy connections
+  parent: null
+  description: Materials and Texturing · page 114
+panels:
+- id: material-p114
+  group: source-material-p114
+  image: media/material-p114.avif
+  caption: Left–centre canopy connections
+  notes:
+    action: Materials and Texturing · page 114
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                      JUNGLE RASCAL
+      TRACK MATERIAL ASSEMBLY | JR-TEX-114                                          SOURCE: PDF 1, P. 22; PDF 2, P. 106
+
+
+                              Left–centre canopy connections
+
+      Apply natural vine materials to the two real forward links between left and centre. Material finish
+      follows the continuous branches, not diagram arrows.
+
+
+              Source appearance reference                                    Construction schematic
+
+                                                                                             V01 grip
+
+                                                                                             Lateral link
+
+                                                                                             Foliage zone
+
+
+
+
+                                                                                         Plan / +Y up
+                                                                                         Diagram only
+              Inherited illustration / model schematic
+                                                                               Diagram • proposed workflow
+
+
+
+                                                   Technical settings
+        Ground                     Shared soil/moss/substrate; row 97
+
+        Grip material              V01 stem/bark row 67; exposed contact mask
+
+        Support and leaves         M01 row 60; V02/03 rows 68–69, foliage 50–53
+
+        Guide fit                  L→C Y4–14; C→L Y16–26
+
+        Interface                  G+C→G+C; Hermite guide joins
+
+
+
+                                          Blender construction workflow
+
+         01 Material assignment Use bare woody V01 on actual contact curves, V02 on wraps, V03 decorative
+                                       shoots only. Match M01 bark and source natural foliage, not rope colour code.
+
+
+         02 Grip continuity            Map branch axial V on each separate forward guide. Match contact material
+                                       and texture grain at both parent joins; 0.45 m hand spacing proposal
+                                       unchanged.
+
+         03 Clearance                  Keep all support pivots from p.22, including C Y7/24 and R first Y12. Do
+                                       not paint blue route arrows from documentation.
+
+
+
+       Source requirement                                         Acceptance
+       p.22 exact continuous branch tangents, ±.15                Check join surfaces/hand-contact masks and
+       m lateral hand offset; no teleport.                        canopy clearance; natural link visible without
+                                                                  extra route markings.
+
+
+
+               JR-TEX-114 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                                114 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 114
+    heading: Left–centre canopy connections
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: d55c557abcf10aaea868f5e41644e82892e48e377c78b4ab5deb7b05d0c4ca13
+    mediaSha256: 5631c121ae5a626abd6e0788ce2d6fd961c91473ae96c7106c36ff38bb69dabf
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-114
+    printedReference: 'SOURCE: PDF 1, P. 22; PDF 2, P. 106'
+    relatedSourcePanels:
+    - asset-p022
+    - model-p106

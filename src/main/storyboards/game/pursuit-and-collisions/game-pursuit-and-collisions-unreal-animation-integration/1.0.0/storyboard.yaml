@@ -1,0 +1,216 @@
+---
+schemaVersion: 3
+metadata:
+  id: game-pursuit-and-collisions-unreal-animation-integration
+  title: Pursuit And Collisions — Animal animation state machines
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.game
+    id: pursuit-and-collisions
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: unreal-animation-integration
+  description: Jungle Rascal design reference for Pursuit And Collisions — Animal animation state machines.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Pursuit And Collisions — Animal animation state machines.
+  tags:
+  - jungle-rascal
+  - unreal-animation-integration
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-integration-p118
+  title: Animal animation state machines
+  parent: null
+  description: Game Asset Export and Integration · page 118
+panels:
+- id: integration-p118
+  group: source-integration-p118
+  image: media/integration-p118.avif
+  caption: Animal animation state machines
+  notes:
+    action: Game Asset Export and Integration · page 118
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      ANIMATION | JR-INT-118                                                                       P4 35–81,96; P5 82–122,137; P6 114
+
+
+
+                                   Animal animation state machines
+
+      Assign a separate Animation Blueprint or compatible species data adapter to each existing
+      animal. Share locomotion interface, not the skeleton or gait.
+
+
+                    Existing design reference                                                  Integration flow
+
+                                                                                ROLE
+                                                                                Same chaser / moving obstacle / rescue
+
+
+                                                                                SPECIES ABP
+                                                                                Named clips + true contact
+
+
+                                                                                OUTPUT
+                                                                                Pose and event adapter
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Pursuers                            OST run, CHE gallop, BEA run, PYT slither, GOR knuckle run; each ground
+                                             path/turn/underpass/capture clip exists in PDF5.
+
+         Other animals                       ELE/DEE head-on/crossing obstacle only; RAB/MON seated, rescue and
+                                             staged support. No pursuit role added.
+
+         Support                             Species-specific feet/paws/knuckles/hooves, python 4 m arc and 39
+                                             guides/history, monkey tail non-load-bearing. Keep original contact rig.
+
+         State                               Accepted movement and terminal state from controller; animation does not
+                                             create capture, extra attack, climbing or distance-catch rule.
+
+
+
+                                                    Build and integration workflow
+
+        01 Import                                         02 Connect                            03 Replay
+        Bind each species clip set to its                 Create role-specific state adapter    Test actual movement, turns,
+        own canonical skeleton.                           and source contact/attachment         obstacle crossings and capture.
+                                                          inputs.
+
+
+
+
+        Acceptance gate                                                      Design boundary
+        No wrong species clip, replaced pursuer, foot slip,                  Proposed implementation; actual asset export,
+        truncated python or extra behaviour.                                 import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-118 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • Animation Blueprints (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               118 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 118
+    heading: Animal animation state machines
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 0d5f3593d31bc03a83bbefdcb3fb19f0806504d9538dbc032e98e688669319cc
+    mediaSha256: d618fac4ca494368830577838e4383e6d9e97348bc1b3365454cfbf406293165
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-118
+    printedReference: P4 35–81,96; P5 82–122,137; P6 114
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/animation-blueprints-in-unreal-engine
+    relatedSourcePanels:
+    - animation-p082
+    - animation-p083
+    - animation-p084
+    - animation-p085
+    - animation-p086
+    - animation-p087
+    - animation-p088
+    - animation-p089
+    - animation-p090
+    - animation-p091
+    - animation-p092
+    - animation-p093
+    - animation-p094
+    - animation-p095
+    - animation-p096
+    - animation-p097
+    - animation-p098
+    - animation-p099
+    - animation-p100
+    - animation-p101
+    - animation-p102
+    - animation-p103
+    - animation-p104
+    - animation-p105
+    - animation-p106
+    - animation-p107
+    - animation-p108
+    - animation-p109
+    - animation-p110
+    - animation-p111
+    - animation-p112
+    - animation-p113
+    - animation-p114
+    - animation-p115
+    - animation-p116
+    - animation-p117
+    - animation-p118
+    - animation-p119
+    - animation-p120
+    - animation-p121
+    - animation-p122
+    - animation-p137
+    - optimization-p114
+    - rig-p035
+    - rig-p036
+    - rig-p037
+    - rig-p038
+    - rig-p039
+    - rig-p040
+    - rig-p041
+    - rig-p042
+    - rig-p043
+    - rig-p044
+    - rig-p045
+    - rig-p046
+    - rig-p047
+    - rig-p048
+    - rig-p049
+    - rig-p050
+    - rig-p051
+    - rig-p052
+    - rig-p053
+    - rig-p054
+    - rig-p055
+    - rig-p056
+    - rig-p057
+    - rig-p058
+    - rig-p059
+    - rig-p060
+    - rig-p061
+    - rig-p062
+    - rig-p063
+    - rig-p064
+    - rig-p065
+    - rig-p066
+    - rig-p067
+    - rig-p068
+    - rig-p069
+    - rig-p070
+    - rig-p071
+    - rig-p072
+    - rig-p073
+    - rig-p074
+    - rig-p075
+    - rig-p076
+    - rig-p077
+    - rig-p078
+    - rig-p079
+    - rig-p080
+    - rig-p081
+    - rig-p096

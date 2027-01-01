@@ -1,0 +1,591 @@
+---
+schemaVersion: 3
+metadata:
+  id: environment-understory-and-ground-cover-materials
+  title: Understory And Ground Cover — Materials · Part 1
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.environment
+    id: understory-and-ground-cover
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials
+  description: Jungle Rascal design reference for Understory And Ground Cover — Materials · Part 1.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Understory And Ground Cover — Materials · Part 1.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p070
+  title: Low jungle bush S01
+  parent: null
+  description: Materials and Texturing · page 70
+- id: source-material-p071
+  title: Upright shrub S02
+  parent: null
+  description: Materials and Texturing · page 71
+- id: source-material-p072
+  title: Broadleaf bush S03
+  parent: null
+  description: Materials and Texturing · page 72
+- id: source-material-p073
+  title: Bronze accent shrub S04
+  parent: null
+  description: Materials and Texturing · page 73
+- id: source-material-p074
+  title: Feather fern G01
+  parent: null
+  description: Materials and Texturing · page 74
+- id: source-material-p075
+  title: Sword fern G02
+  parent: null
+  description: Materials and Texturing · page 75
+panels:
+- id: material-p070
+  group: source-material-p070
+  image: media/material-p070.avif
+  caption: Low jungle bush S01
+  notes:
+    action: Materials and Texturing · page 70
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT MATERIALS | JR-TEX-070                                                 SOURCE: PDF 1, P. 51; PDF 2, P. 69
+
+
+                                           Low jungle bush S01
+
+      S01 is the low dense decorative bush with small elliptical leaves. Avoid collectible-like highlights
+      or extra hazard cues.
+
+
+               Original asset appearance                                    Proposed texture-map study
+
+
+
+                                                                            Leaf upper                    Leaf accent
+                                                                             #355B28                        #456548
+
+
+
+
+                                                                        Base colour        Roughness              Normal
+                Source art • not final texture pixels
+                                                                        Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Foliage leaf; stem; optional underside
+        Roughness / metallic        0.60 proposed / 0 proposed
+        UV / map size               Unique leaf UV / 512²; shared stem (proposal)
+        Maps and channels           BC, R, N; vein / tip / tint masks
+        Shader proposal             Principled dielectric foliage; no emission
+
+
+
+                                           Blender construction workflow
+
+         01 Leaf UV                    Paint green elliptical blade with subtle midrib and muted vein #456548;
+                                       map V root to tip. Preserve asymmetrical grouping.
+
+
+         02 Material reuse             Use coherent leaf/stem UVs at measured leaf size. Keep normal and
+                                       roughness subtle; use source colour variation, no baked scene light.
+
+
+         03 Placement                  Use only tested pocket at least .80 m; keep full sway and .10 m edge
+                                       reserve outside usable corridors.
+
+
+
+       Source requirement                                           Acceptance
+       p.51 S01 H.45/max Ø.60, leaf .09×.05, root                   Compare natural green bush against
+       radius .12 m.                                                fruits/herbs; no luminous leaves, markers or
+                                                                    foliage in sweeps.
+
+
+
+                JR-TEX-070 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                      070 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 70
+    heading: Low jungle bush S01
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: afea3ed867c0a575b21d8d24aad7ca90163e27b411ced820cccba80fd02dae68
+    mediaSha256: 9b055e63e4d8e6fe3980cf4442c2f1e4e8c6e58af5d4a71254330250dbdbbf2b
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-070
+    printedReference: 'SOURCE: PDF 1, P. 51; PDF 2, P. 69'
+    relatedSourcePanels:
+    - asset-p051
+    - model-p069
+- id: material-p071
+  group: source-material-p071
+  image: media/material-p071.avif
+  caption: Upright shrub S02
+  notes:
+    action: Materials and Texturing · page 71
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT MATERIALS | JR-TEX-071                                                 SOURCE: PDF 1, P. 51; PDF 2, P. 70
+
+
+                                             Upright shrub S02
+
+      S02 upright shrub has longer pointed leaves and a taller scenic footprint. Use natural green
+      palette, not the Leapleaf ability colour.
+
+
+               Original asset appearance                                    Proposed texture-map study
+
+
+
+                                                                            Leaf upper                    Leaf accent
+                                                                             #355B28                        #456548
+
+
+
+
+                                                                        Base colour        Roughness              Normal
+                Source art • not final texture pixels
+                                                                        Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Foliage leaf; stem; optional underside
+        Roughness / metallic        0.59 proposed / 0 proposed
+        UV / map size               Unique leaf UV / 512²; shared stem (proposal)
+        Maps and channels           BC, R, N; vein / tip / tint masks
+        Shader proposal             Principled dielectric foliage; no emission
+
+
+
+                                           Blender construction workflow
+
+        01 Leaf UV                     Use longer blade UV and taper leaf vein from stem; muted green and
+                                       restrained gloss. Keep each pointed leaf on existing modeled sheet.
+
+
+        02 Material reuse              Use coherent leaf/stem UVs at measured leaf size. Keep normal and
+                                       roughness subtle; use source colour variation, no baked scene light.
+
+
+        03 Placement                   Fit tested pocket at least 1.30 m and away from obstacle approaches;
+                                       retain .10 m edge reserve incl. sway.
+
+
+
+       Source requirement                                           Acceptance
+       p.51 S02 H.90/max Ø1.10, leaf .14×.065, root                 Verify outline and natural leaf brightness; full
+       radius .20 m.                                                shrub outside player/pursuit clearance.
+
+
+
+
+                JR-TEX-071 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                      071 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 71
+    heading: Upright shrub S02
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: e2394a26f4f0e3d11fa71d015c72208ba5699aafea0d198e1bf9e8cd59cc279d
+    mediaSha256: 176ee7a927f858c0e079dd8a507e14acad79de4a9535c549a6f4b441e7defc97
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-071
+    printedReference: 'SOURCE: PDF 1, P. 51; PDF 2, P. 70'
+    relatedSourcePanels:
+    - asset-p051
+    - model-p070
+- id: material-p072
+  group: source-material-p072
+  image: media/material-p072.avif
+  caption: Broadleaf bush S03
+  notes:
+    action: Materials and Texturing · page 72
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT MATERIALS | JR-TEX-072                                                 SOURCE: PDF 1, P. 51; PDF 2, P. 71
+
+
+                                            Broadleaf bush S03
+
+      S03 broadleaf bush uses heart-shaped leaves with subtle natural vein contrast. Keep low dense
+      form and ordinary scenery status.
+
+
+               Original asset appearance                                    Proposed texture-map study
+
+
+
+                                                                            Leaf upper                    Leaf accent
+                                                                             #355B28                        #456548
+
+
+
+
+                                                                        Base colour        Roughness              Normal
+                Source art • not final texture pixels
+                                                                        Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Foliage leaf; stem; optional underside
+        Roughness / metallic        0.55 proposed / 0 proposed
+        UV / map size               Unique leaf UV / 512²; shared stem (proposal)
+        Maps and channels           BC, R, N; vein / tip / tint masks
+        Shader proposal             Principled dielectric foliage; no emission
+
+
+
+                                           Blender construction workflow
+
+        01 Leaf UV                     Unwrap broad heart-shaped blade around central vein and branching side
+                                       veins. Use subtle #456548 accents, avoiding bright pickup-style veins.
+
+
+        02 Material reuse              Use coherent leaf/stem UVs at measured leaf size. Keep normal and
+                                       roughness subtle; use source colour variation, no baked scene light.
+
+
+        03 Placement                   Keep entire foliage/root and movement sweep in tested pockets, not
+                                       usable trails or connection openings.
+
+
+
+       Source requirement                                           Acceptance
+       p.51 S03 H.60/max Ø.95, leaf .22×.15, root                   Check complete heart-shaped silhouette and
+       radius .16 m.                                                nonemissive leaf shading; no route narrowing.
+
+
+
+
+                JR-TEX-072 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                      072 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 72
+    heading: Broadleaf bush S03
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 3f02657412186feadc6cbdc82ff72190de6b7d40af7db14cc76c20f7d88960fe
+    mediaSha256: e2c6c414b29c28d0757cf40181be0677df745f06259d2d762e46e9aa147fe64b
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-072
+    printedReference: 'SOURCE: PDF 1, P. 51; PDF 2, P. 71'
+    relatedSourcePanels:
+    - asset-p051
+    - model-p071
+- id: material-p073
+  group: source-material-p073
+  image: media/material-p073.avif
+  caption: Bronze accent shrub S04
+  notes:
+    action: Materials and Texturing · page 73
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT MATERIALS | JR-TEX-073                                                 SOURCE: PDF 1, P. 51; PDF 2, P. 72
+
+
+                                      Bronze accent shrub S04
+
+      S04 is a muted bronze-red decorative shrub. Preserve its natural colour without making it look
+      like red fruit, golden fruit or ability herbs.
+
+
+               Original asset appearance                                    Proposed texture-map study
+
+
+
+                                                                          Bronze           Leaf upper          Leaf accent
+                                                                         #774B39            #355B28              #456548
+
+
+
+
+                                                                        Base colour        Roughness              Normal
+                Source art • not final texture pixels
+                                                                        Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Foliage leaf; stem; optional underside
+        Roughness / metallic        0.63 proposed / 0 proposed
+        UV / map size               Unique leaf UV / 512²; shared stem (proposal)
+        Maps and channels           BC, R, N; vein / tip / tint masks
+        Shader proposal             Principled dielectric foliage; no emission
+
+
+
+                                           Blender construction workflow
+
+        01 Leaf UV                     Paint muted #774B39 along narrow blade region; green stem accents follow
+                                       source. No saturated red/orange berries, flower geometry or emission.
+
+
+        02 Material reuse              Use coherent leaf/stem UVs at measured leaf size. Keep normal and
+                                       roughness subtle; use source colour variation, no baked scene light.
+
+
+        03 Placement                   Keep ordinary shrub in measured pocket and outside travel/sweep with
+                                       .10 m edge reserve; preserve branch and leaf shape.
+
+
+
+       Source requirement                                           Acceptance
+       p.51 S04 H.55/max Ø.70, leaf .18×.045, root                  Compare beside R01 fruit and H01 herb;
+       radius .14 m.                                                distinguish dark muted bronze foliage from
+                                                                    collection cues.
+
+
+
+                JR-TEX-073 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                      073 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 73
+    heading: Bronze accent shrub S04
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: b3f83598ffec8b132634fa4d95786cb402e101dbf8d2bc2d31e6eac3c4c1c99e
+    mediaSha256: d5ff6b2d7e5f939ee437de43e3209f8070cf7d60447aaddcb4b1d11af90df147
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-073
+    printedReference: 'SOURCE: PDF 1, P. 51; PDF 2, P. 72'
+    relatedSourcePanels:
+    - asset-p051
+    - model-p072
+- id: material-p074
+  group: source-material-p074
+  image: media/material-p074.avif
+  caption: Feather fern G01
+  notes:
+    action: Materials and Texturing · page 74
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT MATERIALS | JR-TEX-074                                                 SOURCE: PDF 1, P. 52; PDF 2, P. 73
+
+
+                                               Feather fern G01
+
+      G01 is the small feather fern with paired tapering leaflets. Natural leaf colours remain distinct
+      from all ability herbs.
+
+
+               Original asset appearance                                    Proposed texture-map study
+
+
+
+                                                                           Fern             Leaf tips           Leaf upper
+                                                                         #5C7835            #7E984A              #355B28
+
+
+
+
+                                                                        Base colour        Roughness              Normal
+                Source art • not final texture pixels
+                                                                        Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Foliage leaf; stem; optional underside
+        Roughness / metallic        0.60 proposed / 0 proposed
+        UV / map size               Unique leaf UV / 512²; shared stem (proposal)
+        Maps and channels           BC, R, N; vein / tip / tint masks
+        Shader proposal             Principled dielectric foliage; no emission
+
+
+
+                                           Blender construction workflow
+
+         01 Leaf UV                    Use individual tapered leaflet UVs along rachis, #5C7835 fern and
+                                       #7E984A subdued tips. Keep actual paired leaflet geometry.
+
+
+         02 Material reuse             Use coherent leaf/stem UVs at measured leaf size. Keep normal and
+                                       roughness subtle; use source colour variation, no baked scene light.
+
+
+         03 Placement                  Place whole fern and frond motion inside tested root pocket, .10 m edge
+                                       reserve outside usable trail.
+
+
+
+       Source requirement                                           Acceptance
+       p.52 G01 H.28/Ø.48, frond .32×.09, 7–9 fronds;               Check all 7–9 fronds, natural matte colour and
+       root r.06 m.                                                 no herb marker; no material-driven extra
+                                                                    leaflets.
+
+
+
+                JR-TEX-074 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                      074 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 74
+    heading: Feather fern G01
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 178f3f82f8c44c79f6b3dabb7e9dd480b90ca08b0ea2f2d5659a0354926b96be
+    mediaSha256: dcc4414647af0aede7435d021a961569aeaec073e13ceaf0e64f4e54ec31706f
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-074
+    printedReference: 'SOURCE: PDF 1, P. 52; PDF 2, P. 73'
+    relatedSourcePanels:
+    - asset-p052
+    - model-p073
+- id: material-p075
+  group: source-material-p075
+  image: media/material-p075.avif
+  caption: Sword fern G02
+  notes:
+    action: Materials and Texturing · page 75
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT MATERIALS | JR-TEX-075                                                 SOURCE: PDF 1, P. 52; PDF 2, P. 74
+
+
+                                                Sword fern G02
+
+      G02 is a larger upright sword fern with longer fronds. It shares ordinary fern colours and the
+      existing decorative foliage shader.
+
+
+               Original asset appearance                                    Proposed texture-map study
+
+
+
+                                                                           Fern             Leaf tips           Leaf upper
+                                                                         #5C7835            #7E984A              #355B28
+
+
+
+
+                                                                        Base colour        Roughness              Normal
+                Source art • not final texture pixels
+                                                                        Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              Foliage leaf; stem; optional underside
+        Roughness / metallic        0.60 proposed / 0 proposed
+        UV / map size               Unique leaf UV / 512²; shared stem (proposal)
+        Maps and channels           BC, R, N; vein / tip / tint masks
+        Shader proposal             Principled dielectric foliage; no emission
+
+
+
+                                           Blender construction workflow
+
+         01 Leaf UV                    Align leaflet UV along curved rachis and keep elongated outline, fern
+                                       green and muted tips. Do not merge silhouette into alpha rectangle.
+
+
+         02 Material reuse             Use coherent leaf/stem UVs at measured leaf size. Keep normal and
+                                       roughness subtle; use source colour variation, no baked scene light.
+
+
+         03 Placement                  Place tall fern farther from movement/obstacle envelope; retain full sway
+                                       and .10 m edge reserve.
+
+
+
+       Source requirement                                           Acceptance
+       p.52 G02 H.50/Ø.90, frond .55×.15, 9–12                      Check paired leaflet joins, true source count
+       fronds; root r.10 m.                                         and frond silhouette; visually distinct from
+                                                                    Timefern candidate.
+
+
+
+                JR-TEX-075 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                      075 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 75
+    heading: Sword fern G02
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 02ca45b6efb5f512c730735028adfb7d99a363c56df07c6b36c5d854323ca5a3
+    mediaSha256: 56e615384bfa2d79db20646141ad85dcd52d2c052d464867c4d16b3d90bc9d94
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-075
+    printedReference: 'SOURCE: PDF 1, P. 52; PDF 2, P. 74'
+    relatedSourcePanels:
+    - asset-p052
+    - model-p074

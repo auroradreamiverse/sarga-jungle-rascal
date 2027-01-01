@@ -1,0 +1,210 @@
+---
+schemaVersion: 3
+metadata:
+  id: collectibles-herbs-leapleaf-geometry
+  title: Leapleaf — Geometry
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.collectibles.herbs
+    id: leapleaf
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: geometry
+  description: Jungle Rascal design reference for Leapleaf — Geometry.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Leapleaf — Geometry.
+  tags:
+  - jungle-rascal
+  - geometry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p058
+  title: Leapleaf — higher jump
+  parent: null
+  description: Asset Design and Specification · page 58
+- id: source-model-p086
+  title: Leapleaf herb geometry
+  parent: null
+  description: 3D-Modeling · page 86
+panels:
+- id: asset-p058
+  group: source-asset-p058
+  image: media/asset-p058.avif
+  caption: Leapleaf — higher jump
+  notes:
+    action: Asset Design and Specification · page 58
+    caption: |2
+                                      3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                      JUNGLE RASCAL
+      COLLECTIBLES | JR-COL-HRB-H01                                       EFFECT CONFIRMED • FORM PROPOSED
+
+
+                                      Leapleaf — higher jump
+
+      Higher jumping is established in Game Concept p. 12. Leapleaf is the proposed name and plant
+      appearance: an upright spear-leaf herb with distinctive yellow-green central veins.
+
+
+                   Leapleaf • matching plant turnaround and leaf surface detail
+
+
+
+
+               FRONT                  RIGHT PROFILE                REAR                     LEAF DETAIL
+
+
+
+                   Proposed metric blockout • metres; canopy Z relative to grip
+
+                    Feature                    Target                 Feature                    Target
+
+            Plant H / foliage Ø max           0.36 / 0.28        Root crown radius                   0.05
+
+               Central leaf L × W            0.24 × 0.075     Two upper leaves L × W           0.20 × 0.060
+
+               Lower leaf L × W              0.12 × 0.045        Leaf count target                   5–7
+
+               Main stem max Ø                  0.020        Pick-up centre above base               0.18
+
+            Ground centre / base H            0.80 / 0.62     Ground centre X offset                 0.75
+
+            Canopy centre / base Z          −0.65 / −0.83     Canopy centre X offset                 0.70
+
+              Query radius XY / Z            0.85 / ±0.45        Root crown origin           Host attachment
+
+
+
+
+       Shape and material targets                           Attachment and ability contract
+       One tall blade, two upright spreading spear          Use exact pp. 19 and 24 H01 anchors. Fit
+       leaves, lower leaves around a single compact         crown to a living nonblocking shoot/rooted
+       crown. Use shallow yellow-green veins distinct       epiphyte at base height; keep firm roots and
+       from ordinary ferns and shrubs. No flowers,          branches outside sweeps. Remove pickup only.
+       fruit or loose floating icon; partial emission       Higher jump confirmed; boost, duration and
+       only as a proposed visual accent.                    stacking undecided.
+
+       Leaf #356D28; vein #D6E34B; stem #557139.            Ordinary jumping remains the baseline.
+
+
+
+           JR-COL-HRB-H01 • Higher-jump effect established • Plant and tuning proposed
+
+
+       Aurora Dreamiverse • Blender production reference                                                    58 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 58
+    heading: Leapleaf — higher jump
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: bf2deb6abe045f595175f2fbdac0c2693062f173c826dd4301fc1f4eaba7a2ca
+    mediaSha256: 05876987a68fb0cd57d8f3c4703f74968251095887148c2301255095152ae91b
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-COL-HRB-H01
+    printedReference: EFFECT CONFIRMED • FORM PROPOSED
+- id: model-p086
+  group: source-model-p086
+  image: media/model-p086.avif
+  caption: Leapleaf herb geometry
+  notes:
+    action: 3D-Modeling · page 86
+    caption: |2
+                                      3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                       JUNGLE RASCAL
+      FRUIT AND HERB MODELING | JR-MDL-086                                                               SOURCE: PDF 1, P. 58
+
+
+                                       Leapleaf herb geometry
+
+      Model the upright spear-leaf herb with yellow-green central veins. Its higher-jump effect is
+      established; its exact tuning remains undecided.
+
+
+                                   Leapleaf • rooted crown and spear leaves
+                                                                         Metric construction targets
+
+                                                                          Feature                              Source target
+
+                                                                          H / foliage Ø                            .36 / .28 m
+
+                                                                          Root radius / stem Ø                  .05 / ≤.020 m
+
+                                                                          Centre leaf L × W                      .24 × .075 m
+
+                                                                          Upper leaves L × W                     .20 × .060 m
+
+                                                                          Lower leaf L × W                       .12 × .045 m
+                                                      Pickup centre       Leaf count                                       5–7
+
+                                                                          Pickup centre +Z                              .18 m
+        Crown pivot
+                      One compact living crown                            Ground / canopy base                    .62 / −.83 m
+                Only active herb; source dimensions govern.
+
+
+
+                        Blender modeling workflow • mesh construction and fit
+
+         01 Leaf cages                Create tapered folded spear strips: one tall .24×.075 m, two .20×.060 m upper
+                                      and smaller .12×.045 m lower leaves.
+
+         02 Crown                     Assemble 5–7 leaves around radius .05 crown, stem Ø≤.020. Fit full H.36/Ø.28 m
+                                      without flattening the central blade.
+
+         03 Vein region               Mark central yellow-green vein on each leaf with material ID/mask; separate
+                                      vein mesh not needed. Keep natural leaf silhouette.
+
+         04 Attach and query          Base ground Z.62 or canopy −.83; centre .18 above base at ground .80 or
+                                      canopy −.65. X .75/.70; query .85 XY/±.45 Z.
+
+
+
+
+       Modeling contract                                              Verification performed
+       Leaf #356D28; vein #D6E34B; stem #557139.                      Blender six-leaf fixture with measured central,
+       Use validated H01 anchors pp.19/24; remove                     two upper and lower blades; crown/height
+       herb only, host remains. No flowers, fruit or                  envelope and both pickup-centre positions
+       loose icon.                                                    checked.
+
+
+       Higher jump confirmed; boost/duration/stacking                 Static leaf fixtures; final plant and rig not created.
+       undecided.
+
+
+                        JR-MDL-086 • JR-COL-HRB-H01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                      086 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 86
+    heading: Leapleaf herb geometry
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 503ae2181be607e25eea0d41cab54b05cfe246bdaec216f91c300d80ce59b818
+    mediaSha256: 3b464c75d1d1bc1a84a7ebb762eda9df7b6354b0a61e91b49f48fb9ac368168c
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-086
+    printedReference: 'SOURCE: PDF 1, P. 58'
+    relatedSourcePanels:
+    - asset-p058

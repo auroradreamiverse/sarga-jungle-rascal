@@ -1,0 +1,215 @@
+---
+schemaVersion: 3
+metadata:
+  id: environment-understory-and-ground-cover-rig
+  title: Understory And Ground Cover — Rig
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.environment
+    id: understory-and-ground-cover
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: rig
+  description: Jungle Rascal design reference for Understory And Ground Cover — Rig.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Understory And Ground Cover — Rig.
+  tags:
+  - jungle-rascal
+  - rig
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p086
+  title: Shrubs and ground vegetation
+  parent: null
+  description: Rigging and Skinning · page 86
+- id: source-rig-p087
+  title: Grass and leaf litter
+  parent: null
+  description: Rigging and Skinning · page 87
+panels:
+- id: rig-p086
+  group: source-rig-p086
+  image: media/rig-p086.avif
+  caption: Shrubs and ground vegetation
+  notes:
+    action: Rigging and Skinning · page 86
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT AND COLLECTIBLES | JR-RIG-086                                        SOURCE: PDF 1, P. 51; PDF 2 / PDF 3
+
+
+                                Shrubs and ground vegetation
+
+      Keep S01–S04 and G01–G04 separate, ground-pivoted, decorative and distinguishable from fruit
+      and herbs.
+
+
+                   Existing source design                                  Rig construction schematic
+
+                                                                               Ground crown / stem base
+
+                                                                                Independent shrub / fern
+
+                                                                                Optional local leaf motion
+
+                                                                               Clear path + .10 m reserve
+
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                       Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        S01/S02 H/Ø                      .45/.60; .90/1.10
+
+        S03/S04 H/Ø                      .60/.95; .55/.70
+
+        G01/G02 H/Ø                      .28/.48; .50/.90
+
+        G03/G04                          .22/.40; creeper .60×.45×.10
+
+        Clearance                        .10 edge reserve incl. wind; S01 pocket .80, S02 1.30
+
+
+
+                                           Blender construction workflow
+
+        01 Place                         Set source stem/crown pivot on grade in verified pockets. Fit G04 to
+                                         ground.
+
+        02 Dress                         Rigid root; optional mask for distal foliage inside full envelope, no
+                                         gameplay collision.
+
+        03 Test                          Check full canopy of S/G incl. movement; no plant mimics collectible
+                                         effect or obstructs connector.
+
+
+       Source boundary                                             Acceptance gate
+       PDF 1 pp.51–52 govern species and bounds.                   All foliage stays outside corridor, pursuit and
+       Wind is optional, not new gameplay.                         interaction volumes.
+
+
+
+
+           JR-RIG-086 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                         086 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 86
+    heading: Shrubs and ground vegetation
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 6d18c4e98b836d2c9399e9949550e7bba6c8d8edfea1103e7b9b5e95394d1793
+    mediaSha256: 707b7176876a9ed4cf271a468aa5bb20e333a970f7a5b40995834c21fafbc09a
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-086
+    printedReference: 'SOURCE: PDF 1, P. 51; PDF 2 / PDF 3'
+    relatedSourcePanels:
+    - asset-p051
+- id: rig-p087
+  group: source-rig-p087
+  image: media/rig-p087.avif
+  caption: Grass and leaf litter
+  notes:
+    action: Rigging and Skinning · page 87
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT AND COLLECTIBLES | JR-RIG-087                                       SOURCE: PDF 1, P. 53; PDF 2 / PDF 3
+
+
+                                            Grass and leaf litter
+
+      Keep ground dressing low and static or locally swaying outside usable track. In-path detail remains
+      flush material only.
+
+
+                   Existing source design                                 Rig construction schematic
+
+                                                                                 D01 grass / D02 moss
+
+                                                                                 D03 litter outside path
+
+                                                                                 D04 flush surface only
+
+                                                                           No physical raised detail inside
+
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                      Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+        D01                              H .25 / Ø .30; blades .28×.012, 12–18
+
+        D02                              .60×.45×.035; tip thickness≤.005
+
+        D03                              .70×.55×.025; 18–28 leaves
+
+        D04                              1×1 surface sample; raised physical H0
+
+        Clearance                        .10 edge reserve; include all grass sway
+
+
+
+                                           Blender construction workflow
+
+        01 Place                         Keep grass, moss and litter pivots on grade; exclude D01–D03 from
+                                         movement/pursuit zones.
+
+        02 Dress                         Use visual-only leaf flutter bound to placement, or no movement. D04
+                                         uses material/normal detail.
+
+        03 Test                          Terrain grade/contact unaffected; check full motion envelopes and no
+                                         underfoot bumps.
+
+
+       Source boundary                                            Acceptance gate
+       Source dimensions, asset IDs, and route                    Ground rig sole follows terrain only, never
+       clearance remain locked. Any suggested wind                decoration.
+       controls are visual-only proposals.
+
+
+
+           JR-RIG-087 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                        087 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 87
+    heading: Grass and leaf litter
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: 838fadaa57979f23612b1485af02e56ed5981843c61262a5621773f4beecdcc9
+    mediaSha256: ff17b667978bdc1e02cb02d2784dc7ad76d0818557b685cab9c759166bdaf94f
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-087
+    printedReference: 'SOURCE: PDF 1, P. 53; PDF 2 / PDF 3'
+    relatedSourcePanels:
+    - asset-p053

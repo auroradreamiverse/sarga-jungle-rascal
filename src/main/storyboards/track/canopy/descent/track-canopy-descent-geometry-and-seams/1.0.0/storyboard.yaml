@@ -1,0 +1,221 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-canopy-descent-geometry-and-seams
+  title: Descent — Geometry And Seams
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track.canopy
+    id: descent
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: geometry-and-seams
+  description: Jungle Rascal design reference for Descent — Geometry And Seams.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Descent — Geometry And Seams.
+  tags:
+  - jungle-rascal
+  - geometry-and-seams
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p025
+  title: Automatic canopy descent section
+  parent: null
+  description: Asset Design and Specification · page 25
+- id: source-model-p110
+  title: Automatic canopy descent module
+  parent: null
+  description: 3D-Modeling · page 110
+panels:
+- id: asset-p025
+  group: source-asset-p025
+  image: media/asset-p025.avif
+  caption: Automatic canopy descent section
+  notes:
+    action: Asset Design and Specification · page 25
+    caption: |2
+                                               3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                               JUNGLE RASCAL
+      TRACK | JR-TRK-DSC-01                                                                                PROPOSED ASSET DESIGN
+
+
+                                  Automatic canopy descent section
+
+      The connected vines slope down toward a tree-supported return. The runner automatically releases to
+      the matching ground trail at a reachable contact height and resumes running without a fall or teleport.
+
+
+                          Canopy-to-ground transition • three corresponding return links
+                                                                           SIDE ELEVATION • common height profile
+                            L         C    R
+
+                                                     Green: grip
+                                                     Blue dash:
+                                                     return to                                      A
+                                                     path
+                                                     centre                                               B
+                                                                     IN
+
+
+
+
+            30.00 m                                                    Feet (nominal)
+                                                                                                                         C
+
+
+
+                                                                                                                             Run
+
+
+                                                                                       Ground pursuit continuous
+                            L       C      R
+                                 18.00 m                              C = release at reachable grip; no airborne drop.
+
+
+
+                                      Grip-contact construction stations • local metres
+
+                      Y           0              5            10                14             18              21             24
+
+           X left               -5.000         -5.400        -4.500           -5.665         -5.372           -5.344         -6.156
+
+          X centre              +0.000         +0.400        -0.200          +0.562          -0.478           -1.122         -0.628
+
+           X right              +5.000         +5.800       +4.400           +5.206          +5.974           +6.325         +5.475
+
+         Z contact              6.000          6.120         6.250            6.116          5.170            3.416          2.284
+
+        Smoothstep height above grade = [6,6,6,6,5.20,3.50,2.25]; side offset = [0,0,0,0,0.35,0.65,0.75] m. L/C −X; R
+        +X from page-5 curves. Add page-6 Z(Y).
+
+
+
+       Automatic return                                                      Tree and pursuer clearance
+       C_IN_L/C/R at Y=0, Z=6.00. Descend                                    Tree pivots Y=8,21 (R:6,21), X=path X
+       A→B→C; at Y=24 release when feet support                              ±2.15; root radius ≤0.65. Guide distance
+       on grade. Smoothstep offset back to zero                              ≥1.47 m sampled. Low holds beside pursuit
+       Y=24–27. Keep run state and G_OUT                                     envelope; validate feet contact and
+       sockets.                                                              grip/landing IK.
+
+
+                                 JR-TRK-DSC-01 • G+C → G • 6.00 m grip → 2.25 m release
+
+
+       Aurora Dreamiverse • Blender production reference                                                                       25 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 25
+    heading: Automatic canopy descent section
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: abe97d37c3a672eaea1eaa809baac586551e0ce0287834a02974c3a099ab6974
+    mediaSha256: 4c5caf312b4b2113ac56c3036139ee135561794c431616e58cc851dedb581c1a
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TRK-DSC-01
+    printedReference: PROPOSED ASSET DESIGN
+- id: model-p110
+  group: source-model-p110
+  image: media/model-p110.avif
+  caption: Automatic canopy descent module
+  notes:
+    action: 3D-Modeling · page 110
+    caption: |2
+                                      3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                       JUNGLE RASCAL
+      ADVANCED TRACK ASSEMBLY | JR-MDL-110                                                                SOURCE: PDF 1, P. 25
+
+
+                           Automatic canopy descent module
+
+      Construct three authored downsloping grip links that release to corresponding ground trails.
+      Ground pursuit stays continuous and the runner returns without an airborne drop.
+
+
+                                     Descent • continuous transition profile
+                                                                            Metric construction targets
+
+                                                                             Feature                           Source target
+
+                                                                             Grip Y stations                0/5/10/14/18/21/24
+
+                                                                             Grip H start/end                       6 / 2.25 m
+
+                                                                             C_IN X                                 −5 / 0 / +5
+
+                                                                             C_IN Y / Z                                0/6m
+                                                         H 6.00 → 2.25       Ground return Y                          24–27 m
+
+                                                                             Tree Y L/C                               8 / 21 m
+
+                                                                             Tree Y R                                 6 / 21 m
+        Grade / ground pursuit
+                G+C → G • reachable contact at release                       Sample pivot gap                         ≥1.47 m
+                     Return to ground centre smoothly.
+
+
+
+                        Blender modeling workflow • mesh construction and fit
+
+         01 Guide formula             Use p.25 ground X+signed offset .0/.0/.0/.0/.35/.65/.75 m (L/C−X,R+X).
+                                      Smoothstep; H6/6/6/6/5.20/3.50/2.25.
+
+         02 Contact geometry          Add grade to H, sweep V01 vines on underside contact. Match C_IN at Y0 Z6;
+                                      final contact Y24 z2.284 source.
+
+         03 Return guide              At release mark foot support on grade. Smoothstep lateral offset from .75 to
+                                      zero over Y24–27; keep corresponding trail and run state.
+
+         04 Support and fit           Tree X=path ±2.15; Y8/21 L/C,6/21 R, root r≤.65. Test low grip against pursuit,
+                                      hand/foot reach, landing and G_OUT.
+
+
+
+
+       Modeling contract                                                 Verification performed
+       Release only after reachable supporting feet                      Blender three guides from p.25 station arrays;
+       contact, no fall or teleport. Low holds beside                    all source rounded coords and C_IN frames
+       pursuit envelope. Same chaser and                                 checked; min pivot gap 1.4707 m; H2.25 at
+       uninterrupted ground beneath.                                     release.
+
+
+       IK/animation validation required before playable use.             Static guide fixture; release pose not simulated.
+
+
+
+                         JR-MDL-110 • JR-TRK-DSC-01 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                       110 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 110
+    heading: Automatic canopy descent module
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 721acbd21559ff9a2fe9d598eeb6253014505f15ed97b429aeff13992ee9e355
+    mediaSha256: 41872cbb452529951e450e8334f937d055a6d43ab8bc38cc96b6d5515423ec37
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-110
+    printedReference: 'SOURCE: PDF 1, P. 25'
+    relatedSourcePanels:
+    - asset-p025

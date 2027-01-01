@@ -1,0 +1,235 @@
+---
+schemaVersion: 3
+metadata:
+  id: encounters-honey-heist-optimization-and-import
+  title: Honey Heist — Optimization And Import
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.encounters
+    id: honey-heist
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: optimization-and-import
+  description: Jungle Rascal design reference for Honey Heist — Optimization And Import.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Honey Heist — Optimization And Import.
+  tags:
+  - jungle-rascal
+  - optimization-and-import
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p102
+  title: Honey Heist - complete assembly
+  parent: null
+  description: Game Asset Optimization · page 102
+- id: source-integration-p106
+  title: Honey Heist - complete Unreal assembly
+  parent: null
+  description: Game Asset Export and Integration · page 106
+panels:
+- id: optimization-p102
+  group: source-optimization-p102
+  image: media/optimization-p102.avif
+  caption: Honey Heist - complete assembly
+  notes:
+    action: Game Asset Optimization · page 102
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      OPENING ENCOUNTERS | JR-OPT-102                                             P1 68; P2 116; P3 124; P4 99; P5 76–77,124
+
+
+
+                              Honey Heist - complete assembly
+
+      Optimize the complete original opening assembly on one reserved, unpopulated FWD-01 ground
+      module. Preserve the staged transforms, physical support and same pursuer through the running
+      handoff.
+
+                Existing design reference                                   Budget / measurement plan
+
+                                                                      STAGE
+                                                                      Exact source transforms
+
+
+                                                                      TRANSFER
+                                                                      Physical contact ownership
+
+
+                                                                      RUN
+                                                                      Same pursuer; no teleport
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Staged markers                Hero(−1.45,8,.204) yaw+90; BEA(.40,5,.12); stash(−2.40,8,.204),
+                                      comb(−2.22,8,.424), both yaw−90.
+
+        Prop / rescued asset          Comb .25×.30×.055, carry centre(−.18,.20,1.25); lift from stash, actual
+                                      forearm/chest support.
+
+        Peak geometry                 Near: terrain12k + hero31k + BEA18k + comb1600 + stash1200 =63,800
+                                      triangles before dressing.
+
+        Handoff                       RUN (.200,25,.050), CHASE (−.550,20,−.100), yaw0; staging targets, not
+                                      tuned spacing. Keep same actor; reserve C route.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Stage                                 02 Optimize                         03 Replay
+        Use source typed A_ENC_C_                Keep near LOD through active        Check pose and contact timing,
+        markers; load opening assets             close-up/support; reuse shared      no premature switch, same
+        before playback.                         assets and clips.                   pursuer and reset.
+
+
+
+
+       Acceptance gate                                             Design boundary
+       Correct supported transfer; stash remains; same             No carry behaviour beyond source staged opening
+       bear and exact staged handoff.                              approved; budgets not measured.
+
+
+
+
+        JR-OPT-102 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                                102 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 102
+    heading: Honey Heist - complete assembly
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: 9d2313b7e1d8ecbe3e0b23770fbe19094366822eb64109380eb268152f77c580
+    mediaSha256: bc46507f75bd336a683049e46c82f579acbd7259acdc0dc493d837f065068290
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-102
+    printedReference: P1 68; P2 116; P3 124; P4 99; P5 76–77,124
+    relatedSourcePanels:
+    - animation-p076
+    - animation-p077
+    - animation-p124
+    - asset-p068
+    - material-p124
+    - model-p116
+    - rig-p099
+- id: integration-p106
+  group: source-integration-p106
+  image: media/integration-p106.avif
+  caption: Honey Heist - complete Unreal assembly
+  notes:
+    action: Game Asset Export and Integration · page 106
+    caption: |2
+                              3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      ENCOUNTERS | JR-INT-106                                                      P1 68; P2 116; P3 124; P4 99; P5 76–77,124; P6 102
+
+
+
+                          Honey Heist - complete Unreal assembly
+
+      Assemble the original opening on the reserved unpopulated FWD-01 module. Import stage assets
+      by canonical ID, convert every exact marker into the module frame and bind the selected pursuer
+      for the entire run.
+
+                    Existing design reference                                               Integration flow
+
+                                                                               STAGE
+                                                                               JR-ENC-03 / exact typed markers
+
+
+                                                                               TRANSFER
+                                                                               Physical contact / source event
+
+
+                                                                               HANDOFF
+                                                                               Same pursuer; motor takes over
+            Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         UE stage (cm)                        Hero(800,−145,20.4), BEA(500,40,12), stash(800,−240,20.4),
+                                              comb(800,−222,42.4). Source hero yaw+90, stash/comb−90.
+
+         Transfer                             Comb removed from exact stash seat at actual grab; hero-local
+                                              UE(20,−18,125) cm, supported left forearm/chest.
+
+         EncounterDef                         JR-ENC-03 binds BEA-01; original hero grab, bear reaction and honeycomb
+                                              attachment clips.
+
+         Handoff                              UE RUN(2500,20,5), CHASE(2000,−55,−10), yaw0; exact staged targets, not
+                                              tuned distance. Blend physically; no teleport.
+
+
+
+                                                     Build and integration workflow
+
+        01 Assemble                                        02 Sequence                        03 Handoff
+        Load original module, hero,                        Use exact converted transforms     Retain same actor, route and
+        corresponding animal and source                    and validated pose/attachment      RunContext; replay Try Again
+        prop/rescued actor.                                events.                            reset.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Comb supported, stash remains; same bear, no                        Proposal for assembly only. Actual fitted animation
+        teleport or extra reward.                                           and carry beyond staged opening remain
+                                                                            unverified/undecided.
+
+
+
+                                   JR-INT-106 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • Animation Notifies (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                               106 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 106
+    heading: Honey Heist - complete Unreal assembly
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: d6e739578becd3fd73b4e4a65cfb7f7f785c345c6213da2c5abb91c80e980c9d
+    mediaSha256: 2df9981ce5b067dc708c60c025343a3aa336109bbf8c57df9000ba900dafe610
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-106
+    printedReference: P1 68; P2 116; P3 124; P4 99; P5 76–77,124; P6 102
+    externalLinks:
+    - https://dev.epicgames.com/documentation/en-us/unreal-engine/animation-notifies-in-unreal-engine
+    relatedSourcePanels:
+    - animation-p076
+    - animation-p077
+    - animation-p124
+    - asset-p068
+    - material-p124
+    - model-p116
+    - optimization-p102
+    - rig-p099

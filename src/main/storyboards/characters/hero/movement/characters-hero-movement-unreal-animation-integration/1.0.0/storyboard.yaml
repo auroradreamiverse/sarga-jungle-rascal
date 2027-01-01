@@ -1,0 +1,291 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-movement-unreal-animation-integration
+  title: Hero Movement — Unreal Animation Integration
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: movement
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: unreal-animation-integration
+  description: Jungle Rascal design reference for Hero Movement — Unreal Animation Integration.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Movement — Unreal Animation Integration.
+  tags:
+  - jungle-rascal
+  - unreal-animation-integration
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-integration-p116
+  title: Hero ground animation integration
+  parent: null
+  description: Game Asset Export and Integration · page 116
+- id: source-integration-p117
+  title: Canopy animation and IK hand-contact integration
+  parent: null
+  description: Game Asset Export and Integration · page 117
+panels:
+- id: integration-p116
+  group: source-integration-p116
+  image: media/integration-p116.avif
+  caption: Hero ground animation integration
+  notes:
+    action: Game Asset Export and Integration · page 116
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      ANIMATION | JR-INT-116                                                                      P5 3–8,12–38,136; P4 90–91; P6 112
+
+
+
+                                Hero ground animation integration
+
+      Connect the imported hero Animation Sequences to a canonical hero Animation Blueprint.
+      Movement comes from the approved motor; active state and contact targets drive presentation.
+
+
+                    Existing design reference                                                Integration flow
+
+                                                                               MOTOR
+                                                                               Accepted state + phase
+
+
+                                                                               ABP HERO
+                                                                               State transitions / blend
+
+
+                                                                               POSE
+                                                                               IK / contact + presentation
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Clips                               Source idle, crouch, run, curves/slope, LC/CL/CR/RC, jump/slide/roll and recovery;
+                                             one reviewed clip per action; source frame/phase and exact event map.
+
+         Graph                               Proposed ABP_JR_CHR_HERO_01, state input from motor, run cycles via
+                                             phase, accepted jump/slide/roll transitions and recovery only with clearance.
+
+         Root                                In-place for motor-owned locomotion; explicit staged root reference separate.
+                                             30 fps authoring trial; no presentation rate controls game speed.
+
+         Contacts                            Actual foot/ground IK support, source envelopes, foot contact event and
+                                             enhanced launch confirmed by motor. Do not double apply root translation.
+
+
+
+                                                    Build and integration workflow
+
+        01 Import                                         02 Wire                              03 Replay
+        Select same hero SKEL; verify                     Map motor state + phase into         Run all valid/invalid transitions
+        action frame/range and loop                       ABP transition and IK inputs.        over actual grade and obstacles.
+        seam.
+
+
+
+
+        Acceptance gate                                                     Design boundary
+        Same state, support and collision result; no pose                   Proposed implementation; actual asset export,
+        pop, drift or duplicate event.                                      import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-116 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • Animation Blueprints (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                              116 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 116
+    heading: Hero ground animation integration
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 7193f1388151ebca1d5f5b8df8988deff6d3c477df447254f7b3026a5e0c2aaa
+    mediaSha256: 924ea0afaf1a988b5ce84e79d18bfc414dd3cd038837b2b212c8c2b9bcabfe47
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-116
+    printedReference: P5 3–8,12–38,136; P4 90–91; P6 112
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/animation-blueprints-in-unreal-engine
+    relatedSourcePanels:
+    - animation-p003
+    - animation-p004
+    - animation-p005
+    - animation-p006
+    - animation-p007
+    - animation-p008
+    - animation-p012
+    - animation-p013
+    - animation-p014
+    - animation-p015
+    - animation-p016
+    - animation-p017
+    - animation-p018
+    - animation-p019
+    - animation-p020
+    - animation-p021
+    - animation-p022
+    - animation-p023
+    - animation-p024
+    - animation-p025
+    - animation-p026
+    - animation-p027
+    - animation-p028
+    - animation-p029
+    - animation-p030
+    - animation-p031
+    - animation-p032
+    - animation-p033
+    - animation-p034
+    - animation-p035
+    - animation-p036
+    - animation-p037
+    - animation-p038
+    - animation-p136
+    - optimization-p112
+    - rig-p090
+    - rig-p091
+- id: integration-p117
+  group: source-integration-p117
+  image: media/integration-p117.avif
+  caption: Canopy animation and IK hand-contact integration
+  notes:
+    action: Game Asset Export and Integration · page 117
+    caption: |2
+                             3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                                JUNGLE RASCAL
+      ANIMATION | JR-INT-117                                                                   P1 20–25; P4 92–95; P5 39–58; P6 113
+
+
+
+           Canopy animation and IK hand-contact integration
+
+      Use imported ascent, hand-over-hand and descent clips with actual hand targets from the
+      existing grip graph. Never use an animation alone to choose a route or release the hero.
+
+
+                    Existing design reference                                              Integration flow
+
+                                                                              GRIP GRAPH
+                                                                              Actual surface + next target
+
+
+                                                                              ABP / IK
+                                                                              Alternate supporting hand
+
+
+                                                                              MOTOR
+                                                                              Accepted mode and foot support
+           Existing source art / schematic; not an engine capture
+
+
+
+                          Export / import contract | implementation and source lock
+
+         Modes                               RUN→ASC→CAN→DSC→RUN; ground and canopy state transfer shares
+                                             edgeId, distance, speed and RunContext.
+
+         Grip                                Main spacing≤50 cm, lateral≤20; link45/±15; hang225 cm, sweep r62.5;
+                                             convert actual target world matrix, not tube centreline.
+
+         IK                                  Use evaluated hand target constraints/Control Rig or equivalent validated nodes.
+                                             Keep support hand until next real contact; no stretch or unsupported release.
+
+         Timing                              Source clips and normalized phase; branch only from valid input window, descent
+                                             release only at actual feet support. Presentation not movement authority.
+
+
+
+                                                    Build and integration workflow
+
+        01 Import                                         02 Bind                            03 Replay
+        Load source                                       Feed exact target and support      Verify every grip/branch, seam
+        climb/reach/cycle/branch/descent                  state to IK and pose adapter.      and release with same pursuer.
+        clips on hero SKEL.
+
+
+
+
+        Acceptance gate                                                    Design boundary
+        No hand slip, unsupported release, unauthorized                    Proposed implementation; actual asset export,
+        branch or teleport.                                                import and engine-side validation pending.
+
+
+
+
+                                   JR-INT-117 • Specification • Import / gameplay tests pending
+
+      Technical reference: Epic • Animation Blueprints (click)
+
+        Aurora Dreamiverse • Blender-to-Unreal integration specification                                             117 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 117
+    heading: Canopy animation and IK hand-contact integration
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: 6de260b5d72c2ddff51c62995be9543ba463773264fb4244835c9ed4120aab74
+    mediaSha256: 3aacb411688c4268edb9dcd34708f755b4e32cc67ab45c7e30e23c7e73758931
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-117
+    printedReference: P1 20–25; P4 92–95; P5 39–58; P6 113
+    externalLinks:
+    - https://dev.epicgames.com/documentation/unreal-engine/animation-blueprints-in-unreal-engine
+    relatedSourcePanels:
+    - animation-p039
+    - animation-p040
+    - animation-p041
+    - animation-p042
+    - animation-p043
+    - animation-p044
+    - animation-p045
+    - animation-p046
+    - animation-p047
+    - animation-p048
+    - animation-p049
+    - animation-p050
+    - animation-p051
+    - animation-p052
+    - animation-p053
+    - animation-p054
+    - animation-p055
+    - animation-p056
+    - animation-p057
+    - animation-p058
+    - asset-p020
+    - asset-p021
+    - asset-p022
+    - asset-p023
+    - asset-p024
+    - asset-p025
+    - optimization-p113
+    - rig-p092
+    - rig-p093
+    - rig-p094
+    - rig-p095

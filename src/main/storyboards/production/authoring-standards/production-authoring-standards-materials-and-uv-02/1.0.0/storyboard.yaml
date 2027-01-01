@@ -1,0 +1,369 @@
+---
+schemaVersion: 3
+metadata:
+  id: production-authoring-standards-materials-and-uv-02
+  title: Authoring Standards — Materials And UV · Part 2
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.production
+    id: authoring-standards
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: materials-and-uv/part-2
+  description: Jungle Rascal design reference for Authoring Standards — Materials And UV · Part 2.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Authoring Standards — Materials And UV · Part 2.
+  tags:
+  - jungle-rascal
+  - materials-and-uv
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p007
+  title: Texture baking
+  parent: null
+  description: Materials and Texturing · page 7
+- id: source-material-p008
+  title: Material reuse and variation
+  parent: null
+  description: Materials and Texturing · page 8
+- id: source-material-p009
+  title: Material testing environment
+  parent: null
+  description: Materials and Texturing · page 9
+panels:
+- id: material-p007
+  group: source-material-p007
+  image: media/material-p007.avif
+  caption: Texture baking
+  notes:
+    action: Materials and Texturing · page 7
+    caption: |2
+                              3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      PRODUCTION STANDARDS | JR-TEX-007                                SOURCE: PDF 1, PP. 35, 47, 53; PDF 2, PP. 4, 121
+
+
+                                                 Texture baking
+
+      Use high-to-low detail transfer only when it preserves the modeled silhouette. Bake fabric fibers,
+      sculpted detail and small surface relief; keep R04 and D04 physically flush.
+
+
+               Source appearance reference                                     Construction schematic
+
+
+                                                                      High detail                        Low UV
+
+
+
+
+                                                                                  Tangent normal bake
+
+               Inherited illustration / model schematic
+                                                                                Diagram • proposed workflow
+
+
+
+                                                    Technical settings
+        Bake source                 High-detail mesh / procedural surface
+
+        Bake target                 Evaluated low mesh with UV0
+
+        Cage                        Fit per asset; no neighboring projection
+
+        Padding proposal            16 px at 2048²; scale with map size
+
+        Outputs                     Tangential normal; optional AO; no lighting in base colour
+
+
+
+                                           Blender construction workflow
+
+        01 Prepare                      Duplicate or link the high mesh, freeze target evaluation and verify
+                                        correct normals, UVs and tangent splits. Use named bake images.
+
+
+        02 Cage & bake                  Match high/low rest coordinates. Set cage/ray distance from measured
+                                        local surface gap; inspect projected seams and avoid cross-part bleeding.
+
+
+        03 Review                       Compare normal orientation against a raised detail control; inspect
+                                        seams, padding, grazing angles and flat R04/D04 terrain height.
+
+
+
+       Geometry boundary                                          Acceptance gate
+       No baked map changes authored dimensions,                  Inspect maps at 100%, reject mirrored gradients
+       collision, pose or track grade. R04 and D04                or seam bleed. Re-bake after topology or UV
+       remain zero raised physical height.                        changes; archive high/low version pairing.
+
+
+
+               JR-TEX-007 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                                 007 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 7
+    heading: Texture baking
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 1267c016b4c3e35ae17a1ad7ddd58c141860adf51af577c380a27b0c9b5a6484
+    mediaSha256: 57480ae8f13a2b93034b819cdd22d99923ad098de38978fd8d5deb6805153485
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-007
+    printedReference: 'SOURCE: PDF 1, PP. 35, 47, 53; PDF 2, PP. 4, 121'
+    relatedSourcePanels:
+    - asset-p035
+    - asset-p047
+    - asset-p053
+    - model-p004
+    - model-p121
+- id: material-p008
+  group: source-material-p008
+  image: media/material-p008.avif
+  caption: Material reuse and variation
+  notes:
+    action: Materials and Texturing · page 8
+    caption: |2
+                               3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                        JUNGLE RASCAL
+      PRODUCTION STANDARDS | JR-TEX-008                                          SOURCE: PDF 1, PP. 45–57; PDF 2, PP. 48–85
+
+
+                                   Material reuse and variation
+
+      Use a shared material library for repeated jungle assets. Variation controls alter actual surface
+      appearance within the source palette, not route identity or collectible behaviour.
+
+
+                Source appearance reference                                      Construction schematic
+
+
+                                                                                        Shared material
+
+
+
+
+                                                                       Giant tree        Support tree      Loose root
+
+
+                Inherited illustration / model schematic
+                                                                                   Diagram • proposed workflow
+
+
+
+                                                     Technical settings
+        Reuse                        Bark / leaves / moss / soil / vine shared
+
+        Variation                    Instance seed or stored mask; reproducible
+
+        Unique detail                Hero / animal markings and encounter props
+
+        Atlas                        Only compatible surfaces; retain margins
+
+        Guard                        Ordinary shrubs never imitate ability herbs
+
+
+
+                                            Blender construction workflow
+
+         01 Parent graph                 Centralize shared colour/roughness/normal inputs; use material groups or
+                                         linked datablocks. Keep all inherited palette values as defaults.
+
+
+         02 Variant masks                Use object/vertex masks for moss extent and surface wear according to
+                                         asset family. Restrict seeded variation to approved ranges later.
+
+
+         03 Repeated modules             Use seamless tile maps with common metric scale; avoid random seed changes
+                                         at module boundaries. Keep source pickup instance and host slots
+                                         independent.
+
+
+       Proposal boundary                                            Acceptance gate
+       Variation does not establish additional fruit                Compare adjacent repeated objects and module
+       varieties, animal coats or new herbs. No                     joins. Verify selected material variants are
+       geometry modification from material masks.                   visually consistent and reproducible after reopen.
+
+
+
+                JR-TEX-008 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                                    008 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 8
+    heading: Material reuse and variation
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 651cb7d56aed70fb617183f7da0bf7fa86b2568bd4412172d5a2eefee6dc40b5
+    mediaSha256: 5af1dd323d8fe96876b7c01f9ffc6725de9a5455fa11c00711a909b8274c4dde
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-008
+    printedReference: 'SOURCE: PDF 1, PP. 45–57; PDF 2, PP. 48–85'
+    relatedSourcePanels:
+    - asset-p045
+    - asset-p046
+    - asset-p047
+    - asset-p048
+    - asset-p049
+    - asset-p050
+    - asset-p051
+    - asset-p052
+    - asset-p053
+    - asset-p054
+    - asset-p055
+    - asset-p056
+    - asset-p057
+    - model-p048
+    - model-p049
+    - model-p050
+    - model-p051
+    - model-p052
+    - model-p053
+    - model-p054
+    - model-p055
+    - model-p056
+    - model-p057
+    - model-p058
+    - model-p059
+    - model-p060
+    - model-p061
+    - model-p062
+    - model-p063
+    - model-p064
+    - model-p065
+    - model-p066
+    - model-p067
+    - model-p068
+    - model-p069
+    - model-p070
+    - model-p071
+    - model-p072
+    - model-p073
+    - model-p074
+    - model-p075
+    - model-p076
+    - model-p077
+    - model-p078
+    - model-p079
+    - model-p080
+    - model-p081
+    - model-p082
+    - model-p083
+    - model-p084
+    - model-p085
+- id: material-p009
+  group: source-material-p009
+  image: media/material-p009.avif
+  caption: Material testing environment
+  notes:
+    action: Materials and Texturing · page 9
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                      JUNGLE RASCAL
+      PRODUCTION STANDARDS | JR-TEX-009                                 SOURCE: PDF 1, PP. 35, 71; PDF 2, PP. 119, 121
+
+
+                                Material testing environment
+
+      Compare every surface under controlled neutral light, forest shade and the original warm daylight
+      look before accepting it. Lighting is world-space, never tied to module rotation.
+
+
+             Source appearance reference                                    Construction schematic
+
+
+
+
+                                                                       Neutral          Shade           5200 K
+              Inherited illustration / model schematic
+                                                                              Diagram • proposed workflow
+
+
+
+                                                   Technical settings
+        Neutral review             Proposed neutral white diffuse/key setup
+
+        Warm daylight              5200 K • source p.71
+
+        Sun elevation              50° • source p.71
+
+        Sun direction              +X / +Y • source p.71
+
+        Ambient tint               #A8C6A7 • source p.71
+
+
+
+                                          Blender construction workflow
+
+        01 Fixed sample                Use identical UV-mapped sphere and plane, camera, tone mapping and
+                                       exposure for all material comparisons. Reference swatches remain unlit sRGB.
+
+
+        02 Original scene              Apply source warm daylight and shade on hero/forest reference assets;
+                                       check readable route, hazard, grip and pickup silhouettes.
+
+
+        03 Evidence                    Record settings and preview images per revision; review colour, roughness,
+                                       normal detail and alpha artifacts. Later verify final Unreal/mobile response.
+
+
+
+       Source boundary                                            Acceptance gate
+       Neutral illumination is a proposed QA setup.               No blown highlights, unintended permanent
+       Source L01 and visual identity remain fixed; actual        glow or washed-out markings; record material
+       engine lighting exposure is yet to be verified.            edit separately from lighting changes.
+
+
+
+               JR-TEX-009 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                               009 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 9
+    heading: Material testing environment
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: b49689827279a31a6e3899bd9c61b0dd146ad86aecbe29dda991c3286eef6b29
+    mediaSha256: 84ce5886f200cecd29ad8cc99d177d2a81fcb02f1dabfa1615ea39349f8aaff4
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-009
+    printedReference: 'SOURCE: PDF 1, PP. 35, 71; PDF 2, PP. 119, 121'
+    relatedSourcePanels:
+    - asset-p035
+    - asset-p071
+    - model-p119
+    - model-p121

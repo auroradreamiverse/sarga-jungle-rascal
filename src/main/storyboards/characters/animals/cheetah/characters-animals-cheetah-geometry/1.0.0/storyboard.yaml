@@ -1,0 +1,292 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-animals-cheetah-geometry
+  title: Cheetah — Geometry
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.animals
+    id: cheetah
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: geometry
+  description: Jungle Rascal design reference for Cheetah — Geometry.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Cheetah — Geometry.
+  tags:
+  - jungle-rascal
+  - geometry
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p037
+  title: Cheetah design
+  parent: null
+  description: Asset Design and Specification · page 37
+- id: source-model-p032
+  title: Cheetah torso, spine and limbs
+  parent: null
+  description: 3D-Modeling · page 32
+- id: source-model-p033
+  title: Cheetah head, paws and flexible tail
+  parent: null
+  description: 3D-Modeling · page 33
+panels:
+- id: asset-p037
+  group: source-asset-p037
+  image: media/asset-p037.avif
+  caption: Cheetah design
+  notes:
+    action: Asset Design and Specification · page 37
+    caption: |2
+                                       3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                      JUNGLE RASCAL
+      ANIMALS | JR-ANI-CHE-01                                                         PROPOSED ANIMAL STANDARD
+
+
+                                             Cheetah design
+
+      Rabbit Rescue pursuer (Game Concept p. 3). Preserve the original slender cheetah, golden
+      spotted coat, dark tear stripes, cream underside, rounded ears and long ringed tail.
+
+
+                       Neutral standing turnaround • front, right side and rear
+
+
+
+
+            FRONT                                     RIGHT PROFILE                                    REAR
+
+
+                              Proposed metric blockout • metres, +Y forward
+                    Feature                     Target                    Feature                     Target
+              Shoulder / ear-top Z            0.80 / 0.96         Nose-to-tail base length             1.35
+             Tail centreline length              0.72             Extended neutral L × W            2.07 × 0.42
+            Fore shoulder / elbow Z           0.72 / 0.45           Carpus / paw top Z              0.18 / 0.07
+              Hip / stifle / hock Z        0.70 / 0.47 / 0.20           Head W × L                  0.18 × 0.24
+             Chest W × vertical D            0.32 × 0.36                Paw L × W                  0.145 × 0.095
+         Proposed gallop sweep L/W/H       2.70 / 0.85 / 1.15   Path / canopy feet clearance      2.40 / 3.65 min.
+
+
+
+       Anatomy and appearance                                   Pursuit asset contract
+       Deep chest, narrow waist, long legs. Golden              Ground-only. Articulate spine, shoulders, hips,
+       #D39A4D, spots/tear stripes #33251B, cream               limbs, tail, jaw, eyes and ears. Validate gallop,
+       #EBD9B6. Solid spots; consistent single coat             turns and playful capture within the proposed
+       texture.                                                 sweep.
+
+
+       JR-ANI-CHE-01 • 0.80 m shoulder height • Generated visual reference; metric targets
+
+
+       Aurora Dreamiverse • Blender production reference                                                      37 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 37
+    heading: Cheetah design
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 2e2583a85f366e0c34b8d2340f8908d06d54bf184ad0b1499d04e9f85cc833f9
+    mediaSha256: 7adb349c6b7b436d815e286acf6b309a3bd89c9d9293f6d616277130218a6ad1
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ANI-CHE-01
+    printedReference: PROPOSED ANIMAL STANDARD
+- id: model-p032
+  group: source-model-p032
+  image: media/model-p032.avif
+  caption: Cheetah torso, spine and limbs
+  notes:
+    action: 3D-Modeling · page 32
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                         JUNGLE RASCAL
+      ANIMAL MODELING | JR-MDL-032                                                                    SOURCE: PDF 1, P. 37
+
+
+                                 Cheetah torso, spine and limbs
+
+      Build the Rabbit Rescue ground pursuer with the original slender cheetah silhouette, deep chest,
+      narrow waist and long athletic limbs. Preserve the 0.80 m shoulder height.
+
+
+                 Original cheetah turnaround • body and joint-control dimensions
+                                                                        Metric construction targets
+
+                                                                         Feature                            Source target
+
+                                                                         Shoulder / ear-top Z                 0.80 / 0.96 m
+
+                                                                         Nose to tail base L                        1.35 m
+
+                                                                         Tail centreline L                          0.72 m
+
+                                                                         Extended neutral L/W                 2.07 / 0.42 m
+
+                                                                         Chest W / vertical D                 0.32 / 0.36 m
+
+                                                                         Fore shoulder/elbow Z                0.72 / 0.45 m
+
+                                                                         Carpus / paw top Z                   0.18 / 0.07 m
+
+                                                                         Hip/stifle/hock Z              0.70 / 0.47 / 0.20 m
+                         Front • right profile • rear
+             Source p. 37; extended neutral dimensions govern.
+
+
+
+                          Blender modeling workflow • mesh construction and fit
+
+         01 Torso cage                 Build deep elliptical chest (0.32 W × 0.36 vertical D), tapered waist and flexible
+                                       spine; body nose-to-tail base 1.35 m.
+
+         02 Forelimbs                  Place shoulder/elbow/carpus guides at given Z; preserve surface shoulder 0.80
+                                       m (not joint Z0.72). Sculpt narrow forelimb and paw transition.
+
+         03 Hindlimbs                  Place hip/stifle/hock Z; sculpt muscular haunch and slender lower leg. Bridge
+                                       loops at hips, spine and hinges for gallop deformation.
+
+         04 Tail / fit                 Add independent tapered tail cage length 0.72 m; extended total L2.07, W0.42.
+                                       Maintain +Y forward, Z0 floor, and symmetric limbs.
+
+
+
+
+       Modeling contract                                             Verification performed
+       Ground-only pursuer; gallop sweep L/W/H                       Blender fixtures: extended 2.07×0.42×0.96 m
+       2.70/0.85/1.15 m. Preserve flexible spine and                 envelope, chest 0.32×0.36 m, 1.35 m body
+       shoulder/hip transitions; no canopy climbing.                 and 0.72 m tail guides. Fore/hind joint Z values
+       Path W2.40; canopy feet ≥3.65 m. Reserve                      match source. Static clearance arithmetic
+       2.50 m vertically at max chase height.                        checked.
+
+       Coat spots are texture work, not raised geometry.             No finished body sculpt or gallop tested.
+
+
+
+                                    JR-MDL-032 • JR-ANI-CHE-01 • Body geometry
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                    032 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 32
+    heading: Cheetah torso, spine and limbs
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: ea19c59858199a664648458c8910eac8bfc2f9c5a5e07ad472dda773b46d6b37
+    mediaSha256: bdb7b29287293366043d90590f33ab36f062296b29a8c8a25615525b671fbe36
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-032
+    printedReference: 'SOURCE: PDF 1, P. 37'
+    relatedSourcePanels:
+    - asset-p037
+- id: model-p033
+  group: source-model-p033
+  image: media/model-p033.avif
+  caption: Cheetah head, paws and flexible tail
+  notes:
+    action: 3D-Modeling · page 33
+    caption: |2
+                                        3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                          JUNGLE RASCAL
+      ANIMAL MODELING | JR-MDL-033                                                                   SOURCE: PDF 1, P. 37
+
+
+                           Cheetah head, paws and flexible tail
+
+      Model the original rounded-eared cheetah head, alert gaze, tapered muzzle, paws and flexible
+      ringed tail. Maintain smooth coat geometry for the single spotted texture.
+
+
+                     Original cheetah details • integrated facial and paw geometry
+                                                                       Metric construction targets
+
+                                                                        Feature                           Source target
+
+                                                                        Head W × L                         0.18 × 0.24 m
+
+                                                                        Paw L × W                        0.145 × 0.095 m
+
+                                                                        Paw top Z                                 0.07 m
+
+                                                                        Tail centreline L                         0.72 m
+
+                                                                        Ear-top Z                                 0.96 m
+
+                                                                        Gallop max L/W/H              2.70 / 0.85 / 1.15 m
+           Head / ear               Paw               Ringed tail
+                          Source close-up details
+              Do not model spots or tear stripes as raised mesh.
+
+
+
+                         Blender modeling workflow • mesh construction and fit
+
+         01 Head mesh                  Sculpt rounded muzzle, cheek planes and long tear-stripe zone. Keep head
+                                       0.18×0.24 m; separate eyes, lids, jaw and ear components.
+
+         02 Paws                       Model each paw 145×95 mm with distinct digits, claw caps and pads. Add toe
+                                       and wrist/hock transition loops; flat neutral floor contact.
+
+         03 Tail taper                 Create 0.72 m centreline and smoothly decreasing rings. Preserve length
+                                       through flexion; close tail tip and keep ring markings for textures.
+
+         04 Coat topology              Keep single coherent coat surface; reserve gold, dark spots/tear stripes and
+                                       cream underside zones. Do not scatter geometry for each spot.
+
+
+
+
+       Modeling contract                                            Verification performed
+       Original coat gold #D39A4D, spots/tear stripes               Blender gauge: head W/L 0.18/0.24 m, paw
+       #33251B, cream #EBD9B6. Rounded ears,                        0.145×0.095 m, tail 0.72 m. Prototype tail uses
+       clear eye/lid fit, no separate raised spots. Tail,           13 rings × 12 vertices, 144 quads; taper radii
+       jaw, eyes and ears remain deformable or                      proposed. Actual paw pads, jaw and ear fit not
+       independently articulated.                                   yet tested.
+
+       Exact tail radius and facial detail fit are modeling         Geometry fixture; rig and textures follow later PDFs.
+       decisions.
+
+
+                                   JR-MDL-033 • JR-ANI-CHE-01 • Detail geometry
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                  033 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 33
+    heading: Cheetah head, paws and flexible tail
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 99e2779a21158dcf731c46ffee982b4760b1e447ebe89150251d23149f7c78ef
+    mediaSha256: 2aa97d8f8504a8310c53857987e53aa294bab9682e54bb39962a7c52d32b67f5
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-033
+    printedReference: 'SOURCE: PDF 1, P. 37'
+    relatedSourcePanels:
+    - asset-p037

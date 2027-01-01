@@ -1,0 +1,224 @@
+---
+schemaVersion: 3
+metadata:
+  id: encounters-monkey-rescue-assembly
+  title: Monkey Rescue — Assembly
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.encounters
+    id: monkey-rescue
+    version: 1.0.0
+  type: sarga.storyboard.beat-design
+  aspect: assembly
+  description: Jungle Rascal design reference for Monkey Rescue — Assembly.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Monkey Rescue — Assembly.
+  tags:
+  - jungle-rascal
+  - assembly
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p069
+  title: Baby monkey rescue encounter assembly
+  parent: null
+  description: Asset Design and Specification · page 69
+- id: source-model-p117
+  title: Monkey Rescue — python opening
+  parent: null
+  description: 3D-Modeling · page 117
+panels:
+- id: asset-p069
+  group: source-asset-p069
+  image: media/asset-p069.avif
+  caption: Baby monkey rescue encounter assembly
+  notes:
+    action: Asset Design and Specification · page 69
+    caption: |2
+                                          3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                        JUNGLE RASCAL
+      ENCOUNTER ASSEMBLY | JR-ENC-04                                                            PROPOSED OPENING STAGE
+
+
+                       Baby monkey rescue encounter assembly
+
+      Confirmed opening: Monkey Rescue → Python. On the reserved FWD-01 opening module, the hero
+      lifts the baby monkey out of the python’s reach onto the left shoulder.
+
+
+                           Opening stage plan and original concept chase reference
+
+                   L        C       R
+        30 m
+
+
+                                R
+
+
+
+                                P
+
+
+
+
+                       H        M
+
+
+                                S
+
+
+
+        0m                                           Original chase pose: baby monkey on left shoulder. H/M/S = hero,
+                   L        C       R                monkey, python nose; R/P = sample running handoff poses. Art is
+                 PLAN • +Y upward                    not a map.
+
+
+
+                  Proposed Blender Empty markers • local XYZ metres, yaw about +Z
+
+               Marker suffix                  Asset / role                         X, Y, Z                     Yaw
+
+                 01_HERO                    JR-CHR-HERO-01                   -0.739, 8.00, +0.204             −90°
+
+                  02_PYT                  JR-ANI-PYT-01 (nose)               +0.400, 5.00, +0.120               0°
+
+                 03_MON                   JR-ANI-MON-01 (feet)               +0.011, 8.00, +0.204               0°
+
+                04_PERCH                Monkey pelvis (hero local)          −0.270, +0.02, +1.450               0°
+
+                 05_RUN                      Hero handoff R                 +0.200, 25.00, +0.050               0°
+
+                06_CHASE                 Python handoff P (nose)             -0.550, 20.00, -0.100              0°
+
+
+
+
+       Staged opening                                                Handoff and identity
+       Prefix A_ENC_C_. H lifts M; support pelvis at                 Blend to R/P on C without teleport. PYT: 4 m
+       04_PERCH, grasp shoulder; check tail, hair, strap             arc, 1.40 m sweep; tail follows the nose. Keep
+       and hands (p. 44). Ongoing carry undecided.                   tail in stage at start; G_OUT_C=(0,30,0).
+
+
+
+         JR-ENC-04 • EncounterDef binds JR-ANI-PYT-01 to the entire run (Architecture p. 8)
+
+
+       Aurora Dreamiverse • Blender production reference                                                         69 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 69
+    heading: Baby monkey rescue encounter assembly
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 8fdcb248784a51e1f10edd5190e53887efe5014b16e1aa1eb9c4c952b71b9fac
+    mediaSha256: e334d6b9f152ee4fba00f7a4f3abe3de5630b7168b1576aeab95c98b2d92a85d
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-ENC-04
+    printedReference: PROPOSED OPENING STAGE
+- id: model-p117
+  group: source-model-p117
+  image: media/model-p117.avif
+  caption: Monkey Rescue — python opening
+  notes:
+    action: 3D-Modeling · page 117
+    caption: |2
+                                       3D GAME ASSET PRODUCTION | 3D MODELING
+
+
+
+                                        JUNGLE RASCAL
+      OPENING ENCOUNTERS | JR-MDL-117                                                                    SOURCE: PDF 1, P. 69
+
+
+                            Monkey Rescue — python opening
+
+      Stage the hero lifting the baby monkey from the python onto the left shoulder. Keep all models
+      independent, preserve the python nose pivot and full body/tail route.
+
+
+                           Original chase art • monkey perch and python guide
+                                                                          Metric construction targets
+
+                                                                           Feature                             Source target
+
+                                                                           01 HERO XYZ / yaw              −.739/8/.204 / −90°
+
+                                                                           02 PYT nose XYZ                        +.40/5/.120
+
+                                                                           03 MON feet XYZ                       +.011/8/.204
+
+                                                                           04 PERCH hero local                  −.27/.02/1.45
+
+        Stage markers                          Run / pursuit handoff       PYT, MON, perch yaw                              0°
+                                         R
+                                   P
+                                                                           05 RUN XYZ                            +.20/25/.050
+                              Object
+                                H         A                                06 CHASE nose XYZ                   −.55/20/−.100
+
+          Stage plan (centre path); art is reference, not map              Python arc / W                        4.00 / 1.40 m
+                     Same python; tail follows the nose.
+
+
+
+                        Blender modeling workflow • mesh construction and fit
+
+         01 Stage route                Select reserved FWD-01; prefix A_ENC_C_. Instance HERO, PYT and MON. Python
+                                       nose at Y5 yaw0; sample 4 m arc backward along ground guide.
+
+         02 Perch socket               Parent MON pelvis at hero-local 04_PERCH yaw0 only during lift; let feet/hands
+                                       grasp shoulder. Check tail, hair, strap, hand and body fit.
+
+         03 Python body                Use articulated full-body guide with nose pivot and arc4.00 m; keep full tail
+                                       inside stage at start and 1.40 m pursuit width. No head-only reset.
+
+         04 Handoff                    Blend hero and same python nose to RUN/CHASE yaw0, tail continuously follows.
+                                       G_OUT_C=(0,30,0); maintain ID until whole body retires.
+
+
+
+
+       Modeling contract                                               Verification performed
+       EncounterDef binds JR-ANI-PYT-01 for the run.                   Blender six marker fixtures; C guide backward
+       Monkey carry after opening undecided.                           arc4 m from Y5 remains within stage;
+       Preserve full-body state, no tail truncation,                   shoulder-local perch transform and exact
+       teleport, chaser replacement or new gameplay                    handoff positions checked.
+       effects.
+
+       Target staging positions are not tuned chase distance.          Static guide only; tail deformation/carry not simulated.
+
+
+
+                             JR-MDL-117 • JR-ENC-04 • Geometry production guide
+
+
+       Aurora Dreamiverse • Blender modeling production guide                                                      117 / 122
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: model
+    page: 117
+    heading: Monkey Rescue — python opening
+    pdfSha256: 51c70e44f60fe99d7af8c1a6858b089de73fc5fbf4d61c81dbf3b047f73994af
+    renderedRgbSha256: 849a197e2cb13d98c734bb2dafae05a2ab06dde6f97b07a302c6b35bb7c3629e
+    mediaSha256: b50bdcb46a9310430a9aabf3fbf6b3433fbd38c101d0e580f23372990dad7f65
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-MDL-117
+    printedReference: 'SOURCE: PDF 1, P. 69'
+    relatedSourcePanels:
+    - asset-p069

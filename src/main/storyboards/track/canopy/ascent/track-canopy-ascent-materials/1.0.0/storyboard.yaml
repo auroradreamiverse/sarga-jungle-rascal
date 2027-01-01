@@ -1,0 +1,126 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-canopy-ascent-materials
+  title: Ascent — Automatic canopy ascent
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track.canopy
+    id: ascent
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: materials
+  description: Jungle Rascal design reference for Ascent — Automatic canopy ascent.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Ascent — Automatic canopy ascent.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p112
+  title: Automatic canopy ascent
+  parent: null
+  description: Materials and Texturing · page 112
+panels:
+- id: material-p112
+  group: source-material-p112
+  image: media/material-p112.avif
+  caption: Automatic canopy ascent
+  notes:
+    action: Materials and Texturing · page 112
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                      JUNGLE RASCAL
+      TRACK MATERIAL ASSEMBLY | JR-TEX-112                                          SOURCE: PDF 1, P. 20; PDF 2, P. 104
+
+
+                                     Automatic canopy ascent
+
+      ASC-01 is the automatic rising tree/vine transition while the ground pursuer continues. Use
+      existing woody grip surfaces and keep contact reachable throughout.
+
+
+             Source appearance reference                                     Construction schematic
+
+
+                                                                                                             6.00 m
+
+
+
+
+                                                                          2.25 m
+
+
+                                                                             Soil below; V01 exposed grips
+              Inherited illustration / model schematic
+                                                                               Diagram • proposed workflow
+
+
+
+                                                   Technical settings
+        Ground                     Shared soil/moss/substrate; row 97
+
+        Grip material              V01 stem/bark row 67; exposed contact mask
+
+        Support and leaves         M01 row 60; V02/03 rows 68–69, foliage 50–53
+
+        Guide fit                  At Y6 contact H2.25; rise to H6.00
+
+        Interface                  G→G+C; C_OUT Z6.00
+
+
+
+                                          Blender construction workflow
+
+        01 Material assignment Use bare woody V01 on actual contact curves, V02 on wraps, V03 decorative
+                                       shoots only. Match M01 bark and source natural foliage, not rope colour code.
+
+
+        02 Grip continuity             Map V01 along true rising arc length; join stock segments without abrupt
+                                       phase. Keep lower reachable surface bare, no moss/foliage at latch or climb.
+
+
+        03 Clearance                   Keep support root radius ≤.65 m at Y9/22 and grip beside pursuit sweep.
+                                       Retain ground paths and normal floor material.
+
+
+
+       Source requirement                                         Acceptance
+       p.20 three authored links, approach Y3–6; no               Inspect low latch, steep climb and exit seam;
+       changed latch, guide, or pursuit state.                    actual contact texture remains visible, no
+                                                                  added grip or canopy obstruction.
+
+
+
+               JR-TEX-112 • Material production specification; implementation to be tested
+
+
+       Aurora Dreamiverse • Blender material production guide                                                112 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 112
+    heading: Automatic canopy ascent
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 2f8d3c2c1a6141200ce66e58a001d62d9e3adb7d94af419eac8affca86081d9d
+    mediaSha256: d3d7af410c85a4cc46103de185faf6b270cbd79648f291b40473600ddb77f2ef
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-112
+    printedReference: 'SOURCE: PDF 1, P. 20; PDF 2, P. 104'
+    relatedSourcePanels:
+    - asset-p020
+    - model-p104

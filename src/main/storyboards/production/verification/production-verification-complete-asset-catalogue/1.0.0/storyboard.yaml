@@ -1,0 +1,124 @@
+---
+schemaVersion: 3
+metadata:
+  id: production-verification-complete-asset-catalogue
+  title: Verification — Complete asset catalogue and design consistency
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.production
+    id: verification
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: complete-asset-catalogue
+  description: Jungle Rascal design reference for Verification — Complete asset catalogue and design consistency.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Verification — Complete asset catalogue and design consistency.
+  tags:
+  - jungle-rascal
+  - complete-asset-catalogue
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-asset-p073
+  title: Complete asset catalogue and design consistency
+  parent: null
+  description: Asset Design and Specification · page 73
+panels:
+- id: asset-p073
+  group: source-asset-p073
+  image: media/asset-p073.avif
+  caption: Complete asset catalogue and design consistency
+  notes:
+    action: Asset Design and Specification · page 73
+    caption: |2
+                                       3D GAME ASSET DESIGN & SPECIFICATION
+
+
+
+                                     JUNGLE RASCAL
+      FINAL CONSISTENCY REVIEW | JR-QA-001                                                 DOCUMENTATION COMPLETE
+
+
+           Complete asset catalogue and design consistency
+
+      All 73 tracker rows are specified. Catalogue and consistency review use the unchanged Game
+      Concept (20 pages) and System Architecture (37 pages).
+
+
+                         Complete catalogue • family IDs and exact page ranges
+
+        Family                      Pages     Asset ID family / coverage                                      Rows
+
+        Design standards              1–2     JR-STD-001/002                                                   2
+
+        Modular track                3–28     JR-TRK • GND, ASC, CAN, DSC, ANCHOR, ASM                         26
+
+        Player                      29–35     JR-CHR-HERO • master, body, face, hair, cloth, acc, mat          7
+
+        Animals                     36–44     JR-ANI • OST, CHE, BEA, PYT, GOR, ELE, DEE, RAB, MON             9
+
+        Environment                 45–55     JR-ENV • TRE, ROT, WOD, VIN, MSH, SHR, GRV, LIT, TRN, FOL        11
+
+        Fruit and herbs             56–62     JR-COL • FRT, HST, HRB-H01–H05                                   7
+
+        Encounter props             63–65     JR-ENC-PRP • EGG, HNY, BAN                                       3
+
+        Encounter assemblies        66–70     JR-ENC-01–05 • five original openings                            5
+
+        Visual effects              71–72     JR-FX-ENV / JR-FX-COL                                            2
+
+        Final review                  73      JR-QA-001 • this catalogue                                       1
+
+
+
+       Endless assembly contract (pp. 3–28)
+                  GND                 ASC                    CAN                  DSC                   GND
+                  G→G                G→G+C                 G+C→G+C               G+C→G                  G→G
+
+
+
+
+       Interface and clearance                                     Gameplay and identity
+       Keep 1 BU = 1 m; +Y forward; 30 × 18 m                      Retain 1.80 m hero (p. 29),
+       modules, 2.40 m trails, 6 m C seams. Page 22                left-shoulder/right-hip strap. One selected
+       overrides p. 21 tree pivots (also p. 50). For p.            opening and its same pursuer (pp. 66–70).
+       26 use animated ostrich H 2.50 m (p. 36), not               Physical ground/canopy links, no teleport.
+       nominal 2.40 m: 3.65 − 2.50 = 1.15 m reserve.               Fruits share pickup behavior; only H01 higher
+                                                                   jump confirmed.
+
+
+
+       Do not place 3.80 m elephant under occupied canopy.         H02–H05 remain disabled. No new gameplay rules.
+
+
+
+       Production handoff • document checked, assets not yet built
+       All earlier pages preserved, page labels and bookmarks checked. Generated art is reference, not
+       measured meshes. Proposed dimensions, placements, colours and timings need blockout/animation tests.
+       Rigs, final materials, textures, LODs and runtime validation follow.
+
+
+                  73 / 73 • Tracker complete • One cumulative illustrated specification
+
+
+       Aurora Dreamiverse • Blender production reference                                                      73 / 73
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: asset
+    page: 73
+    heading: Complete asset catalogue and design consistency
+    pdfSha256: bfee1cabbe911fe2624e8b2c8f947d0cab939dc6cc0f26b463164c4df7c20248
+    renderedRgbSha256: 8da5237927aefcf1fe8aad380101b4bedc68ad79be87b7704af17dc57508b7e7
+    mediaSha256: 52b7e898e8d00eee34fe2519baedbe672709ee7f78a42994501d8ec7157a527d
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-QA-001
+    printedReference: DOCUMENTATION COMPLETE

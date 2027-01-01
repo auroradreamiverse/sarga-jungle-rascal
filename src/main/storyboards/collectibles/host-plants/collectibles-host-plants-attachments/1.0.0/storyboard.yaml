@@ -1,0 +1,121 @@
+---
+schemaVersion: 3
+metadata:
+  id: collectibles-host-plants-attachments
+  title: Host Plants — Fruit and host attachments
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.collectibles
+    id: host-plants
+    version: 1.0.0
+  type: sarga.storyboard.asset-design
+  aspect: attachments
+  description: Jungle Rascal design reference for Host Plants — Fruit and host attachments.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Host Plants — Fruit and host attachments.
+  tags:
+  - jungle-rascal
+  - attachments
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-rig-p088
+  title: Fruit and host attachments
+  parent: null
+  description: Rigging and Skinning · page 88
+panels:
+- id: rig-p088
+  group: source-rig-p088
+  image: media/rig-p088.avif
+  caption: Fruit and host attachments
+  notes:
+    action: Rigging and Skinning · page 88
+    caption: |2
+                                3D GAME ASSET PRODUCTION | RIGGING AND SKINNING
+
+
+
+                                       JUNGLE RASCAL
+      ENVIRONMENT AND COLLECTIBLES | JR-RIG-088                                        SOURCE: PDF 1, P. 57; PDF 2 / PDF 3
+
+
+                                    Fruit and host attachments
+
+      R01/Y01 fruit remains attached to living host until successful pickup. Independent fruit root and
+      stalk-tip attachment allow detach without moving host.
+
+
+                    Existing source design                                 Rig construction schematic
+
+                                                                               Host branch / shoot Empty
+
+                                                                               Fruit stalk-tip attachment
+
+                                                                                    Body-centre query
+
+                                                                          Successful pickup detaches target
+
+        Inherited illustration • geometry authority in PDF 1/2
+                                                                       Proposed technical rig • schematic, not final mesh
+
+
+
+                          Technical rig contract • metres, degrees unless stated
+
+         Fruit R01/Y01                   H .110/.140; Ø .120; stalk L .035/.030
+
+         Ground host                     Root X offset1.85; fruit .75; centre H1.10
+
+         Canopy host                     Branch offset1.15,+.35; fruit .70,−.55 rel. grip
+
+         Socket                          Fruit origin body centre; upper stalk tip aligns to host
+
+         Query                           XY .85 / Z±.45; route-filtered; one target removed
+
+
+
+                                           Blender construction workflow
+
+         01 Align                        Place rigid host outside corridor. Soft shoot span1.10 m ground; canopy
+                                         shoot .95–1.10.
+
+         02 Attach                       Parent fruit to stalk-tip Empty using body-centre offset. Preserve variant
+                                         dimensions/materials.
+
+         03 Verify                       Pickup removes only selected instance; host stays; source effect at
+                                         former fruit centre.
+
+
+       Source boundary                                             Acceptance gate
+       PDF 1 pp.56–57 source exact. F01–04 are                     No floating fruit, no host displacement, no extra
+       example anchors, not fruit variety IDs.                     pickup behavior.
+
+
+
+
+           JR-RIG-088 • Rig specification complete; final mesh and motion validation pending
+
+
+       Aurora Dreamiverse • Blender rig production guide                                                         088 / 108
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: rig
+    page: 88
+    heading: Fruit and host attachments
+    pdfSha256: e34720d5e691e04dfb2cf7129c5794d7652344863f2e9c6271e7344b6da1f722
+    renderedRgbSha256: c004bf03021fcc943a346eeeaf98a99bc07cc8abdf4e4d0e834787ab35e2a291
+    mediaSha256: 5128dd455faa5b726d90bd7705ed73a4a4d777120600ee92b3f3a82b1a2c9597
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-RIG-088
+    printedReference: 'SOURCE: PDF 1, P. 57; PDF 2 / PDF 3'
+    relatedSourcePanels:
+    - asset-p057

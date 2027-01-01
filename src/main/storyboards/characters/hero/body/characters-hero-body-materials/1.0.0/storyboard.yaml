@@ -1,0 +1,126 @@
+---
+schemaVersion: 3
+metadata:
+  id: characters-hero-body-materials
+  title: Hero Body — Hero body skin
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.characters.hero
+    id: body
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: materials
+  description: Jungle Rascal design reference for Hero Body — Hero body skin.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Hero Body — Hero body skin.
+  tags:
+  - jungle-rascal
+  - materials
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-material-p018
+  title: Hero body skin
+  parent: null
+  description: Materials and Texturing · page 18
+panels:
+- id: material-p018
+  group: source-material-p018
+  image: media/material-p018.avif
+  caption: Hero body skin
+  notes:
+    action: Materials and Texturing · page 18
+    caption: |2
+                             3D GAME ASSET PRODUCTION | MATERIALS AND TEXTURING
+
+
+
+                                       JUNGLE RASCAL
+      PLAYER MATERIALS | JR-TEX-018                                    SOURCE: PDF 1, PP. 29–30, 35; PDF 2, PP. 16–19
+
+
+                                                 Hero body skin
+
+      Retain the original warm medium-brown, bare-torso and barefoot hero. Cover the entire 1.80 m
+      anatomical body with a unified skin palette.
+
+
+               Original asset appearance                                Proposed texture-map study
+
+
+
+                                                                                            Skin
+                                                                                          #BB754B
+
+
+
+
+                                                                    Base colour         Roughness              Normal
+                Source art • not final texture pixels
+                                                                     Procedural study only; author final maps separately.
+
+
+
+                                         Surface construction parameters
+        Material slots              JR-CHR-HERO-MAT-01 skin slot
+        Roughness / metallic        0.48 source / 0 source
+        UV / map size               Unique body UV0 / 2048² authoring (proposal)
+        Maps and channels           BC sRGB; R, N, optional AO and SSS mask linear
+        Shader proposal             Principled dielectric; subtle SSS and normal 0.15 proposed
+
+
+
+                                           Blender construction workflow
+
+        01 Base colour                 Paint #BB754B as the neutral target; add gentle warm hue variation at
+                                       shoulders, elbows and knees without painted lighting or muscle shadows.
+
+
+        02 Microdetail                 Use restrained pore normal detail and roughness variation. Preserve
+                                       anatomy and bare feet; palms and soles remain skin, not gloves or shoes.
+
+
+        03 UV seams                    Use unique body islands with seams on inner arms, inner legs and back;
+                                       match neck boundary to face. Review stretching through body poses.
+
+
+
+       Source requirement                                        Acceptance
+       p.35 skin #BB754B; roughness 0.48, metallic               Compare front, side and rear in neutral
+       0. Anatomical hero 1.80 m, hair excluded from             illumination. Reject visible neck seams, plastic
+       stature.                                                  gloss or excessive pore contrast.
+
+
+
+                JR-TEX-018 • Inherited palette • Proposed production details & map study
+
+
+       Aurora Dreamiverse • Blender material production guide                                                   018 / 135
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: material
+    page: 18
+    heading: Hero body skin
+    pdfSha256: ae6cd776623a39206273b0f2f4fb573715926d48c7112ea69e39f6abe320f1ae
+    renderedRgbSha256: 55e8455c44c49f939c1a56e690a7c74867b300977f180be3cd6a2848d1c271a8
+    mediaSha256: 582b7551770a4b188510fe921dd50ba67e174f3b2b934c0cd9f505635ade00c6
+    avifQuality: 63
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-TEX-018
+    printedReference: 'SOURCE: PDF 1, PP. 29–30, 35; PDF 2, PP. 16–19'
+    relatedSourcePanels:
+    - asset-p029
+    - asset-p030
+    - asset-p035
+    - model-p016
+    - model-p017
+    - model-p018
+    - model-p019

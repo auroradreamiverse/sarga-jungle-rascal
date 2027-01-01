@@ -1,0 +1,225 @@
+---
+schemaVersion: 3
+metadata:
+  id: track-endless-assembly-optimization-and-import
+  title: Endless Assembly — Optimization And Import
+  version: 1.0.0
+  subject:
+    namespace: jungle-rascal.track
+    id: endless-assembly
+    version: 1.0.0
+  type: sarga.storyboard.environment-design
+  aspect: optimization-and-import
+  description: Jungle Rascal design reference for Endless Assembly — Optimization And Import.
+  kind: designBoard
+  purpose: Jungle Rascal design reference for Endless Assembly — Optimization And Import.
+  tags:
+  - jungle-rascal
+  - optimization-and-import
+  projectType: game
+  phase: visual_development
+  format:
+    resolution:
+      width: 1018
+      height: 1440
+    aspect_ratio: 1018:1440
+groups:
+- id: source-optimization-p096
+  title: Endless modular assembly and seam optimization
+  parent: null
+  description: Game Asset Optimization · page 96
+- id: source-integration-p100
+  title: Endless modular assembly and seam integration
+  parent: null
+  description: Game Asset Export and Integration · page 100
+panels:
+- id: optimization-p096
+  group: source-optimization-p096
+  image: media/optimization-p096.avif
+  caption: Endless modular assembly and seam optimization
+  notes:
+    action: Game Asset Optimization · page 96
+    caption: |2
+                               3D GAME ASSET PRODUCTION | GAME ASSET OPTIMIZATION
+
+
+
+                                         JUNGLE RASCAL
+      TRACK MODULES | JR-OPT-096                                                                    P1 4,28; P2 113; PA 10
+
+
+
+           Endless modular assembly and seam optimization
+
+      Build reusable, independently authored pieces linked indefinitely through compatible seam
+      frames. Optimize resource loading and visual continuity without changing reachable paths or
+      shortening the run.
+
+                 Existing design reference                                Budget / measurement plan
+
+                                                                    SELECT
+                                                                    Compatible seam + route graph
+
+
+                                                                    STAGE
+                                                                    Geometry, collision, anchors ready
+
+
+                                                                    RETIRE
+                                                                    After all actors clear
+           Source illustration / schematic; not measured mesh
+
+
+
+                       Optimization contract | source locks and proposed limits
+
+        Compatibility                 G→G, G→G+C, G+C→G+C, G+C→G; ground and canopy sockets retain exact
+                                      frames; no hazard crossing seam.
+
+        Seams                         Snap≤.01 m, tangent≤.1°; zero deliberate gap, continuous terrain, grip and
+                                      collision; identical normals/material blending.
+
+        Budget                        Reuse baked module assets and per-occurrence instance data. Count all
+                                      overlapping active modules; no fused full-world mesh.
+
+        Safety                        Stage validated next ahead of travel; retain hero, pursuer, grip/support and
+                                      python tail history. If unavailable, safe continuation/pause.
+
+
+
+                                    Blender preparation & profiling workflow
+
+        01 Assemble                              02 Stream                          03 Stress
+        Connect every legal pair incl.           Stage module and gameplay data     Repeat seams with look-ahead;
+        both curves and G/C transitions.         together before activation.        log gaps, route errors, allocation
+                                                                                    and retirement.
+
+
+
+
+       Acceptance gate                                           Design boundary
+       All allowed assemblies seamless; never create a           Proposed production budgets; actual meshes,
+       route dead end or invalid support.                        device profile and runtime validation pending.
+
+
+
+
+        JR-OPT-096 • Specification complete when saved • Budget proposals, measured validation pending
+
+
+       Aurora Dreamiverse • Blender optimization specification                                              096 / 125
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: optimization
+    page: 96
+    heading: Endless modular assembly and seam optimization
+    pdfSha256: efcff88f4747fd4345968224b189dfd91c9444129a9128cb593d4f2473fc8347
+    renderedRgbSha256: fc26c8376f4a4de356513101368e4df718992520c47bc88ee297e1dbbccd6bf7
+    mediaSha256: a55db7ecef52997cba04af349c261b71592e9c9953f8b523a984acbdf5c978fc
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-OPT-096
+    printedReference: P1 4,28; P2 113; PA 10
+    relatedSourcePanels:
+    - asset-p004
+    - asset-p028
+    - model-p113
+- id: integration-p100
+  group: source-integration-p100
+  image: media/integration-p100.avif
+  caption: Endless modular assembly and seam integration
+  notes:
+    action: Game Asset Export and Integration · page 100
+    caption: |2
+                         3D GAME ASSET PRODUCTION | GAME ASSET EXPORT & INTEGRATION
+
+
+
+                                          JUNGLE RASCAL
+      TRACK | JR-INT-100                                                                     P1 4,28; P2 113; PA 10; P6 96,117
+
+
+
+            Endless modular assembly and seam integration
+
+      Assemble repeated authored sections using G/C compatibility, full local seam frames and route
+      reachability. Keep actual mesh/collision/anchors ready before moving the hero or chaser onto a
+      module.
+
+                 Existing design reference                                           Integration flow
+
+                                                                        SELECT
+                                                                        Compatible typed entry / exit
+
+
+                                                                        STAGE
+                                                                        Mesh + routes + collision ready
+
+
+                                                                        ATTACH
+                                                                        Full frame, validate, repeat
+          Existing source art / schematic; not an engine capture
+
+
+
+                       Export / import contract | implementation and source lock
+
+        Seam rule                       G→G, G→G+C, G+C→G+C, G+C→G. Transform next entry to previous OUT
+                                        frame using full rigid transform. ≤1 cm/.1°, no deliberate gap.
+
+        Runtime assets                  Prototype BP_TrackModule references DA ChunkDef, shell, meshes, stable
+                                        collider, instance placements, typed ground/canopy graph.
+
+        Streaming                       Pre-stage both render and gameplay data atomically, maintain look-ahead;
+                                        retain modules supporting hero, same pursuer, grip and python history.
+
+        Failure                         Reject invalid graph/clearance; choose prevalidated safe continuation or safe
+                                        pause if no ready module; no teleport or entering unloaded geometry.
+
+
+
+                                              Build and integration workflow
+
+        01 Assemble                                02 Activate                          03 Stress
+        Test legal pair matrix, curves and         Resolve asset refs and actual        Repeat seams; retire only when
+        all G/C transitions.                       support before publishing            both actors and required
+                                                   module.                              references clear.
+
+
+
+
+       Acceptance gate                                               Design boundary
+       No invalid seam, visual grade step, missing                   Proposed implementation; actual asset export,
+       support, dead end or unsafe load state.                       import and engine-side validation pending.
+
+
+
+
+                              JR-INT-100 • Specification • Import / gameplay tests pending
+
+
+       Aurora Dreamiverse • Blender-to-Unreal integration specification                                         100 / 134
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
+  source:
+    documentId: integration
+    page: 100
+    heading: Endless modular assembly and seam integration
+    pdfSha256: 5f69b1cb0aa276b2b31d5d78eade7f32a8b28a31327a1b2ef2c847603e0f2400
+    renderedRgbSha256: bc21dacefaae246c545b0089fdc0da48ae38454b6da0a9c5c700de085ae49812
+    mediaSha256: e335ec9cce691ceb4087ae4b84a17fbd17c775c23afa84bc6f0e6324771fa41d
+    avifQuality: 60
+    pixelWidth: 1018
+    pixelHeight: 1440
+    designId: JR-INT-100
+    printedReference: P1 4,28; P2 113; PA 10; P6 96,117
+    relatedSourcePanels:
+    - asset-p004
+    - asset-p028
+    - model-p113
+    - optimization-p096
+    - optimization-p117

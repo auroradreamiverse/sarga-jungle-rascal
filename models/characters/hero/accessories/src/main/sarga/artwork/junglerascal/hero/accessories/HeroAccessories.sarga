@@ -32,26 +32,43 @@ class HeroAccessories : PlanEntry {
     override fun record(request: PlanRecordingRequest) = OwnedBufferStore(
         request.payloadDirectory.resolve("hero-accessories"), "jungle-hero-accessories",
     ).use { storage ->
-        AccessoryPublication(storage).record().asPlanEntry(
+        val plan = BlenderScriptPlan.Builder()
+        recordInto(plan, storage)
+        plan.build().asPlanEntry(
             listOf(BlenderPlanOutput("blend", ArtifactKind.TOOL_OUTPUT, PortableRelativePath("models/$asset.blend"))),
         ).record(request)
     }
+
+    internal fun recordInto(
+        plan: BlenderScriptPlan.Builder,
+        storage: OwnedBufferStore,
+        owner: BlenderScriptRef<BlenderScriptValue.Collection>? = null,
+        parent: BlenderScriptRef<BlenderScriptValue.Object>? = null,
+    ) = AccessoryPublication(plan, storage).record(owner, parent)
 }
 
-private class AccessoryPublication(private val storage: OwnedBufferStore) {
-    private val plan = BlenderScriptPlan.Builder()
+private class AccessoryPublication(
+    private val plan: BlenderScriptPlan.Builder,
+    private val storage: OwnedBufferStore,
+) {
     private val origin = BlenderScriptOrigin(asset, "Publish hero satchel and continuous shoulder strap", "HeroAccessories.sarga")
 
-    fun record(): BlenderScriptPlan {
-        plan.sceneScale(origin, 1.0)
-        val scene = plan.readApi(origin, bpy("context", "scene"))
-        write(scene, "name", BlenderScriptApiValue.Text("Jungle Rascal • Hero Satchel and Strap"))
-        write(read(scene, "unit_settings"), "length_unit", BlenderScriptApiValue.Text("METERS"))
-        val collection = plan.collection(origin, asset)
+    fun record(
+        owner: BlenderScriptRef<BlenderScriptValue.Collection>?,
+        parent: BlenderScriptRef<BlenderScriptValue.Object>?,
+    ) {
+        if (owner == null) {
+            plan.sceneScale(origin, 1.0)
+            val scene = plan.readApi(origin, bpy("context", "scene"))
+            write(scene, "name", BlenderScriptApiValue.Text("Jungle Rascal • Hero Satchel and Strap"))
+            write(read(scene, "unit_settings"), "length_unit", BlenderScriptApiValue.Text("METERS"))
+        }
+        val collection = plan.collection(origin, asset, owner)
         val satchel = plan.collection(origin, "${asset}__SATCHEL", collection)
         val rigging = plan.collection(origin, "${asset}__STRAP", collection)
         val anchors = plan.collection(origin, "${asset}__ANCHORS", collection)
         val root = plan.empty(origin, NativeName("${asset}__ROOT"), collection)
+        if (parent != null) write(root, "parent", BlenderScriptApiValue.Ref(parent))
         plan.property(origin, collection, "asset_id", asset)
         plan.property(origin, collection, "asset_role", "accessories")
         plan.property(origin, satchel, "asset_part", "satchel")
@@ -97,7 +114,6 @@ private class AccessoryPublication(private val storage: OwnedBufferStore) {
             plan.property(origin, marker, "anchor_id", name)
             write(marker, "empty_display_size", BlenderScriptApiValue.Decimal(.009))
         }
-        return plan.build()
     }
 
     private fun part(name: String, geometry: LeatherMesh, collection: BlenderScriptRef<BlenderScriptValue.Collection>,

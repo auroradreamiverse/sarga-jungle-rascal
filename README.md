@@ -36,4 +36,13 @@ To browse an individual catalogue in standalone Sarga Presentation, run `sarga-p
 
 The asset modules use the installed Sarga Gradle plugin. Set `SARGA_HOME` to the SDK root and run `gradle --offline projects` to list the registered modules. The models, materials, and environments gain their build targets and target dependencies as their providers are authored.
 
+Build the complete neutral hero from the repository root.
+
+```sh
+sarga compile models/characters/hero/assembly/src/main/sarga --output build/authoring/hero-assembly
+sarga run build/authoring/hero-assembly/jungle-hero-assembly.splan
+```
+
+Open the `JR-CHR-HERO-01.blend` path printed by `sarga run`. The single Blender file contains the editable body, head and hair, clothing, and accessories under the hero root.
+
 Storyboard panels use landscape AVIF images with full 4:4:4 color. Portrait source pages use landscape layouts that retain the illustrations, captions, tables, and design callouts. The landscape architecture diagrams keep their original arrangement. The page images omit PDF footer furniture and folios. The original source text, links, and page references are recorded in YAML. The AVIF files are stored directly in Git.

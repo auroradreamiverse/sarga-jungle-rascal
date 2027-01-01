@@ -1,0 +1,31 @@
+{
+  "sourceDependencies": {
+    "models/characters/hero/assembly/src/main/sarga/artwork/junglerascal/hero/assembly/HeroAssembly.sarga": [
+      "models/characters/hero/body/src/main/sarga/artwork/junglerascal/hero/body/HeroBody.sarga",
+      "models/characters/hero/head-and-hair/src/main/sarga/artwork/junglerascal/hero/head/HeroHead.sarga",
+      "models/characters/hero/clothing/src/main/sarga/artwork/junglerascal/hero/clothing/HeroClothing.sarga",
+      "models/characters/hero/accessories/src/main/sarga/artwork/junglerascal/hero/accessories/HeroAccessories.sarga"
+    ],
+    "models/characters/hero/body/src/main/sarga/artwork/junglerascal/hero/body/HeroBody.sarga": [
+      "models/characters/hero/body/src/main/sarga/artwork/junglerascal/hero/body/HeroAnatomy.sarga",
+      "models/characters/hero/body/src/main/sarga/artwork/junglerascal/hero/body/HeroTopology.sarga"
+    ],
+    "models/characters/hero/head-and-hair/src/main/sarga/artwork/junglerascal/hero/head/HeroHead.sarga": [
+      "models/characters/hero/head-and-hair/src/main/sarga/artwork/junglerascal/hero/head/HeadFeatures.sarga",
+      "models/characters/hero/head-and-hair/src/main/sarga/artwork/junglerascal/hero/head/HeadSurface.sarga",
+      "models/characters/hero/head-and-hair/src/main/sarga/artwork/junglerascal/hero/head/HeroFace.sarga",
+      "models/characters/hero/head-and-hair/src/main/sarga/artwork/junglerascal/hero/head/HeroHair.sarga"
+    ],
+    "models/characters/hero/clothing/src/main/sarga/artwork/junglerascal/hero/clothing/HeroClothing.sarga": [
+      "models/characters/hero/clothing/src/main/sarga/artwork/junglerascal/hero/clothing/ClothPattern.sarga",
+      "models/characters/hero/clothing/src/main/sarga/artwork/junglerascal/hero/clothing/HeroSash.sarga",
+      "models/characters/hero/clothing/src/main/sarga/artwork/junglerascal/hero/clothing/HeroShorts.sarga",
+      "models/characters/hero/clothing/src/main/sarga/artwork/junglerascal/hero/clothing/WaistFit.sarga"
+    ],
+    "models/characters/hero/accessories/src/main/sarga/artwork/junglerascal/hero/accessories/HeroAccessories.sarga": [
+      "models/characters/hero/accessories/src/main/sarga/artwork/junglerascal/hero/accessories/LeatherMesh.sarga",
+      "models/characters/hero/accessories/src/main/sarga/artwork/junglerascal/hero/accessories/Satchel.sarga",
+      "models/characters/hero/accessories/src/main/sarga/artwork/junglerascal/hero/accessories/ShoulderStrap.sarga"
+    ]
+  }
+}

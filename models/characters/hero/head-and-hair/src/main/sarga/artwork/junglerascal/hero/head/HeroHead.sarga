@@ -34,22 +34,40 @@ class HeroHead : PlanEntry {
     override fun record(request: PlanRecordingRequest) = OwnedBufferStore(
         request.payloadDirectory.resolve("hero-head"), "jungle-hero-head",
     ).use { storage ->
-        HeadPublication(storage).record().asPlanEntry(
+        val plan = BlenderScriptPlan.Builder()
+        recordInto(plan, storage)
+        plan.build().asPlanEntry(
             listOf(BlenderPlanOutput("blend", ArtifactKind.TOOL_OUTPUT, PortableRelativePath("models/$faceAsset.blend"))),
         ).record(request)
     }
+
+    internal fun recordInto(
+        plan: BlenderScriptPlan.Builder,
+        storage: OwnedBufferStore,
+        owner: BlenderScriptRef<BlenderScriptValue.Collection>? = null,
+        parent: BlenderScriptRef<BlenderScriptValue.Object>? = null,
+        bodySkin: BlenderScriptRef<*>? = null,
+    ) = HeadPublication(plan, storage).record(owner, parent, bodySkin)
 }
 
-private class HeadPublication(private val storage: OwnedBufferStore) {
-    private val plan = BlenderScriptPlan.Builder()
+private class HeadPublication(
+    private val plan: BlenderScriptPlan.Builder,
+    private val storage: OwnedBufferStore,
+) {
     private val origin = BlenderScriptOrigin(faceAsset, "Publish hero head and hair", "HeroHead.sarga")
 
-    fun record(): BlenderScriptPlan {
-        plan.sceneScale(origin, 1.0)
-        val scene = plan.readApi(origin, bpy("context", "scene"))
-        write(scene, "name", BlenderScriptApiValue.Text("Jungle Rascal • Hero Head and Hair"))
-        write(read(scene, "unit_settings"), "length_unit", BlenderScriptApiValue.Text("METERS"))
-        val collection = plan.collection(origin, faceAsset)
+    fun record(
+        owner: BlenderScriptRef<BlenderScriptValue.Collection>?,
+        parent: BlenderScriptRef<BlenderScriptValue.Object>?,
+        bodySkin: BlenderScriptRef<*>?,
+    ) {
+        if (owner == null) {
+            plan.sceneScale(origin, 1.0)
+            val scene = plan.readApi(origin, bpy("context", "scene"))
+            write(scene, "name", BlenderScriptApiValue.Text("Jungle Rascal • Hero Head and Hair"))
+            write(read(scene, "unit_settings"), "length_unit", BlenderScriptApiValue.Text("METERS"))
+        }
+        val collection = plan.collection(origin, faceAsset, owner)
         val skinCollection = plan.collection(origin, "${faceAsset}__GEO", collection)
         val eyeCollection = plan.collection(origin, "${faceAsset}__EYES", collection)
         val oralCollection = plan.collection(origin, "${faceAsset}__ORAL", collection)
@@ -57,13 +75,14 @@ private class HeadPublication(private val storage: OwnedBufferStore) {
         val facialHair = plan.collection(origin, "${hairAsset}__FACIAL", hairCollection)
         val anchors = plan.collection(origin, "${faceAsset}__ANCHORS", collection)
         val root = plan.empty(origin, NativeName("${faceAsset}__ROOT"), collection)
+        if (parent != null) write(root, "parent", BlenderScriptApiValue.Ref(parent))
         plan.property(origin, collection, "asset_id", faceAsset)
         plan.property(origin, collection, "asset_role", "head-and-hair")
         plan.property(origin, hairCollection, "asset_id", hairAsset)
         plan.property(origin, root, "asset_id", faceAsset)
         plan.property(origin, root, "anatomical_head_height_m", NativeMetadataValue.Floating(crownLevel - chinLevel))
 
-        val skin = material("skin", "JR-CHR-HERO-MAT-01", 0xBB754B, .48)
+        val skin = bodySkin ?: material("skin", "JR-CHR-HERO-MAT-01", 0xBB754B, .48)
         val lips = material("lips", "${faceAsset}-LIPS", 0x945743, .53)
         val softTissue = material("oral-cavity", "${faceAsset}-ORAL", 0x61362C, .56)
         val eyelidInterior = material("eyelid-inner", "${faceAsset}-LIDS", 0x854B37, .54)
@@ -113,7 +132,6 @@ private class HeadPublication(private val storage: OwnedBufferStore) {
             plan.property(origin, marker, "anchor_id", key)
             write(marker, "empty_display_size", BlenderScriptApiValue.Decimal(.005))
         }
-        return plan.build()
     }
 
     private fun part(name: String, surface: HeadSurface, collection: BlenderScriptRef<BlenderScriptValue.Collection>,

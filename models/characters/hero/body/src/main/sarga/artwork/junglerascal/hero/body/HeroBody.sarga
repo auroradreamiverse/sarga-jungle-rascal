@@ -9,6 +9,7 @@ import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptAp
 import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptOrigin
 import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptPlan
 import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptRef
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptValue
 import aurora.dreamiverse.sarga.contracts.core.ArtifactKind
 import aurora.dreamiverse.sarga.contracts.core.PlanEntry
 import aurora.dreamiverse.sarga.contracts.core.PlanRecordingRequest
@@ -34,28 +35,44 @@ class HeroBody : PlanEntry {
     override fun record(request: PlanRecordingRequest) = OwnedBufferStore(
         request.payloadDirectory.resolve("hero-body"), "jungle-hero-body",
     ).use { storage ->
-        val anatomy = HeroAnatomy()
-        val recipe = BodyPublication()
-        recipe.publish(anatomy, storage).asPlanEntry(
+        val plan = BlenderScriptPlan.Builder()
+        recordInto(plan, storage)
+        plan.build().asPlanEntry(
             listOf(BlenderPlanOutput("blend", ArtifactKind.TOOL_OUTPUT, PortableRelativePath("models/$asset.blend"))),
         ).record(request)
     }
+
+    internal fun recordInto(
+        plan: BlenderScriptPlan.Builder,
+        storage: OwnedBufferStore,
+        owner: BlenderScriptRef<BlenderScriptValue.Collection>? = null,
+        parent: BlenderScriptRef<BlenderScriptValue.Object>? = null,
+    ): BlenderScriptRef<*> = BodyPublication(plan, storage).record(owner, parent)
 }
 
-private class BodyPublication {
-    private val plan = BlenderScriptPlan.Builder()
+private class BodyPublication(
+    private val plan: BlenderScriptPlan.Builder,
+    private val storage: OwnedBufferStore,
+) {
     private val origin = BlenderScriptOrigin(asset, "Publish the neutral hero body", "HeroBody.sarga")
 
-    fun publish(anatomy: HeroAnatomy, storage: OwnedBufferStore): BlenderScriptPlan {
-        plan.sceneScale(origin, 1.0)
-        val scene = plan.readApi(origin, bpy("context", "scene"))
-        write(scene, "name", BlenderScriptApiValue.Text("Jungle Rascal • Hero Body"))
-        write(read(scene, "unit_settings"), "length_unit", BlenderScriptApiValue.Text("METERS"))
-        val collection = plan.collection(origin, asset)
+    fun record(
+        owner: BlenderScriptRef<BlenderScriptValue.Collection>?,
+        parent: BlenderScriptRef<BlenderScriptValue.Object>?,
+    ): BlenderScriptRef<*> {
+        val anatomy = HeroAnatomy()
+        if (owner == null) {
+            plan.sceneScale(origin, 1.0)
+            val scene = plan.readApi(origin, bpy("context", "scene"))
+            write(scene, "name", BlenderScriptApiValue.Text("Jungle Rascal • Hero Body"))
+            write(read(scene, "unit_settings"), "length_unit", BlenderScriptApiValue.Text("METERS"))
+        }
+        val collection = plan.collection(origin, asset, owner)
         val geometry = plan.collection(origin, "${asset}__GEO", collection)
         val anchors = plan.collection(origin, "${asset}__ANCHORS", collection)
-        val guides = plan.collection(origin, "${asset}__GUIDES")
+        val guides = if (owner == null) plan.collection(origin, "${asset}__GUIDES") else null
         val root = plan.empty(origin, NativeName("${asset}__ROOT"), collection)
+        if (parent != null) write(root, "parent", BlenderScriptApiValue.Ref(parent))
         plan.property(origin, collection, "asset_id", asset)
         plan.property(origin, collection, "asset_role", "body")
         plan.property(origin, root, "asset_id", asset)
@@ -83,7 +100,8 @@ private class BodyPublication {
         for ((key, point) in anatomy.measurements) {
             val attachment = key in setOf("FLOOR", "CHIN", "SKULL_CROWN", "L_SHOULDER", "R_SHOULDER",
                 "L_HIP", "R_HIP", "L_WRIST", "R_WRIST", "L_ANKLE", "R_ANKLE")
-            val marker = plan.empty(origin, NativeName("A_HERO_$key"), if (attachment) anchors else guides)
+            val destination = if (attachment) anchors else guides ?: continue
+            val marker = plan.empty(origin, NativeName("A_HERO_$key"), destination)
             if (attachment) plan.localTransform(origin, marker, root, offset(point))
             else plan.transform(origin, marker, offset(point))
             write(marker, "empty_display_size", BlenderScriptApiValue.Decimal(.028))
@@ -91,8 +109,8 @@ private class BodyPublication {
             plan.property(origin, marker, "asset_id", asset)
             plan.property(origin, marker, "anchor_id", key)
         }
-        write(guides, "hide_render", BlenderScriptApiValue.Bool(true))
-        return plan.build()
+        guides?.let { write(it, "hide_render", BlenderScriptApiValue.Bool(true)) }
+        return skin
     }
 
     private fun material(name: String, id: String, srgb: Int, roughness: Double): BlenderScriptRef<*> {

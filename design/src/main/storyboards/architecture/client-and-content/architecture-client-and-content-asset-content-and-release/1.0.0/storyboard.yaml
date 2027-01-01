@@ -24,6 +24,10 @@ metadata:
       height: 971
     aspect_ratio: 1440:971
 groups:
+- id: decision-mobile-release-targets
+  title: Release targets
+  parent: null
+  description: Approved Jungle Rascal launch scope
 - id: source-architecture-p019
   title: Build & Content | Asset production and runtime assembly
   parent: null
@@ -41,6 +45,24 @@ groups:
   parent: null
   description: System Architecture · page 22
 panels:
+- id: mobile-release-targets
+  group: decision-mobile-release-targets
+  image: media/mobile-release-targets.avif
+  caption: Release targets · Android, iPhone and iPad
+  notes:
+    action: Approved product decision · supersedes the earlier platform proposal
+    caption: |
+      Qualify the game on the three approved mobile targets.
+
+      Android — Android device delivery
+      iPhone — iOS phone qualification
+      iPad — iPadOS tablet qualification
+
+      Shared source content — The three targets use the same editable Blender models, material sources and environment assemblies.
+      Game delivery — Packaging, device-specific settings and store distribution are release work. Qualify iPhone and iPad device layouts separately.
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
 - id: architecture-p019
   group: source-architecture-p019
   image: media/architecture-p019.avif

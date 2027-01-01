@@ -24,6 +24,10 @@ metadata:
       height: 816
     aspect_ratio: 1984:816
 groups:
+- id: decision-mobile-asset-budget-scope
+  title: Mobile asset budgets
+  parent: null
+  description: Approved Jungle Rascal launch scope
 - id: source-optimization-p001
   title: Master asset optimization architecture
   parent: null
@@ -49,6 +53,24 @@ groups:
   parent: null
   description: Game Asset Optimization · page 6
 panels:
+- id: mobile-asset-budget-scope
+  group: decision-mobile-asset-budget-scope
+  image: media/mobile-asset-budget-scope.avif
+  caption: Mobile asset budgets · Android, iPhone and iPad
+  notes:
+    action: Approved product decision · supersedes the earlier platform proposal
+    caption: |
+      Android, iPhone and iPad are the approved launch targets.
+
+      Android — Device tier open
+      iPhone — Device tier open
+      iPad — Device tier open
+
+      Blender asset pass — Use one editable source per asset. Keep the existing geometry, material, texture and scene acceptance checks.
+      Device qualification — Set device and OS floors, resolution, frame time, memory and thermal budgets using representative hardware in the game pass.
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
 - id: optimization-p001
   group: source-optimization-p001
   image: media/optimization-p001.avif

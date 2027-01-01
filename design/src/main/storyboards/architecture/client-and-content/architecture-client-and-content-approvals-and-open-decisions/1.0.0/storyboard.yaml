@@ -25,11 +25,33 @@ metadata:
       height: 971
     aspect_ratio: 1440:971
 groups:
+- id: decision-approved-launch-platforms
+  title: Launch platforms
+  parent: null
+  description: Approved Jungle Rascal launch scope
 - id: source-architecture-p037
   title: Verification | Technical decisions and implementation scope
   parent: null
   description: System Architecture · page 37
 panels:
+- id: approved-launch-platforms
+  group: decision-approved-launch-platforms
+  image: media/approved-launch-platforms.avif
+  caption: Launch platforms · Android, iPhone and iPad
+  notes:
+    action: Approved product decision · supersedes the earlier platform proposal
+    caption: |
+      Jungle Rascal launches on Android, iPhone and iPad.
+
+      Android — Android devices
+      iPhone — iOS phones
+      iPad — iPadOS tablets
+
+      Approved scope — Android, iPhone and iPad are the three launch targets. This decision supersedes the platform entry on the original proposal panel.
+      Release decisions still open — Minimum OS versions, supported device tiers and distribution stores will be decided in the game and release pass.
+    framing: ''
+    camera: ''
+  authoredHold: 1/24
 - id: architecture-p037
   group: source-architecture-p037
   image: media/architecture-p037.avif

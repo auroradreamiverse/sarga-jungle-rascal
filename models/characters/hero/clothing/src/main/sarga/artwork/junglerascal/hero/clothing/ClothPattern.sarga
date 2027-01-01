@@ -1,0 +1,229 @@
+package artwork.junglerascal.hero.clothing
+
+import aurora.dreamiverse.sarga.contracts.core.buffers.model.LargeSequence
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.authoring.meshData
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.AttributeDomain
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.AttributeValues
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.Edge
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.Face
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.FaceShade
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.TypedAttribute
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.UV2
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.UVMap
+import aurora.dreamiverse.sarga.libraries.contracts.blender.NativeId
+import aurora.dreamiverse.sarga.libraries.contracts.blender.NativeName
+import aurora.dreamiverse.sarga.libraries.foundation.buffers.operation.OwnedBufferStore
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.CoordinateSpaceId
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Point3
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+import kotlin.math.PI
+import kotlin.math.sqrt
+
+internal val clothingSpace = CoordinateSpaceId("jungle-rascal-metric")
+internal const val turn = 2.0 * PI
+internal val originPoint = Vec3(0.0, 0.0, 0.0)
+
+internal data class PatternIsland(val x: Double = .015, val y: Double = .015,
+    val width: Double = .970, val height: Double = .970) {
+    fun point(u: Double, v: Double): UV2 = UV2(x + width * u, y + height * v)
+}
+
+/** A cut pattern with explicit outer and inner points and a stitched rim at each open edge. */
+internal class ClothPattern {
+    private data class PointPair(val outer: Vec3, val inner: Vec3, val centreline: Int)
+    private data class Panel(val corners: List<Int>, val uv: List<UV2>, val slot: Int, val zone: Int)
+    private data class EdgeUse(val face: Int, val from: Int, val to: Int)
+    private data class Stitch(val corners: List<Int>, val uv: List<UV2>, val slot: Int, val zone: Int)
+    private val points = mutableListOf<PointPair>()
+    private val panels = mutableListOf<Panel>()
+
+    fun vertex(outer: Vec3, inward: Vec3, thickness: Double, centreline: Int = 0): Int =
+        points.size.also { points.add(PointPair(outer, outer + unit(inward) * thickness, centreline)) }
+
+    fun outer(index: Int) = points[index].outer
+
+    fun inside(index: Int) = points[index].inner
+
+    fun vertex(outer: Vec3, inner: Vec3): Int =
+        points.size.also { points.add(PointPair(outer, inner, 0)) }
+
+    fun align(reference: List<Int>, next: List<Int>): List<Int> {
+        require(reference.size == next.size)
+        fun center(loop: List<Int>) = loop.fold(originPoint) { sum, index -> sum + outer(index) } * (1.0 / loop.size)
+        val a = center(reference)
+        val b = center(next)
+        return next.indices.flatMap { shift ->
+            listOf(List(next.size) { next[(shift + it) % next.size] },
+                List(next.size) { next[Math.floorMod(shift - it, next.size)] })
+        }.minBy { ring ->
+            ring.indices.sumOf { i ->
+                val delta = (outer(reference[i]) - a) - (outer(ring[i]) - b)
+                delta.dot(delta)
+            }
+        }
+    }
+
+    /** The last panel wraps back only for a closed ribbon or tube section. */
+    fun join(a: List<Int>, b: List<Int>, island: PatternIsland, from: Double, to: Double, zone: Int,
+        slot: Int, closed: Boolean = true, triangles: Boolean = false) {
+        require(a.size == b.size)
+        val span = if (closed) a.size else a.lastIndex
+        for (i in 0 until span) {
+            val j = (i + 1) % a.size
+            val u0 = i.toDouble() / span
+            val u1 = (i + 1.0) / span
+            val panel = Panel(listOf(a[i], a[j], b[j], b[i]), listOf(
+                island.point(u0, from), island.point(u1, from), island.point(u1, to), island.point(u0, to),
+            ), slot, zone)
+            if (triangles) {
+                for (indices in listOf(listOf(0, 1, 2), listOf(0, 2, 3))) {
+                    panels.add(panel.copy(corners = indices.map(panel.corners::get), uv = indices.map(panel.uv::get)))
+                }
+            } else panels.add(panel)
+        }
+    }
+
+    fun fitEnvelope(center: Vec3, dimensions: Vec3) {
+        val corners = points.flatMap { listOf(it.outer, it.inner) }
+        val minimum = Vec3(corners.minOf { it.x }, corners.minOf { it.y }, corners.minOf { it.z })
+        val maximum = Vec3(corners.maxOf { it.x }, corners.maxOf { it.y }, corners.maxOf { it.z })
+        val mid = (minimum + maximum) * .5
+        val span = maximum - minimum
+        fun fit(p: Vec3) = Vec3(center.x + (p.x - mid.x) * dimensions.x / span.x,
+            center.y + (p.y - mid.y) * dimensions.y / span.y, center.z + (p.z - mid.z) * dimensions.z / span.z)
+        for (i in points.indices) {
+            val point = points[i]
+            points[i] = point.copy(outer = fit(point.outer), inner = fit(point.inner))
+        }
+    }
+
+    /** Project seam samples onto the outer panel along front/back or a lateral axis. */
+    fun project(across: Double, z: Double, axis: Int, side: Int, half: Int = 0): Vec3 {
+        fun horizontal(point: Vec3) = if (axis == 1) point.x else point.y
+        fun depth(point: Vec3) = if (axis == 1) point.y else point.x
+        var result: Double? = null
+        for (panel in panels) {
+            val a = outer(panel.corners.first())
+            for (i in 1 until panel.corners.lastIndex) {
+                val b = outer(panel.corners[i])
+                val c = outer(panel.corners[i + 1])
+                val ax = horizontal(a)
+                val bx = horizontal(b)
+                val cx = horizontal(c)
+                if (across < minOf(ax, bx, cx) || across > maxOf(ax, bx, cx) ||
+                    z < minOf(a.z, b.z, c.z) || z > maxOf(a.z, b.z, c.z)) continue
+                val denominator = (b.z - c.z) * (ax - cx) + (cx - bx) * (a.z - c.z)
+                if (kotlin.math.abs(denominator) < 1e-12) continue
+                val u = ((b.z - c.z) * (across - cx) + (cx - bx) * (z - c.z)) / denominator
+                val v = ((c.z - a.z) * (across - cx) + (ax - cx) * (z - c.z)) / denominator
+                val w = 1.0 - u - v
+                if (u < -1e-8 || v < -1e-8 || w < -1e-8) continue
+                val d = depth(a) * u + depth(b) * v + depth(c) * w
+                if (half * d < 0.0) continue
+                if (result == null || side * d > side * result) result = d
+            }
+        }
+        val value = requireNotNull(result) { "Garment seam sample (\$across, \$z) misses the shorts panels." }
+        return if (axis == 1) Vec3(across, value, z) else Vec3(value, across, z)
+    }
+
+    fun capture(store: OwnedBufferStore) = meshData(store, clothingSpace) {
+        val uses = linkedMapOf<Pair<Int, Int>, MutableList<EdgeUse>>()
+        for ((face, panel) in panels.withIndex()) {
+            panel.corners.indices.forEach { i ->
+                val from = panel.corners[i]
+                val to = panel.corners[(i + 1) % panel.corners.size]
+                uses.getOrPut(edge(from, to), ::mutableListOf).add(EdgeUse(face, from, to))
+            }
+        }
+        val neighbors = List(panels.size) { mutableListOf<Pair<Int, Boolean>>() }
+        for ((edge, linked) in uses) {
+            require(linked.size <= 2) { "Cloth pattern has three panels at edge $edge." }
+            if (linked.size != 2) continue
+            val (a, b) = linked
+            val flip = a.from == b.from
+            neighbors[a.face].add(b.face to flip)
+            neighbors[b.face].add(a.face to flip)
+        }
+        val reversed = arrayOfNulls<Boolean>(panels.size)
+        for (start in panels.indices) {
+            if (reversed[start] != null) continue
+            reversed[start] = false
+            val queue = ArrayDeque<Int>()
+            val component = mutableListOf<Int>()
+            queue.addLast(start)
+            while (queue.isNotEmpty()) {
+                val face = queue.removeFirst()
+                component.add(face)
+                for ((adjacent, sameDirection) in neighbors[face]) {
+                    val flip = (reversed[face] == true) xor sameDirection
+                    if (reversed[adjacent] == null) {
+                        reversed[adjacent] = flip
+                        queue.addLast(adjacent)
+                    }
+                    require(reversed[adjacent] == flip) { "Cloth pattern winding is inconsistent." }
+                }
+            }
+            val exterior = component.sumOf { index ->
+                val loop = panels[index].corners
+                val a = outer(loop[0])
+                val b = outer(loop[1])
+                val c = outer(loop[2])
+                val outward = a - points[loop[0]].inner
+                val sign = if (reversed[index] == true) -1 else 1
+                ((b - a).cross(c - a)).dot(outward) * sign
+            }
+            if (exterior < 0.0) component.forEach { reversed[it] = reversed[it] != true }
+        }
+        val shell = mutableListOf<Stitch>()
+        for ((index, panel) in panels.withIndex()) {
+            val corners = if (reversed[index] == true) panel.corners.reversed() else panel.corners
+            val uv = if (reversed[index] == true) panel.uv.reversed() else panel.uv
+            shell.add(Stitch(corners.map { 2 * it }, uv.map { UV2(it.u, .520 + .465 * it.v) }, panel.slot, panel.zone))
+            shell.add(Stitch(corners.reversed().map { 2 * it + 1 },
+                uv.reversed().map { UV2(it.u, .015 + .465 * (1.0 - it.v)) }, panel.slot, panel.zone))
+        }
+        val boundary = uses.values.filter { it.size == 1 }.map { it.single() }
+        boundary.forEachIndexed { index, use ->
+            val swap = reversed[use.face] == true
+            val a = if (swap) use.to else use.from
+            val b = if (swap) use.from else use.to
+            val u = .015 + .97 * index / boundary.size
+            val v = .015 + .97 * (index + 1) / boundary.size
+            val panel = panels[use.face]
+            val strip = listOf(UV2(u, .488), UV2(v, .488), UV2(v, .510), UV2(u, .510))
+            shell.add(Stitch(listOf(2 * b, 2 * a, 2 * a + 1, 2 * b + 1), strip, panel.slot, panel.zone))
+        }
+        val edges = linkedSetOf<Pair<Int, Int>>()
+        shell.forEach { face ->
+            face.corners.indices.forEach { i -> edges.add(edge(face.corners[i], face.corners[(i + 1) % face.corners.size])) }
+        }
+        val links = edges.toList()
+        val uvs = shell.flatMap(Stitch::uv)
+        vertices(points.size * 2L) { index ->
+            val pair = points[(index / 2L).toInt()]
+            val value = if (index % 2L == 0L) pair.outer else pair.inner
+            Point3.meters(clothingSpace, value.x, value.y, value.z)
+        }
+        edges(links.size.toLong()) { i -> links[i.toInt()].let { Edge(it.first, it.second) } }
+        faces(shell.size.toLong(), uvs.size.toLong()) { i ->
+            val face = shell[i.toInt()]
+            Face(face.corners, face.slot, FaceShade.Smooth)
+        }
+        uvMaps(1) { UVMap(NativeId("uv0"), LargeSequence.inline(uvs), NativeName("UV0")) }
+        val panelLabel = NativeName("cloth_panel")
+        val centre = NativeName("cloth_centreline")
+        val attributes = listOf(
+            TypedAttribute(panelLabel, AttributeDomain.FACE,
+                AttributeValues.Ints(LargeSequence.inline(shell.map(Stitch::zone))), panelLabel),
+            TypedAttribute(centre, AttributeDomain.POINT,
+                AttributeValues.Ints(LargeSequence.inline(points.flatMap { listOf(it.centreline, 0) })), centre),
+        )
+        attributes(attributes.size.toLong()) { attributes[it.toInt()] }
+    }
+
+    private fun edge(a: Int, b: Int) = minOf(a, b) to maxOf(a, b)
+}
+internal fun unit(vector: Vec3) = vector * (1.0 / sqrt(vector.dot(vector)))
+internal fun lerp(a: Double, b: Double, t: Double) = a + (b - a) * t
+internal fun distance(a: Vec3, b: Vec3): Double = (a - b).let { sqrt(it.dot(it)) }

@@ -1,0 +1,146 @@
+package artwork.junglerascal.hero.clothing
+
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderPlanOutput
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiArguments
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiModule
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiName
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiTarget
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiValue
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptOrigin
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptPlan
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptRef
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptValue
+import aurora.dreamiverse.sarga.contracts.core.ArtifactKind
+import aurora.dreamiverse.sarga.contracts.core.PlanEntry
+import aurora.dreamiverse.sarga.contracts.core.PlanRecordingRequest
+import aurora.dreamiverse.sarga.contracts.core.resources.model.PortableRelativePath
+import aurora.dreamiverse.sarga.libraries.blender.assembly.operation.AssemblyPlacementMatrices
+import aurora.dreamiverse.sarga.libraries.components.blender.model.NativeCoordinatePolicy
+import aurora.dreamiverse.sarga.libraries.components.blender.model.NativeMetadataValue
+import aurora.dreamiverse.sarga.libraries.contracts.blender.NativeName
+import aurora.dreamiverse.sarga.libraries.foundation.buffers.operation.OwnedBufferStore
+import aurora.dreamiverse.sarga.libraries.foundation.plan.SourcePlan
+import aurora.dreamiverse.sarga.libraries.foundation.quantities.model.Length
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Affine3
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.operation.FoundationColorTransfers
+
+private const val clothAsset = "JR-CHR-HERO-CLOTH-01"
+private const val sashAsset = "JR-CHR-HERO-SASH-01"
+
+@SourcePlan(id = "jungle-hero-clothing", outputs = ["blend"])
+class HeroClothing : PlanEntry {
+    override fun record(request: PlanRecordingRequest) = OwnedBufferStore(
+        request.payloadDirectory.resolve("hero-clothing"), "jungle-hero-clothing",
+    ).use { storage ->
+        ClothingPublication(storage).record().asPlanEntry(
+            listOf(BlenderPlanOutput("blend", ArtifactKind.TOOL_OUTPUT, PortableRelativePath("models/$clothAsset.blend"))),
+        ).record(request)
+    }
+}
+
+private class ClothingPublication(private val storage: OwnedBufferStore) {
+    private val plan = BlenderScriptPlan.Builder()
+    private val origin = BlenderScriptOrigin(clothAsset, "Publish fitted hero clothing", "HeroClothing.sarga")
+
+    fun record(): BlenderScriptPlan {
+        plan.sceneScale(origin, 1.0)
+        val scene = plan.readApi(origin, bpy("context", "scene"))
+        write(scene, "name", BlenderScriptApiValue.Text("Jungle Rascal • Hero Clothing"))
+        write(read(scene, "unit_settings"), "length_unit", BlenderScriptApiValue.Text("METERS"))
+        val collection = plan.collection(origin, clothAsset)
+        val shorts = plan.collection(origin, "${clothAsset}__GEO", collection)
+        val sash = plan.collection(origin, sashAsset, collection)
+        val anchors = plan.collection(origin, "${clothAsset}__ANCHORS", collection)
+        val root = plan.empty(origin, NativeName("${clothAsset}__ROOT"), collection)
+        plan.property(origin, collection, "asset_id", clothAsset)
+        plan.property(origin, collection, "asset_role", "clothing")
+        plan.property(origin, sash, "asset_id", sashAsset)
+        plan.property(origin, root, "asset_id", clothAsset)
+
+        val olive = material("olive-cloth", 0x687132, .78)
+        val band = material("olive-waistband", 0x666D37, .82)
+        val cuff = material("olive-rolled-cuff", 0x727A3C, .81)
+        val seam = material("olive-seam", 0x454D27, .84)
+        val orange = material("orange-sash", 0xC97722, .78)
+
+        val pants = HeroShorts()
+        val scarf = HeroSash(pants)
+        part("${clothAsset}__SHORTS", pants.shell, shorts, root, listOf(olive, band, cuff))
+        part("${clothAsset}__SEAMS_AND_OVERLAP", pants.seams(), shorts, root, listOf(olive, seam))
+        part("${sashAsset}__WRAP", scarf.wrap(), sash, root, listOf(orange))
+        part("${sashAsset}__KNOT", scarf.knot(), sash, root, listOf(orange))
+        val short = part("${sashAsset}__TAIL_SHORT", scarf.shortTail(), sash, root, listOf(orange))
+        val long = part("${sashAsset}__TAIL_LONG", scarf.longTail(), sash, root, listOf(orange))
+        for ((target, length) in listOf(short to .180, long to .240)) {
+            plan.property(origin, target, "centreline_length_m", NativeMetadataValue.Floating(length))
+            plan.property(origin, target, "nominal_width_m", NativeMetadataValue.Floating(tailWidth))
+        }
+
+        for ((name, point) in listOf(
+            "WAIST_TOP" to Vec3(0.0, 0.0, waistTop),
+            "WAIST_BASE" to Vec3(0.0, 0.0, waistBase),
+            "GUSSET" to Vec3(0.0, 0.0, gussetFloor),
+            "CUFF_L" to Vec3(-cuffCenter, -.007, cuffBottom),
+            "CUFF_R" to Vec3(cuffCenter, -.007, cuffBottom),
+            "SASH_KNOT_L" to knotCenter,
+        )) {
+            val marker = plan.empty(origin, NativeName("A_HERO_CLOTH_$name"), anchors)
+            plan.localTransform(origin, marker, root, offset(point))
+            plan.property(origin, marker, "anchor_id", name)
+            plan.property(origin, marker, "asset_id", clothAsset)
+            write(marker, "empty_display_size", BlenderScriptApiValue.Decimal(.012))
+        }
+        return plan.build()
+    }
+
+    private fun part(name: String, pattern: ClothPattern, collection: BlenderScriptRef<BlenderScriptValue.Collection>,
+        parent: BlenderScriptRef<BlenderScriptValue.Object>, slots: List<BlenderScriptRef<*>>): BlenderScriptRef<BlenderScriptValue.Object> {
+        val mesh = plan.mesh(origin, NativeName("${name}_MESH"), pattern.capture(storage),
+            NativeCoordinatePolicy.Metres, requireNativeValid = true)
+        val materials = read(mesh, "materials")
+        slots.forEach { call(member(materials, "append"), BlenderScriptApiValue.Ref(it)) }
+        val obj = plan.objectFromMesh(origin, name, mesh, collection)
+        plan.localTransform(origin, obj, parent, offset(originPoint))
+        plan.property(origin, obj, "asset_id", if (name.startsWith(sashAsset)) sashAsset else clothAsset)
+        return obj
+    }
+
+    private fun material(name: String, srgb: Int, roughness: Double): BlenderScriptRef<*> {
+        val material = call(bpy("data", "materials", "new"), BlenderScriptApiValue.Text(name))
+        val values = listOf(16, 8, 0).map { shift ->
+            FoundationColorTransfers.srgbToLinear(((srgb shr shift) and 255) / 255.0)
+        } + 1.0
+        val rgba = BlenderScriptApiValue.Sequence(BlenderScriptApiValue.Sequence.Kind.Tuple,
+            values.map(BlenderScriptApiValue::Decimal))
+        write(material, "diffuse_color", rgba)
+        write(material, "use_nodes", BlenderScriptApiValue.Bool(true))
+        plan.property(origin, material, "surface_role", name)
+        val shader = item(read(read(material, "node_tree"), "nodes"), "Principled BSDF")
+        val sockets = read(shader, "inputs")
+        write(item(sockets, "Base Color"), "default_value", rgba)
+        write(item(sockets, "Roughness"), "default_value", BlenderScriptApiValue.Decimal(roughness))
+        write(item(sockets, "Metallic"), "default_value", BlenderScriptApiValue.Decimal(0.0))
+        return material
+    }
+
+    private fun bpy(vararg path: String) =
+        BlenderScriptApiTarget.Qualified(BlenderScriptApiModule.Bpy, path.map(::BlenderScriptApiName))
+
+    private fun member(owner: BlenderScriptRef<*>, name: String) =
+        BlenderScriptApiTarget.Member(owner, BlenderScriptApiName(name))
+    private fun read(owner: BlenderScriptRef<*>, name: String) = plan.readApi(origin, member(owner, name))
+    private fun write(owner: BlenderScriptRef<*>, name: String, value: BlenderScriptApiValue) =
+        plan.writeApi(origin, member(owner, name), value)
+    private fun item(owner: BlenderScriptRef<*>, key: String) =
+        plan.readApi(origin, BlenderScriptApiTarget.Item(owner, BlenderScriptApiValue.Text(key)))
+    private fun call(target: BlenderScriptApiTarget, vararg arguments: BlenderScriptApiValue) =
+        plan.callApi(origin, target, BlenderScriptApiArguments(positional = arguments.toList()))
+
+    private fun offset(point: Vec3) = AssemblyPlacementMatrices.native(Affine3.rowMajor(clothingSpace, clothingSpace, listOf(
+        1.0, 0.0, 0.0, point.x,
+        0.0, 1.0, 0.0, point.y,
+        0.0, 0.0, 1.0, point.z,
+        0.0, 0.0, 0.0, 1.0,
+    )), Length::inMeters)
+}

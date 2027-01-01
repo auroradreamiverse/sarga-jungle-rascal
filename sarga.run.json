@@ -38,6 +38,11 @@
       "models/characters/animals/bear/src/main/sarga/artwork/junglerascal/animals/bear/BearDetails.sarga",
       "models/characters/animals/src/main/sarga/artwork/junglerascal/animals/geometry/AnimalMesh.sarga",
       "models/characters/animals/src/main/sarga/artwork/junglerascal/animals/geometry/LimbLoft.sarga"
+    ],
+    "models/characters/animals/python/src/main/sarga/artwork/junglerascal/animals/python/Python.sarga": [
+      "models/characters/animals/python/src/main/sarga/artwork/junglerascal/animals/python/PythonBody.sarga",
+      "models/characters/animals/python/src/main/sarga/artwork/junglerascal/animals/python/PythonFace.sarga",
+      "models/characters/animals/src/main/sarga/artwork/junglerascal/animals/geometry/AnimalMesh.sarga"
     ]
   }
 }

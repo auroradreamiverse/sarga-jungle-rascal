@@ -26,7 +26,8 @@ import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
 import aurora.dreamiverse.sarga.libraries.foundation.spatial.operation.FoundationColorTransfers
 
 private const val clothAsset = "JR-CHR-HERO-CLOTH-01"
-private const val sashAsset = "JR-CHR-HERO-SASH-01"
+private const val accessoriesAsset = "JR-CHR-HERO-ACC-01"
+private const val sashPart = "${accessoriesAsset}__SASH"
 
 @SourcePlan(id = "jungle-hero-clothing", outputs = ["blend"])
 class HeroClothing : PlanEntry {
@@ -50,12 +51,13 @@ private class ClothingPublication(private val storage: OwnedBufferStore) {
         write(read(scene, "unit_settings"), "length_unit", BlenderScriptApiValue.Text("METERS"))
         val collection = plan.collection(origin, clothAsset)
         val shorts = plan.collection(origin, "${clothAsset}__GEO", collection)
-        val sash = plan.collection(origin, sashAsset, collection)
+        val sash = plan.collection(origin, sashPart, collection)
         val anchors = plan.collection(origin, "${clothAsset}__ANCHORS", collection)
         val root = plan.empty(origin, NativeName("${clothAsset}__ROOT"), collection)
         plan.property(origin, collection, "asset_id", clothAsset)
         plan.property(origin, collection, "asset_role", "clothing")
-        plan.property(origin, sash, "asset_id", sashAsset)
+        plan.property(origin, sash, "asset_id", accessoriesAsset)
+        plan.property(origin, sash, "asset_part", "sash")
         plan.property(origin, root, "asset_id", clothAsset)
 
         val olive = material("olive-cloth", 0x687132, .78)
@@ -68,10 +70,10 @@ private class ClothingPublication(private val storage: OwnedBufferStore) {
         val scarf = HeroSash(pants)
         part("${clothAsset}__SHORTS", pants.shell, shorts, root, listOf(olive, band, cuff))
         part("${clothAsset}__SEAMS_AND_OVERLAP", pants.seams(), shorts, root, listOf(olive, seam))
-        part("${sashAsset}__WRAP", scarf.wrap(), sash, root, listOf(orange))
-        part("${sashAsset}__KNOT", scarf.knot(), sash, root, listOf(orange))
-        val short = part("${sashAsset}__TAIL_SHORT", scarf.shortTail(), sash, root, listOf(orange))
-        val long = part("${sashAsset}__TAIL_LONG", scarf.longTail(), sash, root, listOf(orange))
+        part("${sashPart}__WRAP", scarf.wrap(), sash, root, listOf(orange))
+        part("${sashPart}__KNOT", scarf.knot(), sash, root, listOf(orange))
+        val short = part("${sashPart}__TAIL_SHORT", scarf.shortTail(), sash, root, listOf(orange))
+        val long = part("${sashPart}__TAIL_LONG", scarf.longTail(), sash, root, listOf(orange))
         for ((target, length) in listOf(short to .180, long to .240)) {
             plan.property(origin, target, "centreline_length_m", NativeMetadataValue.Floating(length))
             plan.property(origin, target, "nominal_width_m", NativeMetadataValue.Floating(tailWidth))
@@ -102,7 +104,7 @@ private class ClothingPublication(private val storage: OwnedBufferStore) {
         slots.forEach { call(member(materials, "append"), BlenderScriptApiValue.Ref(it)) }
         val obj = plan.objectFromMesh(origin, name, mesh, collection)
         plan.localTransform(origin, obj, parent, offset(originPoint))
-        plan.property(origin, obj, "asset_id", if (name.startsWith(sashAsset)) sashAsset else clothAsset)
+        plan.property(origin, obj, "asset_id", if (name.startsWith(sashPart)) accessoriesAsset else clothAsset)
         return obj
     }
 

@@ -7,6 +7,7 @@ import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.Attribu
 import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.Edge
 import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.Face
 import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.FaceShade
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.MorphTarget
 import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.TypedAttribute
 import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.UV2
 import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.UVMap
@@ -96,15 +97,15 @@ internal class AnimalMesh {
         }
     }
 
-    fun loft(loops: List<Loop>, sides: Int, slot: (Int, Int) -> Int = { _, _ -> 0 }) {
+    fun loft(loops: List<Loop>, sides: Int, slot: (Int, Int) -> Int = { _, _ -> 0 }, region: Int = 0) {
         val strip = island()
         val rings = loops.map { ring(it, sides) }
         fun station(row: Int) = .06 + .88 * row / rings.lastIndex
-        cap(rings.first(), loops.first().center, strip, station(0), 0.0, true, 0, slot(0, 0))
+        cap(rings.first(), loops.first().center, strip, station(0), 0.0, true, region, slot(0, 0))
         rings.zipWithNext().forEachIndexed { index, (a, b) ->
-            bridge(a, b, strip, station(index), station(index + 1), 0, slot = { slot(index, it) })
+            bridge(a, b, strip, station(index), station(index + 1), region, slot = { slot(index, it) })
         }
-        cap(rings.last(), loops.last().center, strip, station(rings.lastIndex), 1.0, false, 0,
+        cap(rings.last(), loops.last().center, strip, station(rings.lastIndex), 1.0, false, region,
             slot(rings.lastIndex - 1, 0))
     }
 
@@ -131,7 +132,26 @@ internal class AnimalMesh {
         }
     }
 
-    fun capture(store: OwnedBufferStore, pivot: Vec3) = meshData(store, space) {
+    fun reshape(shape: (Vec3) -> Vec3) {
+        for (index in vertices.indices) vertices[index] = shape(vertices[index])
+    }
+
+    fun fitExtents(x: ClosedFloatingPointRange<Double>? = null, y: ClosedFloatingPointRange<Double>? = null,
+        z: ClosedFloatingPointRange<Double>? = null) {
+        fun axis(range: ClosedFloatingPointRange<Double>?, coordinate: (Vec3) -> Double): (Vec3) -> Double {
+            if (range == null) return coordinate
+            val lower = vertices.minOf(coordinate)
+            val span = vertices.maxOf(coordinate) - lower
+            return { point -> lerp(range.start, range.endInclusive, (coordinate(point) - lower) / span) }
+        }
+        val tx = axis(x, Vec3::x)
+        val ty = axis(y, Vec3::y)
+        val tz = axis(z, Vec3::z)
+        reshape { point -> Vec3(tx(point), ty(point), tz(point)) }
+    }
+
+    fun capture(store: OwnedBufferStore, pivot: Vec3, fit: AnimalMesh? = null,
+        fitName: NativeName = NativeName("Static Fit")) = meshData(store, space) {
         val grid = ceil(sqrt(islandCount.toDouble())).toInt()
         val ordered = linkedSetOf<Pair<Int, Int>>()
         val coordinates = polygons.flatMap { polygon ->
@@ -164,6 +184,18 @@ internal class AnimalMesh {
             polygons[i.toInt()].let { Face(it.vertices.map { vertex -> retained[vertex] }, it.slot, FaceShade.Smooth) }
         }
         uvMaps(1) { UVMap(NativeId("uv0"), LargeSequence.inline(coordinates), NativeName("UV0")) }
+        fit?.let { pose ->
+            require(vertices.size == pose.vertices.size &&
+                polygons.size == pose.polygons.size &&
+                polygons.indices.all { polygons[it].vertices == pose.polygons[it].vertices }) {
+                "The static fit must retain the authored vertex order and topology."
+            }
+            val positions = active.map { index ->
+                val value = pose.vertices[index] - pivot
+                Point3.meters(space, value.x, value.y, value.z)
+            }
+            morphs(1) { MorphTarget(NativeId("static-fit"), fitName, positions) }
+        }
         if (polygons.any { it.region != 0 }) {
             val name = NativeName("coat_region")
             attributes(1) {

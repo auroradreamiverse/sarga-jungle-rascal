@@ -1,0 +1,113 @@
+package artwork.junglerascal.animals.elephant
+
+import artwork.junglerascal.animals.geometry.AnimalMesh
+import artwork.junglerascal.animals.geometry.Loop
+import artwork.junglerascal.animals.geometry.front
+import artwork.junglerascal.animals.geometry.frame
+import artwork.junglerascal.animals.geometry.unit
+import artwork.junglerascal.animals.geometry.up
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
+import kotlin.math.PI
+import kotlin.math.cos
+import kotlin.math.sin
+
+private val silhouette = listOf(
+    Vec3(.175, 1.262, 2.934), Vec3(.243, 1.243, 3.057), Vec3(.412, 1.197, 3.205),
+    Vec3(.619, 1.087, 3.176), Vec3(.795, 1.001, 3.079), Vec3(.950, .966, 2.935),
+    Vec3(1.025, .996, 2.803), Vec3(.994, 1.005, 2.684), Vec3(.889, 1.037, 2.577),
+    Vec3(.788, 1.044, 2.544), Vec3(.675, 1.076, 2.453), Vec3(.501, 1.137, 2.375),
+    Vec3(.385, 1.164, 2.255), Vec3(.326, 1.198, 2.343), Vec3(.335, 1.241, 2.572),
+    Vec3(.233, 1.260, 2.742),
+)
+private val hub = Vec3(.525, 1.109, 2.800)
+internal fun earBase(side: Int) = Vec3(.286 * side, 1.212, 2.874)
+
+/** A closed flap with a rolled rim, a thinner outer lobe and shallow skin folds. */
+internal fun elephantEar(side: Int): AnimalMesh {
+    val mesh = AnimalMesh()
+    val chart = mesh.island()
+    val contour = silhouette.indices.flatMap { index ->
+        val before = silhouette[(index + silhouette.size - 1) % silhouette.size]
+        val a = silhouette[index]
+        val b = silhouette[(index + 1) % silhouette.size]
+        val after = silhouette[(index + 2) % silhouette.size]
+        (0..3).map { station ->
+            val t = station / 4.0
+            (a * 2.0 + (b - before) * t + (before * 2.0 - a * 5.0 + b * 4.0 - after) * (t * t) +
+                (a * 3.0 - before - b * 3.0 + after) * (t * t * t)) * .5
+        }
+    }
+    fun mirror(point: Vec3) = Vec3(point.x * side, point.y, point.z)
+    val profile = listOf(.12 to -.097, .33 to -.083, .60 to -.060, .81 to -.038, .95 to -.019,
+        1.0 to .000, .973 to .025, .878 to .050, .691 to .048, .492 to .056, .265 to .075, .105 to .091)
+    val ordered = if (side > 0) contour else contour.reversed()
+    val rings = profile.map { (radius, offset) ->
+        mesh.ring(ordered.mapIndexed { index, point ->
+            val flare = (index.toDouble() / ordered.size) * (2.0 * PI)
+            val fold = if (offset > .0) .014 * sin(7.0 * flare + 4.0 * radius) * sin(PI * radius) else .0
+            mirror(hub + (point - hub) * radius + front * (offset + fold))
+        })
+    }
+    mesh.cap(rings.first(), mirror(hub - front * .100), chart, .04, 0.0, true, 1)
+    for (row in 0 until rings.lastIndex) {
+        mesh.bridge(rings[row], rings[row + 1], chart, .04 + .89 * row / rings.lastIndex,
+            .04 + .89 * (row + 1) / rings.lastIndex, if (row >= 6) 2 else 1,
+            slot = { if (row >= 6) 1 else 0 })
+    }
+    mesh.cap(rings.last(), mirror(hub + front * .096), chart, .93, 1.0, false, 2, 1)
+    mesh.fitExtents(x = if (side > 0) .175..1.025 else -1.025..-.175, z = 2.255..3.205)
+    return mesh
+}
+
+internal data class ElephantEye(val center: Vec3, val look: Vec3, val across: Vec3)
+
+internal fun elephantEye(side: Int): ElephantEye {
+    val look = unit(Vec3(.814 * side, .580, .018))
+    return ElephantEye(Vec3(.402 * side, 1.606, 2.726), look, unit(look.cross(up)))
+}
+
+internal fun eyeball(eye: ElephantEye) = AnimalMesh().apply {
+    ellipsoid(eye.center, eye.look, eye.across, .057, .037, .042)
+}
+
+internal fun irisAndPupil(eye: ElephantEye) = AnimalMesh().apply {
+    ellipsoid(eye.center + eye.look * .031, eye.look, eye.across, .028, .009, .028)
+    ellipsoid(eye.center + eye.look * .040, eye.look, eye.across, .013, .0036, .014, 1)
+}
+
+internal fun socketFolds(eye: ElephantEye) = AnimalMesh().apply {
+    for (band in 0..2) {
+        val points = (0..24).map { station ->
+            val theta = PI * station / 24
+            val spread = .052 + .012 * band
+            val lift = when (band) {
+                0 -> -.026 * sin(theta)
+                1 -> .024 * sin(theta)
+                else -> .047 * sin(theta) + .008
+            }
+            eye.center + eye.across * (spread * cos(theta)) + up * lift +
+                eye.look * ((if (band == 2) .013 else .019) + .005 * sin(theta))
+        }
+        loft(points.indices.map { index ->
+            val arch = sin(PI * index / points.lastIndex)
+            val tangent = unit(points[minOf(index + 1, points.lastIndex)] - points[maxOf(index - 1, 0)])
+            val outer = unit(eye.look - tangent * eye.look.dot(tangent))
+            val width = .005 + (if (band == 2) .020 else .016) * arch
+            Loop(points[index], outer * width * .75, tangent.cross(outer) * width)
+        }, 20)
+    }
+}
+
+internal fun mouthCrease() = AnimalMesh().apply {
+    for (side in listOf(-1, 1)) {
+        val path = (0..12).map { station ->
+            val t = station / 12.0
+            Vec3(side * (.239 + .137 * t), 1.666 - .160 * t,
+                2.105 + .025 * t + .046 * t * t)
+        }
+        loft(path.indices.map { index ->
+            val radius = .008 + .008 * sin(PI * index / path.lastIndex)
+            frame(path, index, radius, radius * .77)
+        }, 14)
+    }
+}

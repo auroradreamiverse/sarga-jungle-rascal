@@ -2,6 +2,7 @@ package artwork.junglerascal.animals.geometry
 
 import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Vec3
 import kotlin.math.abs
+import kotlin.math.atan2
 import kotlin.math.cos
 import kotlin.math.pow
 import kotlin.math.round
@@ -20,6 +21,7 @@ internal fun AnimalMesh.attachLimb(
     pawRows: Int,
     grooveDepth: Double,
     toeInset: Double = 0.0,
+    horizontalRings: Boolean = false,
     slot: (Double, Int) -> Int,
 ) {
     val strip = island()
@@ -29,7 +31,9 @@ internal fun AnimalMesh.attachLimb(
     val collarCenter = first + collarOffset
     val collar = aperture.map { edge -> collarCenter + (edge - first) * .80 }
     val path = listOf(collarCenter) + centers
-    val firstFrame = frame(path, 1, geometry[0].width, geometry[0].depth)
+    fun levelLoop(section: LimbSection) = Loop(section.center, right * section.width, -front * section.depth)
+    val initial = geometry.first()
+    val firstFrame = if (horizontalRings) levelLoop(initial) else frame(path, 1, initial.width, initial.depth)
     val step = circle / rim.size
     val phase = (0 until rim.size).minBy { shift ->
         collar.indices.sumOf { index ->
@@ -37,13 +41,23 @@ internal fun AnimalMesh.attachLimb(
             delta.dot(delta)
         }
     } * step
+    val rimAngles = if (horizontalRings) collar.mapIndexed { index, point ->
+        val reference = phase + index * step
+        val relative = point - initial.center
+        val angle = atan2(-relative.y / initial.depth, relative.x / initial.width)
+        reference + atan2(sin(angle - reference), cos(angle - reference))
+    } else null
     var previous = ring(collar)
     bridge(rim, previous, strip, 0.0, .08, region)
     for ((index, section) in geometry.withIndex()) {
-        val loop = if (index < geometry.size - pawRows) frame(path, index + 1, section.width, section.depth)
-            else Loop(section.center, right * section.width, -front * section.depth)
+        val loop = if (horizontalRings || index >= geometry.size - pawRows) levelLoop(section)
+            else frame(path, index + 1, section.width, section.depth)
         val footRow = index in geometry.size - (pawRows - 2) until geometry.lastIndex
-        val ring = ring(loop, rim.size, phase) { angle, point ->
+        val ring = if (rimAngles != null && index < 3) {
+            ring(rimAngles.mapIndexed { column, angle ->
+                loop.point(lerp(angle, phase + column * step, index / 3.0))
+            })
+        } else ring(loop, rim.size, phase) { angle, point ->
             if (!footRow || sin(angle) >= -.35) point
             else {
                 val toe = cos(angle) * digits / 2.0 + (digits % 2) * .5

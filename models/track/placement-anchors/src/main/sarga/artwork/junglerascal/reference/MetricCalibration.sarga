@@ -1,0 +1,70 @@
+package artwork.junglerascal.reference
+
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiName
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiTarget
+import aurora.dreamiverse.sarga.authoring.blender.core.execution.BlenderScriptApiValue
+import aurora.dreamiverse.sarga.contracts.core.PlanEntry
+import aurora.dreamiverse.sarga.contracts.core.PlanRecordingRequest
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.Edge
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.Face
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.FaceShade
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.MeshChannelRead
+import aurora.dreamiverse.sarga.libraries.blender.artwork.geometry.model.MeshData
+import aurora.dreamiverse.sarga.libraries.components.blender.model.NativeCoordinatePolicy
+import aurora.dreamiverse.sarga.libraries.components.blender.model.NativeMetadataValue
+import aurora.dreamiverse.sarga.libraries.contracts.blender.NativeName
+import aurora.dreamiverse.sarga.libraries.foundation.plan.SourcePlan
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.CoordinateSpaceId
+import aurora.dreamiverse.sarga.libraries.foundation.spatial.model.Point3
+
+@SourcePlan(id = "jungle-metric-calibration", outputs = ["blend"])
+class MetricCalibration : PlanEntry {
+    override fun record(request: PlanRecordingRequest) = ReferenceBlender(
+        "MetricCalibration.sarga", "Check metres, the asset pivot and native naming",
+    ).run {
+        setMetricScene("Jungle Rascal Metric Calibration")
+        val id = "JR-REF-CALIBRATION"
+        val source = plan.collection(origin, id)
+        val root = plan.empty(origin, NativeName("${id}__ROOT"), source)
+        plan.property(origin, root, "asset_id", id)
+        plan.collection(origin, "${id}__GEO", source)
+        plan.collection(origin, "${id}__GUIDES", source)
+        val anchors = plan.collection(origin, "${id}__ANCHORS", source)
+        plan.collection(origin, "${id}__PROXY", source)
+        val entry = plan.empty(origin, NativeName("G_IN_C"), anchors)
+        plan.localTransform(origin, entry, root, offset(0.0, 0.0, 0.0))
+        plan.property(origin, entry, "anchor_id", "G_IN_C")
+        plan.property(origin, entry, "asset_id", id)
+        plan.property(origin, entry, "route", "C")
+        plan.property(origin, entry, "yaw_deg", NativeMetadataValue.Floating(0.0))
+
+        val qa = plan.collection(origin, "REF_QA")
+        val coordinates = NativeCoordinatePolicy.Metres
+        val mesh = plan.mesh(origin, NativeName("REF_QA__METRE_MESH"), metreCube(space), coordinates)
+        val cube = plan.objectFromMesh(origin, "REF_QA__METRE", mesh, qa)
+        displaySlot(cube, "REF_QA__calibration", listOf(0.5, 0.5, 0.5, 1.0))
+        plan.transform(origin, cube, offset(0.0, 0.0, 0.5))
+        plan.property(origin, cube, "surface_slot", "calibration")
+        plan.writeApi(origin, BlenderScriptApiTarget.Member(cube, BlenderScriptApiName("hide_render")),
+            BlenderScriptApiValue.Bool(true))
+        val sample = plan.snapshotBaseMesh(origin, cube, space)
+        plan.readBaseMesh(origin, sample, MeshChannelRead(MeshChannelRead.Channel.Positions, 0, 8),
+            coordinates, "calibration-vertices")
+        plan.readApi(origin, BlenderScriptApiTarget.Member(entry, BlenderScriptApiName("matrix_world")))
+        plan.readApi(origin, sceneProperty("unit_settings", "length_unit"))
+        blend(request, id)
+    }
+}
+
+private fun metreCube(space: CoordinateSpaceId): MeshData {
+    val sides = listOf(-0.5, 0.5)
+    val vertices = sides.flatMap { z -> sides.flatMap { y -> sides.map { x -> Point3.meters(space, x, y, z) } } }
+    val quads = listOf(
+        listOf(0, 2, 3, 1), listOf(4, 5, 7, 6), listOf(0, 1, 5, 4),
+        listOf(1, 3, 7, 5), listOf(3, 2, 6, 7), listOf(2, 0, 4, 6),
+    )
+    val edges = quads.flatMap { face ->
+        face.zipWithNext().plus(face.last() to face.first()).map { (a, b) -> minOf(a, b) to maxOf(a, b) }
+    }.distinct().map { (a, b) -> Edge(a, b) }
+    return MeshData(vertices, edges, quads.map { Face(it, 0, FaceShade.Flat) }, emptyList(), emptyList())
+}
